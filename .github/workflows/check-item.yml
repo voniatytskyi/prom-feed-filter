@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       code:
-        description: "Артикул або число з кінця артикулу (напр. 2809-531156 або 531156)"
+        description: "Артикул, число з кінця артикулу (531156) або слова з назви (jordan 4 thunder)"
         required: true
 
 permissions:
@@ -24,7 +24,8 @@ jobs:
           python3 - <<'EOF'
           import os, re, html, urllib.request
           code = os.environ["CODE"].strip()
-          num = re.search(r"(\d+)\s*$", code).group(1)
+          m = re.search(r"(\d+)\s*$", code)
+          num = m.group(1) if m else None
           base = "https://voniatytskyi.github.io/prom-feed-filter"
           def get(u):
               return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "check"}), timeout=300).read().decode("utf-8")
@@ -39,8 +40,12 @@ jobs:
                   except Exception as e:
                       print(f"[{name}] {label}: помилка завантаження {e}")
                       continue
-                  hits = [b for b in re.findall(r"<item\b.*?</item>", t, re.S)
-                          if re.search(r"<vendorCode>[^<]*" + num + r"\s*</vendorCode>", b)]
+                  items = re.findall(r"<item\b.*?</item>", t, re.S)
+                  if num:
+                      hits = [b for b in items if re.search(r"<vendorCode>[^<]*" + num + r"\s*</vendorCode>", b)]
+                  else:  # пошук за словами в назві
+                      words = code.lower().split()
+                      hits = [b for b in items if all(w in html.unescape(b).lower() for w in words)]
                   print(f"[{name}] {label}: знайдено {len(hits)}")
                   for b in hits:
                       b = re.sub(r"<image>.*?</image>\s*", "", b)
