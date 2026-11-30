@@ -1,0 +1,49 @@
+name: Check item in feeds
+
+# Діагностика: показує, як товар виглядає у фіді постачальника EasyDrop і в очищеному фіді.
+# Запуск: Actions → Check item in feeds → Run workflow → вписати артикул або його число (напр. 531156).
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "Артикул або число з кінця артикулу (напр. 2809-531156 або 531156)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Search feeds
+        env:
+          FEEDS: ${{ secrets.FEEDS }}
+          CODE: ${{ inputs.code }}
+        run: |
+          python3 - <<'EOF'
+          import os, re, html, urllib.request
+          code = os.environ["CODE"].strip()
+          num = re.search(r"(\d+)\s*$", code).group(1)
+          base = "https://voniatytskyi.github.io/prom-feed-filter"
+          def get(u):
+              return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "check"}), timeout=300).read().decode("utf-8")
+          for line in os.environ["FEEDS"].splitlines():
+              line = line.strip()
+              if not line or line.startswith("#"):
+                  continue
+              name, url = line.split(None, 1)
+              for label, src in (("ПОСТАЧАЛЬНИК", url.strip()), ("ОЧИЩЕНИЙ", f"{base}/{name}.xml")):
+                  try:
+                      t = get(src)
+                  except Exception as e:
+                      print(f"[{name}] {label}: помилка завантаження {e}")
+                      continue
+                  hits = [b for b in re.findall(r"<item\b.*?</item>", t, re.S)
+                          if re.search(r"<vendorCode>[^<]*" + num + r"\s*</vendorCode>", b)]
+                  print(f"[{name}] {label}: знайдено {len(hits)}")
+                  for b in hits:
+                      b = re.sub(r"<image>.*?</image>\s*", "", b)
+                      b = re.sub(r"<description>.*?</description>\s*", "", b, flags=re.S)
+                      print(html.unescape(b))
+          EOF
