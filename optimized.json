@@ -1,0 +1,29 @@
+{
+ "_about": "Журнал оптимізації карток VibeWear: товари, змінені через API Prom. Ключ — external_id (id товару у фіді постачальника). source_name — назва до зміни (для відкату). rules_version — версія правил оптимізації.",
+ "items": {
+  "769132110442": {
+   "prom_id": 3263278212,
+   "date": "2026-11-30",
+   "rules_version": "test-0",
+   "source_name": "⭐️ New Balance 9060 Black 38 (нюанс)",
+   "name_ru": "New Balance 9060 Black 38",
+   "name_uk": "New Balance 9060 Black 38",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "746545107060": {
+   "prom_id": 3252129487,
+   "date": "2026-11-30",
+   "rules_version": "test-0",
+   "source_name": "New Balance 9060 Triple Black U9060BPM 39 нюанс",
+   "name_ru": "New Balance 9060 Triple Black U9060BPM 39",
+   "name_uk": "New Balance 9060 Triple Black U9060BPM 39",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  }
+ }
+}
