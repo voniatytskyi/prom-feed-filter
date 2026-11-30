@@ -24,6 +24,8 @@
 """
 import argparse
 import csv
+import datetime
+import json
 import html
 import os
 import re
@@ -123,6 +125,7 @@ CAT_RE = re.compile(r'<category\s+id="([^"]+)"[^>]*>(.*?)</category>', re.S)
 TAG_RE = {t: re.compile(rf"<{t}\b[^>]*>(.*?)</{t}>", re.S) for t in ("name", "categoryId", "vendorCode", "description")}
 PARAM_RE = re.compile(r"<param\b[^>]*>(.*?)</param>", re.S)
 ATTR_ID = re.compile(r'<item\b[^>]*\bid="([^"]*)"')
+ATTR_ID_ALL = re.compile(r'<item\b[^>]*?\bid="([^"]*)"')
 
 
 def clean(text: str) -> str:
@@ -154,7 +157,7 @@ def reason(block: str, bad_cats: dict, cats: dict = None) -> str:
     return extra_reason(name, code, html.unescape(desc), (cats or {}).get(cat_id, ""))
 
 
-def filter_feed(xml: str):
+def filter_feed(xml: str, prev_xml: str = "", state: dict = None):
     cats = {cid: html.unescape(n).strip() for cid, n in CAT_RE.findall(xml)}
     bad_cats = {cid: n for cid, n in cats.items() if BAD_CATEGORY.search(n)}
     removed, total = [], 0
@@ -176,7 +179,55 @@ def filter_feed(xml: str):
         return block
 
     out = ITEM_RE.sub(repl, xml)
+    tomb, new_state = tombstones(out, prev_xml, state or {})
+    if tomb:
+        i = out.rfind("</items>")
+        out = out[:i] + "".join(tomb) + out[i:]
+    filter_feed.last_state = new_state
+    filter_feed.last_tombs = len(tomb)
     return drop_empty_categories(out), total, removed
+
+
+# --- Зниклі товари ------------------------------------------------------------
+# EasyDrop не ставить проданому товару «немає в наявності», а просто прибирає його з файлу.
+# Часті оновлення Prom (раз на 4 год) не чіпають товари, яких немає у файлі, а правило
+# «немає у файлі → Приховані» спрацьовує лише під час повного імпорту раз на добу.
+# Тому товар, що зник, ще KEEP_DAYS днів лишається у фіді з наявністю «ні» і кількістю 0 —
+# так Prom знімає його з продажу на найближчому оновленні.
+KEEP_DAYS = 7
+AVAIL_ATTR = re.compile(r'(<item\b[^>]*\bavailable=")[^"]*(")')
+AVAIL_TAG = re.compile(r"<available>[^<]*</available>")
+QTY_TAG = re.compile(r"<quantity_in_stock>[^<]*</quantity_in_stock>")
+
+
+def mark_unavailable(block: str) -> str:
+    block = AVAIL_ATTR.sub(r"\1false\2", block, count=1)
+    block = AVAIL_TAG.sub("<available>false</available>", block) if AVAIL_TAG.search(block) \
+        else block.replace("</item>", "<available>false</available></item>")
+    block = QTY_TAG.sub("<quantity_in_stock>0</quantity_in_stock>", block) if QTY_TAG.search(block) \
+        else block.replace("</item>", "<quantity_in_stock>0</quantity_in_stock></item>")
+    return block
+
+
+def tombstones(new_out: str, prev_xml: str, state: dict):
+    """Повертає (блоки зниклих товарів з наявністю «ні», новий стан {id: дата_зникнення})."""
+    if not prev_xml:
+        return [], {}
+    today = datetime.date.today()
+    new_ids = set(ATTR_ID_ALL.findall(new_out))
+    tomb, new_state = [], {}
+    for m in ITEM_RE.finditer(prev_xml):
+        block = m.group(0)
+        idm = ATTR_ID.search(block)
+        if not idm or idm.group(1) in new_ids:
+            continue
+        iid = idm.group(1)
+        first = state.get(iid, today.isoformat())
+        if (today - datetime.date.fromisoformat(first)).days >= KEEP_DAYS:
+            continue
+        new_state[iid] = first
+        tomb.append(mark_unavailable(block))
+    return tomb, new_state
 
 
 CAT_LINE_RE = re.compile(r'[ \t]*<category\s+id="([^"]+)"([^>]*)>.*?</category>[ \t]*\r?\n?', re.S)
@@ -224,9 +275,17 @@ def read_feeds():
 
 
 def process(name: str, xml: str) -> bool:
-    out, total, removed = filter_feed(xml)
+    prev_path = OUT_DIR / f"{name}.xml"
+    state_path = OUT_DIR / f"missing_{name}.json"
+    prev_xml = prev_path.read_text(encoding="utf-8") if prev_path.exists() else ""
+    try:
+        state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
+    except ValueError:
+        state = {}
+    out, total, removed = filter_feed(xml, prev_xml, state)
     share = len(removed) / total if total else 1
-    print(f"[{name}] товарів: {total}, вирізано: {len(removed)} ({share:.1%})")
+    print(f"[{name}] товарів: {total}, вирізано: {len(removed)} ({share:.1%}), "
+          f"зниклих з наявністю «ні»: {filter_feed.last_tombs}")
 
     if total < MIN_ITEMS or "</items>" not in out:
         print(f"[{name}] ПОМИЛКА: фід виглядає неповним — старий файл залишено без змін")
@@ -239,6 +298,8 @@ def process(name: str, xml: str) -> bool:
     tmp = OUT_DIR / f"{name}.xml.tmp"
     tmp.write_text(out, encoding="utf-8")
     os.replace(tmp, OUT_DIR / f"{name}.xml")  # атомарна заміна: Prom ніколи не бачить напівзаписаний файл
+
+    state_path.write_text(json.dumps(filter_feed.last_state, ensure_ascii=False, indent=0), encoding="utf-8")
 
     with open(OUT_DIR / f"removed_{name}.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=["id", "vendorCode", "name", "reason"], delimiter=";")

@@ -35,6 +35,7 @@ jobs:
           BASE="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}"
           echo "$FEEDS" | grep -v '^\s*#' | awk 'NF{print $1}' | while read -r name; do
             curl -fsSL -m 120 -o "output/$name.xml" "$BASE/$name.xml" || rm -f "output/$name.xml"
+            curl -fsSL -m 60 -o "output/missing_$name.json" "$BASE/missing_$name.json" || rm -f "output/missing_$name.json"
           done
           ls -la output
 
