@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """
-Фільтр фідів постачальника (EasyDrop, формат Prom XML <shop><catalog><items>).
+Фільтр фідів постачальників для кількох магазинів (VibeWear, Nana-moda, Vintex).
+
+Підтримує формати: EasyDrop (<shop><catalog><items><item>) і YML (<yml_catalog>…<offers><offer>).
+Кожен рядок секрету FEEDS / файлу feeds.txt:  «магазин/назва посилання»
+(старий формат без магазину «назва посилання» теж працює — файл кладеться в корінь).
 
 Що робить:
   1. Завантажує кожен фід із feeds.txt.
@@ -65,9 +69,9 @@ CODE_TAIL = re.compile(r"(\d+)\s*$")
 
 
 def load_rules():
-    codes, brands, phrases = set(), [], []
+    codes, brands, phrases, items = set(), [], [], []
     if not RULES_FILE.exists():
-        return codes, brands, phrases
+        return codes, brands, phrases, items
     for raw in RULES_FILE.read_text(encoding="utf-8").splitlines():
         line = raw.strip()
         if not line or line.startswith("#") or ":" not in line:
@@ -81,10 +85,12 @@ def load_rules():
             brands.append(re.compile(value, re.I))
         elif kind == "phrase":
             phrases.append(re.compile(value, re.I))
-    return codes, brands, phrases
+        elif kind == "item":
+            items.append(re.compile(value, re.I))
+    return codes, brands, phrases, items
 
 
-EX_CODES, EX_BRANDS, EX_PHRASES = load_rules()
+EX_CODES, EX_BRANDS, EX_PHRASES, EX_ITEMS = load_rules()
 
 
 GENERIC_CAT_WORDS = re.compile(r"літо|зима|sale|сумки|bags|взуття|одяг|premium|lux", re.I)
@@ -114,18 +120,24 @@ def extra_reason(name: str, code: str, desc: str, cat: str = "") -> str:
         m = r.search(name) or r.search(desc)
         if m:
             return f"ознака копії: {m.group(0).strip()}"
+    for r in EX_ITEMS:  # тип товару: шукається лише в назві та категорії, не в описі
+        m = r.search(name) or (cat and r.search(cat))
+        if m:
+            return f"виключений тип товару: {m.group(0).strip()}"
     return ""
 
 # Запобіжники
-MIN_ITEMS = 1000          # менше товарів у фіді — вважаємо, що файл битий
+MIN_ITEMS = 1000          # фіди EasyDrop: менше товарів — вважаємо, що файл битий
+MIN_ITEMS_SMALL = 50      # інші (невеликі) фіди, напр. vinil-aksesuar
 MAX_REMOVED_SHARE = 0.15  # вирізали б більше 15% — щось не так, не публікуємо
 
-ITEM_RE = re.compile(r"<item\b[^>]*>.*?</item>[ \t]*\r?\n?", re.S)
+ITEM_RE = re.compile(r"[ \t]*<(item|offer)\b[^>]*>.*?</\1>[ \t]*\r?\n?", re.S)
 CAT_RE = re.compile(r'<category\s+id="([^"]+)"[^>]*>(.*?)</category>', re.S)
-TAG_RE = {t: re.compile(rf"<{t}\b[^>]*>(.*?)</{t}>", re.S) for t in ("name", "categoryId", "vendorCode", "description")}
+TAG_RE = {t: re.compile(rf"<{t}>(.*?)</{t}>|<{t}\s[^>]*>(.*?)</{t}>", re.S)
+          for t in ("name", "name_ua", "categoryId", "vendorCode", "description", "description_ua")}
 PARAM_RE = re.compile(r"<param\b[^>]*>(.*?)</param>", re.S)
-ATTR_ID = re.compile(r'<item\b[^>]*\bid="([^"]*)"')
-ATTR_ID_ALL = re.compile(r'<item\b[^>]*?\bid="([^"]*)"')
+ATTR_ID = re.compile(r'<(?:item|offer)\b[^>]*?\bid="([^"]*)"')
+ATTR_ID_ALL = ATTR_ID
 
 
 def clean(text: str) -> str:
@@ -134,7 +146,7 @@ def clean(text: str) -> str:
 
 def first(tag: str, block: str) -> str:
     m = TAG_RE[tag].search(block)
-    return html.unescape(m.group(1)).strip() if m else ""
+    return html.unescape(m.group(1) if m.group(1) is not None else m.group(2)).strip() if m else ""
 
 
 def reason(block: str, bad_cats: dict, cats: dict = None) -> str:
@@ -142,7 +154,7 @@ def reason(block: str, bad_cats: dict, cats: dict = None) -> str:
     cat_id = first("categoryId", block)
     if cat_id in bad_cats:
         return f"категорія: {bad_cats[cat_id]}"
-    name = first("name", block)
+    name = " ".join(x for x in (first("name", block), first("name_ua", block)) if x)
     code = first("vendorCode", block)
     if BAD_CODE.search(code) or BAD_CODE_NAME.search(name):
         return f"службовий код: {code}"
@@ -151,7 +163,7 @@ def reason(block: str, bad_cats: dict, cats: dict = None) -> str:
     for p in PARAM_RE.findall(block):
         if BAD_WORDS.search(clean(p)):
             return f"параметр: {html.unescape(p).strip()}"
-    desc = first("description", block)
+    desc = " ".join(x for x in (first("description", block), first("description_ua", block)) if x)
     if BAD_DESC.search(clean(desc)):
         return "опис"
     return extra_reason(name, code, html.unescape(desc), (cats or {}).get(cat_id, ""))
@@ -181,7 +193,7 @@ def filter_feed(xml: str, prev_xml: str = "", state: dict = None):
     out = ITEM_RE.sub(repl, xml)
     tomb, new_state = tombstones(out, prev_xml, state or {})
     if tomb:
-        i = out.rfind("</items>")
+        i = max(out.rfind("</items>"), out.rfind("</offers>"))
         out = out[:i] + "".join(tomb) + out[i:]
     filter_feed.last_state = new_state
     filter_feed.last_tombs = len(tomb)
@@ -195,17 +207,22 @@ def filter_feed(xml: str, prev_xml: str = "", state: dict = None):
 # Тому товар, що зник, ще KEEP_DAYS днів лишається у фіді з наявністю «ні» і кількістю 0 —
 # так Prom знімає його з продажу на найближчому оновленні.
 KEEP_DAYS = 7
-AVAIL_ATTR = re.compile(r'(<item\b[^>]*\bavailable=")[^"]*(")')
+AVAIL_ATTR = re.compile(r'(<(?:item|offer)\b[^>]*\bavailable=")[^"]*(")')
+CLOSE_RE = re.compile(r"</(item|offer)>\s*$")
 AVAIL_TAG = re.compile(r"<available>[^<]*</available>")
 QTY_TAG = re.compile(r"<quantity_in_stock>[^<]*</quantity_in_stock>")
 
 
 def mark_unavailable(block: str) -> str:
     block = AVAIL_ATTR.sub(r"\1false\2", block, count=1)
-    block = AVAIL_TAG.sub("<available>false</available>", block) if AVAIL_TAG.search(block) \
-        else block.replace("</item>", "<available>false</available></item>")
-    block = QTY_TAG.sub("<quantity_in_stock>0</quantity_in_stock>", block) if QTY_TAG.search(block) \
-        else block.replace("</item>", "<quantity_in_stock>0</quantity_in_stock></item>")
+    if AVAIL_TAG.search(block):
+        block = AVAIL_TAG.sub("<available>false</available>", block)
+    if QTY_TAG.search(block):
+        block = QTY_TAG.sub("<quantity_in_stock>0</quantity_in_stock>", block)
+    else:
+        block = CLOSE_RE.sub(lambda m: f"<quantity_in_stock>0</quantity_in_stock></{m.group(1)}>\n", block.rstrip()) 
+    if not block.endswith("\n"):
+        block += "\n"
     return block
 
 
@@ -269,14 +286,17 @@ def read_feeds():
         line = line.strip()
         if not line or line.startswith("#"):
             continue
-        name, url = line.split(None, 1)
-        feeds.append((name, url.strip()))
+        key, url = line.split(None, 1)
+        feeds.append((key.strip("/"), url.strip()))
     return feeds
 
 
 def process(name: str, xml: str) -> bool:
-    prev_path = OUT_DIR / f"{name}.xml"
-    state_path = OUT_DIR / f"missing_{name}.json"
+    """name — «магазин/фід» (файли в output/магазин/) або просто «фід» (у корені output/)."""
+    folder = OUT_DIR / Path(name).parent
+    base = Path(name).name
+    prev_path = folder / f"{base}.xml"
+    state_path = folder / f"missing_{base}.json"
     prev_xml = prev_path.read_text(encoding="utf-8") if prev_path.exists() else ""
     try:
         state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
@@ -287,21 +307,22 @@ def process(name: str, xml: str) -> bool:
     print(f"[{name}] товарів: {total}, вирізано: {len(removed)} ({share:.1%}), "
           f"зниклих з наявністю «ні»: {filter_feed.last_tombs}")
 
-    if total < MIN_ITEMS or "</items>" not in out:
+    min_items = MIN_ITEMS if "easydrop" in base else MIN_ITEMS_SMALL
+    if total < min_items or ("</items>" not in out and "</offers>" not in out):
         print(f"[{name}] ПОМИЛКА: фід виглядає неповним — старий файл залишено без змін")
         return False
     if share > MAX_REMOVED_SHARE:
         print(f"[{name}] ПОМИЛКА: вирізано понад {MAX_REMOVED_SHARE:.0%} — перевірте правила, старий файл залишено")
         return False
 
-    OUT_DIR.mkdir(exist_ok=True)
-    tmp = OUT_DIR / f"{name}.xml.tmp"
+    folder.mkdir(parents=True, exist_ok=True)
+    tmp = folder / f"{base}.xml.tmp"
     tmp.write_text(out, encoding="utf-8")
-    os.replace(tmp, OUT_DIR / f"{name}.xml")  # атомарна заміна: Prom ніколи не бачить напівзаписаний файл
+    os.replace(tmp, prev_path)  # атомарна заміна: Prom ніколи не бачить напівзаписаний файл
 
     state_path.write_text(json.dumps(filter_feed.last_state, ensure_ascii=False, indent=0), encoding="utf-8")
 
-    with open(OUT_DIR / f"removed_{name}.csv", "w", newline="", encoding="utf-8-sig") as f:
+    with open(folder / f"removed_{base}.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=["id", "vendorCode", "name", "reason"], delimiter=";")
         w.writeheader()
         w.writerows(removed)
@@ -315,9 +336,9 @@ def main():
     ap.add_argument("--max-share", type=float, default=None)
     args = ap.parse_args()
 
-    global MIN_ITEMS, MAX_REMOVED_SHARE
+    global MIN_ITEMS, MIN_ITEMS_SMALL, MAX_REMOVED_SHARE
     if args.min_items is not None:
-        MIN_ITEMS = args.min_items
+        MIN_ITEMS = MIN_ITEMS_SMALL = args.min_items
     if args.max_share is not None:
         MAX_REMOVED_SHARE = args.max_share
 
@@ -326,9 +347,12 @@ def main():
         sys.exit(0 if ok else 1)
 
     ok_all = True
+    cache = {}  # один і той самий фід постачальника завантажується лише раз на запуск
     for name, url in read_feeds():
         try:
-            ok_all &= process(name, download(url))
+            if url not in cache:
+                cache[url] = download(url)
+            ok_all &= process(name, cache[url])
         except Exception as e:  # noqa: BLE001
             print(f"[{name}] ПОМИЛКА: {e} — старий файл залишено")
             ok_all = False

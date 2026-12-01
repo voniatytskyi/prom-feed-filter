@@ -33,9 +33,11 @@ jobs:
         run: |
           mkdir -p output
           BASE="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}"
-          echo "$FEEDS" | grep -v '^\s*#' | awk 'NF{print $1}' | while read -r name; do
-            curl -fsSL -m 120 -o "output/$name.xml" "$BASE/$name.xml" || rm -f "output/$name.xml"
-            curl -fsSL -m 60 -o "output/missing_$name.json" "$BASE/missing_$name.json" || rm -f "output/missing_$name.json"
+          echo "$FEEDS" | grep -v '^\s*#' | awk 'NF{print $1}' | while read -r key; do
+            dir=$(dirname "$key"); name=$(basename "$key")
+            mkdir -p "output/$dir"
+            curl -fsSL -m 120 -o "output/$dir/$name.xml" "$BASE/$dir/$name.xml" || rm -f "output/$dir/$name.xml"
+            curl -fsSL -m 60 -o "output/$dir/missing_$name.json" "$BASE/$dir/missing_$name.json" || rm -f "output/$dir/missing_$name.json"
           done
           ls -la output
 
@@ -45,7 +47,7 @@ jobs:
         run: |
           python filter_feeds.py || echo "::warning::Деякі фіди не оновлено — опубліковано попередню версію"
           touch output/.nojekyll
-          test -n "$(ls output/*.xml 2>/dev/null)"
+          test -n "$(find output -name '*.xml' | head -1)"
 
       - uses: actions/upload-pages-artifact@v3
         with:
