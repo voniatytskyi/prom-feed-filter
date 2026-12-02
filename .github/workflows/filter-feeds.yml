@@ -40,6 +40,7 @@ jobs:
             curl -fsSL -m 60 -o "output/$dir/missing_$name.json" "$BASE/$dir/missing_$name.json" || rm -f "output/$dir/missing_$name.json"
           done
           ls -la output
+          cp -r output prev   # попередня версія — для порівняння наявності
 
       - name: Filter feeds
         env:
@@ -48,6 +49,17 @@ jobs:
           python filter_feeds.py || echo "::warning::Деякі фіди не оновлено — опубліковано попередню версію"
           touch output/.nojekyll
           test -n "$(find output -name '*.xml' | head -1)"
+
+      # Одразу знімає/повертає наявність на Prom через API для товарів, у яких вона змінилась,
+      # не чекаючи 4-годинного імпорту. Помилка тут не зупиняє публікацію фідів.
+      - name: Sync availability via Prom API
+        continue-on-error: true
+        env:
+          SYNC_MODE: dry            # dry = лише показати; live = змінювати на Prom
+          PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
+          PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
+          PROM_TOKEN_VINTEX: ${{ secrets.PROM_TOKEN_VINTEX }}
+        run: python sync_availability.py prev output
 
       - uses: actions/upload-pages-artifact@v3
         with:
