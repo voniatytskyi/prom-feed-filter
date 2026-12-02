@@ -121,7 +121,7 @@ def gender(sizes, text):
 
 
 def clean_model(name, brand):
-    s = name
+    s = re.sub(r"(?<=\w)['’](?=\w)", "", name)        # Sydney's → Sydneys, не «Sydney s»
     for j in JUNK:
         s = re.sub(j, " ", s, flags=re.I)
     s = re.sub(r"\b(сумка|сумочка|світшот|свитшот|кросівки|кроссовки|уггі|угги|гаманець|кошелек|ремінь|ремень|окуляри|очки)\b", " ", s, flags=re.I)
@@ -131,7 +131,11 @@ def clean_model(name, brand):
     for b, pat in BRANDS:
         if b == brand:
             s = re.sub(pat, " ", s, flags=re.I)
+    s = re.sub(r"[()\[\]+]", " ", s)                       # латинські дужки, «+» — прибираємо символи, слова лишаємо
+    s = re.sub(r"\s[-–—]\s", " ", s)
     s = re.sub(r"\s+", " ", s).strip(" -–,.")
+    s = re.sub(r"^[x×]\s+|\s+[x×]$", "", s, flags=re.I)        # «x» без пари після видалення бренду
+    s = re.sub(r"\s[x×](\s[x×])+\s", " x ", s, flags=re.I)
     # ВЕЛИКІ ЛІТЕРИ → звичайні (крім коротких кодів на кшталт GTX, ACG, SB)
     if s.isupper() and len(s) > 6:
         s = " ".join(w if len(w) <= 3 or re.search(r"\d", w) else w.capitalize() for w in s.split())
@@ -140,7 +144,7 @@ def clean_model(name, brand):
                  for w in s.split())
     s = re.sub(r"\bкросс-боді\b|\bкросс-боди\b", "крос-боді", s, flags=re.I)
     s = re.sub(r"\bGtx\b", "GTX", s)
-    s = re.sub(r"\bgore[\s-]*tex\b", "Gore-Tex", s, flags=re.I)
+    s = re.sub(r"\bgore?[\s-]*tex\b", "Gore-Tex", s, flags=re.I)
     return s
 
 
@@ -156,7 +160,7 @@ def build(name, cat, sizes, desc):
     g_ua, g_ru = gender(sizes, name) if form == "p" else ("", "")
     model = clean_model(name, brand)
     feats_ua, feats_ru, winter = [], [], False
-    if form == "p" and _has(r"gore[\s-]*tex|\bgtx\b|waterproof", name + " " + desc):
+    if form == "p" and _has(r"gore?[\s-]*tex|\bgtx\b|waterproof", name + " " + desc):
         feats_ua.append("водонепроникні"); feats_ru.append("водонепроницаемые")
     if form == "p" and _has(r"хутр|\bмех|\bfur\b", name + " " + cat):
         feats_ua.append("з хутром"); feats_ru.append("с мехом"); winter = True
