@@ -1,0 +1,26 @@
+name: Probe Prom API (diagnostic)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check API access for each store (read-only)
+        env:
+          T_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
+          T_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
+          T_VINTEX: ${{ secrets.PROM_TOKEN_VINTEX }}
+        run: |
+          for s in VIBEWEAR NANAMODA VINTEX; do
+            v="T_$s"; tok="${!v}"
+            if [ -z "$tok" ]; then echo "$s: секрет порожній"; continue; fi
+            code=$(curl -s -o /tmp/r.json -w '%{http_code}' -m 30 -H "Authorization: Bearer $tok" \
+              "https://my.prom.ua/api/v1/products/list?limit=1")
+            echo "$s: HTTP $code"
+            python3 -c "import json;d=json.load(open('/tmp/r.json'));p=(d.get('products') or [{}])[0];print('  приклад:',p.get('id'),p.get('external_id'),p.get('presence'),p.get('quantity_in_stock'),(p.get('name') or '')[:50]);print('  error:',d.get('error'))" 2>/dev/null || head -c 300 /tmp/r.json
+          done
