@@ -1,0 +1,38 @@
+name: Rename report (dry, no changes on Prom)
+
+on:
+  workflow_dispatch:
+    inputs:
+      store:
+        description: "Магазин: vibewear / nanamoda"
+        default: vibewear
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rename-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build report (read-only)
+        env:
+          STORE: ${{ inputs.store }}
+          PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
+          PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
+        run: python rename_report.py
+      - name: Save report to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports
+          git commit -m "Звіт перейменування: ${{ inputs.store }}" || exit 0
+          git pull --rebase -q && git push
