@@ -55,7 +55,7 @@ jobs:
       - name: Sync availability via Prom API
         continue-on-error: true
         env:
-          SYNC_MODE: dry            # dry = лише показати; live = змінювати на Prom
+          SYNC_MODE: live           # dry = лише показати; live = змінювати на Prom
           PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
           PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
           PROM_TOKEN_VINTEX: ${{ secrets.PROM_TOKEN_VINTEX }}
