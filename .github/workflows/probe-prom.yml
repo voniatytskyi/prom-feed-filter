@@ -10,17 +10,28 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Check API access for each store (read-only)
+      - name: Check API methods (VibeWear, no-op)
         env:
-          T_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
-          T_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
-          T_VINTEX: ${{ secrets.PROM_TOKEN_VINTEX }}
+          TOK: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
         run: |
-          for s in VIBEWEAR NANAMODA VINTEX; do
-            v="T_$s"; tok="${!v}"
-            if [ -z "$tok" ]; then echo "$s: секрет порожній"; continue; fi
-            code=$(curl -s -o /tmp/r.json -w '%{http_code}' -m 30 -H "Authorization: Bearer $tok" \
-              "https://my.prom.ua/api/v1/products/list?limit=1")
-            echo "$s: HTTP $code"
-            python3 -c "import json;d=json.load(open('/tmp/r.json'));p=(d.get('products') or [{}])[0];print('  приклад:',p.get('id'),p.get('external_id'),p.get('presence'),p.get('quantity_in_stock'),(p.get('name') or '')[:50]);print('  error:',d.get('error'))" 2>/dev/null || head -c 300 /tmp/r.json
-          done
+          A="Authorization: Bearer $TOK"; U=https://my.prom.ua/api/v1
+          echo "== GET by_external_id"
+          curl -s -m 30 -H "$A" "$U/products/by_external_id/1751207249151" | python3 -c "import sys,json;d=json.load(sys.stdin);p=d.get('product') or {};print(d.get('error'), p.get('id'), p.get('external_id'), p.get('presence'), p.get('quantity_in_stock'))"
+          echo "== POST edit_by_external_id (той самий стан: not_available, 0)"
+          curl -s -m 30 -H "$A" -H 'Content-Type: application/json' -X POST "$U/products/edit_by_external_id" \
+            -d '[{"id":"1751207249151","presence":"not_available","quantity_in_stock":0}]'; echo
+          echo "== POST edit_by_external_id з неіснуючим кодом"
+          curl -s -m 30 -H "$A" -H 'Content-Type: application/json' -X POST "$U/products/edit_by_external_id" \
+            -d '[{"id":"no-such-ext-id-000","presence":"not_available"}]'; echo
+          echo "== Розмір каталогу (сторінки по 100, макс 5 с)"
+          python3 - <<'PY'
+          import json, os, time, urllib.request
+          tok=os.environ["TOK"]; last=None; n=0; t=time.time(); pages=0
+          while time.time()-t<5:
+              u="https://my.prom.ua/api/v1/products/list?limit=100"+(f"&last_id={last}" if last else "")
+              d=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={"Authorization":"Bearer "+tok}),timeout=30))
+              ps=d.get("products") or []; pages+=1; n+=len(ps)
+              if len(ps)<100: break
+              last=ps[-1]["id"]
+          print("сторінок",pages,"товарів",n,"за",round(time.time()-t,1),"с")
+          PY
