@@ -133,7 +133,9 @@ def main() -> int:
         if mode != "live" or not payload:
             continue
         stats, samples = send(token, payload)
-        print(f"[{store}] оновлено на Prom: {stats['ok']}, немає в магазині: {stats['not_found']}, помилок: {stats['errors']}")
+        same = len(payload) - stats["ok"] - stats["not_found"] - stats["errors"]
+        print(f"[{store}] змінено на Prom: {stats['ok']}, вже був правильний статус: {max(same, 0)}, "
+              f"немає в магазині: {stats['not_found']}, помилок: {stats['errors']}")
         for s in samples:
             print("    ", s)
         if stats["errors"]:
