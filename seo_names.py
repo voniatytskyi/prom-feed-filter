@@ -129,8 +129,8 @@ def clean_model(name, brand):
     s = re.sub(r"\s+\d{2}(?:[.,]5)?(\s+\d{2}(?:[.,]5)?)?\s*$", "", s)         # розмір у кінці
     s = re.sub(r"\s*/\s*", " ", s)
     for b, pat in BRANDS:
-        if b == brand:
-            s = re.sub(pat, " ", s, flags=re.I)
+        if b == brand:   # разом з «x» колаборації: «SB Dunk x Louis Vuitton» → «SB Dunk»
+            s = re.sub(rf"(?:\s[x×]\s*)?(?:{pat})(?:\s*[x×](?=\s))?", " ", s, flags=re.I)
     s = re.sub(r"[()\[\]+]", " ", s)                       # латинські дужки, «+» — прибираємо символи, слова лишаємо
     s = re.sub(r"\s[-–—]\s", " ", s)
     s = re.sub(r"\s+", " ", s).strip(" -–,.")
