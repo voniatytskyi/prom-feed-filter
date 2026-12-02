@@ -19,7 +19,8 @@ jobs:
           curl -s -m 30 -H "$A" "$U/products/by_external_id/1751207249151" | python3 -c "import sys,json;d=json.load(sys.stdin);p=d.get('product') or {};print(d.get('error'), p.get('id'), p.get('external_id'), p.get('presence'), p.get('quantity_in_stock'))"
           echo "== POST edit_by_external_id (той самий стан: not_available, 0)"
           curl -s -m 30 -H "$A" -H 'Content-Type: application/json' -X POST "$U/products/edit_by_external_id" \
-            -d '[{"id":"1751207249151","presence":"not_available","quantity_in_stock":0}]'; echo
+            -d '[{"id":"1751207249151","presence":"not_available"}]'; echo
+          curl -s -m 30 -H "$A" "$U/products/by_external_id/1751207249151" | python3 -c "import sys,json;p=json.load(sys.stdin)['product'];print({k:p.get(k) for k in ('id','presence','quantity_in_stock','in_stock','status','selling_type')}); print('variation keys:',[k for k in p if 'var' in k or 'group' in k or 'parent' in k])"
           echo "== POST edit_by_external_id з неіснуючим кодом"
           curl -s -m 30 -H "$A" -H 'Content-Type: application/json' -X POST "$U/products/edit_by_external_id" \
             -d '[{"id":"no-such-ext-id-000","presence":"not_available"}]'; echo
