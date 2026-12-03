@@ -31,6 +31,10 @@ API = rr.API
 LIMIT = int(os.environ.get("LIMIT_MODELS", "0") or 0)
 BUDGET = float(os.environ.get("TIME_BUDGET_MIN", "300")) * 60
 JOURNAL = Path(f"optimized_{STORE}.json")
+PLAN_OUT = os.environ.get("PLAN_OUT")      # лише скласти план і записати у файл (для паралельних потоків)
+PLAN_IN = os.environ.get("PLAN_IN")        # взяти план із файлу
+SHARD = os.environ.get("SHARD")            # «i/N» — обробити лише кожну N-ту модель, починаючи з i
+SHARD_OUT = os.environ.get("SHARD_OUT")    # куди записати нові записи журналу цього потоку
 
 
 def call(method, path, body):
@@ -51,8 +55,14 @@ def call(method, path, body):
             return {"_http_error": str(e)}
 
 
+NEW = {}
+
+
 def save(journal):
-    JOURNAL.write_text(json.dumps(journal, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    if SHARD_OUT:
+        Path(SHARD_OUT).write_text(json.dumps(NEW, ensure_ascii=False) + "\n", encoding="utf-8")
+    else:
+        JOURNAL.write_text(json.dumps(journal, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def main():
@@ -61,6 +71,13 @@ def main():
     t0 = time.time()
     journal = json.loads(JOURNAL.read_text()) if JOURNAL.exists() else {
         "_about": "Журнал оптимізованих товарів: external_id → що змінено і стара назва", "store": STORE, "items": {}}
+    if PLAN_IN:
+        plan = json.loads(Path(PLAN_IN).read_text(encoding="utf-8"))
+        todo, store = plan["todo"], plan["store"]
+        if SHARD:
+            i, n = map(int, SHARD.split("/"))
+            todo = todo[i::n]
+        return run(todo, store, journal, t0)
     rows, store = rr.build_rows()
     todo = [r for r in rows if r["рішення"] == "перейменувати"]
     # Уже перейменовані попередньою версією правил (не пілот v1), якщо нові правила дають іншу назву
@@ -80,6 +97,17 @@ def main():
     todo = redo + todo
     if LIMIT:
         todo = todo[:LIMIT]
+    if PLAN_OUT:
+        keep = ("нова_UA", "нова_RU", "назва_постачальника", "_ext")
+        need = {e for r in todo for e in r["_ext"]}
+        Path(PLAN_OUT).write_text(json.dumps({"todo": [{k: r[k] for k in keep} for r in todo],
+                                              "store": {e: store[e] for e in need}}, ensure_ascii=False), encoding="utf-8")
+        print(f"План: {len(todo)} моделей, {len(need)} розмірів → {PLAN_OUT}")
+        return 0
+    return run(todo, store, journal, t0)
+
+
+def run(todo, store, journal, t0):
     print(f"До перейменування: {len(todo)} моделей, {sum(len(r['_ext']) for r in todo)} розмірів")
     stats = {"models": 0, "ru_ok": 0, "uk_ok": 0, "errors": 0}
     errors = []
@@ -110,7 +138,7 @@ def main():
                 if not uk_ok and len(errors) < 30:
                     errors.append(f"UA {pid}: {json.dumps(tr, ensure_ascii=False)[:200]}")
                 prev = journal["items"].get(e) or {}
-                journal["items"][e] = {
+                journal["items"][e] = NEW[e] = {
                     "prom_id": pid, "date": today, "rules_version": rr.RULES_VERSION, "model": r["назва_постачальника"],
                     "source_name_ru": prev.get("source_name_ru", store[e]["name"]), "source_name_uk": prev.get("source_name_uk"),
                     "name_ru": r["нова_RU"], "name_uk": r["нова_UA"],

@@ -1,0 +1,81 @@
+name: Rename products on Prom — parallel (applies changes)
+
+on:
+  workflow_dispatch:
+    inputs:
+      store:
+        description: "Магазин: vibewear / nanamoda / vintex"
+        default: vibewear
+      feed_set:
+        description: "Товари: easydrop / vinil"
+        default: easydrop
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rename-parallel-${{ inputs.store }}
+  cancel-in-progress: false
+
+env:
+  STORE: ${{ inputs.store }}
+  FEED_SET: ${{ inputs.feed_set }}
+  PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
+  PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
+  PROM_TOKEN_VINTEX: ${{ secrets.PROM_TOKEN_VINTEX }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Build plan (reads all products, changes nothing)
+        env: { PLAN_OUT: plan.json }
+        run: python rename_apply.py
+      - uses: actions/upload-artifact@v4
+        with: { name: plan, path: plan.json, retention-days: 3 }
+
+  rename:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { name: plan }
+      - name: Rename shard ${{ matrix.shard }}/4
+        env:
+          PLAN_IN: plan.json
+          SHARD: ${{ matrix.shard }}/4
+          SHARD_OUT: shard_${{ matrix.shard }}.json
+          TIME_BUDGET_MIN: "330"
+        run: python rename_apply.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "shard_${{ matrix.shard }}", path: "shard_${{ matrix.shard }}.json", retention-days: 7 }
+
+  merge:
+    needs: rename
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "shard_*", merge-multiple: true }
+      - name: Merge journals and commit
+        run: |
+          python merge_journal.py "$STORE" shard_*.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add optimized_*.json
+          git commit -m "Журнал перейменування (паралельно): $STORE" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 10; done
