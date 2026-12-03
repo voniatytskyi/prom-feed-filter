@@ -33,6 +33,7 @@ FEEDS = ["easydrop1", "easydrop2", "easydrop3"]
 PAGES = os.environ.get("PAGES_BASE", "https://voniatytskyi.github.io/prom-feed-filter")
 API = "https://my.prom.ua/api/v1"
 TOKEN = os.environ.get(f"PROM_TOKEN_{STORE.upper()}", "")
+TPL = "nana" if STORE == "nanamoda" else "vibewear"   # шаблон назви для магазину (seo_names.build)
 SIZE_TAIL = re.compile(r"(\s+\d{2}(?:[.,]5)?)+\s*$")
 
 
@@ -106,7 +107,7 @@ def build_rows():
         row = {"group_id": g, "feed": m["feed"], "розмірів_у_магазині": len(in_store),
                "prom_id_приклад": store[in_store[0]]["id"], "категорія_постачальника": m["cat"],
                "назва_постачальника": m["name"], "поточна_назва_в_магазині": cur,
-               "нова_UA": r["vibewear_ua"], "нова_RU": r["vibewear_ru"], "позначка": "", "_ext": in_store}
+               "нова_UA": r[TPL + "_ua"], "нова_RU": r[TPL + "_ru"], "позначка": "", "_ext": in_store}
         flags = []
         if any(e in done for e in in_store):
             flags.append("оброблено")
@@ -115,11 +116,11 @@ def build_rows():
         model_part = seo_names.clean_model(m["name"], "")
         if re.search(r"[А-Яа-яІіЇїЄєҐґЁё]{3,}", model_part):
             flags.append("кирилиця")
-        if SIZE_TAIL.sub("", cur).strip().lower() == r["vibewear_ru"].lower():
+        if SIZE_TAIL.sub("", cur).strip().lower() == r[TPL + "_ru"].lower():
             flags.append("без змін")
         row["позначка"] = ", ".join(flags)
         rows.append(row)
-        by_name[r["vibewear_ua"].lower()].append(row)
+        by_name[r[TPL + "_ua"].lower()].append(row)
     for name, rs in by_name.items():
         if len(rs) > 1:
             for row in rs:
