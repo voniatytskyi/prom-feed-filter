@@ -14,7 +14,7 @@
 """
 import re
 
-RULES_VERSION = "names-v2"
+RULES_VERSION = "names-v3"
 
 BRANDS = [
     ("New Balance", r"new\s*balance|\bnb\b"), ("Air Jordan", r"(nike\s+)?air\s+jordan"), ("Nike", r"\bnike\b"),
@@ -49,7 +49,7 @@ MODEL_BRAND = [
 ]
 
 TYPES = [  # (регулярка по назві+категорії, тип UA, тип RU, рід множини)
-    (r"сумк|сумоч|\bbag\b|клатч|крос+-?боді|tote", "Сумка", "Сумка", "f"),
+    (r"сумк|сумоч|\bbag\b|клатч|крос+-?боді|tote|vanity|\bpouch\b|косметичк|\bclutch\b|\bhandbag\b", "Сумка", "Сумка", "f"),
     (r"світшот|свитшот|sweatshirt", "Світшот", "Свитшот", "m"),
     (r"худі|hoodie", "Худі", "Худи", "n"),
     (r"костюм", "Костюм спортивний", "Костюм спортивный", "m"),
@@ -96,7 +96,7 @@ UA_ADJ_SINGULAR = {"f": {"чорні": "чорна", "білі": "біла", "с
 
 JUNK = [r"[\U0001F300-\U0001FAFF☀-➿⭐️ㅤ⠀\u2007\xa0]", r"[\"'«»‘’“”`]", r"\([^)]*[а-яіїєґё][^)]*\)", r"\bзима\b|\bзимові\b|\bзимние\b", r"\s[|•]\s?|\s?[|•]\s|[|•]",
         r"\(\d{1,2}\)", r"\bpremium\b", r"\blux\b", r"\bnd\b", r"\(?змійк\w*\)?", r"\(?змейк\w*\)?",
-        r"\bє\b|\bесть\b|\bе\b$", r"\bwomen'?s?\b|\bmen'?s?\b", r"(?<=\s)w(?=\s)|^w\s", r"\bnew\b(?=\s+(gtx|gore))", r"\(?хутро\)?|\(?мех\)?", r"\btermo\b|\bтермо\b"]
+        r"\bє\b|\bесть\b|\bе\b$", r"\bwomen'?s?\b|\bmen'?s?\b", r"(?<=\s)[wm](?=\s)|^w\s", r"\bnew\b(?=\s+(gtx|gore))", r"\(?хутро\)?|\(?мех\)?", r"\btermo\b|\bтермо\b"]
 
 
 def _has(pat, s):
@@ -155,8 +155,10 @@ def build(name, cat, sizes, desc):
         brand = next((b for pat, b in MODEL_BRAND if _has(pat, name)), "") or \
                 next((b for b, pat in BRANDS if _has(pat, cat)), "") or \
                 next((b for pat, b in MODEL_BRAND if _has(pat, cat)), "")
+    shoe_sizes = any(33 <= float(x.replace(",", ".")) <= 50 for sz in sizes for x in re.findall(r"\b\d{2}(?:[.,]5)?\b", sz))
+    shoe_words = _has(r"взутт|обув|кросів|кроссов|sneaker|\bкеди\b|runner", text)
     t_ua, t_ru, form = next(((u, r, f) for pat, u, r, f in TYPES if _has(pat, text)),
-                            ("", "", "x") if _has(NOT_SHOES, text) else DEFAULT_TYPE)
+                            DEFAULT_TYPE if (shoe_sizes or shoe_words) and not _has(NOT_SHOES, text) else ("", "", "x"))
     g_ua, g_ru = gender(sizes, name) if form == "p" else ("", "")
     model = clean_model(name, brand)
     feats_ua, feats_ru, winter = [], [], False

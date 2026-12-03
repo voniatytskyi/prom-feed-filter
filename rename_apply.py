@@ -63,6 +63,21 @@ def main():
         "_about": "Журнал оптимізованих товарів: external_id → що змінено і стара назва", "store": STORE, "items": {}}
     rows, store = rr.build_rows()
     todo = [r for r in rows if r["рішення"] == "перейменувати"]
+    # Уже перейменовані попередньою версією правил (не пілот v1), якщо нові правила дають іншу назву
+    # і модель за новими правилами не «слабка» й не «кирилиця» — перезаписуємо.
+    redo = []
+    for r in rows:
+        if "оброблено" not in r["позначка"] or "слабка" in r["позначка"] or "кирилиця" in r["позначка"]:
+            continue
+        ents = [journal["items"].get(e) for e in r["_ext"]]
+        if any(x and x.get("rules_version") not in ("names-v1", seo_names.RULES_VERSION) and x.get("name_uk") != r["нова_UA"]
+               for x in ents):
+            redo.append(r)
+    if redo:
+        print(f"Перезапис за новими правилами {seo_names.RULES_VERSION}: {len(redo)} моделей")
+        for r in redo[:20]:
+            print("    →", r["нова_UA"])
+    todo = redo + todo
     if LIMIT:
         todo = todo[:LIMIT]
     print(f"До перейменування: {len(todo)} моделей, {sum(len(r['_ext']) for r in todo)} розмірів")
@@ -74,7 +89,9 @@ def main():
             if time.time() - t0 > BUDGET:
                 print(f"Час вичерпано — зупиняюсь на моделі {i}; решту оброблять наступні запуски")
                 break
-            exts = [e for e in r["_ext"] if e not in journal["items"]]
+            exts = [e for e in r["_ext"] if e not in journal["items"]
+                    or (journal["items"][e].get("rules_version") not in ("names-v1", seo_names.RULES_VERSION)
+                        and journal["items"][e].get("name_uk") != r["нова_UA"])]
             if not exts:
                 continue
             ids = {e: store[e]["id"] for e in exts}
@@ -92,9 +109,10 @@ def main():
                 stats["uk_ok"] += uk_ok
                 if not uk_ok and len(errors) < 30:
                     errors.append(f"UA {pid}: {json.dumps(tr, ensure_ascii=False)[:200]}")
+                prev = journal["items"].get(e) or {}
                 journal["items"][e] = {
                     "prom_id": pid, "date": today, "rules_version": seo_names.RULES_VERSION, "model": r["назва_постачальника"],
-                    "source_name_ru": store[e]["name"], "source_name_uk": None,
+                    "source_name_ru": prev.get("source_name_ru", store[e]["name"]), "source_name_uk": prev.get("source_name_uk"),
                     "name_ru": r["нова_RU"], "name_uk": r["нова_UA"],
                     "fields": ["name_ru", "name_uk"] if uk_ok else ["name_ru"]}
                 time.sleep(0.1)
