@@ -110,9 +110,12 @@ def load_store():
             if p.get("external_id"):
                 prods[str(p["external_id"])] = {"id": p["id"], "name": p.get("name") or "", "status": p.get("status"),
                                                  "vg": p.get("variation_group_id")}
-        if len(ps) < 100:
+        if not ps:                       # Prom інколи віддає неповну сторінку посеред списку — кінець лише на порожній
             break
-        last = ps[-1]["id"]
+        nxt = min(p["id"] for p in ps)
+        if last is not None and nxt >= last:
+            break
+        last = nxt
         time.sleep(0.2)
     print(f"Товарів у магазині через API: {len(prods)} (за {int(time.time() - t)} с)")
     return prods
