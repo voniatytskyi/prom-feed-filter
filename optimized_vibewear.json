@@ -4,29 +4,31 @@
  "items": {
   "769132110442": {
    "prom_id": 3263278212,
-   "date": "2026-11-30",
-   "rules_version": "test-0",
-   "name_ru": "New Balance 9060 Black 38",
-   "name_uk": "New Balance 9060 Black 38",
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ New Balance 9060 Black",
+   "source_name_ru": "⭐️ New Balance 9060 Black 38 (нюанс)",
+   "source_name_uk": "⭐️ New Balance 9060 Black 38 (нюанс)",
+   "name_ru": "Кроссовки унисекс New Balance 9060 Black черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
-   ],
-   "source_name_ru": "⭐️ New Balance 9060 Black 38 (нюанс)",
-   "source_name_uk": "⭐️ New Balance 9060 Black 38 (нюанс)"
+   ]
   },
   "746545107060": {
    "prom_id": 3252129487,
-   "date": "2026-11-30",
-   "rules_version": "test-0",
-   "name_ru": "New Balance 9060 Triple Black U9060BPM 39",
-   "name_uk": "New Balance 9060 Triple Black U9060BPM 39",
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "New Balance 9060 Triple Black U9060BPM",
+   "source_name_ru": "New Balance 9060 Triple Black U9060BPM 39 нюанс",
+   "source_name_uk": "New Balance 9060 Triple Black U9060BPM 39 нюанс",
+   "name_ru": "Кроссовки унисекс New Balance 9060 Triple Black U9060BPM черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Triple Black U9060BPM чорні",
    "fields": [
     "name_ru",
     "name_uk"
-   ],
-   "source_name_ru": "New Balance 9060 Triple Black U9060BPM 39 нюанс",
-   "source_name_uk": "New Balance 9060 Triple Black U9060BPM 39 нюанс"
+   ]
   },
   "1823687258511": {
    "prom_id": 3268082827,
@@ -3167,12 +3169,12 @@
   "1812384257097": {
    "prom_id": 3252287482,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M All Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M All Black 44 43",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M All Black черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M All Black чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur All Black чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3181,12 +3183,12 @@
   "1812385257097": {
    "prom_id": 3252287483,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M All Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M All Black 44",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M All Black черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M All Black чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur All Black чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3195,12 +3197,12 @@
   "1812387257097": {
    "prom_id": 3252287485,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M All Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M All Black 44 46",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M All Black черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M All Black чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur All Black чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3209,12 +3211,12 @@
   "1820116258007": {
    "prom_id": 3264595303,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black Khaki",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black Khaki 41",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black Khaki черно-хаки водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black Khaki чорно-хакі водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black Khaki черно-хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black Khaki чорно-хакі водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3223,12 +3225,12 @@
   "1820117258007": {
    "prom_id": 3264595304,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black Khaki",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black Khaki 41 42",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black Khaki черно-хаки водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black Khaki чорно-хакі водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black Khaki черно-хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black Khaki чорно-хакі водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3237,12 +3239,12 @@
   "1820118258007": {
    "prom_id": 3264595305,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black Khaki",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black Khaki 41 43",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black Khaki черно-хаки водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black Khaki чорно-хакі водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black Khaki черно-хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black Khaki чорно-хакі водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3251,12 +3253,12 @@
   "1820119258007": {
    "prom_id": 3264595306,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black Khaki",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black Khaki 41 44",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black Khaki черно-хаки водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black Khaki чорно-хакі водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black Khaki черно-хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black Khaki чорно-хакі водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3265,12 +3267,12 @@
   "1820120258007": {
    "prom_id": 3264595307,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black Khaki",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black Khaki 41 45",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black Khaki черно-хаки водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black Khaki чорно-хакі водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black Khaki черно-хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black Khaki чорно-хакі водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3279,12 +3281,12 @@
   "1820121258007": {
    "prom_id": 3264595308,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black Khaki",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black Khaki 41 46",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black Khaki черно-хаки водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black Khaki чорно-хакі водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black Khaki черно-хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black Khaki чорно-хакі водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3293,12 +3295,12 @@
   "1812450257106": {
    "prom_id": 3252287498,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black White",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black White 41",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black White черно-белые водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black White чорно-білі водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black White черно-белые водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black White чорно-білі водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3307,12 +3309,12 @@
   "1812451257106": {
    "prom_id": 3252287499,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black White",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black White 42",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black White черно-белые водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black White чорно-білі водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black White черно-белые водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black White чорно-білі водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3321,12 +3323,12 @@
   "1812452257106": {
    "prom_id": 3252287500,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black White",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black White 43",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black White черно-белые водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black White чорно-білі водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black White черно-белые водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black White чорно-білі водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3335,12 +3337,12 @@
   "1812453257106": {
    "prom_id": 3252287501,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black White",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black White 44",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black White черно-белые водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black White чорно-білі водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black White черно-белые водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black White чорно-білі водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3349,12 +3351,12 @@
   "1812454257106": {
    "prom_id": 3252287502,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black White",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black White 45",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black White черно-белые водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black White чорно-білі водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black White черно-белые водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black White чорно-білі водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3363,12 +3365,12 @@
   "1812455257106": {
    "prom_id": 3252287503,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black White",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black White 46",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black White черно-белые водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black White чорно-білі водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black White черно-белые водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black White чорно-білі водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3377,12 +3379,12 @@
   "1812461257107": {
    "prom_id": 3252287510,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black 41",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3391,12 +3393,12 @@
   "1812464257107": {
    "prom_id": 3252287513,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black 44",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3405,12 +3407,12 @@
   "1812465257107": {
    "prom_id": 3264595290,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black 45",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3419,12 +3421,12 @@
   "1812466257107": {
    "prom_id": 3252287514,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black 46",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3433,12 +3435,12 @@
   "1812463257107": {
    "prom_id": 3252287512,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Black 43",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Black черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Black чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Black чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3447,12 +3449,12 @@
   "1820138258009": {
    "prom_id": 3264595297,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Brown Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Brown Black 41",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Brown Black коричнево-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Brown Black коричнево-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Brown Black коричнево-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Brown Black коричнево-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3461,12 +3463,12 @@
   "1820139258009": {
    "prom_id": 3264595298,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Brown Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Brown Black 42",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Brown Black коричнево-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Brown Black коричнево-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Brown Black коричнево-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Brown Black коричнево-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3475,12 +3477,12 @@
   "1820140258009": {
    "prom_id": 3264595299,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Brown Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Brown Black 43",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Brown Black коричнево-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Brown Black коричнево-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Brown Black коричнево-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Brown Black коричнево-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3489,12 +3491,12 @@
   "1820141258009": {
    "prom_id": 3264595300,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Brown Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Brown Black 43 44",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Brown Black коричнево-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Brown Black коричнево-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Brown Black коричнево-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Brown Black коричнево-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3503,12 +3505,12 @@
   "1820142258009": {
    "prom_id": 3264595301,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Brown Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Brown Black 42 45",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Brown Black коричнево-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Brown Black коричнево-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Brown Black коричнево-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Brown Black коричнево-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3517,12 +3519,12 @@
   "1820143258009": {
    "prom_id": 3264595302,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Brown Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Brown Black 42 46",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Brown Black коричнево-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Brown Black коричнево-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Brown Black коричнево-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Brown Black коричнево-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3531,12 +3533,12 @@
   "1812475257109": {
    "prom_id": 3252287504,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Grey Black White",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Grey Black White 41",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Grey Black White серо-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Grey Black White сіро-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Grey Black White серо-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Grey Black White сіро-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3545,12 +3547,12 @@
   "1812477257109": {
    "prom_id": 3252287506,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Grey Black White",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Grey Black White 43",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Grey Black White серо-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Grey Black White сіро-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Grey Black White серо-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Grey Black White сіро-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3559,12 +3561,12 @@
   "1812478257109": {
    "prom_id": 3252287507,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Grey Black White",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Grey Black White 44",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Grey Black White серо-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Grey Black White сіро-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Grey Black White серо-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Grey Black White сіро-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3573,12 +3575,12 @@
   "1812479257109": {
    "prom_id": 3252287508,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Grey Black White",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Grey Black White 45",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Grey Black White серо-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Grey Black White сіро-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Grey Black White серо-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Grey Black White сіро-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3587,12 +3589,12 @@
   "1812480257109": {
    "prom_id": 3252287509,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Grey Black White",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Grey Black White 46",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Grey Black White серо-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Grey Black White сіро-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Grey Black White серо-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Grey Black White сіро-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3601,12 +3603,12 @@
   "1812476257109": {
    "prom_id": 3252287505,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Grey Black White",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Grey Black White 42",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Grey Black White серо-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Grey Black White сіро-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Grey Black White серо-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Grey Black White сіро-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3615,12 +3617,12 @@
   "1812406257100": {
    "prom_id": 3252287486,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Grey Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Grey Black 41",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Grey Black серо-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Grey Black сіро-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Grey Black серо-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Grey Black сіро-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3629,12 +3631,12 @@
   "1812408257100": {
    "prom_id": 3252287488,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Grey Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Grey Black 43",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Grey Black серо-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Grey Black сіро-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Grey Black серо-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Grey Black сіро-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3643,12 +3645,12 @@
   "1812409257100": {
    "prom_id": 3252287489,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Grey Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Grey Black 44",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Grey Black серо-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Grey Black сіро-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Grey Black серо-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Grey Black сіро-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3657,12 +3659,12 @@
   "1812410257100": {
    "prom_id": 3252287490,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Grey Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Grey Black 45",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Grey Black серо-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Grey Black сіро-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Grey Black серо-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Grey Black сіро-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3671,12 +3673,12 @@
   "1812411257100": {
    "prom_id": 3252287491,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M Grey Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M Grey Black 46",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M Grey Black серо-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M Grey Black сіро-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur Grey Black серо-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur Grey Black сіро-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3685,12 +3687,12 @@
   "1812427257103": {
    "prom_id": 3252287492,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M White on Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M White on Black 41",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M White On Black бело-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M White On Black біло-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur White On Black бело-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur White On Black біло-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3699,12 +3701,12 @@
   "1812429257103": {
    "prom_id": 3252287494,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M White on Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M White on Black 43",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M White On Black бело-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M White On Black біло-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur White On Black бело-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur White On Black біло-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3713,12 +3715,12 @@
   "1812430257103": {
    "prom_id": 3252287495,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M White on Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M White on Black 44",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M White On Black бело-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M White On Black біло-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur White On Black бело-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur White On Black біло-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3727,12 +3729,12 @@
   "1812431257103": {
    "prom_id": 3252287496,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M White on Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M White on Black 45",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M White On Black бело-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M White On Black біло-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur White On Black бело-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur White On Black біло-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3741,12 +3743,12 @@
   "1812432257103": {
    "prom_id": 3252287497,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M White on Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M White on Black 46",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M White On Black бело-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M White On Black біло-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur White On Black бело-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur White On Black біло-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3755,12 +3757,12 @@
   "1812428257103": {
    "prom_id": 3252287493,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Vans Sk8-Hi MTE-3 Fur M White on Black",
    "source_name_ru": "Vans Sk8-Hi MTE-3 Fur M White on Black 42",
    "source_name_uk": null,
-   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur M White On Black бело-черные водонепроницаемые с мехом зимние",
-   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur M White On Black біло-чорні водонепроникні з хутром зимові",
+   "name_ru": "Кеды мужские Vans Sk8-Hi MTE-3 Fur White On Black бело-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди чоловічі Vans Sk8-Hi MTE-3 Fur White On Black біло-чорні водонепроникні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3797,12 +3799,12 @@
   "1506291216837": {
    "prom_id": 3234241263,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "Chanel 22 Handbag Black with Gold Hardware",
    "source_name_ru": "Chanel 22 Handbag Black with Gold Hardware 30 x 30 x 8 см",
    "source_name_uk": null,
-   "name_ru": "Кроссовки Chanel 22 Handbag Black With Gold Hardware черные",
-   "name_uk": "Кросівки Chanel 22 Handbag Black With Gold Hardware чорні",
+   "name_ru": "Сумка Chanel 22 Handbag Black With Gold Hardware",
+   "name_uk": "Сумка Chanel 22 Handbag Black With Gold Hardware",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3811,12 +3813,12 @@
   "1854309262449": {
    "prom_id": 3300034708,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "💎 Chanel 25 Handbag Black Denim/Gold",
    "source_name_ru": "💎 Chanel 25 Handbag Black Denim/Gold",
    "source_name_uk": null,
-   "name_ru": "Кроссовки Chanel 25 Handbag Black Denim Gold черные",
-   "name_uk": "Кросівки Chanel 25 Handbag Black Denim Gold чорні",
+   "name_ru": "Сумка Chanel 25 Handbag Black Denim Gold",
+   "name_uk": "Сумка Chanel 25 Handbag Black Denim Gold",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3825,12 +3827,12 @@
   "1854411262481": {
    "prom_id": 3300034716,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "💎 Chanel 25 Micro Handbag Suede Grey/Silver",
    "source_name_ru": "💎 Chanel 25 Micro Handbag Suede Grey/Silver",
    "source_name_uk": null,
-   "name_ru": "Кроссовки Chanel 25 Micro Handbag Suede Grey Silver серо-серебристые",
-   "name_uk": "Кросівки Chanel 25 Micro Handbag Suede Grey Silver сіро-сріблясті",
+   "name_ru": "Сумка Chanel 25 Micro Handbag Suede Grey Silver",
+   "name_uk": "Сумка Chanel 25 Micro Handbag Suede Grey Silver",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3839,12 +3841,12 @@
   "1854308262448": {
    "prom_id": 3300034707,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "💎 Chanel 25 Mini Handbag Black Denim/Gold",
    "source_name_ru": "💎 Chanel 25 Mini Handbag Black Denim/Gold",
    "source_name_uk": null,
-   "name_ru": "Кроссовки Chanel 25 Mini Handbag Black Denim Gold черные",
-   "name_uk": "Кросівки Chanel 25 Mini Handbag Black Denim Gold чорні",
+   "name_ru": "Сумка Chanel 25 Mini Handbag Black Denim Gold",
+   "name_uk": "Сумка Chanel 25 Mini Handbag Black Denim Gold",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3853,12 +3855,12 @@
   "1818126257770": {
    "prom_id": 3260404851,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "💎 Chanel Denim Top Handle Classic Vanity With Chain Dark Blue/Gold",
    "source_name_ru": "💎 Chanel Denim Top Handle Classic Vanity With Chain Dark Blue/Gold 19 х 11.5 х 5  см",
    "source_name_uk": null,
-   "name_ru": "Кроссовки Chanel Denim Top Handle Classic Vanity With Chain Dark Blue Gold синие",
-   "name_uk": "Кросівки Chanel Denim Top Handle Classic Vanity With Chain Dark Blue Gold сині",
+   "name_ru": "Сумка Chanel Denim Top Handle Classic Vanity With Chain Dark Blue Gold",
+   "name_uk": "Сумка Chanel Denim Top Handle Classic Vanity With Chain Dark Blue Gold",
    "fields": [
     "name_ru",
     "name_uk"
@@ -3923,12 +3925,4352 @@
   "1818112257766": {
    "prom_id": 3260404846,
    "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "rules_version": "names-v3",
    "model": "💎 Chanel Suede Lambskin Stitched Top Handle Slim Vanity Case With Chain Grey Black/Gold",
    "source_name_ru": "💎 Chanel Suede Lambskin Stitched Top Handle Slim Vanity Case With Chain Grey Black/Gold 19 х 12 х 5 см",
    "source_name_uk": null,
-   "name_ru": "Кроссовки Chanel Suede Lambskin Stitched Top Handle Slim Vanity Case With Chain Grey Black Gold серо-черные",
-   "name_uk": "Кросівки Chanel Suede Lambskin Stitched Top Handle Slim Vanity Case With Chain Grey Black Gold сіро-чорні",
+   "name_ru": "Сумка Chanel Suede Lambskin Stitched Top Handle Slim Vanity Case With Chain Grey Black Gold",
+   "name_uk": "Сумка Chanel Suede Lambskin Stitched Top Handle Slim Vanity Case With Chain Grey Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "769131110442": {
+   "prom_id": 3284182122,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ New Balance 9060 Black",
+   "source_name_ru": "New Balance 9060 Black 38 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Black черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "769133110442": {
+   "prom_id": 3284182123,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ New Balance 9060 Black",
+   "source_name_ru": "New Balance 9060 Black 38 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Black черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "769134110442": {
+   "prom_id": 3284182124,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ New Balance 9060 Black",
+   "source_name_ru": "New Balance 9060 Black 38 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Black черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "769135110442": {
+   "prom_id": 3284182125,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ New Balance 9060 Black",
+   "source_name_ru": "New Balance 9060 Black 38 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Black черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "769136110442": {
+   "prom_id": 3284182126,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ New Balance 9060 Black",
+   "source_name_ru": "New Balance 9060 Black 38 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Black черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "769137110442": {
+   "prom_id": 3284182127,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ New Balance 9060 Black",
+   "source_name_ru": "New Balance 9060 Black 38 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Black черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "769138110442": {
+   "prom_id": 3284182128,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ New Balance 9060 Black",
+   "source_name_ru": "New Balance 9060 Black 38 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Black черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "769139110442": {
+   "prom_id": 3284182129,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ New Balance 9060 Black",
+   "source_name_ru": "New Balance 9060 Black 38 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Black черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "746542107060": {
+   "prom_id": 3284059140,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "New Balance 9060 Triple Black U9060BPM",
+   "source_name_ru": "New Balance 9060 Triple Black U9060BPM 39 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Triple Black U9060BPM черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Triple Black U9060BPM чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "746543107060": {
+   "prom_id": 3284059141,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "New Balance 9060 Triple Black U9060BPM",
+   "source_name_ru": "New Balance 9060 Triple Black U9060BPM 39 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Triple Black U9060BPM черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Triple Black U9060BPM чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "746544107060": {
+   "prom_id": 3284059142,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "New Balance 9060 Triple Black U9060BPM",
+   "source_name_ru": "New Balance 9060 Triple Black U9060BPM 39 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Triple Black U9060BPM черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Triple Black U9060BPM чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "746546107060": {
+   "prom_id": 3284059143,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "New Balance 9060 Triple Black U9060BPM",
+   "source_name_ru": "New Balance 9060 Triple Black U9060BPM 39 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Triple Black U9060BPM черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Triple Black U9060BPM чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "746547107060": {
+   "prom_id": 3284059144,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "New Balance 9060 Triple Black U9060BPM",
+   "source_name_ru": "New Balance 9060 Triple Black U9060BPM 39 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Triple Black U9060BPM черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Triple Black U9060BPM чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1070510156160": {
+   "prom_id": 3252166434,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "2130 Adidas Vento XLG",
+   "source_name_ru": "2130 Adidas Vento XLG",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas 2130 Vento XLG",
+   "name_uk": "Кросівки жіночі Adidas 2130 Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1534235220708": {
+   "prom_id": 3242020427,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "2945 Adidas Vento XLG",
+   "source_name_ru": "2945 Adidas Vento XLG",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas 2945 Vento XLG",
+   "name_uk": "Кросівки жіночі Adidas 2945 Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1766950251143": {
+   "prom_id": 3269705148,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "3185 Adidas Superstar",
+   "source_name_ru": "3185 Adidas Superstar 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas 3185 Superstar",
+   "name_uk": "Кросівки жіночі Adidas 3185 Superstar",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "48153564517": {
+   "prom_id": 3296751323,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "adidas Campus 00s Ambient Sky",
+   "source_name_ru": "Adidas Campus 00s Ambient Sky",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus 00s Ambient Sky",
+   "name_uk": "Кросівки жіночі Adidas Campus 00s Ambient Sky",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "735843105554": {
+   "prom_id": 3287246705,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus 00s •Black White Leopard•",
+   "source_name_ru": "Adidas Campus 00s •Black White Leopard• 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus 00s Black White Leopard черно-белые",
+   "name_uk": "Кросівки жіночі Adidas Campus 00s Black White Leopard чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "735844105554": {
+   "prom_id": 3287246706,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus 00s •Black White Leopard•",
+   "source_name_ru": "Adidas Campus 00s •Black White Leopard• 39 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus 00s Black White Leopard черно-белые",
+   "name_uk": "Кросівки жіночі Adidas Campus 00s Black White Leopard чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "53307272178": {
+   "prom_id": 3293555406,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus 00s Premium  •Black White•",
+   "source_name_ru": "Adidas Campus 00s Premium  •Black White•",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus 00s Black White черно-белые",
+   "name_uk": "Кросівки жіночі Adidas Campus 00s Black White чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "51478469233": {
+   "prom_id": 3287257903,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus 00s ❄Fur❄ •Black White•",
+   "source_name_ru": "Adidas Campus 00s ❄Fur❄ •Black White• 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus 00s Fur Black White черно-белые с мехом зимние",
+   "name_uk": "Кросівки жіночі Adidas Campus 00s Fur Black White чорно-білі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834346259923": {
+   "prom_id": 3280052423,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Campus 00s Off White Beige",
+   "source_name_ru": "⭐️ Adidas Campus 00s Off White Beige 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus 00s Off White Beige бело-бежевые",
+   "name_uk": "Кросівки жіночі Adidas Campus 00s Off White Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834347259923": {
+   "prom_id": 3280052424,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Campus 00s Off White Beige",
+   "source_name_ru": "⭐️ Adidas Campus 00s Off White Beige 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus 00s Off White Beige бело-бежевые",
+   "name_uk": "Кросівки жіночі Adidas Campus 00s Off White Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1165180171184": {
+   "prom_id": 3240690532,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Campus 00s Off White Beige",
+   "source_name_ru": "⭐️ Adidas Campus 00s Off White Beige 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus 00s Off White Beige бело-бежевые",
+   "name_uk": "Кросівки жіночі Adidas Campus 00s Off White Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "56305477132": {
+   "prom_id": 3295145265,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus Bad Banny White",
+   "source_name_ru": "Adidas Campus Bad Banny White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus Bad Banny White белые",
+   "name_uk": "Кросівки жіночі Adidas Campus Bad Banny White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "56305577132": {
+   "prom_id": 3295145266,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus Bad Banny White",
+   "source_name_ru": "Adidas Campus Bad Banny White 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus Bad Banny White белые",
+   "name_uk": "Кросівки жіночі Adidas Campus Bad Banny White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "56305677132": {
+   "prom_id": 3295145267,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus Bad Banny White",
+   "source_name_ru": "Adidas Campus Bad Banny White 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus Bad Banny White белые",
+   "name_uk": "Кросівки жіночі Adidas Campus Bad Banny White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "56305777132": {
+   "prom_id": 3295145268,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus Bad Banny White",
+   "source_name_ru": "Adidas Campus Bad Banny White 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus Bad Banny White белые",
+   "name_uk": "Кросівки жіночі Adidas Campus Bad Banny White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "56305877132": {
+   "prom_id": 3295145269,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus Bad Banny White",
+   "source_name_ru": "Adidas Campus Bad Banny White 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus Bad Banny White белые",
+   "name_uk": "Кросівки жіночі Adidas Campus Bad Banny White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1491717214854": {
+   "prom_id": 3283130087,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus  • Black White •",
+   "source_name_ru": "Adidas Campus  • Black White • 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus Black White черно-белые",
+   "name_uk": "Кросівки жіночі Adidas Campus Black White чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1746927248674": {
+   "prom_id": 3263127624,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus Light Bad Bunny Pink",
+   "source_name_ru": "Adidas Campus Light Bad Bunny Pink 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus Light Bad Bunny Pink розовые",
+   "name_uk": "Кросівки жіночі Adidas Campus Light Bad Bunny Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1746928248674": {
+   "prom_id": 3263127625,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus Light Bad Bunny Pink",
+   "source_name_ru": "Adidas Campus Light Bad Bunny Pink 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus Light Bad Bunny Pink розовые",
+   "name_uk": "Кросівки жіночі Adidas Campus Light Bad Bunny Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1746929248674": {
+   "prom_id": 3263127626,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus Light Bad Bunny Pink",
+   "source_name_ru": "Adidas Campus Light Bad Bunny Pink 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus Light Bad Bunny Pink розовые",
+   "name_uk": "Кросівки жіночі Adidas Campus Light Bad Bunny Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1746930248674": {
+   "prom_id": 3263127627,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus Light Bad Bunny Pink",
+   "source_name_ru": "Adidas Campus Light Bad Bunny Pink 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus Light Bad Bunny Pink розовые",
+   "name_uk": "Кросівки жіночі Adidas Campus Light Bad Bunny Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1491728214855": {
+   "prom_id": 3269750069,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus  • Light Beige •",
+   "source_name_ru": "Adidas Campus  • Light Beige • 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus Light Beige бежевые",
+   "name_uk": "Кросівки жіночі Adidas Campus Light Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1491729214855": {
+   "prom_id": 3269750070,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus  • Light Beige •",
+   "source_name_ru": "Adidas Campus  • Light Beige • 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus Light Beige бежевые",
+   "name_uk": "Кросівки жіночі Adidas Campus Light Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1491730214855": {
+   "prom_id": 3269750071,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus  • Light Beige •",
+   "source_name_ru": "Adidas Campus  • Light Beige • 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus Light Beige бежевые",
+   "name_uk": "Кросівки жіночі Adidas Campus Light Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1634493233635": {
+   "prom_id": 3278815872,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus x Bad Bunny Brown Beige Pink",
+   "source_name_ru": "Adidas Campus x Bad Bunny Brown Beige Pink",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus x Bad Bunny Brown Beige Pink коричнево-бежевые",
+   "name_uk": "Кросівки жіночі Adidas Campus x Bad Bunny Brown Beige Pink коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1710518244630": {
+   "prom_id": 3242095666,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Campus x Bad Bunny White",
+   "source_name_ru": "⭐️ Adidas Campus x Bad Bunny White 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus x Bad Bunny White белые",
+   "name_uk": "Кросівки жіночі Adidas Campus x Bad Bunny White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1427697206990": {
+   "prom_id": 3241910042,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus (хутро)",
+   "source_name_ru": "Adidas Campus (хутро) 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus с мехом зимние",
+   "name_uk": "Кросівки жіночі Adidas Campus з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1427698206990": {
+   "prom_id": 3241910043,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Campus (хутро)",
+   "source_name_ru": "Adidas Campus (хутро) 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Campus с мехом зимние",
+   "name_uk": "Кросівки жіночі Adidas Campus з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1218302178280": {
+   "prom_id": 3252239350,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas DROP STEP",
+   "source_name_ru": "Adidas DROP STEP",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Drop Step",
+   "name_uk": "Кросівки жіночі Adidas Drop Step",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1309498191364": {
+   "prom_id": 3252072146,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Edge Black Beige",
+   "source_name_ru": "Edge Black Beige 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Black Beige черно-бежевые",
+   "name_uk": "Кросівки жіночі Adidas Edge Black Beige чорно-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1309499191364": {
+   "prom_id": 3252072147,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Edge Black Beige",
+   "source_name_ru": "Edge Black Beige 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Black Beige черно-бежевые",
+   "name_uk": "Кросівки жіночі Adidas Edge Black Beige чорно-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1309500191364": {
+   "prom_id": 3252072148,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Edge Black Beige",
+   "source_name_ru": "Edge Black Beige 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Black Beige черно-бежевые",
+   "name_uk": "Кросівки жіночі Adidas Edge Black Beige чорно-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1457193210726": {
+   "prom_id": 3290340095,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner Black Pink",
+   "source_name_ru": "Adidas Edge Runner Black Pink",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1615378230962": {
+   "prom_id": 3234291957,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner Black Pink",
+   "source_name_ru": "Adidas Edge Runner Black Pink 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815651257469": {
+   "prom_id": 3257408946,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner Grey/Pink",
+   "source_name_ru": "Adidas Edge Runner Grey/Pink 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner Grey Pink серо-розовые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner Grey Pink сіро-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815652257469": {
+   "prom_id": 3257408947,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner Grey/Pink",
+   "source_name_ru": "Adidas Edge Runner Grey/Pink 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner Grey Pink серо-розовые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner Grey Pink сіро-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815653257469": {
+   "prom_id": 3257408948,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner Grey/Pink",
+   "source_name_ru": "Adidas Edge Runner Grey/Pink 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner Grey Pink серо-розовые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner Grey Pink сіро-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815654257469": {
+   "prom_id": 3257408949,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner Grey/Pink",
+   "source_name_ru": "Adidas Edge Runner Grey/Pink 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner Grey Pink серо-розовые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner Grey Pink сіро-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815655257469": {
+   "prom_id": 3257408950,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner Grey/Pink",
+   "source_name_ru": "Adidas Edge Runner Grey/Pink 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner Grey Pink серо-розовые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner Grey Pink сіро-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1838104260356": {
+   "prom_id": 3284110764,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner White Silver ID3670",
+   "source_name_ru": "Adidas Edge Runner White Silver ID3670 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner White Silver ID3670 бело-серебристые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner White Silver ID3670 біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1838105260356": {
+   "prom_id": 3284110765,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner White Silver ID3670",
+   "source_name_ru": "Adidas Edge Runner White Silver ID3670 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner White Silver ID3670 бело-серебристые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner White Silver ID3670 біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1838106260356": {
+   "prom_id": 3284110766,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner White Silver ID3670",
+   "source_name_ru": "Adidas Edge Runner White Silver ID3670 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner White Silver ID3670 бело-серебристые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner White Silver ID3670 біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1838107260356": {
+   "prom_id": 3284110767,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner White Silver ID3670",
+   "source_name_ru": "Adidas Edge Runner White Silver ID3670 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner White Silver ID3670 бело-серебристые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner White Silver ID3670 біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1838108260356": {
+   "prom_id": 3284110768,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner White Silver ID3670",
+   "source_name_ru": "Adidas Edge Runner White Silver ID3670 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner White Silver ID3670 бело-серебристые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner White Silver ID3670 біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815639257467": {
+   "prom_id": 3257408951,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner White/Yellow",
+   "source_name_ru": "Adidas Edge Runner White/Yellow 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner White Yellow бело-желтые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner White Yellow біло-жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815640257467": {
+   "prom_id": 3257408952,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner White/Yellow",
+   "source_name_ru": "Adidas Edge Runner White/Yellow 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner White Yellow бело-желтые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner White Yellow біло-жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815641257467": {
+   "prom_id": 3257408953,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner White/Yellow",
+   "source_name_ru": "Adidas Edge Runner White/Yellow 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner White Yellow бело-желтые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner White Yellow біло-жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815642257467": {
+   "prom_id": 3257408954,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner White/Yellow",
+   "source_name_ru": "Adidas Edge Runner White/Yellow 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner White Yellow бело-желтые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner White Yellow біло-жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815643257467": {
+   "prom_id": 3257408955,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Runner White/Yellow",
+   "source_name_ru": "Adidas Edge Runner White/Yellow 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Runner White Yellow бело-желтые",
+   "name_uk": "Кросівки жіночі Adidas Edge Runner White Yellow біло-жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1838126260358": {
+   "prom_id": 3284110754,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Wonder Runner Grey White ID3660",
+   "source_name_ru": "Adidas Edge Wonder Runner Grey White ID3660 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Wonder Runner Grey White ID3660 серо-белые",
+   "name_uk": "Кросівки жіночі Adidas Edge Wonder Runner Grey White ID3660 сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1838127260358": {
+   "prom_id": 3284110755,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Wonder Runner Grey White ID3660",
+   "source_name_ru": "Adidas Edge Wonder Runner Grey White ID3660 36 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Wonder Runner Grey White ID3660 серо-белые",
+   "name_uk": "Кросівки жіночі Adidas Edge Wonder Runner Grey White ID3660 сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1838128260358": {
+   "prom_id": 3284110756,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Wonder Runner Grey White ID3660",
+   "source_name_ru": "Adidas Edge Wonder Runner Grey White ID3660 36 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Wonder Runner Grey White ID3660 серо-белые",
+   "name_uk": "Кросівки жіночі Adidas Edge Wonder Runner Grey White ID3660 сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1838129260358": {
+   "prom_id": 3284110757,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Wonder Runner Grey White ID3660",
+   "source_name_ru": "Adidas Edge Wonder Runner Grey White ID3660 36 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Wonder Runner Grey White ID3660 серо-белые",
+   "name_uk": "Кросівки жіночі Adidas Edge Wonder Runner Grey White ID3660 сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1838130260358": {
+   "prom_id": 3284110758,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Edge Wonder Runner Grey White ID3660",
+   "source_name_ru": "Adidas Edge Wonder Runner Grey White ID3660 36 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Edge Wonder Runner Grey White ID3660 серо-белые",
+   "name_uk": "Кросівки жіночі Adidas Edge Wonder Runner Grey White ID3660 сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834356259924": {
+   "prom_id": 3280052426,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Forum Low CL White/Black",
+   "source_name_ru": "⭐️ Adidas Forum Low CL White/Black 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Forum Low CL White Black бело-черные",
+   "name_uk": "Кросівки жіночі Adidas Forum Low CL White Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834357259924": {
+   "prom_id": 3280052427,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Forum Low CL White/Black",
+   "source_name_ru": "⭐️ Adidas Forum Low CL White/Black 36 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Forum Low CL White Black бело-черные",
+   "name_uk": "Кросівки жіночі Adidas Forum Low CL White Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833158259797": {
+   "prom_id": 3279976685,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312",
+   "source_name_ru": "Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 сине-красные",
+   "name_uk": "Кросівки жіночі Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 синьо-червоні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833159259797": {
+   "prom_id": 3279976686,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312",
+   "source_name_ru": "Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 сине-красные",
+   "name_uk": "Кросівки жіночі Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 синьо-червоні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833160259797": {
+   "prom_id": 3279976687,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312",
+   "source_name_ru": "Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 36 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 сине-красные",
+   "name_uk": "Кросівки жіночі Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 синьо-червоні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833161259797": {
+   "prom_id": 3279976688,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312",
+   "source_name_ru": "Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 сине-красные",
+   "name_uk": "Кросівки жіночі Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 синьо-червоні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833162259797": {
+   "prom_id": 3279976689,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312",
+   "source_name_ru": "Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 36 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 сине-красные",
+   "name_uk": "Кросівки жіночі Adidas GT Manchester Spezial x C.P. Company Light Blue Bright Red IH3312 синьо-червоні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1209803176903": {
+   "prom_id": 3269755665,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Gazelle Bold W Turquoise Light Green",
+   "source_name_ru": "⭐️ Adidas Gazelle Bold W Turquoise Light Green",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Gazelle Bold Turquoise Light Green зеленые",
+   "name_uk": "Кросівки жіночі Adidas Gazelle Bold Turquoise Light Green зелені",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "732378105094": {
+   "prom_id": 3269716264,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Gazelle 'Collegiate Green Hazy Sky'",
+   "source_name_ru": "Adidas Gazelle 'Collegiate Green Hazy Sky' 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Gazelle Collegiate Green Hazy Sky зеленые",
+   "name_uk": "Кросівки жіночі Adidas Gazelle Collegiate Green Hazy Sky зелені",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "732379105094": {
+   "prom_id": 3269716265,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Gazelle 'Collegiate Green Hazy Sky'",
+   "source_name_ru": "Adidas Gazelle 'Collegiate Green Hazy Sky' 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Gazelle Collegiate Green Hazy Sky зеленые",
+   "name_uk": "Кросівки жіночі Adidas Gazelle Collegiate Green Hazy Sky зелені",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1191671174557": {
+   "prom_id": 3240629096,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Black Leopard (JH9092)",
+   "source_name_ru": "Adidas Handball Spezial Black Leopard (JH9092) 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Black Leopard JH9092 черные",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Black Leopard JH9092 чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1191672174557": {
+   "prom_id": 3240629097,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Black Leopard (JH9092)",
+   "source_name_ru": "Adidas Handball Spezial Black Leopard (JH9092) 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Black Leopard JH9092 черные",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Black Leopard JH9092 чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1191674174557": {
+   "prom_id": 3240629098,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Black Leopard (JH9092)",
+   "source_name_ru": "Adidas Handball Spezial Black Leopard (JH9092) 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Black Leopard JH9092 черные",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Black Leopard JH9092 чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1191675174557": {
+   "prom_id": 3240629099,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Black Leopard (JH9092)",
+   "source_name_ru": "Adidas Handball Spezial Black Leopard (JH9092) 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Black Leopard JH9092 черные",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Black Leopard JH9092 чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1190859174454": {
+   "prom_id": 3296751322,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "adidas Handball Spezial 'Black Wonder Leopard' JH9092",
+   "source_name_ru": "Adidas Handball Spezial 'Black Wonder Leopard' JH9092",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Black Wonder Leopard JH9092 черные",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Black Wonder Leopard JH9092 чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833114259793": {
+   "prom_id": 3279976695,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Blue White IG6194",
+   "source_name_ru": "Adidas Handball Spezial Blue White IG6194 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Blue White IG6194 сине-белые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Blue White IG6194 синьо-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833115259793": {
+   "prom_id": 3279976696,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Blue White IG6194",
+   "source_name_ru": "Adidas Handball Spezial Blue White IG6194 36 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Blue White IG6194 сине-белые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Blue White IG6194 синьо-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833116259793": {
+   "prom_id": 3279976697,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Blue White IG6194",
+   "source_name_ru": "Adidas Handball Spezial Blue White IG6194 36 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Blue White IG6194 сине-белые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Blue White IG6194 синьо-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833117259793": {
+   "prom_id": 3279976698,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Blue White IG6194",
+   "source_name_ru": "Adidas Handball Spezial Blue White IG6194 36 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Blue White IG6194 сине-белые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Blue White IG6194 синьо-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833118259793": {
+   "prom_id": 3279976699,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Blue White IG6194",
+   "source_name_ru": "Adidas Handball Spezial Blue White IG6194 36 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Blue White IG6194 сине-белые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Blue White IG6194 синьо-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833125259794": {
+   "prom_id": 3279976690,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Brown IF8914",
+   "source_name_ru": "Adidas Handball Spezial Brown IF8914 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Brown IF8914 коричневые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Brown IF8914 коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833126259794": {
+   "prom_id": 3279976691,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Brown IF8914",
+   "source_name_ru": "Adidas Handball Spezial Brown IF8914 36 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Brown IF8914 коричневые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Brown IF8914 коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833127259794": {
+   "prom_id": 3279976692,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Brown IF8914",
+   "source_name_ru": "Adidas Handball Spezial Brown IF8914 36 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Brown IF8914 коричневые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Brown IF8914 коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833128259794": {
+   "prom_id": 3279976693,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Brown IF8914",
+   "source_name_ru": "Adidas Handball Spezial Brown IF8914 36 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Brown IF8914 коричневые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Brown IF8914 коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833129259794": {
+   "prom_id": 3279976694,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Brown IF8914",
+   "source_name_ru": "Adidas Handball Spezial Brown IF8914 36 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Brown IF8914 коричневые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Brown IF8914 коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1849054261757": {
+   "prom_id": 3295876232,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Brown IH1507",
+   "source_name_ru": "Adidas Handball Spezial Brown IH1507",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Brown IH1507 коричневые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Brown IH1507 коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1849055261757": {
+   "prom_id": 3295876233,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Brown IH1507",
+   "source_name_ru": "Adidas Handball Spezial Brown IH1507 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Brown IH1507 коричневые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Brown IH1507 коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1849056261757": {
+   "prom_id": 3295876234,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Brown IH1507",
+   "source_name_ru": "Adidas Handball Spezial Brown IH1507 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Brown IH1507 коричневые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Brown IH1507 коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1849057261757": {
+   "prom_id": 3295876235,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Brown IH1507",
+   "source_name_ru": "Adidas Handball Spezial Brown IH1507",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Brown IH1507 коричневые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Brown IH1507 коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1849058261757": {
+   "prom_id": 3295876236,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Brown IH1507",
+   "source_name_ru": "Adidas Handball Spezial Brown IH1507 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Brown IH1507 коричневые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Brown IH1507 коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833103259792": {
+   "prom_id": 3279976680,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Burgundy JI1020",
+   "source_name_ru": "Adidas Handball Spezial Burgundy JI1020 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Burgundy JI1020 бордовые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Burgundy JI1020 бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833104259792": {
+   "prom_id": 3279976681,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Burgundy JI1020",
+   "source_name_ru": "Adidas Handball Spezial Burgundy JI1020 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Burgundy JI1020 бордовые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Burgundy JI1020 бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833105259792": {
+   "prom_id": 3279976682,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Burgundy JI1020",
+   "source_name_ru": "Adidas Handball Spezial Burgundy JI1020 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Burgundy JI1020 бордовые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Burgundy JI1020 бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833106259792": {
+   "prom_id": 3279976683,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Burgundy JI1020",
+   "source_name_ru": "Adidas Handball Spezial Burgundy JI1020 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Burgundy JI1020 бордовые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Burgundy JI1020 бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833107259792": {
+   "prom_id": 3279976684,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial Burgundy JI1020",
+   "source_name_ru": "Adidas Handball Spezial Burgundy JI1020 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Burgundy JI1020 бордовые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Burgundy JI1020 бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833796259873": {
+   "prom_id": 3280052418,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Handball Spezial Sandy Pink",
+   "source_name_ru": "⭐️ Adidas Handball Spezial Sandy Pink 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Sandy Pink розовые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Sandy Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "21285522205": {
+   "prom_id": 3241979808,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Handball Spezial 'Shadow Brown Gum'",
+   "source_name_ru": "Adidas Handball Spezial 'Shadow Brown Gum' 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Shadow Brown Gum коричневые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Shadow Brown Gum коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1728344246686": {
+   "prom_id": 3287115850,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Hyperboost Pink",
+   "source_name_ru": "Hyperboost Pink 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Hyperboost Pink розовые",
+   "name_uk": "Кросівки жіночі Adidas Hyperboost Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1728345246686": {
+   "prom_id": 3287115851,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Hyperboost Pink",
+   "source_name_ru": "Hyperboost Pink 37 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Hyperboost Pink розовые",
+   "name_uk": "Кросівки жіночі Adidas Hyperboost Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1728346246686": {
+   "prom_id": 3287115852,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Hyperboost Pink",
+   "source_name_ru": "Hyperboost Pink 37 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Hyperboost Pink розовые",
+   "name_uk": "Кросівки жіночі Adidas Hyperboost Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1728347246686": {
+   "prom_id": 3287115853,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Hyperboost Pink",
+   "source_name_ru": "Hyperboost Pink 37 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Hyperboost Pink розовые",
+   "name_uk": "Кросівки жіночі Adidas Hyperboost Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "34997345621": {
+   "prom_id": 3283123337,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Niteball 2 •Beige•",
+   "source_name_ru": "Adidas Niteball 2 •Beige•",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Niteball 2 Beige бежевые",
+   "name_uk": "Кросівки жіночі Adidas Niteball 2 Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1434756207927": {
+   "prom_id": 3280052585,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Niteball Black White",
+   "source_name_ru": "Adidas Niteball Black White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Niteball Black White черно-белые",
+   "name_uk": "Кросівки жіночі Adidas Niteball Black White чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834048259896": {
+   "prom_id": 3280035624,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Retropy E5 'Total Black'",
+   "source_name_ru": "⭐️ Adidas Retropy E5 'Total Black' 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Retropy E5 Total Black черные",
+   "name_uk": "Кросівки жіночі Adidas Retropy E5 Total Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834050259896": {
+   "prom_id": 3280035625,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Retropy E5 'Total Black'",
+   "source_name_ru": "⭐️ Adidas Retropy E5 'Total Black' 36 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Retropy E5 Total Black черные",
+   "name_uk": "Кросівки жіночі Adidas Retropy E5 Total Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834051259896": {
+   "prom_id": 3280035626,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Retropy E5 'Total Black'",
+   "source_name_ru": "⭐️ Adidas Retropy E5 'Total Black' 36 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Retropy E5 Total Black черные",
+   "name_uk": "Кросівки жіночі Adidas Retropy E5 Total Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834052259896": {
+   "prom_id": 3280035627,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Retropy E5 'Total Black'",
+   "source_name_ru": "⭐️ Adidas Retropy E5 'Total Black' 36 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Retropy E5 Total Black черные",
+   "name_uk": "Кросівки жіночі Adidas Retropy E5 Total Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1103197161487": {
+   "prom_id": 3263216246,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "adidas SL 72 RS 'Green Yellow' IG2133",
+   "source_name_ru": "Adidas SL 72 RS 'Green Yellow' IG2133 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas SL 72 RS Green Yellow IG2133 зелено-желтые",
+   "name_uk": "Кросівки жіночі Adidas SL 72 RS Green Yellow IG2133 зелено-жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1103198161487": {
+   "prom_id": 3263216247,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "adidas SL 72 RS 'Green Yellow' IG2133",
+   "source_name_ru": "Adidas SL 72 RS 'Green Yellow' IG2133 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas SL 72 RS Green Yellow IG2133 зелено-желтые",
+   "name_uk": "Кросівки жіночі Adidas SL 72 RS Green Yellow IG2133 зелено-жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1103199161487": {
+   "prom_id": 3263216248,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "adidas SL 72 RS 'Green Yellow' IG2133",
+   "source_name_ru": "Adidas SL 72 RS 'Green Yellow' IG2133 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas SL 72 RS Green Yellow IG2133 зелено-желтые",
+   "name_uk": "Кросівки жіночі Adidas SL 72 RS Green Yellow IG2133 зелено-жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1103200161487": {
+   "prom_id": 3263216249,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "adidas SL 72 RS 'Green Yellow' IG2133",
+   "source_name_ru": "Adidas SL 72 RS 'Green Yellow' IG2133 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas SL 72 RS Green Yellow IG2133 зелено-желтые",
+   "name_uk": "Кросівки жіночі Adidas SL 72 RS Green Yellow IG2133 зелено-жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "963822139562": {
+   "prom_id": 3278794581,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba black gum sole",
+   "source_name_ru": "Adidas Samba black gum sole",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Black Gum Sole черные",
+   "name_uk": "Кросівки жіночі Adidas Samba Black Gum Sole чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1795782254815": {
+   "prom_id": 3231350116,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba black gum",
+   "source_name_ru": "Adidas Samba black gum 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Black Gum черные",
+   "name_uk": "Кросівки жіночі Adidas Samba Black Gum чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1795783254815": {
+   "prom_id": 3231350117,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba black gum",
+   "source_name_ru": "Adidas Samba black gum 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Black Gum черные",
+   "name_uk": "Кросівки жіночі Adidas Samba Black Gum чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1795784254815": {
+   "prom_id": 3231350118,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba black gum",
+   "source_name_ru": "Adidas Samba black gum 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Black Gum черные",
+   "name_uk": "Кросівки жіночі Adidas Samba Black Gum чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1795785254815": {
+   "prom_id": 3231350119,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba black gum",
+   "source_name_ru": "Adidas Samba black gum 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Black Gum черные",
+   "name_uk": "Кросівки жіночі Adidas Samba Black Gum чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1797795255116": {
+   "prom_id": 3234303035,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba Brown Beige",
+   "source_name_ru": "Adidas Samba Brown Beige 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Brown Beige коричнево-бежевые",
+   "name_uk": "Кросівки жіночі Adidas Samba Brown Beige коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1797796255116": {
+   "prom_id": 3234303036,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba Brown Beige",
+   "source_name_ru": "Adidas Samba Brown Beige 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Brown Beige коричнево-бежевые",
+   "name_uk": "Кросівки жіночі Adidas Samba Brown Beige коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1797797255116": {
+   "prom_id": 3234303037,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba Brown Beige",
+   "source_name_ru": "Adidas Samba Brown Beige 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Brown Beige коричнево-бежевые",
+   "name_uk": "Кросівки жіночі Adidas Samba Brown Beige коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1797798255116": {
+   "prom_id": 3234303038,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba Brown Beige",
+   "source_name_ru": "Adidas Samba Brown Beige 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Brown Beige коричнево-бежевые",
+   "name_uk": "Кросівки жіночі Adidas Samba Brown Beige коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1797799255116": {
+   "prom_id": 3234303039,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba Brown Beige",
+   "source_name_ru": "Adidas Samba Brown Beige 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Brown Beige коричнево-бежевые",
+   "name_uk": "Кросівки жіночі Adidas Samba Brown Beige коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1032923150813": {
+   "prom_id": 3245043125,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba brown",
+   "source_name_ru": "Adidas Samba brown 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Brown коричневые",
+   "name_uk": "Кросівки жіночі Adidas Samba Brown коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1500055215815": {
+   "prom_id": 3278709540,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ADIDAS SAMBA | LIGHT GREY SWAROVSKI (4)",
+   "source_name_ru": "ADIDAS SAMBA | LIGHT GREY SWAROVSKI (4) 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Light Grey Swarovski светло-серые",
+   "name_uk": "Кросівки жіночі Adidas Samba Light Grey Swarovski світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1500057215815": {
+   "prom_id": 3278709541,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ADIDAS SAMBA | LIGHT GREY SWAROVSKI (4)",
+   "source_name_ru": "ADIDAS SAMBA | LIGHT GREY SWAROVSKI (4) 37 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Light Grey Swarovski светло-серые",
+   "name_uk": "Кросівки жіночі Adidas Samba Light Grey Swarovski світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1500058215815": {
+   "prom_id": 3278709542,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ADIDAS SAMBA | LIGHT GREY SWAROVSKI (4)",
+   "source_name_ru": "ADIDAS SAMBA | LIGHT GREY SWAROVSKI (4) 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Light Grey Swarovski светло-серые",
+   "name_uk": "Кросівки жіночі Adidas Samba Light Grey Swarovski світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1090120159252": {
+   "prom_id": 3234135091,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "adidas Samba OG 'Earth Strata White' IE6522",
+   "source_name_ru": "Adidas Samba OG 'Earth Strata White' IE6522 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba OG Earth Strata White IE6522 белые",
+   "name_uk": "Кросівки жіночі Adidas Samba OG Earth Strata White IE6522 білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1090121159252": {
+   "prom_id": 3234135092,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "adidas Samba OG 'Earth Strata White' IE6522",
+   "source_name_ru": "Adidas Samba OG 'Earth Strata White' IE6522 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba OG Earth Strata White IE6522 белые",
+   "name_uk": "Кросівки жіночі Adidas Samba OG Earth Strata White IE6522 білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "871873124339": {
+   "prom_id": 3240689313,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba OG Maroon",
+   "source_name_ru": "Adidas Samba OG Maroon 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba OG Maroon",
+   "name_uk": "Кросівки жіночі Adidas Samba OG Maroon",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "871874124339": {
+   "prom_id": 3240689314,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba OG Maroon",
+   "source_name_ru": "Adidas Samba OG Maroon 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba OG Maroon",
+   "name_uk": "Кросівки жіночі Adidas Samba OG Maroon",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "871875124339": {
+   "prom_id": 3240689315,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba OG Maroon",
+   "source_name_ru": "Adidas Samba OG Maroon 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba OG Maroon",
+   "name_uk": "Кросівки жіночі Adidas Samba OG Maroon",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1575979225712": {
+   "prom_id": 3283114966,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Samba platform brown pink",
+   "source_name_ru": "Adidas Samba platform brown pink",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Platform Brown Pink коричнево-розовые",
+   "name_uk": "Кросівки жіночі Adidas Samba Platform Brown Pink коричнево-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "68927398939": {
+   "prom_id": 3241979441,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Samba Wales Bonner x Samba Pony 'Leopard' box",
+   "source_name_ru": "Samba Wales Bonner x Samba Pony 'Leopard' box 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Samba Wales Bonner x Pony Leopard Box",
+   "name_uk": "Кросівки жіночі Adidas Samba Wales Bonner x Pony Leopard Box",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1271683185812": {
+   "prom_id": 3263221195,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Song For The Mute Adistar Cushion Brown",
+   "source_name_ru": "Song For The Mute Adistar Cushion Brown 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Song For The Mute Adistar Cushion Brown коричневые",
+   "name_uk": "Кросівки жіночі Adidas Song For The Mute Adistar Cushion Brown коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1191727174563": {
+   "prom_id": 3295890443,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Spezial black",
+   "source_name_ru": "Adidas Spezial black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Spezial Black черные",
+   "name_uk": "Кросівки жіночі Adidas Spezial Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1191728174563": {
+   "prom_id": 3295890444,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Spezial black",
+   "source_name_ru": "Adidas Spezial black 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Spezial Black черные",
+   "name_uk": "Кросівки жіночі Adidas Spezial Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1191729174563": {
+   "prom_id": 3295890445,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Spezial black",
+   "source_name_ru": "Adidas Spezial black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Spezial Black черные",
+   "name_uk": "Кросівки жіночі Adidas Spezial Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1191730174563": {
+   "prom_id": 3295890446,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Spezial black",
+   "source_name_ru": "Adidas Spezial black 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Spezial Black черные",
+   "name_uk": "Кросівки жіночі Adidas Spezial Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1191731174563": {
+   "prom_id": 3295890476,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Spezial black",
+   "source_name_ru": "Adidas Spezial black 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Spezial Black черные",
+   "name_uk": "Кросівки жіночі Adidas Spezial Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1532877220567": {
+   "prom_id": 3242073878,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Spezial  • Lavender / Cream •",
+   "source_name_ru": "Adidas Spezial  • Lavender / Cream • 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Spezial Lavender Cream кремовые",
+   "name_uk": "Кросівки жіночі Adidas Spezial Lavender Cream кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1532878220567": {
+   "prom_id": 3242073879,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Spezial  • Lavender / Cream •",
+   "source_name_ru": "Adidas Spezial  • Lavender / Cream • 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Spezial Lavender Cream кремовые",
+   "name_uk": "Кросівки жіночі Adidas Spezial Lavender Cream кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1532879220567": {
+   "prom_id": 3242073880,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Spezial  • Lavender / Cream •",
+   "source_name_ru": "Adidas Spezial  • Lavender / Cream • 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Spezial Lavender Cream кремовые",
+   "name_uk": "Кросівки жіночі Adidas Spezial Lavender Cream кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1532880220567": {
+   "prom_id": 3242073881,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Spezial  • Lavender / Cream •",
+   "source_name_ru": "Adidas Spezial  • Lavender / Cream • 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Spezial Lavender Cream кремовые",
+   "name_uk": "Кросівки жіночі Adidas Spezial Lavender Cream кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1803094255894": {
+   "prom_id": 3240627881,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Ss Valentine day",
+   "source_name_ru": "Ss Valentine day 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Ss Valentine Day",
+   "name_uk": "Кросівки жіночі Adidas Ss Valentine Day",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1803095255894": {
+   "prom_id": 3240627882,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Ss Valentine day",
+   "source_name_ru": "Ss Valentine day 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Ss Valentine Day",
+   "name_uk": "Кросівки жіночі Adidas Ss Valentine Day",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1803096255894": {
+   "prom_id": 3240627883,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Ss Valentine day",
+   "source_name_ru": "Ss Valentine day 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Ss Valentine Day",
+   "name_uk": "Кросівки жіночі Adidas Ss Valentine Day",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1803097255894": {
+   "prom_id": 3240627884,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Ss Valentine day",
+   "source_name_ru": "Ss Valentine day 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Ss Valentine Day",
+   "name_uk": "Кросівки жіночі Adidas Ss Valentine Day",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1803098255894": {
+   "prom_id": 3240627885,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Ss Valentine day",
+   "source_name_ru": "Ss Valentine day 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Ss Valentine Day",
+   "name_uk": "Кросівки жіночі Adidas Ss Valentine Day",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1759626250237": {
+   "prom_id": 3278655165,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Superstar Black/Pink",
+   "source_name_ru": "Superstar Black/Pink 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1759627250237": {
+   "prom_id": 3278655166,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Superstar Black/Pink",
+   "source_name_ru": "Superstar Black/Pink 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1759630250237": {
+   "prom_id": 3278655167,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Superstar Black/Pink",
+   "source_name_ru": "Superstar Black/Pink 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1652132235969": {
+   "prom_id": 3252260497,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar  • Black •",
+   "source_name_ru": "Adidas Superstar  • Black • 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Black черные",
+   "name_uk": "Кросівки жіночі Adidas Superstar Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1842030260928": {
+   "prom_id": 3290236070,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar Plat  Black Pink",
+   "source_name_ru": "Adidas Superstar Plat  Black Pink 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Plat Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Plat Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1842031260928": {
+   "prom_id": 3290236071,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar Plat  Black Pink",
+   "source_name_ru": "Adidas Superstar Plat  Black Pink 36 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Plat Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Plat Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1842032260928": {
+   "prom_id": 3290236072,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar Plat  Black Pink",
+   "source_name_ru": "Adidas Superstar Plat  Black Pink 36 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Plat Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Plat Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1842033260928": {
+   "prom_id": 3290236073,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar Plat  Black Pink",
+   "source_name_ru": "Adidas Superstar Plat  Black Pink 36 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Plat Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Plat Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1842034260928": {
+   "prom_id": 3290236074,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar Plat  Black Pink",
+   "source_name_ru": "Adidas Superstar Plat  Black Pink 36 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Plat Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Plat Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1848477261629": {
+   "prom_id": 3295145321,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar Smile Black Pink",
+   "source_name_ru": "Adidas Superstar Smile Black Pink",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Smile Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Smile Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1848478261629": {
+   "prom_id": 3295145322,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar Smile Black Pink",
+   "source_name_ru": "Adidas Superstar Smile Black Pink 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Smile Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Smile Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1848479261629": {
+   "prom_id": 3295145323,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar Smile Black Pink",
+   "source_name_ru": "Adidas Superstar Smile Black Pink 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Smile Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Smile Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1848480261629": {
+   "prom_id": 3295145324,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar Smile Black Pink",
+   "source_name_ru": "Adidas Superstar Smile Black Pink 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Smile Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Smile Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1848481261629": {
+   "prom_id": 3295145325,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar Smile Black Pink",
+   "source_name_ru": "Adidas Superstar Smile Black Pink 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Smile Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Smile Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1801259255687": {
+   "prom_id": 3290314898,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar smile black pink",
+   "source_name_ru": "Adidas Superstar smile black pink 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar Smile Black Pink черно-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar Smile Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1685710240959": {
+   "prom_id": 3295903310,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar  • White Black •",
+   "source_name_ru": "Adidas Superstar  • White Black •",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar White Black бело-черные",
+   "name_uk": "Кросівки жіночі Adidas Superstar White Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1207401176663": {
+   "prom_id": 3263127619,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar White Pink Knotted Rope",
+   "source_name_ru": "Adidas Superstar White Pink Knotted Rope 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar White Pink Knotted Rope бело-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar White Pink Knotted Rope біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1207402176663": {
+   "prom_id": 3263127620,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar White Pink Knotted Rope",
+   "source_name_ru": "Adidas Superstar White Pink Knotted Rope 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar White Pink Knotted Rope бело-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar White Pink Knotted Rope біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1207403176663": {
+   "prom_id": 3263127621,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar White Pink Knotted Rope",
+   "source_name_ru": "Adidas Superstar White Pink Knotted Rope 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar White Pink Knotted Rope бело-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar White Pink Knotted Rope біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1207404176663": {
+   "prom_id": 3263127622,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar White Pink Knotted Rope",
+   "source_name_ru": "Adidas Superstar White Pink Knotted Rope 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar White Pink Knotted Rope бело-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar White Pink Knotted Rope біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1207405176663": {
+   "prom_id": 3263127623,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Superstar White Pink Knotted Rope",
+   "source_name_ru": "Adidas Superstar White Pink Knotted Rope 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Superstar White Pink Knotted Rope бело-розовые",
+   "name_uk": "Кросівки жіночі Adidas Superstar White Pink Knotted Rope біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1803105255895": {
+   "prom_id": 3240627876,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Toy x Ss",
+   "source_name_ru": "Toy x Ss 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Toy x Ss",
+   "name_uk": "Кросівки жіночі Adidas Toy x Ss",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1803106255895": {
+   "prom_id": 3240627877,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Toy x Ss",
+   "source_name_ru": "Toy x Ss 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Toy x Ss",
+   "name_uk": "Кросівки жіночі Adidas Toy x Ss",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1803107255895": {
+   "prom_id": 3240627878,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Toy x Ss",
+   "source_name_ru": "Toy x Ss 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Toy x Ss",
+   "name_uk": "Кросівки жіночі Adidas Toy x Ss",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1803108255895": {
+   "prom_id": 3240627879,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Toy x Ss",
+   "source_name_ru": "Toy x Ss 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Toy x Ss",
+   "name_uk": "Кросівки жіночі Adidas Toy x Ss",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1803109255895": {
+   "prom_id": 3240627880,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Toy x Ss",
+   "source_name_ru": "Toy x Ss 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Toy x Ss",
+   "name_uk": "Кросівки жіночі Adidas Toy x Ss",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1173370172337": {
+   "prom_id": 3269753833,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Vento XLG • Black White Red •",
+   "source_name_ru": "Adidas Vento XLG • Black White Red • 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Vento XLG Black White Red черно-белые",
+   "name_uk": "Кросівки жіночі Adidas Vento XLG Black White Red чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1173371172337": {
+   "prom_id": 3269753834,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Vento XLG • Black White Red •",
+   "source_name_ru": "Adidas Vento XLG • Black White Red • 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Vento XLG Black White Red черно-белые",
+   "name_uk": "Кросівки жіночі Adidas Vento XLG Black White Red чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1209663176889": {
+   "prom_id": 3280051448,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Vento XLG Deluxe Black/Orange/Purple",
+   "source_name_ru": "⭐️ Adidas Vento XLG Deluxe Black/Orange/Purple",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Vento XLG Deluxe Black Orange Purple черно-оранжевые",
+   "name_uk": "Кросівки жіночі Adidas Vento XLG Deluxe Black Orange Purple чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507607217051": {
+   "prom_id": 3242095663,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Vento XLG Deluxe Grey/White",
+   "source_name_ru": "⭐️ Adidas Vento XLG Deluxe Grey/White 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Vento XLG Deluxe Grey White серо-белые",
+   "name_uk": "Кросівки жіночі Adidas Vento XLG Deluxe Grey White сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507608217051": {
+   "prom_id": 3242095664,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Vento XLG Deluxe Grey/White",
+   "source_name_ru": "⭐️ Adidas Vento XLG Deluxe Grey/White 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Vento XLG Deluxe Grey White серо-белые",
+   "name_uk": "Кросівки жіночі Adidas Vento XLG Deluxe Grey White сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507610217051": {
+   "prom_id": 3242095665,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Adidas Vento XLG Deluxe Grey/White",
+   "source_name_ru": "⭐️ Adidas Vento XLG Deluxe Grey/White 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Vento XLG Deluxe Grey White серо-белые",
+   "name_uk": "Кросівки жіночі Adidas Vento XLG Deluxe Grey White сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1748454248860": {
+   "prom_id": 3278655724,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Vento XLG Deluxe White Red",
+   "source_name_ru": "Adidas Vento XLG Deluxe White Red 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Vento XLG Deluxe White Red бело-красные",
+   "name_uk": "Кросівки жіночі Adidas Vento XLG Deluxe White Red біло-червоні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1748455248860": {
+   "prom_id": 3278655725,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Vento XLG Deluxe White Red",
+   "source_name_ru": "Adidas Vento XLG Deluxe White Red 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Vento XLG Deluxe White Red бело-красные",
+   "name_uk": "Кросівки жіночі Adidas Vento XLG Deluxe White Red біло-червоні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1748456248860": {
+   "prom_id": 3278655726,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Vento XLG Deluxe White Red",
+   "source_name_ru": "Adidas Vento XLG Deluxe White Red 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Vento XLG Deluxe White Red бело-красные",
+   "name_uk": "Кросівки жіночі Adidas Vento XLG Deluxe White Red біло-червоні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1748453248860": {
+   "prom_id": 3278655723,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Vento XLG Deluxe White Red",
+   "source_name_ru": "Adidas Vento XLG Deluxe White Red 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Vento XLG Deluxe White Red бело-красные",
+   "name_uk": "Кросівки жіночі Adidas Vento XLG Deluxe White Red біло-червоні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1587457227199": {
+   "prom_id": 3263221039,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Vento XLG Deluxe-- \"Grey\"",
+   "source_name_ru": "Adidas Vento XLG Deluxe-- \"Grey\"",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Vento XLG Deluxe-- Grey серые",
+   "name_uk": "Кросівки жіночі Adidas Vento XLG Deluxe-- Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1625016232265": {
+   "prom_id": 3234237203,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas Vento XLG Runner Deluxe White Black Grey ND",
+   "source_name_ru": "Adidas Vento XLG Runner Deluxe White Black Grey ND",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Vento XLG Runner Deluxe White Black Grey бело-черные",
+   "name_uk": "Кросівки жіночі Adidas Vento XLG Runner Deluxe White Black Grey біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "811820116484": {
+   "prom_id": 3252134684,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Adidas  Wmns Samba OG 'Maroon'",
+   "source_name_ru": "Adidas  Wmns Samba OG 'Maroon' 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Wmns Samba OG Maroon",
+   "name_uk": "Кросівки жіночі Adidas Wmns Samba OG Maroon",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1327140193947": {
+   "prom_id": 3243490142,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Nike Air Jordan 1 Low Black/white",
+   "source_name_ru": "Nike Air Jordan 1 Low Black/white 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 1 Low Black White черно-белые",
+   "name_uk": "Кросівки жіночі Air Jordan 1 Low Black White чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834125259903": {
+   "prom_id": 3280051437,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Nike Air Jordan 1 Low SE Craft Pale Ivory",
+   "source_name_ru": "⭐️ Nike Air Jordan 1 Low SE Craft Pale Ivory 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 1 Low SE Craft Pale Ivory",
+   "name_uk": "Кросівки жіночі Air Jordan 1 Low SE Craft Pale Ivory",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834127259903": {
+   "prom_id": 3280051438,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Nike Air Jordan 1 Low SE Craft Pale Ivory",
+   "source_name_ru": "⭐️ Nike Air Jordan 1 Low SE Craft Pale Ivory 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 1 Low SE Craft Pale Ivory",
+   "name_uk": "Кросівки жіночі Air Jordan 1 Low SE Craft Pale Ivory",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834128259903": {
+   "prom_id": 3280051439,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Nike Air Jordan 1 Low SE Craft Pale Ivory",
+   "source_name_ru": "⭐️ Nike Air Jordan 1 Low SE Craft Pale Ivory 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 1 Low SE Craft Pale Ivory",
+   "name_uk": "Кросівки жіночі Air Jordan 1 Low SE Craft Pale Ivory",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834129259903": {
+   "prom_id": 3280051440,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Nike Air Jordan 1 Low SE Craft Pale Ivory",
+   "source_name_ru": "⭐️ Nike Air Jordan 1 Low SE Craft Pale Ivory 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 1 Low SE Craft Pale Ivory",
+   "name_uk": "Кросівки жіночі Air Jordan 1 Low SE Craft Pale Ivory",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1698822243031": {
+   "prom_id": 3234294247,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Nike Air Jordan 1 Low x Travis Scott Olive",
+   "source_name_ru": "Nike Air Jordan 1 Low x Travis Scott Olive 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 1 Low x Travis Scott Olive оливковые",
+   "name_uk": "Кросівки жіночі Air Jordan 1 Low x Travis Scott Olive оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1698823243031": {
+   "prom_id": 3234294248,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Nike Air Jordan 1 Low x Travis Scott Olive",
+   "source_name_ru": "Nike Air Jordan 1 Low x Travis Scott Olive 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 1 Low x Travis Scott Olive оливковые",
+   "name_uk": "Кросівки жіночі Air Jordan 1 Low x Travis Scott Olive оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1698824243031": {
+   "prom_id": 3234294249,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Nike Air Jordan 1 Low x Travis Scott Olive",
+   "source_name_ru": "Nike Air Jordan 1 Low x Travis Scott Olive 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 1 Low x Travis Scott Olive оливковые",
+   "name_uk": "Кросівки жіночі Air Jordan 1 Low x Travis Scott Olive оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1698825243031": {
+   "prom_id": 3234294250,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Nike Air Jordan 1 Low x Travis Scott Olive",
+   "source_name_ru": "Nike Air Jordan 1 Low x Travis Scott Olive 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 1 Low x Travis Scott Olive оливковые",
+   "name_uk": "Кросівки жіночі Air Jordan 1 Low x Travis Scott Olive оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1608196230137": {
+   "prom_id": 3252243042,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Nike Air Jordan 1 Low × Travis Scott 'Shy Pink'",
+   "source_name_ru": "Nike Air Jordan 1 Low × Travis Scott 'Shy Pink' 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 1 Low × Travis Scott Shy Pink розовые",
+   "name_uk": "Кросівки жіночі Air Jordan 1 Low × Travis Scott Shy Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1608197230137": {
+   "prom_id": 3252243043,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Nike Air Jordan 1 Low × Travis Scott 'Shy Pink'",
+   "source_name_ru": "Nike Air Jordan 1 Low × Travis Scott 'Shy Pink' 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 1 Low × Travis Scott Shy Pink розовые",
+   "name_uk": "Кросівки жіночі Air Jordan 1 Low × Travis Scott Shy Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1608199230137": {
+   "prom_id": 3252243044,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Nike Air Jordan 1 Low × Travis Scott 'Shy Pink'",
+   "source_name_ru": "Nike Air Jordan 1 Low × Travis Scott 'Shy Pink' 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 1 Low × Travis Scott Shy Pink розовые",
+   "name_uk": "Кросівки жіночі Air Jordan 1 Low × Travis Scott Shy Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "21327022255": {
+   "prom_id": 3234179263,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Air Jordan 1 Mid  Mystic Mint",
+   "source_name_ru": "Air Jordan 1 Mid  Mystic Mint 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 1 Mid Mystic Mint",
+   "name_uk": "Кросівки жіночі Air Jordan 1 Mid Mystic Mint",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1406382204374": {
+   "prom_id": 3295881088,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Air Jordan 13 Retro Black Cat 414571-011",
+   "source_name_ru": "Air Jordan 13 Retro Black Cat 414571-011",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 13 Retro Black Cat 414571-011 черные",
+   "name_uk": "Кросівки жіночі Air Jordan 13 Retro Black Cat 414571-011 чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1406383204374": {
+   "prom_id": 3295881089,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Air Jordan 13 Retro Black Cat 414571-011",
+   "source_name_ru": "Air Jordan 13 Retro Black Cat 414571-011 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 13 Retro Black Cat 414571-011 черные",
+   "name_uk": "Кросівки жіночі Air Jordan 13 Retro Black Cat 414571-011 чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "19453720100": {
+   "prom_id": 3269711713,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Air Jordan 4 Retro “Military Black”",
+   "source_name_ru": "Air Jordan 4 Retro “Military Black”",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 4 Retro Military Black черные",
+   "name_uk": "Кросівки жіночі Air Jordan 4 Retro Military Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1277989186777": {
+   "prom_id": 3241964828,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Air Jordan 4 Retro “Orchid Pink”",
+   "source_name_ru": "Air Jordan 4 Retro “Orchid Pink” 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 4 Retro Orchid Pink розовые",
+   "name_uk": "Кросівки жіночі Air Jordan 4 Retro Orchid Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1315418192246": {
+   "prom_id": 3252119612,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "NIKE AIR JORDAN RETRO 4 | x BIKE BLACK premium (1)",
+   "source_name_ru": "NIKE AIR JORDAN RETRO 4 | x BIKE BLACK premium (1) 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan RETRO 4 x BIKE BLACK черные",
+   "name_uk": "Кросівки жіночі Air Jordan RETRO 4 x BIKE BLACK чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1315420192246": {
+   "prom_id": 3252119614,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "NIKE AIR JORDAN RETRO 4 | x BIKE BLACK premium (1)",
+   "source_name_ru": "NIKE AIR JORDAN RETRO 4 | x BIKE BLACK premium (1) 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan RETRO 4 x BIKE BLACK черные",
+   "name_uk": "Кросівки жіночі Air Jordan RETRO 4 x BIKE BLACK чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "50918868477": {
+   "prom_id": 3234116420,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "AIR JORDAN RETRO 4 x CACTUS JACK | « GREY / BLACK » premium (7)",
+   "source_name_ru": "AIR JORDAN RETRO 4 x CACTUS JACK | « GREY / BLACK » premium (7) 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan RETRO 4 x CACTUS JACK GREY BLACK серо-черные",
+   "name_uk": "Кросівки жіночі Air Jordan RETRO 4 x CACTUS JACK GREY BLACK сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "50918968477": {
+   "prom_id": 3234116421,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "AIR JORDAN RETRO 4 x CACTUS JACK | « GREY / BLACK » premium (7)",
+   "source_name_ru": "AIR JORDAN RETRO 4 x CACTUS JACK | « GREY / BLACK » premium (7) 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan RETRO 4 x CACTUS JACK GREY BLACK серо-черные",
+   "name_uk": "Кросівки жіночі Air Jordan RETRO 4 x CACTUS JACK GREY BLACK сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1503448216438": {
+   "prom_id": 3263151249,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "AIR JORDAN RETRO 1 LOW | BOX OF CHOCOLATES (4)",
+   "source_name_ru": "AIR JORDAN RETRO 1 LOW | BOX OF CHOCOLATES (4)",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan Retro 1 LOW BOX OF Chocolates",
+   "name_uk": "Кросівки жіночі Air Jordan Retro 1 LOW BOX OF Chocolates",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1356355197666": {
+   "prom_id": 3242020426,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Air Jordan Retro 1 “White Red ”",
+   "source_name_ru": "Air Jordan Retro 1 “White Red ” 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan Retro 1 White Red бело-красные",
+   "name_uk": "Кросівки жіночі Air Jordan Retro 1 White Red біло-червоні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1029235150168": {
+   "prom_id": 3288672660,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "AIR JORDAN RETRO 3 | « BLACK CAT » premium (3)",
+   "source_name_ru": "AIR JORDAN RETRO 3 | « BLACK CAT » premium (3) 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan Retro 3 Black CAT черные",
+   "name_uk": "Кросівки жіночі Air Jordan Retro 3 Black CAT чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1033206150852": {
+   "prom_id": 3295867123,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "AIR JORDAN RETRO 4 | “ORCHID PINK” premium (7)",
+   "source_name_ru": "AIR JORDAN RETRO 4 | “ORCHID PINK” premium (7)",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan Retro 4 Orchid Pink розовые",
+   "name_uk": "Кросівки жіночі Air Jordan Retro 4 Orchid Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1033208150852": {
+   "prom_id": 3288644174,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "AIR JORDAN RETRO 4 | “ORCHID PINK” premium (7)",
+   "source_name_ru": "AIR JORDAN RETRO 4 | “ORCHID PINK” premium (7) 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan Retro 4 Orchid Pink розовые",
+   "name_uk": "Кросівки жіночі Air Jordan Retro 4 Orchid Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1441326208787": {
+   "prom_id": 3263192016,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Air Jordan Retro 4  Orchid Pink",
+   "source_name_ru": "Air Jordan Retro 4  Orchid Pink 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan Retro 4 Orchid Pink розовые",
+   "name_uk": "Кросівки жіночі Air Jordan Retro 4 Orchid Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "63195987075": {
+   "prom_id": 3287141483,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "0297 Alexander McQueen",
+   "source_name_ru": "0297 Alexander McQueen 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Alexander McQueen 0297",
+   "name_uk": "Кросівки жіночі Alexander McQueen 0297",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "63196087075": {
+   "prom_id": 3287141484,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "0297 Alexander McQueen",
+   "source_name_ru": "0297 Alexander McQueen 37 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Alexander McQueen 0297",
+   "name_uk": "Кросівки жіночі Alexander McQueen 0297",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "63196187075": {
+   "prom_id": 3287141485,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "0297 Alexander McQueen",
+   "source_name_ru": "0297 Alexander McQueen 37 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Alexander McQueen 0297",
+   "name_uk": "Кросівки жіночі Alexander McQueen 0297",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "63196287075": {
+   "prom_id": 3287141486,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "0297 Alexander McQueen",
+   "source_name_ru": "0297 Alexander McQueen 37 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Alexander McQueen 0297",
+   "name_uk": "Кросівки жіночі Alexander McQueen 0297",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1426577206798": {
+   "prom_id": 3278732909,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "2747 Alo Yoga Runner",
+   "source_name_ru": "2747 Alo Yoga Runner 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Alo 2747 Yoga Runner",
+   "name_uk": "Кросівки жіночі Alo 2747 Yoga Runner",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1562410223811": {
+   "prom_id": 3263230910,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Alo Sunset Sneaker Beige",
+   "source_name_ru": "Alo Sunset Sneaker Beige",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Alo Sunset Sneaker Beige бежевые",
+   "name_uk": "Кросівки жіночі Alo Sunset Sneaker Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1787822253854": {
+   "prom_id": 3288676006,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Alo Yoga Runner White",
+   "source_name_ru": "Alo Yoga Runner White 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Alo Yoga Runner White белые",
+   "name_uk": "Кросівки жіночі Alo Yoga Runner White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1787823253854": {
+   "prom_id": 3288676007,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Alo Yoga Runner White",
+   "source_name_ru": "Alo Yoga Runner White 38 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Alo Yoga Runner White белые",
+   "name_uk": "Кросівки жіночі Alo Yoga Runner White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1787824253854": {
+   "prom_id": 3288676008,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Alo Yoga Runner White",
+   "source_name_ru": "Alo Yoga Runner White 38 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Alo Yoga Runner White белые",
+   "name_uk": "Кросівки жіночі Alo Yoga Runner White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1372983199981": {
+   "prom_id": 3234173271,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "2697 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2697 Asics Gel-Nimbus 10.1 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics 2697 Gel-Nimbus 10.1",
+   "name_uk": "Кросівки жіночі Asics 2697 Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1372985199981": {
+   "prom_id": 3234173272,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "2697 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2697 Asics Gel-Nimbus 10.1 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics 2697 Gel-Nimbus 10.1",
+   "name_uk": "Кросівки жіночі Asics 2697 Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1798040255139": {
+   "prom_id": 3234392154,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel Kahana 8 GORETEX Beige White Black",
+   "source_name_ru": "Asics Gel Kahana 8 GORETEX Beige White Black 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel Kahana 8 Gore-Tex Beige White Black бежево-белые водонепроницаемые зимние",
+   "name_uk": "Кросівки жіночі Asics Gel Kahana 8 Gore-Tex Beige White Black бежево-білі водонепроникні зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1798043255139": {
+   "prom_id": 3281655895,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel Kahana 8 GORETEX Beige White Black",
+   "source_name_ru": "Asics Gel Kahana 8 GORETEX Beige White Black 37 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel Kahana 8 Gore-Tex Beige White Black бежево-белые водонепроницаемые зимние",
+   "name_uk": "Кросівки жіночі Asics Gel Kahana 8 Gore-Tex Beige White Black бежево-білі водонепроникні зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1798042255139": {
+   "prom_id": 3234392156,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel Kahana 8 GORETEX Beige White Black",
+   "source_name_ru": "Asics Gel Kahana 8 GORETEX Beige White Black 37 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel Kahana 8 Gore-Tex Beige White Black бежево-белые водонепроницаемые зимние",
+   "name_uk": "Кросівки жіночі Asics Gel Kahana 8 Gore-Tex Beige White Black бежево-білі водонепроникні зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1798041255139": {
+   "prom_id": 3281655894,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel Kahana 8 GORETEX Beige White Black",
+   "source_name_ru": "Asics Gel Kahana 8 GORETEX Beige White Black 37 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel Kahana 8 Gore-Tex Beige White Black бежево-белые водонепроницаемые зимние",
+   "name_uk": "Кросівки жіночі Asics Gel Kahana 8 Gore-Tex Beige White Black бежево-білі водонепроникні зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "765191109775": {
+   "prom_id": 3287238844,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel Kahana TR V2 Cream Pure Silver",
+   "source_name_ru": "Asics Gel Kahana TR V2 Cream Pure Silver",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel Kahana TR V2 Cream Pure Silver кремовые",
+   "name_uk": "Кросівки жіночі Asics Gel Kahana TR V2 Cream Pure Silver кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1796687254934": {
+   "prom_id": 3232494311,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Gel NYC  Black Gore Tex хутро",
+   "source_name_ru": "Gel NYC  Black Gore Tex хутро 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel NYC Black Gore-Tex черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки жіночі Asics Gel NYC Black Gore-Tex чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1796106254848": {
+   "prom_id": 3231388537,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel NYC Gore-Tex Beige Grey",
+   "source_name_ru": "Asics Gel NYC Gore-Tex Beige Grey 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel NYC Gore-Tex Beige Grey бежево-серые водонепроницаемые зимние",
+   "name_uk": "Кросівки жіночі Asics Gel NYC Gore-Tex Beige Grey бежево-сірі водонепроникні зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1805939256214": {
+   "prom_id": 3243639216,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel-Kahana 8 Black Grey Winter Termo",
+   "source_name_ru": "Asics Gel-Kahana 8 Black Grey Winter Termo 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Kahana 8 Black Grey Winter черно-серые термо зимние",
+   "name_uk": "Кросівки жіночі Asics Gel-Kahana 8 Black Grey Winter чорно-сірі термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1805940256214": {
+   "prom_id": 3243639217,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel-Kahana 8 Black Grey Winter Termo",
+   "source_name_ru": "Asics Gel-Kahana 8 Black Grey Winter Termo 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Kahana 8 Black Grey Winter черно-серые термо зимние",
+   "name_uk": "Кросівки жіночі Asics Gel-Kahana 8 Black Grey Winter чорно-сірі термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1805941256214": {
+   "prom_id": 3243639218,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel-Kahana 8 Black Grey Winter Termo",
+   "source_name_ru": "Asics Gel-Kahana 8 Black Grey Winter Termo 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Kahana 8 Black Grey Winter черно-серые термо зимние",
+   "name_uk": "Кросівки жіночі Asics Gel-Kahana 8 Black Grey Winter чорно-сірі термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1373521200043": {
+   "prom_id": 3290362831,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel-Kahana 8 Black white Gor-Tex + термо",
+   "source_name_ru": "Asics Gel-Kahana 8 Black white Gor-Tex + термо 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Kahana 8 Black White Gore-Tex черно-белые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки жіночі Asics Gel-Kahana 8 Black White Gore-Tex чорно-білі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "977600141612": {
+   "prom_id": 3240692562,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel-Kahana 8 Black/White line Gor-Tex + термо",
+   "source_name_ru": "Asics Gel-Kahana 8 Black/White line Gor-Tex + термо 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Kahana 8 Black White Line Gore-Tex черно-белые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки жіночі Asics Gel-Kahana 8 Black White Line Gore-Tex чорно-білі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "977601141612": {
+   "prom_id": 3240692563,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel-Kahana 8 Black/White line Gor-Tex + термо",
+   "source_name_ru": "Asics Gel-Kahana 8 Black/White line Gor-Tex + термо 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Kahana 8 Black White Line Gore-Tex черно-белые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки жіночі Asics Gel-Kahana 8 Black White Line Gore-Tex чорно-білі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1209813176905": {
+   "prom_id": 3252257625,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Asics Gel-Kayano 14 Black",
+   "source_name_ru": "⭐️ Asics Gel-Kayano 14 Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Kayano 14 Black черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Kayano 14 Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1825697258736": {
+   "prom_id": 3269773725,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel-NYC Black Grey v2 Gore-Tex ХУТРО",
+   "source_name_ru": "Asics Gel-NYC Black Grey v2 Gore-Tex ХУТРО 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-NYC Black Grey v2 Gore-Tex черно-серые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки жіночі Asics Gel-NYC Black Grey v2 Gore-Tex чорно-сірі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1825698258736": {
+   "prom_id": 3269773726,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel-NYC Black Grey v2 Gore-Tex ХУТРО",
+   "source_name_ru": "Asics Gel-NYC Black Grey v2 Gore-Tex ХУТРО 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-NYC Black Grey v2 Gore-Tex черно-серые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки жіночі Asics Gel-NYC Black Grey v2 Gore-Tex чорно-сірі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1825700258736": {
+   "prom_id": 3269773728,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel-NYC Black Grey v2 Gore-Tex ХУТРО",
+   "source_name_ru": "Asics Gel-NYC Black Grey v2 Gore-Tex ХУТРО 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-NYC Black Grey v2 Gore-Tex черно-серые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки жіночі Asics Gel-NYC Black Grey v2 Gore-Tex чорно-сірі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1797036254987": {
+   "prom_id": 3232492071,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-NYC Fur All Black",
+   "source_name_ru": "ASICS Gel-NYC Fur All Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-NYC Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки жіночі Asics Gel-NYC Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1797063254990": {
+   "prom_id": 3232492065,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-NYC Fur Black Grey Metallic",
+   "source_name_ru": "ASICS Gel-NYC Fur Black Grey Metallic 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-NYC Fur Black Grey Metallic черно-серые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки жіночі Asics Gel-NYC Fur Black Grey Metallic чорно-сірі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1797047254988": {
+   "prom_id": 3232492081,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-NYC Fur Dusty Blue Black",
+   "source_name_ru": "ASICS Gel-NYC Fur Dusty Blue Black 37 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-NYC Fur Dusty Blue Black сине-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки жіночі Asics Gel-NYC Fur Dusty Blue Black синьо-чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1797046254988": {
+   "prom_id": 3232492080,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-NYC Fur Dusty Blue Black",
+   "source_name_ru": "ASICS Gel-NYC Fur Dusty Blue Black 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-NYC Fur Dusty Blue Black сине-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки жіночі Asics Gel-NYC Fur Dusty Blue Black синьо-чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1329541194223": {
+   "prom_id": 3252263326,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel-NYC Grey Black",
+   "source_name_ru": "Asics Gel-NYC Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-NYC Grey Black серо-черные",
+   "name_uk": "Кросівки жіночі Asics Gel-NYC Grey Black сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833994259891": {
+   "prom_id": 3280052582,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Asics Gel-NYC Ivory Clay Grey/Black",
+   "source_name_ru": "⭐️ Asics Gel-NYC Ivory Clay Grey/Black 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-NYC Ivory Clay Grey Black серо-черные",
+   "name_uk": "Кросівки жіночі Asics Gel-NYC Ivory Clay Grey Black сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833995259891": {
+   "prom_id": 3280052583,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Asics Gel-NYC Ivory Clay Grey/Black",
+   "source_name_ru": "⭐️ Asics Gel-NYC Ivory Clay Grey/Black 37 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-NYC Ivory Clay Grey Black серо-черные",
+   "name_uk": "Кросівки жіночі Asics Gel-NYC Ivory Clay Grey Black сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834456259933": {
+   "prom_id": 3280052580,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Asics Gel-NYC Mineral Beige/Pink",
+   "source_name_ru": "⭐️ Asics Gel-NYC Mineral Beige/Pink 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-NYC Mineral Beige Pink бежево-розовые",
+   "name_uk": "Кросівки жіночі Asics Gel-NYC Mineral Beige Pink бежево-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834457259933": {
+   "prom_id": 3280052581,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Asics Gel-NYC Mineral Beige/Pink",
+   "source_name_ru": "⭐️ Asics Gel-NYC Mineral Beige/Pink 37 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-NYC Mineral Beige Pink бежево-розовые",
+   "name_uk": "Кросівки жіночі Asics Gel-NYC Mineral Beige Pink бежево-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1785932253635": {
+   "prom_id": 3280054673,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel-Pickax",
+   "source_name_ru": "Asics Gel-Pickax 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815132257408": {
+   "prom_id": 3255604475,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W Coyote Black",
+   "source_name_ru": "ASICS Gel-Pickax W Coyote Black 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Coyote Black черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Coyote Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815133257408": {
+   "prom_id": 3255604476,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W Coyote Black",
+   "source_name_ru": "ASICS Gel-Pickax W Coyote Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Coyote Black черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Coyote Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815134257408": {
+   "prom_id": 3255604477,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W Coyote Black",
+   "source_name_ru": "ASICS Gel-Pickax W Coyote Black 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Coyote Black черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Coyote Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815135257408": {
+   "prom_id": 3255604478,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W Coyote Black",
+   "source_name_ru": "ASICS Gel-Pickax W Coyote Black 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Coyote Black черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Coyote Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1814684257362": {
+   "prom_id": 3255604515,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax Cream Black",
+   "source_name_ru": "ASICS Gel-Pickax Cream Black 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Cream Black кремовые",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Cream Black кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1814685257362": {
+   "prom_id": 3255604516,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax Cream Black",
+   "source_name_ru": "ASICS Gel-Pickax Cream Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Cream Black кремовые",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Cream Black кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1814686257362": {
+   "prom_id": 3255604517,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax Cream Black",
+   "source_name_ru": "ASICS Gel-Pickax Cream Black 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Cream Black кремовые",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Cream Black кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815100257405": {
+   "prom_id": 3255604486,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W Cream Black",
+   "source_name_ru": "ASICS Gel-Pickax W Cream Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Cream Black кремовые",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Cream Black кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815143257409": {
+   "prom_id": 3255604520,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W Grey",
+   "source_name_ru": "ASICS Gel-Pickax W Grey 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Grey серые",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815144257409": {
+   "prom_id": 3255604521,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W Grey",
+   "source_name_ru": "ASICS Gel-Pickax W Grey 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Grey серые",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815110257406": {
+   "prom_id": 3255604490,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W Sand Black",
+   "source_name_ru": "ASICS Gel-Pickax W Sand Black 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Sand Black черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Sand Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815111257406": {
+   "prom_id": 3255604491,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W Sand Black",
+   "source_name_ru": "ASICS Gel-Pickax W Sand Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Sand Black черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Sand Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815112257406": {
+   "prom_id": 3255604492,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W Sand Black",
+   "source_name_ru": "ASICS Gel-Pickax W Sand Black 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Sand Black черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Sand Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1814662257360": {
+   "prom_id": 3255604500,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax Triple Black",
+   "source_name_ru": "ASICS Gel-Pickax Triple Black 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Triple Black черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Triple Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815077257402": {
+   "prom_id": 3255604481,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W Triple Black",
+   "source_name_ru": "ASICS Gel-Pickax W Triple Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax Triple Black черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax Triple Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815030257396": {
+   "prom_id": 3255604470,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W White Black",
+   "source_name_ru": "ASICS Gel-Pickax W White Black 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax White Black бело-черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax White Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815031257396": {
+   "prom_id": 3255604471,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W White Black",
+   "source_name_ru": "ASICS Gel-Pickax W White Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax White Black бело-черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax White Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815053257399": {
+   "prom_id": 3255604495,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W White on Black",
+   "source_name_ru": "ASICS Gel-Pickax W White on Black 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax White On Black бело-черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax White On Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815054257399": {
+   "prom_id": 3255604496,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax W White on Black",
+   "source_name_ru": "ASICS Gel-Pickax W White on Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax White On Black бело-черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax White On Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1814652257359": {
+   "prom_id": 3255604461,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS Gel-Pickax White on Black",
+   "source_name_ru": "ASICS Gel-Pickax White on Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax White On Black бело-черные",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax White On Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1114884163141": {
+   "prom_id": 3252243490,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Gel-Sonoma 15-50 beige",
+   "source_name_ru": "Asics Gel-Sonoma 15-50 beige",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Sonoma 15-50 Beige бежевые",
+   "name_uk": "Кросівки жіночі Asics Gel-Sonoma 15-50 Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1500113215820": {
+   "prom_id": 3250801757,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "ASICS GEL-KAHANA 8 FL",
+   "source_name_ru": "ASICS GEL-KAHANA 8 FL 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-kahana 8 FL",
+   "name_uk": "Кросівки жіночі Asics Gel-kahana 8 FL",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1095936160170": {
+   "prom_id": 3295903312,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Onitsuka Tiger",
+   "source_name_ru": "Asics Onitsuka Tiger",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Onitsuka Tiger",
+   "name_uk": "Кросівки жіночі Asics Onitsuka Tiger",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1095937160170": {
+   "prom_id": 3295903313,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Onitsuka Tiger",
+   "source_name_ru": "Asics Onitsuka Tiger",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Onitsuka Tiger",
+   "name_uk": "Кросівки жіночі Asics Onitsuka Tiger",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1095938160170": {
+   "prom_id": 3295903314,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Onitsuka Tiger",
+   "source_name_ru": "Asics Onitsuka Tiger",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Onitsuka Tiger",
+   "name_uk": "Кросівки жіночі Asics Onitsuka Tiger",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1095939160170": {
+   "prom_id": 3295903315,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Onitsuka Tiger",
+   "source_name_ru": "Asics Onitsuka Tiger",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Onitsuka Tiger",
+   "name_uk": "Кросівки жіночі Asics Onitsuka Tiger",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1206442176516": {
+   "prom_id": 3232471321,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Asics Onitsuka Tiger Beige\\Satin",
+   "source_name_ru": "⭐️ Asics Onitsuka Tiger Beige\\Satin",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Onitsuka Tiger Beige\\Satin бежевые",
+   "name_uk": "Кросівки жіночі Asics Onitsuka Tiger Beige\\Satin бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1634571233642": {
+   "prom_id": 3263279920,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Onitsuka Tiger black leather",
+   "source_name_ru": "Asics Onitsuka Tiger black leather 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Onitsuka Tiger Black Leather черные",
+   "name_uk": "Кросівки жіночі Asics Onitsuka Tiger Black Leather чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1595147228337": {
+   "prom_id": 3263274906,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Onitsuka Tiger Mexico 66 White Black",
+   "source_name_ru": "Asics Onitsuka Tiger Mexico 66 White Black 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Onitsuka Tiger Mexico 66 White Black бело-черные",
+   "name_uk": "Кросівки жіночі Asics Onitsuka Tiger Mexico 66 White Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1655433236380": {
+   "prom_id": 3288742964,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Onitsuka Tiger PLATFORM",
+   "source_name_ru": "Asics Onitsuka Tiger PLATFORM 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Onitsuka Tiger PLATFORM",
+   "name_uk": "Кросівки жіночі Asics Onitsuka Tiger PLATFORM",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1655434236380": {
+   "prom_id": 3288742965,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Onitsuka Tiger PLATFORM",
+   "source_name_ru": "Asics Onitsuka Tiger PLATFORM 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Onitsuka Tiger PLATFORM",
+   "name_uk": "Кросівки жіночі Asics Onitsuka Tiger PLATFORM",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1576015225715": {
+   "prom_id": 3280053904,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Asics Onitsuka Tiger Pink",
+   "source_name_ru": "Asics Onitsuka Tiger Pink",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Onitsuka Tiger Pink розовые",
+   "name_uk": "Кросівки жіночі Asics Onitsuka Tiger Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1834477259935": {
+   "prom_id": 3280052584,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "⭐️ Asics Onitsuka Tiger Tokuten Deep Ash Grey",
+   "source_name_ru": "⭐️ Asics Onitsuka Tiger Tokuten Deep Ash Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Onitsuka Tiger Tokuten Deep Ash Grey серые",
+   "name_uk": "Кросівки жіночі Asics Onitsuka Tiger Tokuten Deep Ash Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "806592115822": {
+   "prom_id": 3276848402,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Bape SK8 Sta Purple",
+   "source_name_ru": "Bape SK8 Sta Purple 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские BAPE SK8 Sta Purple фиолетовые",
+   "name_uk": "Кросівки жіночі BAPE SK8 Sta Purple фіолетові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "33515743031": {
+   "prom_id": 3269720548,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "0889 Balenciaga Track Brown📦",
+   "source_name_ru": "0889 Balenciaga Track Brown📦 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 0889 Track Brown коричневые",
+   "name_uk": "Кросівки жіночі Balenciaga 0889 Track Brown коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "33515843031": {
+   "prom_id": 3269720549,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "0889 Balenciaga Track Brown📦",
+   "source_name_ru": "0889 Balenciaga Track Brown📦 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 0889 Track Brown коричневые",
+   "name_uk": "Кросівки жіночі Balenciaga 0889 Track Brown коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1092344159640": {
+   "prom_id": 3288664512,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "2199 Balenciaga 3XL Extreme Lace",
+   "source_name_ru": "2199 Balenciaga 3XL Extreme Lace",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 2199 3XL Extreme Lace",
+   "name_uk": "Кросівки жіночі Balenciaga 2199 3XL Extreme Lace",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1447913209595": {
+   "prom_id": 3234147567,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "2817 Balenciaga Track",
+   "source_name_ru": "2817 Balenciaga Track 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 2817 Track",
+   "name_uk": "Кросівки жіночі Balenciaga 2817 Track",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1447914209595": {
+   "prom_id": 3234147568,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "2817 Balenciaga Track",
+   "source_name_ru": "2817 Balenciaga Track 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 2817 Track",
+   "name_uk": "Кросівки жіночі Balenciaga 2817 Track",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1053738153931": {
+   "prom_id": 3234135852,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "BALENCIAGA 3XL | AQUAMARINE premium (9)",
+   "source_name_ru": "BALENCIAGA 3XL | AQUAMARINE premium (9) 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 3XL Aquamarine",
+   "name_uk": "Кросівки жіночі Balenciaga 3XL Aquamarine",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1053739153931": {
+   "prom_id": 3234135853,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "BALENCIAGA 3XL | AQUAMARINE premium (9)",
+   "source_name_ru": "BALENCIAGA 3XL | AQUAMARINE premium (9) 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 3XL Aquamarine",
+   "name_uk": "Кросівки жіночі Balenciaga 3XL Aquamarine",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1074913156854": {
+   "prom_id": 3263191785,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Balenciaga 3XL Black",
+   "source_name_ru": "Balenciaga 3XL Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 3XL Black черные",
+   "name_uk": "Кросівки жіночі Balenciaga 3XL Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1066434155673": {
+   "prom_id": 3234267561,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Balenciaga 3XL black premium",
+   "source_name_ru": "Balenciaga 3XL black premium 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 3XL Black черные",
+   "name_uk": "Кросівки жіночі Balenciaga 3XL Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1066435155673": {
+   "prom_id": 3234267562,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Balenciaga 3XL black premium",
+   "source_name_ru": "Balenciaga 3XL black premium 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 3XL Black черные",
+   "name_uk": "Кросівки жіночі Balenciaga 3XL Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1066436155673": {
+   "prom_id": 3234267563,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Balenciaga 3XL black premium",
+   "source_name_ru": "Balenciaga 3XL black premium 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 3XL Black черные",
+   "name_uk": "Кросівки жіночі Balenciaga 3XL Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1066437155673": {
+   "prom_id": 3234267564,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Balenciaga 3XL black premium",
+   "source_name_ru": "Balenciaga 3XL black premium 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 3XL Black черные",
+   "name_uk": "Кросівки жіночі Balenciaga 3XL Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1604323229578": {
+   "prom_id": 3234300332,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Balenciaga 3XL Black",
+   "source_name_ru": "Balenciaga 3XL Black 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 3XL Black черные",
+   "name_uk": "Кросівки жіночі Balenciaga 3XL Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1604324229578": {
+   "prom_id": 3234300333,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "Balenciaga 3XL Black",
+   "source_name_ru": "Balenciaga 3XL Black 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 3XL Black черные",
+   "name_uk": "Кросівки жіночі Balenciaga 3XL Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1119696163778": {
+   "prom_id": 3264442909,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "3XL Extreme Lace Beige",
+   "source_name_ru": "3XL Extreme Lace Beige 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 3XL Extreme Lace Beige бежевые",
+   "name_uk": "Кросівки жіночі Balenciaga 3XL Extreme Lace Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1119697163778": {
+   "prom_id": 3263118567,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "3XL Extreme Lace Beige",
+   "source_name_ru": "3XL Extreme Lace Beige 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 3XL Extreme Lace Beige бежевые",
+   "name_uk": "Кросівки жіночі Balenciaga 3XL Extreme Lace Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1585486226991": {
+   "prom_id": 3241901924,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "3XL Extreme Lace ‘Brown Grey Beige’",
+   "source_name_ru": "3XL Extreme Lace ‘Brown Grey Beige’ 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 3XL Extreme Lace Brown Grey Beige коричнево-серые",
+   "name_uk": "Кросівки жіночі Balenciaga 3XL Extreme Lace Brown Grey Beige коричнево-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1585488226991": {
+   "prom_id": 3241901925,
+   "date": "2026-12-03",
+   "rules_version": "names-v3",
+   "model": "3XL Extreme Lace ‘Brown Grey Beige’",
+   "source_name_ru": "3XL Extreme Lace ‘Brown Grey Beige’ 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Balenciaga 3XL Extreme Lace Brown Grey Beige коричнево-серые",
+   "name_uk": "Кросівки жіночі Balenciaga 3XL Extreme Lace Brown Grey Beige коричнево-сірі",
    "fields": [
     "name_ru",
     "name_uk"
