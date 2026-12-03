@@ -27,13 +27,16 @@ from collections import defaultdict
 from pathlib import Path
 
 import seo_names
+import vinil_names
 
 STORE = os.environ.get("STORE", "vibewear")
-FEEDS = ["easydrop1", "easydrop2", "easydrop3"]
+FEED_SET = os.environ.get("FEED_SET", "easydrop")       # easydrop (взуття/сумки) або vinil (плівки, алькантара, павербанки)
+FEEDS = ["vinil"] if FEED_SET == "vinil" else ["easydrop1", "easydrop2", "easydrop3"]
+RULES_VERSION = vinil_names.RULES_VERSION if FEED_SET == "vinil" else seo_names.RULES_VERSION
 PAGES = os.environ.get("PAGES_BASE", "https://voniatytskyi.github.io/prom-feed-filter")
 API = "https://my.prom.ua/api/v1"
 TOKEN = os.environ.get(f"PROM_TOKEN_{STORE.upper()}", "")
-TPL = "nana" if STORE == "nanamoda" else "vibewear"   # шаблон назви для магазину (seo_names.build)
+TPL = "nana" if STORE == "nanamoda" else ("vintex" if STORE == "vintex" else "vibewear")   # шаблон назви для магазину (seo_names.build)
 SIZE_TAIL = re.compile(r"(\s+\d{2}(?:[.,]5)?)+\s*$")
 
 
@@ -48,6 +51,33 @@ def get(url, auth=False, tries=4):
             if i == tries - 1:
                 raise
             time.sleep(5 * (i + 1))
+
+
+def load_vinil_models():
+    """Кожна пропозиція vinil — окрема «модель». Розмір беремо з назви; якщо в трійці однакових
+    товарів розміри в назвах повторюються — беремо ширину з характеристик."""
+    models = {}
+    raw = get(f"{PAGES}/{STORE}/vinil.xml?{int(time.time())}")
+    root = ET.fromstring(raw)
+    cats = {c.get("id"): (c.text or "").strip() for c in root.iter("category")}
+    for o in root.iter("offer"):
+        ext = o.get("id")
+        name = html.unescape((o.findtext("name_ua") or o.findtext("name") or "")).strip()
+        params = {(p.get("name") or ""): (p.text or "").strip() for p in o.findall("param")}
+        models[ext] = {"group": ext, "feed": "vinil", "name": name, "cat": cats.get(o.findtext("categoryId") or "", ""),
+                       "params": params, "ext": [ext], "size": vinil_names.size_cm(name)}
+    fam = defaultdict(list)
+    for m in models.values():
+        fam[re.sub(r"\d{2,3}\s*[xх×*]\s*\d{2,3}", "#", m["name"].lower())].append(m)
+    for ms in fam.values():
+        sizes = [m["size"] for m in ms]
+        if len(ms) > 1 and len(set(sizes)) < len(sizes):
+            for m in ms:
+                w = vinil_names.param_width_cm(m["params"])
+                if w and m["size"]:
+                    m["size"] = (w, m["size"][1])
+                    m["size_fixed"] = True
+    return models
 
 
 def load_feed_models():
@@ -92,7 +122,7 @@ def build_rows():
     """Повертає (rows, store): рядки звіту з полем _ext (коди розмірів, що є в магазині)."""
     journal_path = Path(f"optimized_{STORE}.json")
     done = set(json.loads(journal_path.read_text())["items"]) if journal_path.exists() else set()
-    models = load_feed_models()
+    models = load_vinil_models() if FEED_SET == "vinil" else load_feed_models()
     store = load_store()
     print(f"Моделей у фідах: {len(models)}")
 
@@ -103,7 +133,12 @@ def build_rows():
         if not in_store:
             continue
         cur = store[in_store[0]]["name"]
-        r = seo_names.build(m["name"], m["cat"], m["sizes"], m["desc"])
+        if FEED_SET == "vinil":
+            v = vinil_names.build(m["name"], m["cat"], m["params"], m.get("size"))
+            ua, ru = v[STORE]
+            r = {TPL + "_ua": ua, TPL + "_ru": ru, "check": v["check"]}
+        else:
+            r = seo_names.build(m["name"], m["cat"], m["sizes"], m["desc"])
         row = {"group_id": g, "feed": m["feed"], "розмірів_у_магазині": len(in_store),
                "prom_id_приклад": store[in_store[0]]["id"], "категорія_постачальника": m["cat"],
                "назва_постачальника": m["name"], "поточна_назва_в_магазині": cur,
@@ -113,7 +148,9 @@ def build_rows():
             flags.append("оброблено")
         if r["check"]:
             flags.append("слабка")
-        model_part = seo_names.clean_model(m["name"], "")
+        model_part = "" if FEED_SET == "vinil" else seo_names.clean_model(m["name"], "")
+        if m.get("size_fixed"):
+            flags.append("розмір з характеристик")
         if re.search(r"[А-Яа-яІіЇїЄєҐґЁё]{3,}", model_part):
             flags.append("кирилиця")
         if SIZE_TAIL.sub("", cur).strip().lower() == r[TPL + "_ru"].lower():
@@ -150,20 +187,21 @@ def main():
     order = {"перейменувати": 0, "переглянути": 1, "вручну": 2, "пропуск": 3}
 
     out = Path("reports"); out.mkdir(exist_ok=True)
+    suffix = f"{STORE}_vinil" if FEED_SET == "vinil" else STORE
     cols = ["рішення", "позначка", "поточна_назва_в_магазині", "нова_UA", "нова_RU", "назва_постачальника",
             "категорія_постачальника", "розмірів_у_магазині", "prom_id_приклад", "group_id", "feed"]
-    with open(out / f"rename_{STORE}.csv", "w", newline="", encoding="utf-8-sig") as fh:
+    with open(out / f"rename_{suffix}.csv", "w", newline="", encoding="utf-8-sig") as fh:
         w = csv.DictWriter(fh, fieldnames=cols, delimiter=";", extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)
     cnt = defaultdict(int); sizes = defaultdict(int)
     for row in rows:
         cnt[row["рішення"]] += 1; sizes[row["рішення"]] += row["розмірів_у_магазині"]
-    summary = [f"Магазин: {STORE}, правила: {seo_names.RULES_VERSION}, дата: {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}",
-               f"Моделей у магазині (з фідів EasyDrop): {len(rows)}"]
+    summary = [f"Магазин: {STORE}, правила: {RULES_VERSION}, дата: {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}",
+               f"Моделей у магазині (фіди: {', '.join(FEEDS)}): {len(rows)}"]
     for k in order:
         summary.append(f"  {k}: {cnt[k]} моделей / {sizes[k]} розмірів")
-    (out / f"rename_{STORE}_summary.txt").write_text("\n".join(summary) + "\n", encoding="utf-8")
+    (out / f"rename_{suffix}_summary.txt").write_text("\n".join(summary) + "\n", encoding="utf-8")
     print("\n".join(summary))
     return 0
 

@@ -4,8 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       store:
-        description: "Магазин: vibewear / nanamoda"
+        description: "Магазин: vibewear / nanamoda / vintex"
         default: vibewear
+      feed_set:
+        description: "Товари: easydrop (взуття, сумки) / vinil (плівки, алькантара, павербанки)"
+        default: easydrop
 
 permissions:
   contents: write
@@ -26,8 +29,10 @@ jobs:
       - name: Build report (read-only)
         env:
           STORE: ${{ inputs.store }}
+          FEED_SET: ${{ inputs.feed_set }}
           PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
           PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
+          PROM_TOKEN_VINTEX: ${{ secrets.PROM_TOKEN_VINTEX }}
         run: python rename_report.py
       - name: Save report to repository
         run: |

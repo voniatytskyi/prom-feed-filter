@@ -4,8 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       store:
-        description: "Магазин: vibewear / nanamoda"
+        description: "Магазин: vibewear / nanamoda / vintex"
         default: vibewear
+      feed_set:
+        description: "Товари: easydrop (взуття, сумки) / vinil (плівки, алькантара, павербанки)"
+        default: easydrop
       limit_models:
         description: "Скільки моделей за запуск (0 = всі)"
         default: "0"
@@ -29,10 +32,12 @@ jobs:
       - name: Rename
         env:
           STORE: ${{ inputs.store }}
+          FEED_SET: ${{ inputs.feed_set }}
           LIMIT_MODELS: ${{ inputs.limit_models }}
           TIME_BUDGET_MIN: "300"
           PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
           PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
+          PROM_TOKEN_VINTEX: ${{ secrets.PROM_TOKEN_VINTEX }}
         run: python rename_apply.py
       - name: Save journal
         if: always()
