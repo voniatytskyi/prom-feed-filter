@@ -28,6 +28,33 @@ API = "https://my.prom.ua/api/v1/products/edit_by_external_id"
 STORES = ("vibewear", "nanamoda", "vintex")
 MAX_CHANGES = int(os.environ.get("SYNC_MAX_CHANGES", "1500"))
 BATCH = 50
+READY_STORES = {"vintex"}      # магазини, де товари в наявності мають статус «Готово до відправки» (in_stock)
+
+
+def ensure_ready(token: str, store: str, mode: str) -> None:
+    """Ставить «Готово до відправки» (in_stock=true) усім товарам магазину, що в наявності, але без цієї позначки.
+    Імпорт Prom може її скидати — тому перевіряємо кожен запуск. Для малих магазинів (Vintex ~170 товарів)."""
+    h = {"Authorization": f"Bearer {token}"}
+    todo, last = [], None
+    for _ in range(50):
+        url = "https://my.prom.ua/api/v1/products/list?limit=100" + (f"&last_id={last}" if last else "")
+        ps = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=60)).get("products") or []
+        if not ps:
+            break
+        todo += [p["id"] for p in ps if p.get("presence") == "available" and not p.get("in_stock")]
+        nxt = min(p["id"] for p in ps)
+        if last is not None and nxt >= last:
+            break
+        last = nxt
+    print(f"[{store}] «Готово до відправки» бракує у {len(todo)} товарів у наявності")
+    if mode != "live" or not todo:
+        return
+    for i in range(0, len(todo), BATCH):
+        body = json.dumps([{"id": pid, "in_stock": True} for pid in todo[i:i + BATCH]]).encode()
+        req = urllib.request.Request("https://my.prom.ua/api/v1/products/edit", data=body, method="POST",
+                                     headers={**h, "Content-Type": "application/json"})
+        d = json.load(urllib.request.urlopen(req, timeout=60))
+        print(f"[{store}] поставлено: {len(d.get('processed_ids') or [])}, помилки: {d.get('errors') or {}}")
 
 
 def parse(path: Path) -> dict:
@@ -75,10 +102,14 @@ def plan(prev: dict, new: dict) -> tuple:
     return core, payload
 
 
-def send(token: str, payload: dict) -> dict:
+def send(token: str, payload: dict, ready: bool = False) -> dict:
     stats = {"ok": 0, "not_found": 0, "errors": 0}
     samples = []
     items = [{"id": e, "presence": "available" if av else "not_available"} for e, av in payload.items()]
+    if ready:
+        for it in items:
+            if it["presence"] == "available":
+                it["in_stock"] = True
     for i in range(0, len(items), BATCH):
         body = json.dumps(items[i:i + BATCH]).encode()
         req = urllib.request.Request(API, data=body, method="POST", headers={
@@ -117,6 +148,11 @@ def main() -> int:
         if not token:
             print(f"[{store}] немає ключа — пропущено")
             continue
+        if store in READY_STORES:
+            try:
+                ensure_ready(token, store, mode)
+            except Exception as e:  # noqa: BLE001 — не зупиняє решту
+                print(f"::warning::[{store}] «Готово до відправки»: {e}")
         prev, new = load(prev_root / store), load(new_root / store)
         if not prev or not new:
             print(f"[{store}] немає попередньої або нової версії фіду — пропущено")
@@ -132,7 +168,7 @@ def main() -> int:
             continue
         if mode != "live" or not payload:
             continue
-        stats, samples = send(token, payload)
+        stats, samples = send(token, payload, ready=store in READY_STORES)
         same = len(payload) - stats["ok"] - stats["not_found"] - stats["errors"]
         print(f"[{store}] змінено на Prom: {stats['ok']}, вже був правильний статус: {max(same, 0)}, "
               f"немає в магазині: {stats['not_found']}, помилок: {stats['errors']}")
