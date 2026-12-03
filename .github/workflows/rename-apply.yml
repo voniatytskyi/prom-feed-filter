@@ -1,0 +1,44 @@
+name: Rename products on Prom (applies changes)
+
+on:
+  workflow_dispatch:
+    inputs:
+      store:
+        description: "Магазин: vibewear / nanamoda"
+        default: vibewear
+      limit_models:
+        description: "Скільки моделей за запуск (0 = всі)"
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rename-apply
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rename
+        env:
+          STORE: ${{ inputs.store }}
+          LIMIT_MODELS: ${{ inputs.limit_models }}
+          TIME_BUDGET_MIN: "300"
+          PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
+          PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
+        run: python rename_apply.py
+      - name: Save journal
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add optimized_*.json
+          git commit -m "Журнал перейменування: ${{ inputs.store }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

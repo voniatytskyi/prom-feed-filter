@@ -1,0 +1,115 @@
+#!/usr/bin/env python3
+"""Масове перейменування товарів магазину на Prom за правилами seo_names.py.
+
+Бере ті самі рядки, що й пробний звіт (rename_report.build_rows), і обробляє лише
+рішення «перейменувати». Для кожного розміру моделі:
+  * назва RU — POST /products/edit (пакетами);
+  * назва UA — PUT /products/translation (по одному товару).
+Prom сам дописує розмір до назви різновиду.
+
+Кожен змінений товар записується в журнал optimized_<store>.json зі старою назвою —
+наступні запуски його пропускають, а зміну можна відкотити.
+
+Змінні: STORE, PROM_TOKEN_<STORE>, LIMIT_MODELS (скільки моделей за запуск, 0 = всі),
+TIME_BUDGET_MIN (зупинитись і зберегти журнал після стількох хвилин).
+"""
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+from datetime import date
+from pathlib import Path
+
+import rename_report as rr
+import seo_names
+
+STORE = rr.STORE
+TOKEN = rr.TOKEN
+API = rr.API
+LIMIT = int(os.environ.get("LIMIT_MODELS", "0") or 0)
+BUDGET = float(os.environ.get("TIME_BUDGET_MIN", "300")) * 60
+JOURNAL = Path(f"optimized_{STORE}.json")
+
+
+def call(method, path, body):
+    data = json.dumps(body).encode()
+    req = urllib.request.Request(f"{API}{path}", data=data, method=method, headers={
+        "Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"})
+    for attempt in range(5):
+        try:
+            raw = urllib.request.urlopen(req, timeout=60).read()
+            return json.loads(raw) if raw.strip() else {}
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and attempt < 4:
+                time.sleep(5 * (attempt + 1)); continue
+            return {"_http_error": e.code, "_body": e.read()[:300].decode("utf-8", "replace")}
+        except (urllib.error.URLError, TimeoutError) as e:
+            if attempt < 4:
+                time.sleep(5 * (attempt + 1)); continue
+            return {"_http_error": str(e)}
+
+
+def save(journal):
+    JOURNAL.write_text(json.dumps(journal, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def main():
+    if not TOKEN:
+        print("Немає ключа API"); return 1
+    t0 = time.time()
+    journal = json.loads(JOURNAL.read_text()) if JOURNAL.exists() else {
+        "_about": "Журнал оптимізованих товарів: external_id → що змінено і стара назва", "store": STORE, "items": {}}
+    rows, store = rr.build_rows()
+    todo = [r for r in rows if r["рішення"] == "перейменувати"]
+    if LIMIT:
+        todo = todo[:LIMIT]
+    print(f"До перейменування: {len(todo)} моделей, {sum(len(r['_ext']) for r in todo)} розмірів")
+    stats = {"models": 0, "ru_ok": 0, "uk_ok": 0, "errors": 0}
+    errors = []
+    today = date.today().isoformat()
+    try:
+        for i, r in enumerate(todo, 1):
+            if time.time() - t0 > BUDGET:
+                print(f"Час вичерпано — зупиняюсь на моделі {i}; решту оброблять наступні запуски")
+                break
+            exts = [e for e in r["_ext"] if e not in journal["items"]]
+            if not exts:
+                continue
+            ids = {e: store[e]["id"] for e in exts}
+            res = call("POST", "/products/edit", [{"id": pid, "name": r["нова_RU"]} for pid in ids.values()])
+            ok = set(map(str, res.get("processed_ids") or []))
+            if res.get("_http_error") or res.get("errors"):
+                stats["errors"] += 1
+                errors.append(f"{r['нова_UA'][:60]}: {json.dumps(res.get('errors') or res, ensure_ascii=False)[:200]}")
+            for e, pid in ids.items():
+                if str(pid) not in ok:
+                    continue
+                stats["ru_ok"] += 1
+                tr = call("PUT", "/products/translation", {"product_id": pid, "lang": "uk", "name": r["нова_UA"]})
+                uk_ok = not tr.get("_http_error") and not tr.get("errors") and tr.get("status") != "error"
+                stats["uk_ok"] += uk_ok
+                if not uk_ok and len(errors) < 30:
+                    errors.append(f"UA {pid}: {json.dumps(tr, ensure_ascii=False)[:200]}")
+                journal["items"][e] = {
+                    "prom_id": pid, "date": today, "rules_version": seo_names.RULES_VERSION, "model": r["назва_постачальника"],
+                    "source_name_ru": store[e]["name"], "source_name_uk": None,
+                    "name_ru": r["нова_RU"], "name_uk": r["нова_UA"],
+                    "fields": ["name_ru", "name_uk"] if uk_ok else ["name_ru"]}
+                time.sleep(0.1)
+            stats["models"] += 1
+            if i % 100 == 0:
+                save(journal)
+                print(f"  … {i}/{len(todo)} моделей, розмірів RU {stats['ru_ok']}, UA {stats['uk_ok']}, "
+                      f"{int((time.time() - t0) / 60)} хв")
+    finally:
+        save(journal)
+    print(f"Готово: моделей {stats['models']}, назв RU {stats['ru_ok']}, UA {stats['uk_ok']}, моделей з помилками {stats['errors']}")
+    for e in errors[:30]:
+        print("   ", e)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

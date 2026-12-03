@@ -87,9 +87,8 @@ def load_store():
     return prods
 
 
-def main():
-    if not TOKEN:
-        print("Немає ключа API"); return 1
+def build_rows():
+    """Повертає (rows, store): рядки звіту з полем _ext (коди розмірів, що є в магазині)."""
     journal_path = Path(f"optimized_{STORE}.json")
     done = set(json.loads(journal_path.read_text())["items"]) if journal_path.exists() else set()
     models = load_feed_models()
@@ -107,7 +106,7 @@ def main():
         row = {"group_id": g, "feed": m["feed"], "розмірів_у_магазині": len(in_store),
                "prom_id_приклад": store[in_store[0]]["id"], "категорія_постачальника": m["cat"],
                "назва_постачальника": m["name"], "поточна_назва_в_магазині": cur,
-               "нова_UA": r["vibewear_ua"], "нова_RU": r["vibewear_ru"], "позначка": ""}
+               "нова_UA": r["vibewear_ua"], "нова_RU": r["vibewear_ru"], "позначка": "", "_ext": in_store}
         flags = []
         if any(e in done for e in in_store):
             flags.append("оброблено")
@@ -140,12 +139,20 @@ def main():
         row["рішення"] = status(row)
     order = {"перейменувати": 0, "переглянути": 1, "вручну": 2, "пропуск": 3}
     rows.sort(key=lambda r: (order[r["рішення"]], r["нова_UA"]))
+    return rows, store
+
+
+def main():
+    if not TOKEN:
+        print("Немає ключа API"); return 1
+    rows, store = build_rows()
+    order = {"перейменувати": 0, "переглянути": 1, "вручну": 2, "пропуск": 3}
 
     out = Path("reports"); out.mkdir(exist_ok=True)
     cols = ["рішення", "позначка", "поточна_назва_в_магазині", "нова_UA", "нова_RU", "назва_постачальника",
             "категорія_постачальника", "розмірів_у_магазині", "prom_id_приклад", "group_id", "feed"]
     with open(out / f"rename_{STORE}.csv", "w", newline="", encoding="utf-8-sig") as fh:
-        w = csv.DictWriter(fh, fieldnames=cols, delimiter=";")
+        w = csv.DictWriter(fh, fieldnames=cols, delimiter=";", extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)
     cnt = defaultdict(int); sizes = defaultdict(int)
