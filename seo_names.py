@@ -14,7 +14,7 @@
 """
 import re
 
-RULES_VERSION = "names-v5"
+RULES_VERSION = "names-v6"
 
 BRANDS = [
     ("New Balance", r"new\s*balance|\bnb\b"), ("Air Jordan", r"(nike\s+)?air\s+jordan"), ("Nike", r"\bnike\b"),
@@ -96,7 +96,7 @@ UA_ADJ_SINGULAR = {"f": {"чорні": "чорна", "білі": "біла", "с
 
 JUNK = [r"[\U0001F300-\U0001FAFF☀-➿⭐️ㅤ⠀\u2007\xa0]", r"[\"'«»‘’“”`]", r"\([^)]*[а-яіїєґё][^)]*\)", r"\bзима\b|\bзимові\b|\bзимние\b", r"\s[|•]\s?|\s?[|•]\s|[|•]",
         r"\(\d{1,2}\)", r"\bpremium\b", r"\blux\b", r"\bnd\b", r"\(?змійк\w*\)?", r"\(?змейк\w*\)?",
-        r"\bє\b|\bесть\b|\bе\b$", r"\bwomen'?s?\b|\bmen'?s?\b", r"(?<=\s)[wm](?=\s)|^w\s", r"\bnew\b(?=\s+(gtx|gore))", r"\(?хутро\)?|\(?мех\)?", r"\btermo\b|\bтермо\b"]
+        r"\bє\b|\bесть\b|\bе\b$", r"\bwomen'?s?\b|\bmen'?s?\b", r"(?<=\s)[wm](?=\s)|^w\s", r"\bnew\b(?=\s+(gtx|gore))", r"\b(?:з|с)\s+(?:хутр\w*|мех\w*)|\(?\bхутр\w*\)?|\(?\bмех(?:ом)?\b\)?", r"\btermo\b|\bтермо\b"]
 
 
 def _has(pat, s):
@@ -120,7 +120,19 @@ def gender(sizes, text):
     return "унісекс", "унисекс"
 
 
+HOMO = str.maketrans("АВЕКМНОРСТХаеорсхуіІЅѕјЈԁ", "ABEKMHOPCTXaeopcxyiISsjJd")
+
+
+def fix_scripts(s):
+    """Кириличні літери-двійники в латинських словах → латиниця («Аdidas» → «Adidas», «Тermo» → «Termo»);
+    кириличне «х» між словами — «x» колаборації."""
+    s = re.sub(r"\S+", lambda m: m.group(0).translate(HOMO)
+               if re.search(r"[A-Za-z]", m.group(0)) and re.search(r"[А-Яа-яІіЇїЄєҐґЁё]", m.group(0)) else m.group(0), s)
+    return re.sub(r"(?<=\S)\s+[хХ]\s+(?=\S)", " x ", s)
+
+
 def clean_model(name, brand):
+    name = fix_scripts(name)
     m = re.match(r"^\W*\d{3,5}\s+(.*)$", name)              # внутрішній код постачальника: «3204 UGG Lowmel»,
     if m:                                                       # але не «9060 Dark Brown» і не «0297 Alexander McQueen»
         for _, pat in BRANDS:
@@ -158,6 +170,7 @@ def clean_model(name, brand):
 
 
 def build(name, cat, sizes, desc):
+    name = fix_scripts(name)
     text = f"{name} {cat}"
     brand = next((b for b, pat in BRANDS if _has(pat, name)), "")
     if not brand:
