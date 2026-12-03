@@ -14,7 +14,7 @@
 """
 import re
 
-RULES_VERSION = "names-v3"
+RULES_VERSION = "names-v4"
 
 BRANDS = [
     ("New Balance", r"new\s*balance|\bnb\b"), ("Air Jordan", r"(nike\s+)?air\s+jordan"), ("Nike", r"\bnike\b"),
@@ -121,6 +121,8 @@ def gender(sizes, text):
 
 
 def clean_model(name, brand):
+    name = re.sub(r"^\W*\d{3,5}\s+(?=\D)", "", name)      # внутрішній код постачальника на початку: «3204 UGG Lowmel»
+    name = re.sub(r"\s*,\s*", " ", name)
     s = re.sub(r"(?<=\w)['’](?=\w)", "", name)        # Sydney's → Sydneys, не «Sydney s»
     for j in JUNK:
         s = re.sub(j, " ", s, flags=re.I)
