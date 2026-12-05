@@ -7,6 +7,7 @@
 (rules_version = ai-v1). Змінні: STORE, PROM_TOKEN_<STORE>, DRY=1 — лише показати.
 """
 import json
+import re
 import os
 import sys
 import time
@@ -31,13 +32,20 @@ def compose(f, store):
     g_ua, g_ru = g[gi[0]], g[gi[1]]
     t_ua, t_ru = f["type_ua"], f["type_ru"]
     bm = " ".join(x for x in (f.get("brand"), f.get("model")) if x)
+    bm_ru = " ".join(x for x in (f.get("brand"), f.get("model_ru") or f.get("model")) if x)
+    m_ru = f.get("model_ru") or f.get("model")
     c_ua, c_ru = f.get("color_ua") or "", f.get("color_ru") or ""
     fe_ua, fe_ru = f.get("feat_ua") or "", f.get("feat_ru") or ""
     j = lambda *a: " ".join(x for x in a if x).replace("  ", " ").strip()
     if store == "nanamoda":
-        s_ua, s_ru = ("зимові", "зимние") if f.get("season") == "winter" and form == "p" else ("", "")
-        return (j(bm, "—", s_ua, g_ua, t_ua.lower(), fe_ua, c_ua), j(bm, "—", s_ru, g_ru, t_ru.lower(), fe_ru, c_ru))
-    return (j(t_ua, g_ua, bm, c_ua, fe_ua), j(t_ru, g_ru, bm, c_ru, fe_ru))
+        win = f.get("season") == "winter" and form == "p"
+        s_ua, s_ru = ("зимові", "зимние") if win else ("", "")
+        if win:   # «зимові» вже на початку — не повторюємо в особливостях
+            fe_ua = j(*[w for w in fe_ua.split() if w != "зимові"]); fe_ru = j(*[w for w in fe_ru.split() if w != "зимние"])
+        if not f.get("brand"):   # без бренду: «Кросівки високі з ремінцями — чоловічі білі»
+            return (j(t_ua, f.get("model"), "—", s_ua, g_ua, fe_ua, c_ua), j(t_ru, m_ru, "—", s_ru, g_ru, fe_ru, c_ru))
+        return (j(bm, "—", s_ua, g_ua, t_ua.lower(), fe_ua, c_ua), j(bm_ru, "—", s_ru, g_ru, t_ru.lower(), fe_ru, c_ru))
+    return (j(t_ua, g_ua, bm, c_ua, fe_ua), j(t_ru, g_ru, bm_ru, c_ru, fe_ru))
 
 
 def main():
@@ -51,6 +59,9 @@ def main():
         if not f or f.get("skip"):
             continue
         ua, ru = compose(f, store)
+        if re.search(r"[іїєґІЇЄҐ]", ru) or re.search(r"[ыэёъЫЭЁЪ]", ua):
+            print(f"   ⚠ змішування мов, пропущено: {ua} | {ru}")
+            continue
         exts = [e for e in r["_ext"] if journal["items"].get(e, {}).get("name_uk") != ua]
         if exts:
             todo.append((r, ua, ru, exts))
