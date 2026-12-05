@@ -1,0 +1,29 @@
+name: Verify renamed products (read-only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      sample:
+        description: "Скільки товарів перевірити в кожному магазині"
+        default: "40"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        store: [vibewear, nanamoda]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - env:
+          STORE: ${{ matrix.store }}
+          SAMPLE: ${{ inputs.sample }}
+          PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
+          PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
+        run: python verify_names.py
