@@ -1,0 +1,45 @@
+name: Rename new products nightly (VibeWear, Nana-moda)
+
+# Щоночі перейменовує нові товари EasyDrop (яких ще немає в журналі) за поточними правилами
+# і перезаписує назви, якщо правила оновились. Змінює назви на Prom.
+on:
+  schedule:
+    - cron: "13 1 * * *"     # 03:13 за Києвом (взимку)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        store: [vibewear, nanamoda]
+    concurrency:
+      group: rename-apply-${{ matrix.store }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Rename new products
+        env:
+          STORE: ${{ matrix.store }}
+          FEED_SET: easydrop
+          LIMIT_MODELS: "0"
+          TIME_BUDGET_MIN: "300"
+          PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
+          PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
+        run: python rename_apply.py
+      - name: Save journal
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add optimized_*.json
+          git commit -m "Нічне перейменування: ${{ matrix.store }}" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 10; done
