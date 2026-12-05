@@ -1,0 +1,27 @@
+name: Fix one product name (applies change)
+
+on:
+  workflow_dispatch:
+    inputs:
+      store: { description: "vibewear / nanamoda / vintex", default: vibewear }
+      pid: { description: "prom_id товару" }
+      name_ru: { description: "Нова назва RU (порожньо — не змінювати)", default: "" }
+      name_uk: { description: "Нова назва UA (порожньо — не змінювати)", default: "" }
+
+permissions:
+  contents: read
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          STORE: ${{ inputs.store }}
+          PID: ${{ inputs.pid }}
+          NAME_RU: ${{ inputs.name_ru }}
+          NAME_UK: ${{ inputs.name_uk }}
+          PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
+          PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
+          PROM_TOKEN_VINTEX: ${{ secrets.PROM_TOKEN_VINTEX }}
+        run: python fix_one.py
