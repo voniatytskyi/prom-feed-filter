@@ -15,6 +15,7 @@ TIME_BUDGET_MIN (зупинитись і зберегти журнал післ�
 """
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -83,24 +84,39 @@ def main():
     # Уже перейменовані попередньою версією правил (не пілот v1), якщо нові правила дають іншу назву
     # і модель за новими правилами не «слабка» й не «кирилиця» — перезаписуємо.
     redo = []
+
+    def drifted(e):
+        """Назва на Prom уже не та, що ми записали (Prom перебудував назви різновидів під час імпорту)."""
+        x, cur = journal["items"].get(e), store.get(e) or {}
+        if not x or x.get("rules_version") == "names-v1":
+            return False
+        ru, uk = (cur.get("name") or "").strip(), (cur.get("name_uk") or "").strip()
+        # Prom дописує розмір у кінець — тому порівнюємо початок назви
+        return bool(ru and not ru.startswith(x.get("name_ru") or "\x00")) or bool(uk and not uk.startswith(x.get("name_uk") or "\x00"))
     for r in rows:
         if "оброблено" not in r["позначка"] or "слабка" in r["позначка"] or "кирилиця" in r["позначка"]:
+            continue
+        dr = [e for e in r["_ext"] if drifted(e)]
+        if dr:
+            r["_drift"] = dr
+            redo.append(r)
             continue
         ents = [journal["items"].get(e) for e in r["_ext"]]
         if any(x and x.get("rules_version") not in ("names-v1", rr.RULES_VERSION) and x.get("name_uk") != r["нова_UA"]
                for x in ents):
             redo.append(r)
     if redo:
-        print(f"Перезапис за новими правилами {rr.RULES_VERSION}: {len(redo)} моделей")
+        print(f"Перезапис (нові правила {rr.RULES_VERSION} або назву змінив імпорт Prom): {len(redo)} моделей, "
+              f"з них змінив імпорт: {sum(1 for r in redo if r.get('_drift'))}")
         for r in redo[:20]:
             print("    →", r["нова_UA"])
     todo = redo + todo
     if LIMIT:
         todo = todo[:LIMIT]
     if PLAN_OUT:
-        keep = ("нова_UA", "нова_RU", "назва_постачальника", "_ext")
+        keep = ("нова_UA", "нова_RU", "назва_постачальника", "_ext", "_drift")
         need = {e for r in todo for e in r["_ext"]}
-        Path(PLAN_OUT).write_text(json.dumps({"todo": [{k: r[k] for k in keep} for r in todo],
+        Path(PLAN_OUT).write_text(json.dumps({"todo": [{k: r[k] for k in keep if k in r} for r in todo],
                                               "store": {e: store[e] for e in need}}, ensure_ascii=False), encoding="utf-8")
         print(f"План: {len(todo)} моделей, {len(need)} розмірів → {PLAN_OUT}")
         return 0
@@ -117,7 +133,7 @@ def run(todo, store, journal, t0):
             if time.time() - t0 > BUDGET:
                 print(f"Час вичерпано — зупиняюсь на моделі {i}; решту оброблять наступні запуски")
                 break
-            exts = [e for e in r["_ext"] if e not in journal["items"]
+            exts = [e for e in r["_ext"] if e not in journal["items"] or e in (r.get("_drift") or [])
                     or (journal["items"][e].get("rules_version") not in ("names-v1", rr.RULES_VERSION)
                         and journal["items"][e].get("name_uk") != r["нова_UA"])]
             if not exts:

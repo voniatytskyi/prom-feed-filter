@@ -109,6 +109,7 @@ def load_store():
         for p in ps:
             if p.get("external_id"):
                 prods[str(p["external_id"])] = {"id": p["id"], "name": p.get("name") or "", "status": p.get("status"),
+                                                 "name_uk": ((p.get("name_multilang") or {}).get("uk") or ""),
                                                  "vg": p.get("variation_group_id")}
         if not ps:                       # Prom інколи віддає неповну сторінку посеред списку — кінець лише на порожній
             break
