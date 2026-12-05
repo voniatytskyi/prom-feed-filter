@@ -146,7 +146,8 @@ def build_rows():
         row = {"group_id": g, "feed": m["feed"], "розмірів_у_магазині": len(in_store),
                "prom_id_приклад": store[in_store[0]]["id"], "категорія_постачальника": m["cat"],
                "назва_постачальника": m["name"], "поточна_назва_в_магазині": cur,
-               "нова_UA": r[TPL + "_ua"], "нова_RU": r[TPL + "_ru"], "позначка": "", "_ext": in_store}
+               "нова_UA": r[TPL + "_ua"], "нова_RU": r[TPL + "_ru"], "позначка": "", "_ext": in_store,
+               "_sizes": m.get("sizes") or [], "_desc": (m.get("desc") or "")[:600]}
         flags = []
         if any(e in done for e in in_store):
             flags.append("оброблено")
