@@ -94,12 +94,18 @@ def main():
         # Prom дописує розмір у кінець — тому порівнюємо початок назви
         return bool(ru and not ru.startswith(x.get("name_ru") or "\x00")) or bool(uk and not uk.startswith(x.get("name_uk") or "\x00"))
     for r in rows:
-        if "оброблено" not in r["позначка"] or "слабка" in r["позначка"] or "кирилиця" in r["позначка"]:
+        if "оброблено" not in r["позначка"]:
             continue
         dr = [e for e in r["_ext"] if drifted(e)]
         if dr:
             r["_drift"] = dr
+            x = journal["items"][dr[0]]
+            if x.get("rules_version", "").startswith("ai") or "слабка" in r["позначка"] or "кирилиця" in r["позначка"]:
+                r["нова_RU"], r["нова_UA"] = x["name_ru"], x["name_uk"]    # відновлюємо записану назву, а не за правилами
+                r["_keep_version"] = x.get("rules_version")
             redo.append(r)
+            continue
+        if "слабка" in r["позначка"] or "кирилиця" in r["позначка"]:
             continue
         ents = [journal["items"].get(e) for e in r["_ext"]]
         if any(x and x.get("rules_version") not in ("names-v1", rr.RULES_VERSION) and x.get("name_uk") != r["нова_UA"]
@@ -114,7 +120,7 @@ def main():
     if LIMIT:
         todo = todo[:LIMIT]
     if PLAN_OUT:
-        keep = ("нова_UA", "нова_RU", "назва_постачальника", "_ext", "_drift")
+        keep = ("нова_UA", "нова_RU", "назва_постачальника", "_ext", "_drift", "_keep_version")
         need = {e for r in todo for e in r["_ext"]}
         Path(PLAN_OUT).write_text(json.dumps({"todo": [{k: r[k] for k in keep if k in r} for r in todo],
                                               "store": {e: store[e] for e in need}}, ensure_ascii=False), encoding="utf-8")
@@ -155,7 +161,7 @@ def run(todo, store, journal, t0):
                     errors.append(f"UA {pid}: {json.dumps(tr, ensure_ascii=False)[:200]}")
                 prev = journal["items"].get(e) or {}
                 journal["items"][e] = NEW[e] = {
-                    "prom_id": pid, "date": today, "rules_version": rr.RULES_VERSION, "model": r["назва_постачальника"],
+                    "prom_id": pid, "date": today, "rules_version": r.get("_keep_version") or rr.RULES_VERSION, "model": r["назва_постачальника"],
                     "source_name_ru": prev.get("source_name_ru", store[e]["name"]), "source_name_uk": prev.get("source_name_uk"),
                     "name_ru": r["нова_RU"], "name_uk": r["нова_UA"],
                     "fields": ["name_ru", "name_uk"] if uk_ok else ["name_ru"]}
