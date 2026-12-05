@@ -12,6 +12,19 @@ def get(path):
     except Exception as e:  # noqa
         return {"_err": str(e)}
 items = list(json.load(open(f"optimized_{STORE}.json"))["items"].values())
+IDS = [int(x) for x in os.environ.get("IDS", "").split(",") if x.strip()]
+if IDS:   # детально про конкретні товари: різновиди, основний товар
+    for pid in IDS:
+        p = get(f"/products/{pid}").get("product") or {}
+        u = get(f"/products/translation/{pid}?lang=uk")
+        print(pid, {k: p.get(k) for k in ("name", "external_id", "is_variation", "variation_base_id", "variation_group_id", "date_modified")}, "UA:", (u.get("translation") or u).get("name"))
+        b = p.get("variation_base_id")
+        if b and b != pid:
+            bp = get(f"/products/{b}").get("product") or {}
+            bu = get(f"/products/translation/{b}?lang=uk")
+            inj = any(v["prom_id"] == b for v in items)
+            print("   основний:", b, bp.get("name"), "| UA:", (bu.get("translation") or bu).get("name"), "| у журналі:", inj)
+    sys.exit(0)
 random.seed(); sample = random.sample(items, min(N, len(items)))
 strip = lambda s: re.sub(r"(\s+\d{2}(?:[.,]5)?)+\s*$", "", s or "").strip()
 mixed = lambda s: any(re.search(r"[A-Za-z]", t) and re.search(r"[А-Яа-яІіЇїЄєҐґ]", t) for t in s.split())

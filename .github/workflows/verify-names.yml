@@ -6,6 +6,9 @@ on:
       sample:
         description: "Скільки товарів перевірити в кожному магазині"
         default: "40"
+      ids:
+        description: "Необов'язково: prom_id через кому для детальної перевірки"
+        default: ""
 
 permissions:
   contents: read
@@ -24,6 +27,7 @@ jobs:
       - env:
           STORE: ${{ matrix.store }}
           SAMPLE: ${{ inputs.sample }}
+          IDS: ${{ inputs.ids }}
           PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
           PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
         run: python verify_names.py
