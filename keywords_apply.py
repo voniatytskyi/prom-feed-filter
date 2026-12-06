@@ -84,20 +84,28 @@ def get(path):
 
 
 def write(ids, ua, ru):
-    res = ra.call("POST", "/products/edit", [{"id": pid, "keywords": ru} for pid in ids])
-    if res.get("_http_error"):
-        return [], res.get("_body") or res.get("_http_error")
-    # processed_ids не містить товари, де запити вже такі самі — це не помилка; помилка лише та, що в errors
-    errs = res.get("errors") or {}
-    bad = set(map(str, errs.keys())) if isinstance(errs, dict) else set()
-    ok = []
-    for pid in ids:
-        if str(pid) in bad:
+    ok, all_errs = [], []
+    for i in range(0, len(ids), 100):   # Prom приймає до 100 товарів за раз
+        chunk = ids[i:i + 100]
+        res = ra.call("POST", "/products/edit", [{"id": pid, "keywords": ru} for pid in chunk])
+        if res.get("_http_error"):
+            all_errs.append(res.get("_body") or res.get("_http_error"))
             continue
-        tr = ra.call("PUT", "/products/translation", {"product_id": pid, "lang": "uk", "keywords": ua})
-        ok.append((pid, not tr.get("_http_error"), tr))
-        time.sleep(0.05)
-    return ok, errs
+        errs = res.get("errors") or {}
+        if isinstance(errs, dict) and any(not str(k).isdigit() for k in errs):
+            all_errs.append(errs)      # помилка всього запиту — нічого не записано
+            continue
+        bad = set(map(str, errs.keys())) if isinstance(errs, dict) else set()
+        if bad:
+            all_errs.append(errs)
+        # processed_ids не містить товари, де запити вже такі самі — це не помилка
+        for pid in chunk:
+            if str(pid) in bad:
+                continue
+            tr = ra.call("PUT", "/products/translation", {"product_id": pid, "lang": "uk", "keywords": ua})
+            ok.append((pid, not tr.get("_http_error"), tr))
+            time.sleep(0.05)
+    return ok, (all_errs or None)
 
 
 def main():
