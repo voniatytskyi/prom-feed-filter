@@ -29,7 +29,7 @@ TYPE_WORDS = {  # словоформи → тип
 }
 GENDER_W = {"жіночий": "ж", "жіноча": "ж", "жіночі": "ж", "жіночій": "ж", "чоловічий": "ч", "чоловіча": "ч", "чоловічі": "ч", "унісекс": "у",
             "дитячі": None}
-DROP = {"якість", "є", "есть", "lux", "premium", "люкс", "топ", "new", "новинка", "хіт", "+", "&"}
+DROP = {"якість", "є", "есть", "lux", "premium", "люкс", "топ", "новинка", "хіт", "+", "&"}
 FEAT_EXTRA = {  # ua → ru
     "великий": "большой", "подвійний": "двойной", "гладкий": "гладкий", "напис": "надпись", "книжка": "книжка", "конверт": "конверт",
     "овал": "овал", "стеганий": "стеганый", "фірмовій": "фирменной", "коробці": "коробке", "полоскою": "полоской", "моногам": "монограмма",
@@ -44,7 +44,10 @@ FEMN = {"великий": "велика", "подвійний": "подвійн�
 def parse(src, cat, sizes):
     s = sn.fix_scripts(src)
     s = re.sub(r"[\U0001F300-\U0001FAFF☀-➿⭐️ \xa0]", " ", s)
+    s = re.sub(r"\(([а-яіїєґ]+)\s*[/\\-]\s*([а-яіїєґ]+)\)", lambda m: f" {m.group(1).rstrip('о')}о-{m.group(2)} ", s, flags=re.I)  # (біло/жовті)
+    s = re.sub(r"\(([а-яіїєґ]+)\)", r" \1 ", s, flags=re.I)                 # (чорні)
     s = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", s)
+    s = re.sub(r"\bno\s*brand\b|\bбезбренд\b|\bне бренд\b", " ", s, flags=re.I)
     s = re.sub(r"(?<=\d)([АВЕКМНОРСТХаеорсх])\b", lambda m: m.group(1).translate(sn.HOMO), s)   # «1906А» → «1906A»
     s = re.sub(r"\b(?:люксова|люкс)\s+якість\b|\bвеликан\b|\bмаломір\w*|\bбільшомір\w*|\*?оріг\w*\*?|[•*!]+", " ", s, flags=re.I)
     s = re.sub(r"(?<=[а-яіїєґ])\+", " ", s)
@@ -166,7 +169,9 @@ BRANDS2 = [("Yves Saint Laurent", r"yves\s*saint\s*laurent|\bysl\b"), ("Saint La
            ("Marc Jacobs", r"marc\s*jacobs"), ("Hermes", r"herm[eè]s"), ("Gucci", r"\bgucci\b"), ("Polo Ralph Lauren", r"ralph\s*lauren"),
            ("Tiffany", r"tiffany"), ("Cartier", r"cartier"), ("Apple", r"\bairpods\b"), ("Jacquemus", r"jacquemus"),
            ("Bershka", r"bershka"), ("Zara", r"\bzara\b"), ("Mihara Yasuhiro", r"mihara"), ("Rick Owens", r"rick\s*owens"),
-           ("Loro Piana", r"loro\s*piana"), ("Brunello Cucinelli", r"cucinelli"), ("Pinko", r"\\bpinko\\b"), ("Stussy", r"st[uü]ssy"), ("Tom Ford", r"tom\\s*ford"), ("Goyard", r"goyard"), ("Ray-Ban", r"ray[\\s-]*ban"), ("Nike", r"\\bnjke\\b")] + sn.BRANDS
+           ("Loro Piana", r"loro\s*piana"), ("Brunello Cucinelli", r"cucinelli"), ("Pinko", r"\bpinko\b"), ("Stussy", r"st[uü]ssy"), ("Tom Ford", r"tom\s*ford"), ("Goyard", r"goyard"), ("Ray-Ban", r"ray[\s-]*ban"),
+           ("Nike", r"\bnjke\b"), ("Birkenstock", r"birkenstock"), ("Under Armour", r"under\s*armou?r"), ("JW Pei", r"\bjw\s*pei\b"),
+           ("Palm Angels", r"palm\s*angels"), ("Essentials", r"\bessentials?\b"), ("Patagonia", r"patagonia"), ("Arc'teryx", r"arc.?teryx")] + sn.BRANDS
 EN_TYPE = {"loafers": "Лофери", "loafer": "Лофери", "boots": "Черевики", "boot": "Черевики", "slides": "Шльопанці", "slide": "Шльопанці",
            "sandals": "Сандалі", "bag": "Сумка", "tote": "Сумка", "handbag": "Сумка", "crossbody": "Сумка", "backpack": "Рюкзак",
            "wallet": "Гаманець", "belt": "Ремінь", "sneakers": "Кросівки", "mules": "Мюлі", "clutch": "Клатч", "case": "Чохол",
