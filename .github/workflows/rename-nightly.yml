@@ -35,6 +35,14 @@ jobs:
           PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
           PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
         run: python rename_apply.py
+      - name: AI names for new sizes of AI-named models
+        continue-on-error: true
+        env:
+          STORE: ${{ matrix.store }}
+          FEED_SET: easydrop
+          PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
+          PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
+        run: python ai_apply.py
       - name: Save journal
         if: always()
         run: |

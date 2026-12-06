@@ -94,7 +94,8 @@ def main():
         # Prom дописує розмір у кінець — тому порівнюємо початок назви
         return bool(ru and not ru.startswith(x.get("name_ru") or "\x00")) or bool(uk and not uk.startswith(x.get("name_uk") or "\x00"))
     for r in rows:
-        if "оброблено" not in r["позначка"]:
+        is_ai = any((journal["items"].get(e) or {}).get("rules_version", "").startswith("ai") for e in r["_ext"])
+        if "оброблено" not in r["позначка"] and not is_ai:
             continue
         dr = [e for e in r["_ext"] if drifted(e)]
         if dr:

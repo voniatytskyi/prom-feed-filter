@@ -1,0 +1,41 @@
+name: Apply AI names (VibeWear, Nana-moda)
+
+# Застосовує назви з reports/ai_fields.json. dry = true — лише показати, що буде записано.
+on:
+  workflow_dispatch:
+    inputs:
+      store: { description: "vibewear / nanamoda / both", default: both }
+      dry: { description: "true — лише показати, false — записати на Prom", default: "true" }
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        store: ${{ inputs.store == 'both' && fromJSON('["vibewear","nanamoda"]') || fromJSON(format('["{0}"]', inputs.store)) }}
+    concurrency:
+      group: rename-apply-${{ matrix.store }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - env:
+          STORE: ${{ matrix.store }}
+          FEED_SET: easydrop
+          DRY: ${{ inputs.dry == 'true' && '1' || '0' }}
+          PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
+          PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
+        run: python ai_apply.py
+      - if: always() && inputs.dry != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add optimized_*.json
+          git commit -m "AI-назви: ${{ matrix.store }}" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 10; done
