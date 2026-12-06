@@ -80,3 +80,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: liskin/gh-workflow-keepalive@v1
+
+  # Розклад GitHub (cron) ненадійний — нічне перейменування запускаємо звідси, раз на добу о 01:00–01:29 UTC.
+  nightly-trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start nightly rename once a day
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          hm=$(date -u +%H%M)
+          if [ "$hm" -ge 0100 ] && [ "$hm" -lt 0130 ]; then
+            gh workflow run rename-nightly.yml -R "${{ github.repository }}" --ref main && echo "nightly started"
+          else
+            echo "not the nightly window ($hm UTC)"
+          fi

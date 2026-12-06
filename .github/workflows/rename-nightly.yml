@@ -3,8 +3,7 @@ name: Rename new products nightly (VibeWear, Nana-moda)
 # Щоночі перейменовує нові товари EasyDrop (яких ще немає в журналі) за поточними правилами
 # і перезаписує назви, якщо правила оновились. Змінює назви на Prom.
 on:
-  schedule:
-    - cron: "13 1 * * *"     # 03:13 за Києвом (взимку)
+  # запускається щоночі з «Filter supplier feeds» (01:00–01:29 UTC) — розклад GitHub пропускав запуски
   workflow_dispatch:
 
 permissions:
