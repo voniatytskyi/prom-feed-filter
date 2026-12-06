@@ -130,7 +130,7 @@ def parse(src, cat, sizes):
             gen = "ч"
     if not colors and not any(re.search(r"(им|ою|ими|ім)$", w) for w in feats):
         colors = [EN_COLOR[w.lower()] for w in model if w.lower() in EN_COLOR][:2]
-    mat = {"хутро": "з хутром", "хутром": "з хутром", "замша": adapt("замшеві", form), "шкіра": adapt("шкіряні", form),
+    mat = {"напис": "з написом", "рептилія": "під рептилію", "хутро": "з хутром", "хутром": "з хутром", "замша": adapt("замшеві", form), "шкіра": adapt("шкіряні", form),
            "еко-шкіра": "з екошкіри", "екошкіра": "з екошкіри"}
     out = []
     for w in feats:
@@ -146,15 +146,21 @@ def parse(src, cat, sizes):
     colors = [c for i, c in enumerate(colors) if c not in colors[:i]]
     if len(colors) == 2 and "-" not in colors[0] + colors[1]:
         st = re.sub(r"(ий|ій|а|я|і|е|є|ого|им|ою)$", "", colors[0])
-        col = st + "о-" + adapt(colors[1], form)
+        col = st + ("ьо-" if st.endswith("син") else "о-") + adapt(colors[1], form)
     else:
         col = " ".join(adapt(c, form) for c in colors)
     while feats and feats[-1] in ("з", "із", "зі", "та", "і", "й", "на", "у", "в", "для", "без", "під"):
         feats.pop()
     while feats and feats[0] in ("та", "і", "й"):
         feats.pop(0)
-    fe = " ".join(FEMN.get(w, w) if form == "f" else w for w in feats)
-    mdl = " ".join(model)
+    fe_l = []
+    for i, w in enumerate(feats):
+        prev = feats[i - 1] if i else ""
+        if re.search(r"(ий|ій)$", w) and prev not in ("з", "із", "зі", "на", "у", "в", "під") and w not in ("напис",):
+            w = adapt(w, form)
+        fe_l.append(w)
+    fe = " ".join(fe_l)
+    mdl = re.sub(r"(\d) ([a-z])\b", lambda m: m.group(1) + m.group(2).upper(), " ".join(model))
     if (not mdl and not (brand and (colors or feats))) or (not brand and (len(model) < 2 and not re.search(r"[A-Za-z]{4}", mdl))):
         return None   # без моделі — назва все одно буде загальною, лишаємо як є
     if pack and typ not in ("Коробка", "Пакет", "Пакування"):
@@ -171,7 +177,7 @@ BRANDS2 = [("Yves Saint Laurent", r"yves\s*saint\s*laurent|\bysl\b"), ("Saint La
            ("Bershka", r"bershka"), ("Zara", r"\bzara\b"), ("Mihara Yasuhiro", r"mihara"), ("Rick Owens", r"rick\s*owens"),
            ("Loro Piana", r"loro\s*piana"), ("Brunello Cucinelli", r"cucinelli"), ("Pinko", r"\bpinko\b"), ("Stussy", r"st[uü]ssy"), ("Tom Ford", r"tom\s*ford"), ("Goyard", r"goyard"), ("Ray-Ban", r"ray[\s-]*ban"),
            ("Nike", r"\bnjke\b"), ("Birkenstock", r"birkenstock"), ("Under Armour", r"under\s*armou?r"), ("JW Pei", r"\bjw\s*pei\b"),
-           ("Palm Angels", r"palm\s*angels"), ("Essentials", r"\bessentials?\b"), ("Patagonia", r"patagonia"), ("Arc'teryx", r"arc.?teryx")] + sn.BRANDS
+           ("Palm Angels", r"palm\s*angels"), ("Patagonia", r"patagonia"), ("Arc'teryx", r"arc.?teryx")] + sn.BRANDS
 EN_TYPE = {"loafers": "Лофери", "loafer": "Лофери", "boots": "Черевики", "boot": "Черевики", "slides": "Шльопанці", "slide": "Шльопанці",
            "sandals": "Сандалі", "bag": "Сумка", "tote": "Сумка", "handbag": "Сумка", "crossbody": "Сумка", "backpack": "Рюкзак",
            "wallet": "Гаманець", "belt": "Ремінь", "sneakers": "Кросівки", "mules": "Мюлі", "clutch": "Клатч", "case": "Чохол",
@@ -195,7 +201,7 @@ def adapt(color, form):
     if color in ("хакі", "беж") or not m or "-" in color and not color.endswith(("ий", "ій", "а", "і")):
         return color
     stem, end = m.groups()
-    soft = stem.endswith("син")
+    soft = stem.endswith("син") or end in ("ій", "я", "є")
     want = {"p": "і", "f": "я" if soft else "а", "m": "ій" if soft else "ий"}[form]
     return stem + want
 

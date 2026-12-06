@@ -27,12 +27,12 @@
 208775|Гаманець||Coach|Accordion Zip Wallet|персиковий|
 208770|Гаманець||Coach|Accordion Zip Wallet|чорний|
 208771|Гаманець||Coach|Accordion Zip Wallet|шоколадний|
-223172|Гаманець||Essentials|Coach Mini Quilted Pillow Zip|бежевий|
-223173|Гаманець||Essentials|Coach Mini Quilted Pillow Zip|бордовий|
-223171|Гаманець||Essentials|Coach Mini Quilted Pillow Zip|білий|
-223175|Гаманець||Essentials|Coach Mini Quilted Pillow Zip|коричневий|
-223170|Гаманець||Essentials|Coach Mini Quilted Pillow Zip|чорний|
-223174|Гаманець||Essentials|Coach Mini Quilted Pillow Zip|шоколадний|
+223172|Гаманець||Coach|Mini Quilted Pillow Essential Zip|бежевий|
+223173|Гаманець||Coach|Mini Quilted Pillow Essential Zip|бордовий|
+223171|Гаманець||Coach|Mini Quilted Pillow Essential Zip|білий|
+223175|Гаманець||Coach|Mini Quilted Pillow Essential Zip|коричневий|
+223170|Гаманець||Coach|Mini Quilted Pillow Essential Zip|чорний|
+223174|Гаманець||Coach|Mini Quilted Pillow Essential Zip|шоколадний|
 172768|Гаманець||Coach|Mini|бежевий|
 172766|Гаманець||Coach|Mini|білий|
 172765|Гаманець||Coach|Mini|коричневий|
@@ -54,10 +54,10 @@
 147509|Гаманець||Coach||коричневий|великий з полоскою
 147511|Гаманець||Coach||персиковий|великий з полоскою
 219857|Гаманець||Coach||шоколадний|великий з полоскою
-143830|Гаманець||Coach||коричневий|великий напис
-143831|Гаманець||Coach||молочний|великий напис
-143832|Гаманець||Coach||персиковий|великий напис
-143829|Гаманець||Coach||чорний|великий напис
+143830|Гаманець||Coach||коричневий|великий з написом
+143831|Гаманець||Coach||молочний|великий з написом
+143832|Гаманець||Coach||персиковий|великий з написом
+143829|Гаманець||Coach||чорний|великий з написом
 235061|Гаманець||Coach||коричневий|візитниця великий
 172777|Гаманець||Coach||молочний|візитниця великий
 172774|Гаманець||Coach||чорний|візитниця великий
@@ -66,9 +66,9 @@
 262369|Гаманець||Coach||чорний|книжка
 172773|Гаманець||Coach||коричневий|маленький
 172772|Гаманець||Coach||молочний|маленький
-144125|Гаманець||Coach||коричневий|маленький напис
-144126|Гаманець||Coach||персиковий|маленький напис
-144124|Гаманець||Coach||чорний|маленький напис
+144125|Гаманець||Coach||коричневий|маленький з написом
+144126|Гаманець||Coach||персиковий|маленький з написом
+144124|Гаманець||Coach||чорний|маленький з написом
 172769|Гаманець||Coach||чорний|маленький
 172770|Гаманець||Coach||чорний|маленький класичний
 144943|Гаманець||Dior|Christian Saddle Mini|світло-сірий|
@@ -76,7 +76,7 @@
 144941|Гаманець||Dior|Christian Saddle Mini|сірий|
 144940|Гаманець||Dior|Christian Saddle Mini|чорний|
 144135|Гаманець||Dior|Christian|чорний|подвійний стеганий буква
-144129|Гаманець||Dior||сірий|великий напис текстиль
+144129|Гаманець||Dior||сірий|великий з написом текстиль
 144979|Гаманець-візитниця||Dior|Christian Saddle|світло-сірий|
 144977|Гаманець-візитниця||Dior|Christian Saddle|синій|
 144978|Гаманець-візитниця||Dior|Christian Saddle|сірий|
@@ -621,7 +621,7 @@
 233194|Сумка||Chanel|Classic Flap Mini Bag|червона|
 77844|Сумка||Chanel|Classic Lambskin Pearl Crush Vanity Bag Black Gold|чорно-золота|гладка шкіряна
 142421|Сумка||Chanel|Classic Lambskin Pearl Crush Vanity Bag Black Gold|чорно-золота|
-144397|Сумка||Chanel|Classic Lambskin Pearl Crush Vanity Bag Blue Gold|сино-золота|
+144397|Сумка||Chanel|Classic Lambskin Pearl Crush Vanity Bag Blue Gold|синьо-золота|
 216692|Сумка||Chanel|Classic Lambskin Pearl Crush Vanity Bag Brown Gold|коричнево-золота|
 142420|Сумка||Chanel|Classic Lambskin Pearl Crush Vanity Bag Cream Gold|кремово-золота|
 154755|Сумка||Chanel|Classic Lambskin Pearl Crush Vanity Bag Milk Silver|молочно-срібна|
@@ -629,7 +629,7 @@
 197966|Сумка||Chanel|Classic Lambskin Pearl Crush Vanity Bag|бордова|
 171764|Сумка||Chanel|Classic Lambskin Pearl Crush Vanity Bag|біла|
 171763|Сумка||Chanel|Classic Lambskin Pearl Crush Vanity Bag|чорна|
-185660|Сумка||Chanel|Classic Lambskin Pearl Crush Vanity Bag|чорна|матовий
+185660|Сумка||Chanel|Classic Lambskin Pearl Crush Vanity Bag|чорна|матова
 198086|Сумка||Chanel|Classic Lambskin Pearl Crush Vanity Bag|шоколадна|
 144929|Сумка||Chanel|Classic Lambskin|бежева|
 144928|Сумка||Chanel|Classic Lambskin|біла|
@@ -726,11 +726,11 @@
 249812|Сумка||Coach|Andrea Carryall Bag Mini|карамельна|
 249810|Сумка||Coach|Andrea Carryall Bag Mini|молочна|
 249811|Сумка||Coach|Andrea Carryall Bag Mini|чорна|
-249807|Сумка||Coach|Andrea Carryall Bag Mini|чорна|класичний
+249807|Сумка||Coach|Andrea Carryall Bag Mini|чорна|класична
 249894|Сумка||Coach|Andrea Carryall Bag Mini|шоколадна|
 215385|Сумка||Coach|Andrea Carryall|бежева|
 215384|Сумка||Coach|Andrea Carryall|коричнева|
-215383|Сумка||Coach|Andrea Carryall|чорна|класичний
+215383|Сумка||Coach|Andrea Carryall|чорна|класична
 167442|Сумка||Coach|Big Size|коричнева|шопер
 167439|Сумка||Coach|Big Size|чорна|шопер
 176128|Сумка||Coach|Bolso de Hombro Teri|бежева|
@@ -746,7 +746,7 @@
 153285|Сумка||Coach|Crossbody|бежева|
 153284|Сумка||Coach|Crossbody|коричнева|
 153283|Сумка||Coach|Crossbody|чорна|
-153286|Сумка||Coach|Crossbody|чорна|класичний
+153286|Сумка||Coach|Crossbody|чорна|класична
 126736|Сумка||Coach|Dempsey Tote in Signature Jacquard Cream Gold|кремово-золота|
 172053|Сумка||Coach|Georgia Satchel Bag|біло-бежева|
 172051|Сумка||Coach|Georgia Satchel Bag|коричнева|
@@ -804,7 +804,7 @@
 253391|Сумка||Coach|Rainer Crossbody Bag 18 in Signature Canvas|чорна|
 253393|Сумка||Coach|Rainer Crossbody Bag 18 in Signature Canvas|чорна|шоколад
 131351|Сумка||Coach|Studio Shoulder Bag In Signature Canvas Ginger Beige Gold|бежево-золота|
-132672|Сумка||Coach|Tabby Black|чорна|класичний
+132672|Сумка||Coach|Tabby Black|чорна|класична
 132671|Сумка||Coach|Tabby Black|чорно-бежева|гладка
 132670|Сумка||Coach|Tabby Black|чорно-сіра|гладка
 250541|Сумка||Coach|Tabby Shoulder Bag 26 Pastel|бежева|
@@ -816,7 +816,7 @@
 81584|Сумка||Coach|Tabby Shoulder Bag 26 With Signature Canvas Ginger Beige Gold|бежево-золота|
 159968|Сумка||Coach|Tabby Shoulder Bag 26 With Signature Canvas Ginger Gold|золота|
 236644|Сумка||Coach|Tabby Shoulder Bag 26|біла|
-169677|Сумка||Coach|Tabby|біла|класичний
+169677|Сумка||Coach|Tabby|біла|класична
 169678|Сумка||Coach|Tabby|біло-пудрова|гладка
 124967|Сумка||Coach|Coach Teri Shoulder Bag In Signature Canvas Snake Beige Gold|бежево-золота|
 125891|Сумка||Coach|Teri Shoulder Bag In Signature Canvas Snake Brown Gold|коричнево-золота|
@@ -844,7 +844,7 @@
 154981|Сумка|ж|Coach|Mini Klare Crossbody|бежева|
 154982|Сумка|ж|Coach|Mini Klare Crossbody|коричнева|
 161449|Сумка|ж|Coach|Mini Klare Crossbody|чорна|
-154980|Сумка|ж|Coach|Mini Klare Crossbody|чорна|класичний
+154980|Сумка|ж|Coach|Mini Klare Crossbody|чорна|класична
 199399|Шопер|ж|Coach|Gallery Tote|бежевий|
 199400|Шопер|ж|Coach|Gallery Tote|молочний|
 194005|Сумка|ч|Coach|Graham Crossbody|коричнева|кросс боді
@@ -857,7 +857,7 @@
 104746|Сумка||Coach|Kleo|коричнева|багет
 104745|Сумка||Coach|Kleo|молочна|багет
 193586|Сумка||Coach|Kleo|чорна|багет
-193587|Сумка||Coach|Kleo|чорна|багет класичний
+193587|Сумка||Coach|Kleo|чорна|багет класична
 200040|Сумка|ж|Coach|Ava Crossbody Bag|бежева|
 200041|Сумка|ж|Coach|Ava Crossbody Bag|біла|
 200038|Сумка|ж|Coach|Ava Crossbody Bag|чорна|
@@ -868,7 +868,7 @@
 170790|Сумка|ч|Coach|Graham Crossbody|бежева|
 199005|Сумка|ч|Coach|Graham Crossbody||хакі з камуфляжним принтом
 170787|Сумка|ч|Coach|Graham Crossbody|чорна|
-170788|Сумка|ч|Coach|Graham Crossbody|чорна|класичний
+170788|Сумка|ч|Coach|Graham Crossbody|чорна|класична
 170789|Сумка|ч|Coach|Graham Crossbody|чорна|стегана
 153838|Сумка|ч|Coach|||месенджер через плече
 178159|Сумка|ч|Coach|||месенджер через плече стегана
@@ -878,12 +878,12 @@
 173847|Сумка||Dior|Book Tote Black Dior Oblique Embroidery|чорна|
 87650|Сумка||Dior|CD Signature Oval Camera Bag Black Gold|чорно-золота|
 72677|Сумка||Dior|Christian 30 Montaigne Bag Black Box Calfskin Gold|чорно-золота|
-148848|Сумка||Dior|Christian 30 Montaigne Bag Blue Beige Gold|сино-бежева|
+148848|Сумка||Dior|Christian 30 Montaigne Bag Blue Beige Gold|синьо-бежева|
 230012|Сумка||Dior|Christian Lady My ABCBag Medium Size|чорна|золото
-230014|Сумка||Dior|Christian Lady My ABCBag Medium Size|чорна|матовий
+230014|Сумка||Dior|Christian Lady My ABCBag Medium Size|чорна|матова
 230020|Сумка||Dior|Christian Lady My ABCBag Small Size|молочно-сіра|
 230016|Сумка||Dior|Christian Lady My ABCBag Small Size|чорна|золото
-230019|Сумка||Dior|Christian Lady My ABCBag Small Size|чорна|матовий
+230019|Сумка||Dior|Christian Lady My ABCBag Small Size|чорна|матова
 157323|Сумка||Dior|Christian Medium Lady D-Lite Bag Beige Gold|бежево-золота|
 87669|Сумка||Dior|Christian Medium Lady D-Lite Bag Dark Black Gold|чорно-золота|
 157324|Сумка||Dior|Christian Medium Lady D-Lite Bag Light Grey Gold|сіро-золота|
@@ -896,7 +896,7 @@
 187215|Сумка||Dior|Lady D-Joy Micro Bag Black Gold|чорно-золота|
 187214|Сумка||Dior|Lady D-Joy Micro Bag Grey Silver|сіро-срібна|
 144880|Сумка||Dior|Saddle Bag With Strap Black Gold Dior Oblique Jacquard|чорно-золота|
-62834|Сумка||Dior|Saddle Bag With Strap Blue Gold Dior Oblique Jacquard|сино-золота|
+62834|Сумка||Dior|Saddle Bag With Strap Blue Gold Dior Oblique Jacquard|синьо-золота|
 72674|Сумка||Dior|Saddle Bag With Strap Milk Grained Calfskin Gold|молочно-золота|
 69663|Сумка||Dior|Saddle Bag With Strap in Grained Calfskin Black Gold|чорно-золота|
 247802|Сумка|ж|Dior|Christian Lady D-Lite|блакитна|тигр
@@ -908,9 +908,9 @@
 256196|Сумка|ж|Dior|Christian Lady My ABCBag Small Size|чорна|срібло
 143014|Сумка|ж|Dior|Christian Lady Small|сіра|тигр
 142785|Сумка|ж|Dior|Christian Lady Small|чорна|тигр
-219924|Сумка|ж|Dior|Saddle Bag|світло-сіра|напис
-219923|Сумка|ж|Dior|Saddle Bag|синя|напис
-219922|Сумка|ж|Dior|Saddle Bag|чорна|напис
+219924|Сумка|ж|Dior|Saddle Bag|світло-сіра|з написом
+219923|Сумка|ж|Dior|Saddle Bag|синя|з написом
+219922|Сумка|ж|Dior|Saddle Bag|чорна|з написом
 219760|Сумка|ж|Dior|Saddle Bag|світло-сіра|
 218576|Сумка|ж|Dior|Saddle Bag|світло-сіра|тигр
 219759|Сумка|ж|Dior|Saddle Bag|синя|
@@ -922,17 +922,17 @@
 251162|Шопер||Dior|Christian Book Tote Pegasus|сірий|
 251280|Шопер||Dior|Christian Book Tote Pegasus|червоний|
 237197|Шопер||Dior|Christian Book Tote Animal|чорний|
-180318|Сумка||Dior|Large Size|рожева|шопер тканевий
-180317|Сумка||Dior|Large Size|світло-сіра|шопер тканевий
-180314|Сумка||Dior|Large Size|синя|шопер тканевий
-180311|Сумка||Dior|Medium Size|рожева|шопер тканевий
-180310|Сумка||Dior|Medium Size|світло-сіра|шопер тканевий
-180309|Сумка||Dior|Medium Size|синя|шопер тканевий
-180308|Сумка||Dior|Medium Size|чорна|шопер тканевий
-180306|Сумка||Dior|Small Size|рожева|шопер тканевий
-180305|Сумка||Dior|Small Size|світло-сіра|шопер тканевий
-180303|Сумка||Dior|Small Size|синя|шопер тканевий
-180301|Сумка||Dior|Small Size|чорна|шопер тканевий
+180318|Сумка||Dior|Large Size|рожева|шопер тканева
+180317|Сумка||Dior|Large Size|світло-сіра|шопер тканева
+180314|Сумка||Dior|Large Size|синя|шопер тканева
+180311|Сумка||Dior|Medium Size|рожева|шопер тканева
+180310|Сумка||Dior|Medium Size|світло-сіра|шопер тканева
+180309|Сумка||Dior|Medium Size|синя|шопер тканева
+180308|Сумка||Dior|Medium Size|чорна|шопер тканева
+180306|Сумка||Dior|Small Size|рожева|шопер тканева
+180305|Сумка||Dior|Small Size|світло-сіра|шопер тканева
+180303|Сумка||Dior|Small Size|синя|шопер тканева
+180301|Сумка||Dior|Small Size|чорна|шопер тканева
 254819|Сумка||Dolce & Gabbana|Devotion|біла|
 254818|Сумка||Dolce & Gabbana|Devotion|чорна|
 242719|Сумка||Dolce & Gabbana|Sicily Medium 19cm|блакитна|
@@ -942,17 +942,17 @@
 154586|Сумка||Dolce & Gabbana|Sicily Medium 19cm|коричнева|
 154585|Сумка||Dolce & Gabbana|Sicily Medium 21cm|коричнева|
 128749|Сумка||Dolce & Gabbana|Sicily Medium 26cm|коричнева|
-242713|Сумка||Dolce & Gabbana|Sicily Medium 19cm|бежева|рептилія
-242714|Сумка||Dolce & Gabbana|Sicily Medium 19cm|рожева|рептилія
-242710|Сумка||Dolce & Gabbana|Sicily Medium 19cm|сіра|рептилія
+242713|Сумка||Dolce & Gabbana|Sicily Medium 19cm|бежева|під рептилію
+242714|Сумка||Dolce & Gabbana|Sicily Medium 19cm|рожева|під рептилію
+242710|Сумка||Dolce & Gabbana|Sicily Medium 19cm|сіра|під рептилію
 128746|Сумка||Dolce & Gabbana|Sicily Medium 26cm|чорна|
 177478|Сумка||Dolce & Gabbana|Sicily 18cm|бежева|
 234125|Сумка||Dolce & Gabbana|Sicily 18cm|блакитна|
 177477|Сумка||Dolce & Gabbana|Sicily 18cm|біла|
-242722|Сумка||Dolce & Gabbana|Sicily 21cm|бежева|рептилія
-242724|Сумка||Dolce & Gabbana|Sicily 21cm|коричнева|рептилія
-242723|Сумка||Dolce & Gabbana|Sicily 21cm|рожева|рептилія
-242721|Сумка||Dolce & Gabbana|Sicily 21cm|сіра|рептилія
+242722|Сумка||Dolce & Gabbana|Sicily 21cm|бежева|під рептилію
+242724|Сумка||Dolce & Gabbana|Sicily 21cm|коричнева|під рептилію
+242723|Сумка||Dolce & Gabbana|Sicily 21cm|рожева|під рептилію
+242721|Сумка||Dolce & Gabbana|Sicily 21cm|сіра|під рептилію
 177479|Сумка||Dolce & Gabbana|Sicily 18cm|рожева|
 177480|Сумка||Dolce & Gabbana|Sicily 19 cm|рожева|
 177476|Сумка||Dolce & Gabbana|Sicily 18cm|чорна|
@@ -998,9 +998,9 @@
 123327|Сумка|ж|Guess|Noelle|бежева|багет
 123326|Сумка|ж|Guess|Noelle|сіра|багет
 123324|Сумка|ж|Guess|Noelle|чорна|багет
-106800|Сумка||Guess||біла|кросс-боді напис
-106801|Сумка||Guess||рожево-синя|кросс-боді напис
-167809|Сумка||Guess||чорно-червона|кросс-боді напис
+106800|Сумка||Guess||біла|кросс-боді з написом
+106801|Сумка||Guess||рожево-синя|кросс-боді з написом
+167809|Сумка||Guess||чорно-червона|кросс-боді з написом
 176003|Сумка||Guess|Big Logo|бежева|через плече крос боді
 176000|Сумка||Guess|Big Logo|кремова|через плече крос боді
 176004|Сумка||Guess|Big Logo|сіро-бежева|через плече крос боді
@@ -1511,7 +1511,7 @@
 45747|Сумка||Marc Jacobs|The Snapshot Blue|синя|
 238736|Сумка||Marc Jacobs|The Snapshot Blue|синя|
 238738|Сумка||Marc Jacobs|The Snapshot Blue|синя|
-239194|Сумка||Marc Jacobs|The Snapshot Blue Yellow|сино-жовта|
+239194|Сумка||Marc Jacobs|The Snapshot Blue Yellow|синьо-жовта|
 45135|Сумка||Marc Jacobs|The Snapshot Cream|кремова|
 112928|Сумка||Marc Jacobs|The Snapshot Dark Beige Gold|бежево-золота|
 72258|Сумка||Marc Jacobs|The Snapshot Ginger Gold|золота|
@@ -1626,12 +1626,12 @@
 62816|Гаманець||Marc Jacobs||білий|міні
 62812|Гаманець||Marc Jacobs||червоний|міні
 62813|Гаманець||Marc Jacobs||чорний|міні
-209869|Гаманець||Michael Kors||білий|великий напис
-147643|Гаманець||Michael Kors||коричневий|великий напис
-147651|Гаманець||Michael Kors||чорний|великий напис
-144270|Гаманець||Michael Kors||білий|маленький напис
-144268|Гаманець||Michael Kors||коричневий|маленький напис
-144267|Гаманець||Michael Kors||чорний|маленький напис
+209869|Гаманець||Michael Kors||білий|великий з написом
+147643|Гаманець||Michael Kors||коричневий|великий з написом
+147651|Гаманець||Michael Kors||чорний|великий з написом
+144270|Гаманець||Michael Kors||білий|маленький з написом
+144268|Гаманець||Michael Kors||коричневий|маленький з написом
+144267|Гаманець||Michael Kors||чорний|маленький з написом
 115554|Гаманець||Pinko||білий|міні
 115556|Гаманець||Pinko||малиновий|міні
 115555|Гаманець||Pinko||молочний|міні
@@ -2267,9 +2267,9 @@
 258725|Кросівки|ч|New Balance|1906 R Termo||
 258730|Кросівки|ч|New Balance|1906 R Termo||
 258729|Кросівки|ч|New Balance|1906 R Termo||
-220024|Кросівки|ч|New Balance|1906 r||
-220026|Кросівки|ч|New Balance|1906 r||
-220025|Кросівки|ч|New Balance|1906 r||
+220024|Кросівки|ч|New Balance|1906R||
+220026|Кросівки|ч|New Balance|1906R||
+220025|Кросівки|ч|New Balance|1906R||
 231080|Кросівки|ч|New Balance|1906A||
 228293|Кросівки|ч|New Balance|1906A||
 141202|Кросівки|ч|New Balance|1906A||
@@ -2867,7 +2867,7 @@
 168068|Окуляри||Cartier|Panthère Brown Gold CT0504S 56 18 135|коричнево-золоті|
 167315|Окуляри||Cartier|Panthère Brown Gold CT0505S 56 18 135|коричнево-золоті|
 231502|Окуляри||Cartier|Panthère Brown Gold CT0598S 001 55 20 140|коричнево-золоті|
-169527|Окуляри||Cartier|Panthère Losange Blue Silver|сино-срібні|
+169527|Окуляри||Cartier|Panthère Losange Blue Silver|синьо-срібні|
 160443|Окуляри||Cartier|Panthère Losange Brown Gold CT0433S 001 55 20 140|коричнево-золоті|
 169528|Окуляри||Cartier|Panthère Pink Gold|рожево-золоті|
 160447|Окуляри||Cartier|Panthère Pink Gold CT0504S 58 16 135|рожево-золоті|
@@ -2894,8 +2894,8 @@
 181917|Окуляри||Tom Ford|Black Gold Jadenf FT1017 28A 60 12 145|чорно-золоті|
 231576|Окуляри||Tom Ford|Black Gold Tara-02 TF1319 30F 57 17 140|чорно-золоті|
 244226|Окуляри||Tom Ford|Blake 140||
-231575|Окуляри||Tom Ford|Blue Black Tara-02 TF1022 ECO 56F 58 16 140|сино-чорні|
-231583|Окуляри||Tom Ford|Blue Silver Rickie-02 TF1281 10B 63 10 135|сино-срібні|
+231575|Окуляри||Tom Ford|Blue Black Tara-02 TF1022 ECO 56F 58 16 140|синьо-чорні|
+231583|Окуляри||Tom Ford|Blue Silver Rickie-02 TF1281 10B 63 10 135|синьо-срібні|
 168149|Окуляри||Tom Ford|Brown Black FT1202 01A 56 19 140|коричнево-чорні|
 231580|Окуляри||Tom Ford|Brown Leo RHONDA-02 FT1324 52K 56 14 140|коричневі|
 231578|Окуляри||Tom Ford|Brown Leo Rosco TF022 ECO 56 58 140|коричневі|
@@ -3213,10 +3213,10 @@
 243733|Сумка||Yves Saint Laurent|Gaby Vanity Bag Matt|бежева|
 243731|Сумка||Yves Saint Laurent|Gaby Vanity Bag Matt|біла|
 243732|Сумка||Yves Saint Laurent|Gaby Vanity Bag Matt|рожева|
-241981|Сумка||Yves Saint Laurent|Hobo Le 5 a 7 Bag in White Silver|біло-срібна|
+241981|Сумка||Yves Saint Laurent|Hobo Le 5A 7 Bag in White Silver|біло-срібна|
 177944|Сумка||Yves Saint Laurent|Le 5 A 7|біла|гладка золото
 177943|Сумка||Yves Saint Laurent|Le 5 A 7|чорна|гладка золото
-177946|Сумка||Yves Saint Laurent|Le 5 A 7|чорна|гладка матовий
+177946|Сумка||Yves Saint Laurent|Le 5 A 7|чорна|гладка матова
 177945|Сумка||Yves Saint Laurent|Le 5 A 7|чорна|гладка срібло
 216823|Сумка||Yves Saint Laurent|Le 5 A 7|бежева|замшева
 216822|Сумка||Yves Saint Laurent|Le 5 A 7|сіра|замшева
@@ -3227,7 +3227,7 @@
 218010|Сумка||Yves Saint Laurent|Voltaire Black MINI|чорна|
 199092|Сумка|||Yves Saint-Laurent Hobo Le 5 À 7|молочна|
 199091|Сумка|||Yves Saint-Laurent Hobo Le 5 À 7|чорна|
-199095|Сумка|||Yves Saint-Laurent Hobo Le 5 À 7|чорна|рептилія
+199095|Сумка|||Yves Saint-Laurent Hobo Le 5 À 7|чорна|під рептилію
 241460|Сумка|||Élan Bag Dark Denim Gold|золота|
 241459|Сумка|||Élan Bag Light Denim Silver|срібна|
 241010|Сумка|||Évora Bag Cream Silver|кремово-срібна|
@@ -3296,6 +3296,7 @@
 246200|Кепка|у||ROCK|рожева|
 246193|Кепка|у||ROCK|червона|
 50153|Футболка|||Eagles||
+12068|Футболка|||Essentials||
 41311|Футболка|||Freedom|біла|
 41312|Футболка|||Freedom|чорна|
 46844|Футболка|||Peace||
@@ -3338,7 +3339,7 @@
 243863|Чохол|||iPhone Carbon Black|чорний|
 243806|Чохол|||iPhone Carbon Black White|чорно-білий|
 243865|Чохол|||iPhone Carbon Blue|синій|
-247395|Чохол|||iPhone Carbon Blue Black Red|сино-чорний|
+247395|Чохол|||iPhone Carbon Blue Black Red|синьо-чорний|
 247391|Чохол|||iPhone Carbon Grey Black White|сіро-чорний|
 243808|Чохол|||iPhone Carbon Grey White|сіро-білий|
 243846|Чохол|||iPhone Colour MagSafe Beige|бежевий|

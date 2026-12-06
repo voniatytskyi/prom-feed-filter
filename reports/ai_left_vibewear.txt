@@ -1344,7 +1344,6 @@
 118911|Balenciaga White|Balenciaga White XL|Футболки | Брендові|XL XXL
 14710|Balenciaga White|Balenciaga White|SALE Футболки бренд|XXL
 14111|Dior Black|Dior Black XL|SALE Футболки бренд|XL XXL
-12068|Футболка Essentials|Футболка Essentials S|Футболки | Брендові|M S
 29182|F0028 POLO|F0028 POLO S|ФУТБОЛКИ | ВСЕ ПО 500 ГРН|S XXL
 29183|F0029 POLO|F0029 POLO S|ФУТБОЛКИ | ВСЕ ПО 500 ГРН|S XXL
 29184|F0030 POLO|F0030 POLO S|ФУТБОЛКИ | ВСЕ ПО 500 ГРН|S
