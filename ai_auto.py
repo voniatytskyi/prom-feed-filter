@@ -212,7 +212,8 @@ def type_from_cat(cat, sizes, src):
 def main():
     store = sys.argv[1]
     d = json.loads(Path(f"reports/ai_input_{store}.json").read_text(encoding="utf-8"))
-    fields = json.loads(Path("reports/ai_fields.json").read_text(encoding="utf-8"))
+    fields = {**json.loads(Path("reports/ai_fields.json").read_text(encoding="utf-8")),
+              **json.loads(Path("reports/ai_fields_pending.json").read_text(encoding="utf-8"))}
     ok, left = [], []
     for it in d:
         if str(it["g"]) in fields:

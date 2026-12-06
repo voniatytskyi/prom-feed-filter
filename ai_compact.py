@@ -184,7 +184,7 @@ def parse(line):
 
 
 def main():
-    path = Path("reports/ai_fields.json")
+    path = Path("reports/ai_fields_pending.json")   # після схвалення переносимо в ai_fields.json
     fields = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     errs, n = [], 0
     for line in Path(sys.argv[1]).read_text(encoding="utf-8").splitlines():
