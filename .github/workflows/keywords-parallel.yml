@@ -1,0 +1,60 @@
+name: Apply search keywords — all products (parallel)
+
+on:
+  workflow_dispatch:
+    inputs:
+      store: { description: "vibewear / nanamoda", default: vibewear }
+
+permissions:
+  contents: write
+
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - env:
+          STORE: ${{ inputs.store }}
+          MODE: live
+          SHARD: ${{ matrix.shard }}/6
+          SHARD_OUT: kw_shard_${{ matrix.shard }}.json
+          FEED_SET: easydrop
+          PROM_TOKEN_VIBEWEAR: ${{ secrets.PROM_TOKEN_VIBEWEAR }}
+          PROM_TOKEN_NANAMODA: ${{ secrets.PROM_TOKEN_NANAMODA }}
+        run: python keywords_apply.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: "kw-${{ inputs.store }}-${{ matrix.shard }}", path: "kw_shard_${{ matrix.shard }}.json", if-no-files-found: ignore }
+
+  merge:
+    needs: shard
+    if: always()
+    runs-on: ubuntu-latest
+    concurrency: { group: "keywords-journal", cancel-in-progress: false }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "kw-${{ inputs.store }}-*", merge-multiple: true, path: shards }
+      - run: |
+          python - <<'PY'
+          import json, glob, pathlib
+          p = pathlib.Path("keywords_${{ inputs.store }}.json")
+          j = json.loads(p.read_text()) if p.exists() else {"store": "${{ inputs.store }}", "items": {}}
+          n = 0
+          for f in glob.glob("shards/*.json"):
+              d = json.loads(open(f).read()); j["items"].update(d); n += len(d)
+          p.write_text(json.dumps(j, ensure_ascii=False, indent=0) + "\n")
+          print("merged", n, "total", len(j["items"]))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add keywords_*.json
+          git commit -m "Пошукові запити: ${{ inputs.store }}" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 10; done
