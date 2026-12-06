@@ -173,7 +173,7 @@ def tr_phrase(s, what):
         if r is None:
             raise ValueError(f"{what}: невідоме слово «{tok}» у «{s}»")
         out.append(r)
-    return "".join(out)
+    return re.sub(r"(?<=[жшчщкгх])ые\b", "ие", "".join(out))
 
 
 def parse(line):
