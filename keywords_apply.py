@@ -85,11 +85,14 @@ def get(path):
 
 def write(ids, ua, ru):
     res = ra.call("POST", "/products/edit", [{"id": pid, "keywords": ru} for pid in ids])
-    done = set(map(str, res.get("processed_ids") or []))
-    errs = res.get("errors") or res.get("_body") or res.get("_http_error")
+    if res.get("_http_error"):
+        return [], res.get("_body") or res.get("_http_error")
+    # processed_ids не містить товари, де запити вже такі самі — це не помилка; помилка лише та, що в errors
+    errs = res.get("errors") or {}
+    bad = set(map(str, errs.keys())) if isinstance(errs, dict) else set()
     ok = []
     for pid in ids:
-        if str(pid) not in done:
+        if str(pid) in bad:
             continue
         tr = ra.call("PUT", "/products/translation", {"product_id": pid, "lang": "uk", "keywords": ua})
         ok.append((pid, not tr.get("_http_error"), tr))
