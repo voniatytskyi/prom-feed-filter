@@ -7732,13 +7732,13 @@
   },
   "1814662257360": {
    "prom_id": 3255604500,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "ASICS Gel-Pickax Triple Black",
    "source_name_ru": "ASICS Gel-Pickax Triple Black 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Asics Gel-Pickax Triple Black черные",
-   "name_uk": "Кросівки жіночі Asics Gel-Pickax Triple Black чорні",
+   "name_ru": "Кроссовки унисекс Asics Gel-Pickax Triple Black черные",
+   "name_uk": "Кросівки унісекс Asics Gel-Pickax Triple Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -12520,13 +12520,13 @@
   },
   "1149780168750": {
    "prom_id": 3283131617,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "New Balance 9060 grey pink",
    "source_name_ru": "New Balance 9060 grey pink",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские New Balance 9060 Grey Pink серо-розовые",
-   "name_uk": "Кросівки жіночі New Balance 9060 Grey Pink сіро-рожеві",
+   "name_ru": "Кроссовки унисекс New Balance 9060 Grey Pink серо-розовые",
+   "name_uk": "Кросівки унісекс New Balance 9060 Grey Pink сіро-рожеві",
    "fields": [
     "name_ru",
     "name_uk"
@@ -92866,13 +92866,13 @@
   },
   "1390713202535": {
    "prom_id": 3293660621,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "New Balance 574 Black White",
    "source_name_ru": "New Balance 574 Black White",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 574 Black White черно-белые",
-   "name_uk": "Кросівки чоловічі New Balance 574 Black White чорно-білі",
+   "name_ru": "Кроссовки унисекс New Balance 574 Black White черно-белые",
+   "name_uk": "Кросівки унісекс New Balance 574 Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -92880,13 +92880,13 @@
   },
   "1390714202535": {
    "prom_id": 3293660622,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "New Balance 574 Black White",
    "source_name_ru": "New Balance 574 Black White",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 574 Black White черно-белые",
-   "name_uk": "Кросівки чоловічі New Balance 574 Black White чорно-білі",
+   "name_ru": "Кроссовки унисекс New Balance 574 Black White черно-белые",
+   "name_uk": "Кросівки унісекс New Balance 574 Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -92894,13 +92894,13 @@
   },
   "1390715202535": {
    "prom_id": 3293660623,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "New Balance 574 Black White",
    "source_name_ru": "New Balance 574 Black White",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 574 Black White черно-белые",
-   "name_uk": "Кросівки чоловічі New Balance 574 Black White чорно-білі",
+   "name_ru": "Кроссовки унисекс New Balance 574 Black White черно-белые",
+   "name_uk": "Кросівки унісекс New Balance 574 Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -92908,13 +92908,13 @@
   },
   "1390716202535": {
    "prom_id": 3293660624,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "New Balance 574 Black White",
    "source_name_ru": "New Balance 574 Black White",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 574 Black White черно-белые",
-   "name_uk": "Кросівки чоловічі New Balance 574 Black White чорно-білі",
+   "name_ru": "Кроссовки унисекс New Balance 574 Black White черно-белые",
+   "name_uk": "Кросівки унісекс New Balance 574 Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -92922,13 +92922,13 @@
   },
   "1390717202535": {
    "prom_id": 3293660625,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "New Balance 574 Black White",
    "source_name_ru": "New Balance 574 Black White",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 574 Black White черно-белые",
-   "name_uk": "Кросівки чоловічі New Balance 574 Black White чорно-білі",
+   "name_ru": "Кроссовки унисекс New Balance 574 Black White черно-белые",
+   "name_uk": "Кросівки унісекс New Balance 574 Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -113460,13 +113460,13 @@
   },
   "1844634261233": {
    "prom_id": 3293660630,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Nike SB Dunk Black White",
    "source_name_ru": "Nike SB Dunk Black White",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike SB Dunk Black White черно-белые",
-   "name_uk": "Кросівки чоловічі Nike SB Dunk Black White чорно-білі",
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Black White черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -113474,13 +113474,13 @@
   },
   "1844635261233": {
    "prom_id": 3293660631,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Nike SB Dunk Black White",
    "source_name_ru": "Nike SB Dunk Black White 42",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike SB Dunk Black White черно-белые",
-   "name_uk": "Кросівки чоловічі Nike SB Dunk Black White чорно-білі",
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Black White черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -113488,13 +113488,13 @@
   },
   "1844636261233": {
    "prom_id": 3293660632,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Nike SB Dunk Black White",
    "source_name_ru": "Nike SB Dunk Black White 43",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike SB Dunk Black White черно-белые",
-   "name_uk": "Кросівки чоловічі Nike SB Dunk Black White чорно-білі",
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Black White черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -113502,13 +113502,13 @@
   },
   "1844637261233": {
    "prom_id": 3293660633,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Nike SB Dunk Black White",
    "source_name_ru": "Nike SB Dunk Black White 44",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike SB Dunk Black White черно-белые",
-   "name_uk": "Кросівки чоловічі Nike SB Dunk Black White чорно-білі",
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Black White черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -113516,13 +113516,13 @@
   },
   "1844638261233": {
    "prom_id": 3293660634,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Nike SB Dunk Black White",
    "source_name_ru": "Nike SB Dunk Black White 45",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike SB Dunk Black White черно-белые",
-   "name_uk": "Кросівки чоловічі Nike SB Dunk Black White чорно-білі",
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Black White черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -135566,13 +135566,13 @@
   },
   "1794013254587": {
    "prom_id": 3237204917,
-   "date": "2026-12-03",
-   "rules_version": "names-v4",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "3213 UGG Tasman Weather Hybrid",
    "source_name_ru": "3213 UGG Tasman Weather Hybrid 43",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Tasman Weather Hybrid",
-   "name_uk": "Уггі чоловічі UGG Tasman Weather Hybrid",
+   "name_ru": "Угги унисекс UGG Tasman Weather Hybrid",
+   "name_uk": "Уггі унісекс UGG Tasman Weather Hybrid",
    "fields": [
     "name_ru",
     "name_uk"
@@ -135580,13 +135580,13 @@
   },
   "1794012254587": {
    "prom_id": 3237204916,
-   "date": "2026-12-03",
-   "rules_version": "names-v4",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "3213 UGG Tasman Weather Hybrid",
    "source_name_ru": "3213 UGG Tasman Weather Hybrid 42",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Tasman Weather Hybrid",
-   "name_uk": "Уггі чоловічі UGG Tasman Weather Hybrid",
+   "name_ru": "Угги унисекс UGG Tasman Weather Hybrid",
+   "name_uk": "Уггі унісекс UGG Tasman Weather Hybrid",
    "fields": [
     "name_ru",
     "name_uk"
@@ -135594,13 +135594,13 @@
   },
   "1794015254587": {
    "prom_id": 3237204919,
-   "date": "2026-12-03",
-   "rules_version": "names-v4",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "3213 UGG Tasman Weather Hybrid",
    "source_name_ru": "3213 UGG Tasman Weather Hybrid 45",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Tasman Weather Hybrid",
-   "name_uk": "Уггі чоловічі UGG Tasman Weather Hybrid",
+   "name_ru": "Угги унисекс UGG Tasman Weather Hybrid",
+   "name_uk": "Уггі унісекс UGG Tasman Weather Hybrid",
    "fields": [
     "name_ru",
     "name_uk"
@@ -135678,13 +135678,13 @@
   },
   "1828433259085": {
    "prom_id": 3274382405,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "UGG Lowmel Fur Beige",
    "source_name_ru": "UGG Lowmel Fur Beige 41",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Lowmel Fur Beige бежевые с мехом зимние",
-   "name_uk": "Уггі чоловічі UGG Lowmel Fur Beige бежеві з хутром зимові",
+   "name_ru": "Угги унисекс UGG Lowmel Fur Beige бежевые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Fur Beige бежеві з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -135692,13 +135692,13 @@
   },
   "1828432259085": {
    "prom_id": 3274382404,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "UGG Lowmel Fur Beige",
    "source_name_ru": "UGG Lowmel Fur Beige 40",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Lowmel Fur Beige бежевые с мехом зимние",
-   "name_uk": "Уггі чоловічі UGG Lowmel Fur Beige бежеві з хутром зимові",
+   "name_ru": "Угги унисекс UGG Lowmel Fur Beige бежевые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Fur Beige бежеві з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -135804,13 +135804,13 @@
   },
   "1800770255608": {
    "prom_id": 3238525016,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "UGG TAZZ | MUSTARD SEED premium",
    "source_name_ru": "UGG TAZZ | MUSTARD SEED premium 40",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Tazz Mustard Seed зимние",
-   "name_uk": "Уггі чоловічі UGG Tazz Mustard Seed зимові",
+   "name_ru": "Угги унисекс UGG Tazz Mustard Seed зимние",
+   "name_uk": "Уггі унісекс UGG Tazz Mustard Seed зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -135818,13 +135818,13 @@
   },
   "1800771255608": {
    "prom_id": 3238525017,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "UGG TAZZ | MUSTARD SEED premium",
    "source_name_ru": "UGG TAZZ | MUSTARD SEED premium 41",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Tazz Mustard Seed зимние",
-   "name_uk": "Уггі чоловічі UGG Tazz Mustard Seed зимові",
+   "name_ru": "Угги унисекс UGG Tazz Mustard Seed зимние",
+   "name_uk": "Уггі унісекс UGG Tazz Mustard Seed зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -146780,13 +146780,13 @@
   },
   "995333144465": {
    "prom_id": 2896213861,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
-   "model": "Balenciaga Rodeo Large White/Gold",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Balenciaga Rodeo Large Cream/Gold",
    "source_name_ru": "Balenciaga Rodeo Large White/Gold 35 х 26 х 9",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Balenciaga Rodeo Large White Gold белые",
-   "name_uk": "Кросівки жіночі Balenciaga Rodeo Large White Gold білі",
+   "name_ru": "Кроссовки женские Balenciaga Rodeo Large Cream Gold кремовые",
+   "name_uk": "Кросівки жіночі Balenciaga Rodeo Large Cream Gold кремові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -159618,13 +159618,13 @@
   },
   "1650061235698": {
    "prom_id": 3148726260,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Nike Initiator Cream Silver",
    "source_name_ru": "Nike Initiator Cream Silver 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Initiator Cream Silver кремовые",
-   "name_uk": "Кросівки жіночі Nike Initiator Cream Silver кремові",
+   "name_ru": "Кроссовки унисекс Nike Initiator Cream Silver кремовые",
+   "name_uk": "Кросівки унісекс Nike Initiator Cream Silver кремові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -159632,13 +159632,13 @@
   },
   "1650063235698": {
    "prom_id": 3148726262,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Nike Initiator Cream Silver",
    "source_name_ru": "Nike Initiator Cream Silver 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Initiator Cream Silver кремовые",
-   "name_uk": "Кросівки жіночі Nike Initiator Cream Silver кремові",
+   "name_ru": "Кроссовки унисекс Nike Initiator Cream Silver кремовые",
+   "name_uk": "Кросівки унісекс Nike Initiator Cream Silver кремові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -278562,13 +278562,13 @@
   },
   "54775174518": {
    "prom_id": 3147946624,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "UGG Classic Clear Mini White",
    "source_name_ru": "UGG Classic Clear Mini White 37",
    "source_name_uk": null,
-   "name_ru": "Угги женские UGG Classic Clear Mini White белые",
-   "name_uk": "Уггі жіночі UGG Classic Clear Mini White білі",
+   "name_ru": "Угги унисекс UGG Classic Clear Mini White белые",
+   "name_uk": "Уггі унісекс UGG Classic Clear Mini White білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -288166,13 +288166,13 @@
   },
   "1648036235460": {
    "prom_id": 3148688057,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Adidas XLG blue",
    "source_name_ru": "Adidas XLG blue 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas XLG Blue синие",
-   "name_uk": "Кросівки жіночі Adidas XLG Blue сині",
+   "name_ru": "Кроссовки унисекс Adidas XLG Blue синие",
+   "name_uk": "Кросівки унісекс Adidas XLG Blue сині",
    "fields": [
     "name_ru",
     "name_uk"
@@ -288180,13 +288180,13 @@
   },
   "1648037235460": {
    "prom_id": 3148688058,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Adidas XLG blue",
    "source_name_ru": "Adidas XLG blue 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas XLG Blue синие",
-   "name_uk": "Кросівки жіночі Adidas XLG Blue сині",
+   "name_ru": "Кроссовки унисекс Adidas XLG Blue синие",
+   "name_uk": "Кросівки унісекс Adidas XLG Blue сині",
    "fields": [
     "name_ru",
     "name_uk"
@@ -288194,13 +288194,13 @@
   },
   "1648038235460": {
    "prom_id": 3148688059,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Adidas XLG blue",
    "source_name_ru": "Adidas XLG blue 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas XLG Blue синие",
-   "name_uk": "Кросівки жіночі Adidas XLG Blue сині",
+   "name_ru": "Кроссовки унисекс Adidas XLG Blue синие",
+   "name_uk": "Кросівки унісекс Adidas XLG Blue сині",
    "fields": [
     "name_ru",
     "name_uk"
@@ -535854,13 +535854,13 @@
   },
   "1511546217655": {
    "prom_id": 3147931215,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "New Balance 574  x  Stone Island Ghost Pack Dark Brown",
    "source_name_ru": "New Balance 574  x  Stone Island Ghost Pack Dark Brown 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 574 x Stone Island Ghost Pack Dark Brown коричневые",
-   "name_uk": "Кросівки чоловічі New Balance 574 x Stone Island Ghost Pack Dark Brown коричневі",
+   "name_ru": "Кроссовки унисекс New Balance 574 x Stone Island Ghost Pack Dark Brown коричневые",
+   "name_uk": "Кросівки унісекс New Balance 574 x Stone Island Ghost Pack Dark Brown коричневі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -535868,13 +535868,13 @@
   },
   "1511547217655": {
    "prom_id": 3147931216,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "New Balance 574  x  Stone Island Ghost Pack Dark Brown",
    "source_name_ru": "New Balance 574  x  Stone Island Ghost Pack Dark Brown 41",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 574 x Stone Island Ghost Pack Dark Brown коричневые",
-   "name_uk": "Кросівки чоловічі New Balance 574 x Stone Island Ghost Pack Dark Brown коричневі",
+   "name_ru": "Кроссовки унисекс New Balance 574 x Stone Island Ghost Pack Dark Brown коричневые",
+   "name_uk": "Кросівки унісекс New Balance 574 x Stone Island Ghost Pack Dark Brown коричневі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -618132,7 +618132,7 @@
   },
   "1595519228390": {
    "prom_id": 3148754100,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Gray",
    "source_name_ru": "Balenciaga 3XL Sandals Gray 39",
@@ -723076,13 +723076,13 @@
   },
   "1348674196718": {
    "prom_id": 3191608396,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "2593 UGG Ultra Mini Platform",
    "source_name_ru": "2593 UGG Ultra Mini Platform 40",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Ultra Mini Platform",
-   "name_uk": "Уггі чоловічі UGG Ultra Mini Platform",
+   "name_ru": "Угги унисекс UGG Ultra Mini Platform",
+   "name_uk": "Уггі унісекс UGG Ultra Mini Platform",
    "fields": [
     "name_ru",
     "name_uk"
@@ -723090,13 +723090,13 @@
   },
   "1348675196718": {
    "prom_id": 3191608397,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "2593 UGG Ultra Mini Platform",
    "source_name_ru": "2593 UGG Ultra Mini Platform 41",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Ultra Mini Platform",
-   "name_uk": "Уггі чоловічі UGG Ultra Mini Platform",
+   "name_ru": "Угги унисекс UGG Ultra Mini Platform",
+   "name_uk": "Уггі унісекс UGG Ultra Mini Platform",
    "fields": [
     "name_ru",
     "name_uk"
@@ -857455,6 +857455,510 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские The North Face Goretex Black черные термо",
    "name_uk": "Кросівки чоловічі The North Face Goretex Black чорні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1149727168745": {
+   "prom_id": 3263270760,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Damen",
+   "source_name_ru": "Кроссовки женские New Balance 9060 Damen 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Damen",
+   "name_uk": "Кросівки жіночі New Balance 9060 Damen",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1390712202535": {
+   "prom_id": 3148736183,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 Black White",
+   "source_name_ru": "New Balance 574 Black White 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 574 Black White черно-белые",
+   "name_uk": "Кросівки унісекс New Balance 574 Black White чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1511544217655": {
+   "prom_id": 3147931213,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "New Balance 574  x  Stone Island Ghost Pack Dark Brown",
+   "source_name_ru": "New Balance 574  x  Stone Island Ghost Pack Dark Brown 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 574 x Stone Island Ghost Pack Dark Brown коричневые",
+   "name_uk": "Кросівки унісекс New Balance 574 x Stone Island Ghost Pack Dark Brown коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1348673196718": {
+   "prom_id": 3191608395,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "2593 UGG Ultra Mini Platform",
+   "source_name_ru": "2593 UGG Ultra Mini Platform 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Ultra Mini Platform",
+   "name_uk": "Уггі унісекс UGG Ultra Mini Platform",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1483322213883": {
+   "prom_id": 3147952280,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "GOLDEN GOOSE | TRUE STAR BLACK premium (р)",
+   "source_name_ru": "GOLDEN GOOSE | TRUE STAR BLACK premium (р)",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Golden Goose True Star Black черные",
+   "name_uk": "Кросівки жіночі Golden Goose True Star Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1815674257471": {
+   "prom_id": 3258796433,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 High Fur Black",
+   "source_name_ru": "Nike P-6000 High Fur Black 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Nike P-6000 High Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки жіночі Nike P-6000 High Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "806783115840": {
+   "prom_id": 3147951450,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Air Jordan Retro 4  Black Cat",
+   "source_name_ru": "Air Jordan Retro 4  Black Cat 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Air Jordan Retro 4 Black Cat черные",
+   "name_uk": "Кросівки унісекс Air Jordan Retro 4 Black Cat чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1263948184785": {
+   "prom_id": 2896226024,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Adidas MTS Pro GTX  Grey",
+   "source_name_ru": "Adidas MTS Pro GTX  Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas MTS Pro GTX Grey серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas MTS Pro GTX Grey сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1382148201269": {
+   "prom_id": 2896221244,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Fur Khaki Black",
+   "source_name_ru": "Adidas Terrex Fur Khaki Black 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Fur Khaki Black хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Fur Khaki Black хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1828481259091": {
+   "prom_id": 3274375497,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Air Jordan 4 Retro Fur M Black Cat",
+   "source_name_ru": "Air Jordan 4 Retro Fur M Black Cat 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 4 Retro Fur Black Cat черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 4 Retro Fur Black Cat чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "945533137317": {
+   "prom_id": 3304373091,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 GORE-TEX Beige",
+   "source_name_ru": "Asics Gel-Kahana 8 GORE-TEX Beige",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Kahana 8 Gore-Tex Beige бежевые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Asics Gel-Kahana 8 Gore-Tex Beige бежеві водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "945534137317": {
+   "prom_id": 3304373092,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 GORE-TEX Beige",
+   "source_name_ru": "Asics Gel-Kahana 8 GORE-TEX Beige 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Kahana 8 Gore-Tex Beige бежевые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Asics Gel-Kahana 8 Gore-Tex Beige бежеві водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1247503182511": {
+   "prom_id": 3148662125,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Preleus Termo❄",
+   "source_name_ru": "Asics Gel-Preleus Termo❄ 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Preleus термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-Preleus термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1344127196165": {
+   "prom_id": 3147951364,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Air Zoom Gaiadone  Gtx Gore-Tex Winter Fur",
+   "source_name_ru": "Nike ACG Air Zoom Gaiadone  Gtx Gore-Tex Winter Fur 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike ACG Air Zoom Gaiadone GTX Gore-Tex Winter Fur водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Nike ACG Air Zoom Gaiadone GTX Gore-Tex Winter Fur водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1330404194321": {
+   "prom_id": 3148725208,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Nike V2K Run Black  Fur Waterproof",
+   "source_name_ru": "Nike V2K Run Black  Fur Waterproof 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike V2K Run Black Fur Waterproof черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Nike V2K Run Black Fur Waterproof чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1694961242190": {
+   "prom_id": 3155558841,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Salomon Skeleton Termo Black",
+   "source_name_ru": "Salomon Skeleton Termo Black 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon Skeleton Black черные термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon Skeleton Black чорні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1820983258118": {
+   "prom_id": 3264603313,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Low GTX All Black",
+   "source_name_ru": "The North Face Glenclyffe Low GTX All Black 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Low GTX All Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Low GTX All Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1701345243335": {
+   "prom_id": 3151420890,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Low GTX Black Grey",
+   "source_name_ru": "The North Face Glenclyffe Low GTX Black Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Low GTX Black Grey черно-серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Low GTX Black Grey чорно-сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1363784198586": {
+   "prom_id": 3147966455,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "UGG Lowmel Sneaker Pink",
+   "source_name_ru": "UGG Lowmel Sneaker Pink 38",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Lowmel Sneaker Pink розовые",
+   "name_uk": "Уггі жіночі UGG Lowmel Sneaker Pink рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1374709200254": {
+   "prom_id": 3147959012,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Ugg Tasman Platform Beige",
+   "source_name_ru": "Ugg Tasman Platform Beige 36",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Tasman Platform Beige бежевые",
+   "name_uk": "Уггі жіночі UGG Tasman Platform Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "893732127518": {
+   "prom_id": 3304369292,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "UGG Ultra Mini High Platform Black",
+   "source_name_ru": "UGG Ultra Mini High Platform Black 40",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Ultra Mini High Platform Black черные",
+   "name_uk": "Уггі жіночі UGG Ultra Mini High Platform Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "893731127518": {
+   "prom_id": 3304369291,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "UGG Ultra Mini High Platform Black",
+   "source_name_ru": "UGG Ultra Mini High Platform Black",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Ultra Mini High Platform Black черные",
+   "name_uk": "Уггі жіночі UGG Ultra Mini High Platform Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "893763127521": {
+   "prom_id": 3147959068,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "UGG Ultra Mini High Platform Grey",
+   "source_name_ru": "UGG Ultra Mini High Platform Grey 39",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Ultra Mini High Platform Grey серые",
+   "name_uk": "Уггі жіночі UGG Ultra Mini High Platform Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "893764127521": {
+   "prom_id": 3147959069,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "UGG Ultra Mini High Platform Grey",
+   "source_name_ru": "UGG Ultra Mini High Platform Grey 40",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Ultra Mini High Platform Grey серые",
+   "name_uk": "Уггі жіночі UGG Ultra Mini High Platform Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "890825127055": {
+   "prom_id": 3304369287,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "UGG Ultra Mini Mid Platform Black  Leather",
+   "source_name_ru": "UGG Ultra Mini Mid Platform Black  Leather 38",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Ultra Mini Mid Platform Black Leather черные",
+   "name_uk": "Уггі унісекс UGG Ultra Mini Mid Platform Black Leather чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "890826127055": {
+   "prom_id": 3304369288,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "UGG Ultra Mini Mid Platform Black  Leather",
+   "source_name_ru": "UGG Ultra Mini Mid Platform Black  Leather 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Ultra Mini Mid Platform Black Leather черные",
+   "name_uk": "Уггі унісекс UGG Ultra Mini Mid Platform Black Leather чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "890828127055": {
+   "prom_id": 3304369289,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "UGG Ultra Mini Mid Platform Black  Leather",
+   "source_name_ru": "UGG Ultra Mini Mid Platform Black  Leather 41",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Ultra Mini Mid Platform Black Leather черные",
+   "name_uk": "Уггі унісекс UGG Ultra Mini Mid Platform Black Leather чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "890824127055": {
+   "prom_id": 3304369286,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "UGG Ultra Mini Mid Platform Black  Leather",
+   "source_name_ru": "UGG Ultra Mini Mid Platform Black  Leather",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Ultra Mini Mid Platform Black Leather черные",
+   "name_uk": "Уггі унісекс UGG Ultra Mini Mid Platform Black Leather чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1839193260532": {
+   "prom_id": 3286105938,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "Зимові чорні кеди з натуральної шкіри та замші",
+   "source_name_ru": "Зимние черные кеды из натуральной кожи и замши 41 43",
+   "source_name_uk": null,
+   "name_ru": "Кеды мужские черные зимние из натуральной кожи и замши",
+   "name_uk": "Кеди чоловічі чорні зимові з натуральної шкіри та замші",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1245221182242": {
+   "prom_id": 3243635721,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "Columbia Goretex Black White чорні з білим, термо",
+   "source_name_ru": "Columbia Goretex Black White черные с белым, термо 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Columbia Goretex Black White черные с белым термо",
+   "name_uk": "Кросівки чоловічі Columbia Goretex Black White чорні з білим термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1440480208684": {
+   "prom_id": 3148739174,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "New Balance 530 Black White чорні з білим",
+   "source_name_ru": "New Balance 530 Black White черные с белым 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 530 Black White черные с белым",
+   "name_uk": "Кросівки чоловічі New Balance 530 Black White чорні з білим",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "891478127169": {
+   "prom_id": 3195704046,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "Nike осінь",
+   "source_name_ru": "Кроссовки мужские Nike демисезонные 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike демисезонные",
+   "name_uk": "Кросівки чоловічі Nike демісезонні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1823790258521": {
+   "prom_id": 3268042837,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "Зимові високі білі кросівки",
+   "source_name_ru": "Зимние высокие белые кроссовки 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские белые зимние высокие",
+   "name_uk": "Кросівки чоловічі білі зимові високі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1823791258521": {
+   "prom_id": 3268042838,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "Зимові високі білі кросівки",
+   "source_name_ru": "Зимние высокие белые кроссовки 40 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские белые зимние высокие",
+   "name_uk": "Кросівки чоловічі білі зимові високі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1823792258521": {
+   "prom_id": 3268042839,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "Зимові високі білі кросівки",
+   "source_name_ru": "Зимние высокие белые кроссовки 40 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские белые зимние высокие",
+   "name_uk": "Кросівки чоловічі білі зимові високі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1823328258474": {
+   "prom_id": 3266914029,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "Чорні кросівки з водовідштовхувальною поверхнею на механізмі закрутки шнурків",
+   "source_name_ru": "Кроссовки мужские черные зимние с водоотталкивающей поверхностью 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские черные зимние с водоотталкивающей поверхностью",
+   "name_uk": "Кросівки чоловічі чорні зимові з водовідштовхувальною поверхнею",
    "fields": [
     "name_ru",
     "name_uk"
