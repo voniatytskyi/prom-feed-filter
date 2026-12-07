@@ -16286,13 +16286,13 @@
   },
   "1614455230855": {
    "prom_id": 3288734543,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Nike Jordan 1 Low Shadow Brown Mocha",
    "source_name_ru": "Nike Jordan 1 Low Shadow Brown Mocha 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Jordan 1 Low Shadow Brown Mocha коричневые",
-   "name_uk": "Кросівки жіночі Nike Jordan 1 Low Shadow Brown Mocha коричневі",
+   "name_ru": "Кроссовки унисекс Nike Jordan 1 Low Shadow Brown Mocha коричневые",
+   "name_uk": "Кросівки унісекс Nike Jordan 1 Low Shadow Brown Mocha коричневі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -16300,13 +16300,13 @@
   },
   "1614456230855": {
    "prom_id": 3288734544,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Nike Jordan 1 Low Shadow Brown Mocha",
    "source_name_ru": "Nike Jordan 1 Low Shadow Brown Mocha 36 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Jordan 1 Low Shadow Brown Mocha коричневые",
-   "name_uk": "Кросівки жіночі Nike Jordan 1 Low Shadow Brown Mocha коричневі",
+   "name_ru": "Кроссовки унисекс Nike Jordan 1 Low Shadow Brown Mocha коричневые",
+   "name_uk": "Кросівки унісекс Nike Jordan 1 Low Shadow Brown Mocha коричневі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -16314,13 +16314,13 @@
   },
   "1614459230855": {
    "prom_id": 3288734545,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Nike Jordan 1 Low Shadow Brown Mocha",
    "source_name_ru": "Nike Jordan 1 Low Shadow Brown Mocha 36 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Jordan 1 Low Shadow Brown Mocha коричневые",
-   "name_uk": "Кросівки жіночі Nike Jordan 1 Low Shadow Brown Mocha коричневі",
+   "name_ru": "Кроссовки унисекс Nike Jordan 1 Low Shadow Brown Mocha коричневые",
+   "name_uk": "Кросівки унісекс Nike Jordan 1 Low Shadow Brown Mocha коричневі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -81596,13 +81596,13 @@
   },
   "1824149258554": {
    "prom_id": 3268059373,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Grey Black Gor-Tex",
    "source_name_ru": "Asics Gel-Kahana 8 Grey Black Gor-Tex 42",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Asics Gel-Kahana 8 Grey Black Gore-Tex серо-черные водонепроницаемые",
-   "name_uk": "Кросівки чоловічі Asics Gel-Kahana 8 Grey Black Gore-Tex сіро-чорні водонепроникні",
+   "name_ru": "Кроссовки унисекс Asics Gel-Kahana 8 Grey Black Gore-Tex серо-черные водонепроницаемые",
+   "name_uk": "Кросівки унісекс Asics Gel-Kahana 8 Grey Black Gore-Tex сіро-чорні водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -81610,13 +81610,13 @@
   },
   "1824150258554": {
    "prom_id": 3268059374,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Grey Black Gor-Tex",
    "source_name_ru": "Asics Gel-Kahana 8 Grey Black Gor-Tex 43",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Asics Gel-Kahana 8 Grey Black Gore-Tex серо-черные водонепроницаемые",
-   "name_uk": "Кросівки чоловічі Asics Gel-Kahana 8 Grey Black Gore-Tex сіро-чорні водонепроникні",
+   "name_ru": "Кроссовки унисекс Asics Gel-Kahana 8 Grey Black Gore-Tex серо-черные водонепроницаемые",
+   "name_uk": "Кросівки унісекс Asics Gel-Kahana 8 Grey Black Gore-Tex сіро-чорні водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -126592,8 +126592,8 @@
   },
   "1816763257607": {
    "prom_id": 3258796432,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "The North Face Glenclyffe Fur Black",
    "source_name_ru": "The North Face Glenclyffe Fur Black 41 46",
    "source_name_uk": null,
@@ -126606,8 +126606,8 @@
   },
   "1816762257607": {
    "prom_id": 3258796431,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "The North Face Glenclyffe Fur Black",
    "source_name_ru": "The North Face Glenclyffe Fur Black 41 45",
    "source_name_uk": null,
@@ -580990,13 +580990,13 @@
   },
   "1653524236156": {
    "prom_id": 3148667096,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Adidas Ozweego adipren black",
    "source_name_ru": "Adidas Ozweego adipren black 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas Ozweego Adipren Black черные",
-   "name_uk": "Кросівки жіночі Adidas Ozweego Adipren Black чорні",
+   "name_ru": "Кроссовки унисекс Adidas Ozweego Adipren Black черные",
+   "name_uk": "Кросівки унісекс Adidas Ozweego Adipren Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -581004,13 +581004,13 @@
   },
   "1653525236156": {
    "prom_id": 3148667097,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Adidas Ozweego adipren black",
    "source_name_ru": "Adidas Ozweego adipren black 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas Ozweego Adipren Black черные",
-   "name_uk": "Кросівки жіночі Adidas Ozweego Adipren Black чорні",
+   "name_ru": "Кроссовки унисекс Adidas Ozweego Adipren Black черные",
+   "name_uk": "Кросівки унісекс Adidas Ozweego Adipren Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -581018,13 +581018,13 @@
   },
   "1653526236156": {
    "prom_id": 3148667098,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Adidas Ozweego adipren black",
    "source_name_ru": "Adidas Ozweego adipren black 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas Ozweego Adipren Black черные",
-   "name_uk": "Кросівки жіночі Adidas Ozweego Adipren Black чорні",
+   "name_ru": "Кроссовки унисекс Adidas Ozweego Adipren Black черные",
+   "name_uk": "Кросівки унісекс Adidas Ozweego Adipren Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -581032,13 +581032,13 @@
   },
   "1653527236156": {
    "prom_id": 3148667099,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Adidas Ozweego adipren black",
    "source_name_ru": "Adidas Ozweego adipren black 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas Ozweego Adipren Black черные",
-   "name_uk": "Кросівки жіночі Adidas Ozweego Adipren Black чорні",
+   "name_ru": "Кроссовки унисекс Adidas Ozweego Adipren Black черные",
+   "name_uk": "Кросівки унісекс Adidas Ozweego Adipren Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -581046,13 +581046,13 @@
   },
   "1653528236156": {
    "prom_id": 3148667100,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Adidas Ozweego adipren black",
    "source_name_ru": "Adidas Ozweego adipren black 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas Ozweego Adipren Black черные",
-   "name_uk": "Кросівки жіночі Adidas Ozweego Adipren Black чорні",
+   "name_ru": "Кроссовки унисекс Adidas Ozweego Adipren Black черные",
+   "name_uk": "Кросівки унісекс Adidas Ozweego Adipren Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -857959,6 +857959,216 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские черные зимние с водоотталкивающей поверхностью",
    "name_uk": "Кросівки чоловічі чорні зимові з водовідштовхувальною поверхнею",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1824151258554": {
+   "prom_id": 3268059375,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Grey Black Gor-Tex",
+   "source_name_ru": "Asics Gel-Kahana 8 Grey Black Gor-Tex 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel-Kahana 8 Grey Black Gore-Tex серо-черные водонепроницаемые",
+   "name_uk": "Кросівки унісекс Asics Gel-Kahana 8 Grey Black Gore-Tex сіро-чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1824148258554": {
+   "prom_id": 3268059372,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Grey Black Gor-Tex",
+   "source_name_ru": "Asics Gel-Kahana 8 Grey Black Gor-Tex 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel-Kahana 8 Grey Black Gore-Tex серо-черные водонепроницаемые",
+   "name_uk": "Кросівки унісекс Asics Gel-Kahana 8 Grey Black Gore-Tex сіро-чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1614458230855": {
+   "prom_id": 3303247334,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Nike Jordan 1 Low Shadow Brown Mocha",
+   "source_name_ru": "Nike Jordan 1 Low Shadow Brown Mocha",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Jordan 1 Low Shadow Brown Mocha коричневые",
+   "name_uk": "Кросівки унісекс Nike Jordan 1 Low Shadow Brown Mocha коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1816760257607": {
+   "prom_id": 3258796429,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Fur Black",
+   "source_name_ru": "The North Face Glenclyffe Fur Black 41 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1478721213378": {
+   "prom_id": 3147962351,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "2900 Adidas SL'72 RTN",
+   "source_name_ru": "2900 Adidas SL'72 RTN 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas SL72 RTN",
+   "name_uk": "Кросівки чоловічі Adidas SL72 RTN",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "796235114253": {
+   "prom_id": 3116145340,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Kelly Bag Shiny Aged Calfskin Black & Gold Hardware",
+   "source_name_ru": "💎 Chanel Kelly Bag Shiny Aged Calfskin Black & Gold Hardware",
+   "source_name_uk": null,
+   "name_ru": "Сумка Chanel Kelly Bag Shiny Aged Calfskin Black & Gold Hardware",
+   "name_uk": "Сумка Chanel Kelly Bag Shiny Aged Calfskin Black & Gold Hardware",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1266891185204": {
+   "prom_id": 3147966466,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "UGG Highmel Sneaker High Chestnut",
+   "source_name_ru": "UGG Highmel Sneaker High Chestnut 37",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Highmel Sneaker High Chestnut рыжие",
+   "name_uk": "Уггі жіночі UGG Highmel Sneaker High Chestnut руді",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1302853190499": {
+   "prom_id": 3147947650,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Lo Lowmel Black (без хутра)",
+   "source_name_ru": "Lo Lowmel Black (без хутра) 40",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Lo Lowmel Black черные с мехом зимние",
+   "name_uk": "Уггі жіночі UGG Lo Lowmel Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1300450190115": {
+   "prom_id": 3199922429,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "2532 UGG Tasman Platform",
+   "source_name_ru": "2532 UGG Tasman Platform",
+   "source_name_uk": null,
+   "name_ru": "Угги мужские UGG Tasman Platform",
+   "name_uk": "Уггі чоловічі UGG Tasman Platform",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1371221199711": {
+   "prom_id": 3147947651,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Tazz Platform Dark Grey",
+   "source_name_ru": "Tazz Platform Dark Grey",
+   "source_name_uk": null,
+   "name_ru": "Угги мужские UGG Tazz Platform Dark Grey темно-серые зимние",
+   "name_uk": "Уггі чоловічі UGG Tazz Platform Dark Grey темно-сірі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "984477142703": {
+   "prom_id": 3148679641,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Columbia Firecamp Boot ❄️ Fur ❄️ • Black •",
+   "source_name_ru": "Columbia Firecamp Boot ❄️ Fur ❄️ • Black • 44",
+   "source_name_uk": null,
+   "name_ru": "Ботинки мужские Columbia Firecamp Boot Fur Black черные с мехом зимние",
+   "name_uk": "Черевики чоловічі Columbia Firecamp Boot Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1411451204962": {
+   "prom_id": 3148652321,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "Зимові чорні кеди з карамельною підошвою",
+   "source_name_ru": "Кеды мужские черные зимние с карамельной подошвой 45",
+   "source_name_uk": null,
+   "name_ru": "Кеды мужские черные зимние с карамельной подошвой",
+   "name_uk": "Кеди чоловічі чорні зимові з карамельною підошвою",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1092170159624": {
+   "prom_id": 3147967303,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "2183 Premiata Mick",
+   "source_name_ru": "2183 Premiata Mick 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Premiata Mick",
+   "name_uk": "Кросівки чоловічі Premiata Mick",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1839216260535": {
+   "prom_id": 3286105925,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "Зимові чорні лофери із натуральної замші",
+   "source_name_ru": "Зимние черные лоферы из натуральной замши 41 45",
+   "source_name_uk": null,
+   "name_ru": "Лоферы мужские черные зимние из натуральной замши",
+   "name_uk": "Лофери чоловічі чорні зимові з натуральної замші",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1839222260537": {
+   "prom_id": 3286105810,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "Зимові чорні черевики із натуральної замші",
+   "source_name_ru": "Зимние черные лоферы из натуральной замши 41",
+   "source_name_uk": null,
+   "name_ru": "Ботинки мужские черные зимние из натуральной замши",
+   "name_uk": "Черевики чоловічі чорні зимові з натуральної замші",
    "fields": [
     "name_ru",
     "name_uk"
