@@ -12492,8 +12492,8 @@
   },
   "1819966257992": {
    "prom_id": 3263308069,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Adidas Terrex Fur All Black",
    "source_name_ru": "Adidas Terrex Fur All Black 46",
    "source_name_uk": null,
@@ -12506,8 +12506,8 @@
   },
   "1819965257992": {
    "prom_id": 3263308068,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Adidas Terrex Fur All Black",
    "source_name_ru": "Adidas Terrex Fur All Black 45",
    "source_name_uk": null,
@@ -24112,13 +24112,13 @@
   },
   "1824149258554": {
    "prom_id": 3268056764,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Grey Black Gor-Tex",
    "source_name_ru": "Asics Gel-Kahana 8 Grey Black Gor-Tex 42",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Kahana 8 Grey Black Gore-Tex — мужские кроссовки водонепроницаемые серо-черные",
-   "name_uk": "Asics Gel-Kahana 8 Grey Black Gore-Tex — чоловічі кросівки водонепроникні сіро-чорні",
+   "name_ru": "Asics Gel-Kahana 8 Grey Black Gore-Tex — унисекс кроссовки водонепроницаемые серо-черные",
+   "name_uk": "Asics Gel-Kahana 8 Grey Black Gore-Tex — унісекс кросівки водонепроникні сіро-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -24126,13 +24126,13 @@
   },
   "1824150258554": {
    "prom_id": 3268056765,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Grey Black Gor-Tex",
    "source_name_ru": "Asics Gel-Kahana 8 Grey Black Gor-Tex 43",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Kahana 8 Grey Black Gore-Tex — мужские кроссовки водонепроницаемые серо-черные",
-   "name_uk": "Asics Gel-Kahana 8 Grey Black Gore-Tex — чоловічі кросівки водонепроникні сіро-чорні",
+   "name_ru": "Asics Gel-Kahana 8 Grey Black Gore-Tex — унисекс кроссовки водонепроницаемые серо-черные",
+   "name_uk": "Asics Gel-Kahana 8 Grey Black Gore-Tex — унісекс кросівки водонепроникні сіро-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -87630,13 +87630,13 @@
   },
   "1614455230855": {
    "prom_id": 3288727766,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "Nike Jordan 1 Low Shadow Brown Mocha",
    "source_name_ru": "Nike Jordan 1 Low Shadow Brown Mocha 36",
    "source_name_uk": null,
-   "name_ru": "Nike Jordan 1 Low Shadow Brown Mocha — женские кроссовки коричневые",
-   "name_uk": "Nike Jordan 1 Low Shadow Brown Mocha — жіночі кросівки коричневі",
+   "name_ru": "Nike Jordan 1 Low Shadow Brown Mocha — унисекс кроссовки коричневые",
+   "name_uk": "Nike Jordan 1 Low Shadow Brown Mocha — унісекс кросівки коричневі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -119424,8 +119424,8 @@
   },
   "1816763257607": {
    "prom_id": 3258787128,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "The North Face Glenclyffe Fur Black",
    "source_name_ru": "The North Face Glenclyffe Fur Black 46",
    "source_name_uk": null,
@@ -119438,8 +119438,8 @@
   },
   "1816762257607": {
    "prom_id": 3258787127,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
    "model": "The North Face Glenclyffe Fur Black",
    "source_name_ru": "The North Face Glenclyffe Fur Black 45",
    "source_name_uk": null,
@@ -851855,6 +851855,174 @@
    "source_name_uk": null,
    "name_ru": "Кеды — зимние мужские из натуральной кожи и замши черные",
    "name_uk": "Кеди — зимові чоловічі з натуральної шкіри та замші чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1819961257992": {
+   "prom_id": 3263308064,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Fur All Black",
+   "source_name_ru": "Adidas Terrex Fur All Black 41",
+   "source_name_uk": null,
+   "name_ru": "Adidas Terrex Fur All Black — зимние мужские кроссовки водонепроницаемые с мехом черные",
+   "name_uk": "Adidas Terrex Fur All Black — зимові чоловічі кросівки водонепроникні з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1824151258554": {
+   "prom_id": 3268056766,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Grey Black Gor-Tex",
+   "source_name_ru": "Asics Gel-Kahana 8 Grey Black Gor-Tex 44",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Grey Black Gore-Tex — унисекс кроссовки водонепроницаемые серо-черные",
+   "name_uk": "Asics Gel-Kahana 8 Grey Black Gore-Tex — унісекс кросівки водонепроникні сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1824148258554": {
+   "prom_id": 3268056763,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Grey Black Gor-Tex",
+   "source_name_ru": "Asics Gel-Kahana 8 Grey Black Gor-Tex 41",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Grey Black Gore-Tex — унисекс кроссовки водонепроницаемые серо-черные",
+   "name_uk": "Asics Gel-Kahana 8 Grey Black Gore-Tex — унісекс кросівки водонепроникні сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1816760257607": {
+   "prom_id": 3258787125,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Fur Black",
+   "source_name_ru": "The North Face Glenclyffe Fur Black 43",
+   "source_name_uk": null,
+   "name_ru": "The North Face Glenclyffe Fur Black — зимние мужские кроссовки с мехом черные",
+   "name_uk": "The North Face Glenclyffe Fur Black — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1478721213378": {
+   "prom_id": 2918953428,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "2900 Adidas SL'72 RTN",
+   "source_name_ru": "2900 Adidas SL'72 RTN",
+   "source_name_uk": null,
+   "name_ru": "Adidas SL72 RTN — мужские кроссовки",
+   "name_uk": "Adidas SL72 RTN — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "796235114253": {
+   "prom_id": 3116379160,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Kelly Bag Shiny Aged Calfskin Black & Gold Hardware",
+   "source_name_ru": "💎 Chanel Kelly Bag Shiny Aged Calfskin Black & Gold Hardware 20 х 13 х 7.5 см",
+   "source_name_uk": null,
+   "name_ru": "Chanel Kelly Bag Shiny Aged Calfskin Black & Gold Hardware — сумка",
+   "name_uk": "Chanel Kelly Bag Shiny Aged Calfskin Black & Gold Hardware — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "984477142703": {
+   "prom_id": 2798930052,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Columbia Firecamp Boot ❄️ Fur ❄️ • Black •",
+   "source_name_ru": "Columbia Firecamp Boot ❄️ Fur ❄️ • Black • 44",
+   "source_name_uk": null,
+   "name_ru": "Columbia Firecamp Boot Fur Black — зимние мужские ботинки с мехом черные",
+   "name_uk": "Columbia Firecamp Boot Fur Black — зимові чоловічі черевики з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1302853190499": {
+   "prom_id": 2775201645,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Lo Lowmel Black (без хутра)",
+   "source_name_ru": "Lo Lowmel Black (без хутра) 40",
+   "source_name_uk": null,
+   "name_ru": "UGG Lo Lowmel Black — зимние женские угги с мехом черные",
+   "name_uk": "UGG Lo Lowmel Black — зимові жіночі уггі з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1371221199711": {
+   "prom_id": 2825226678,
+   "date": "2026-12-07",
+   "rules_version": "names-v6",
+   "model": "Tazz Platform Dark Grey",
+   "source_name_ru": "Tazz Platform Dark Grey",
+   "source_name_uk": null,
+   "name_ru": "UGG Tazz Platform Dark Grey — зимние мужские угги темно-серые",
+   "name_uk": "UGG Tazz Platform Dark Grey — зимові чоловічі уггі темно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1092170159624": {
+   "prom_id": 2856674038,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "2183 Premiata Mick",
+   "source_name_ru": "2183 Premiata Mick 40",
+   "source_name_uk": null,
+   "name_ru": "Premiata Mick — мужские кроссовки",
+   "name_uk": "Premiata Mick — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1839216260535": {
+   "prom_id": 3286100251,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "Зимові чорні лофери із натуральної замші",
+   "source_name_ru": "Зимние черные лоферы из натуральной замши 41 45",
+   "source_name_uk": null,
+   "name_ru": "Лоферы — зимние мужские из натуральной замши черные",
+   "name_uk": "Лофери — зимові чоловічі з натуральної замші чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1839222260537": {
+   "prom_id": 3286100242,
+   "date": "2026-12-07",
+   "rules_version": "ai-v1",
+   "model": "Зимові чорні черевики із натуральної замші",
+   "source_name_ru": "Зимние черные лоферы из натуральной замши 41",
+   "source_name_uk": null,
+   "name_ru": "Ботинки — зимние мужские из натуральной замши черные",
+   "name_uk": "Черевики — зимові чоловічі з натуральної замші чорні",
    "fields": [
     "name_ru",
     "name_uk"
