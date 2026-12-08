@@ -123218,13 +123218,13 @@
   },
   "1283254187514": {
    "prom_id": 3277668751,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
    "model": "UGG Lanah Clog Black Platform",
    "source_name_ru": "UGG Lanah Clog Black Platform 41",
    "source_name_uk": null,
-   "name_ru": "UGG Lanah Clog Black Platform — мужские угги черные",
-   "name_uk": "UGG Lanah Clog Black Platform — чоловічі уггі чорні",
+   "name_ru": "UGG Lanah Clog Black Platform — унисекс угги черные",
+   "name_uk": "UGG Lanah Clog Black Platform — унісекс уггі чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -854599,6 +854599,76 @@
    "source_name_uk": null,
    "name_ru": "New Balance 574 Gray Pink — женские кроссовки с розовым серые",
    "name_uk": "New Balance 574 Gray Pink — жіночі кросівки з рожевим сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1477651213267": {
+   "prom_id": 2914850037,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike Air Zoom Vomero Roam",
+   "source_name_ru": "Nike Air Zoom Vomero Roam 42",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Zoom Vomero Roam — мужские кроссовки",
+   "name_uk": "Nike Air Zoom Vomero Roam — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "939948136690": {
+   "prom_id": 2744763945,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Ugg Lowmel Sneaker Black",
+   "source_name_ru": "Ugg Lowmel Sneaker Black 37",
+   "source_name_uk": null,
+   "name_ru": "UGG Lowmel Sneaker Black — унисекс угги черные",
+   "name_uk": "UGG Lowmel Sneaker Black — унісекс уггі чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1322549193088": {
+   "prom_id": 2798847193,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "UGG Neumel Hybrid Chestnut Beige",
+   "source_name_ru": "UGG Neumel Hybrid Chestnut Beige",
+   "source_name_uk": null,
+   "name_ru": "UGG Neumel Hybrid Chestnut Beige — мужские угги рыже-бежевые",
+   "name_uk": "UGG Neumel Hybrid Chestnut Beige — чоловічі уггі рудо-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "854598121894": {
+   "prom_id": 2763835688,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "UGG Neumel Platform Chukka Black",
+   "source_name_ru": "UGG Neumel Platform Chukka Black 39 41",
+   "source_name_uk": null,
+   "name_ru": "UGG Neumel Platform Chukka Black — мужские угги черные",
+   "name_uk": "UGG Neumel Platform Chukka Black — чоловічі уггі чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1295937189480": {
+   "prom_id": 2769527553,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "UGG Pumped Slide Black",
+   "source_name_ru": "UGG Pumped Slide Black",
+   "source_name_uk": null,
+   "name_ru": "UGG Pumped Slide Black — женские угги черные",
+   "name_uk": "UGG Pumped Slide Black — жіночі уггі чорні",
    "fields": [
     "name_ru",
     "name_uk"
