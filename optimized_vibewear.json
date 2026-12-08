@@ -860371,6 +860371,356 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1856675262852": {
+   "prom_id": 3306425350,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB  Brown White",
+   "source_name_ru": "Nike SB  Brown White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Brown White коричнево-белые",
+   "name_uk": "Кросівки унісекс Nike SB Brown White коричнево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1856676262852": {
+   "prom_id": 3306425351,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB  Brown White",
+   "source_name_ru": "Nike SB  Brown White 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Brown White коричнево-белые",
+   "name_uk": "Кросівки унісекс Nike SB Brown White коричнево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1856677262852": {
+   "prom_id": 3306425352,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB  Brown White",
+   "source_name_ru": "Nike SB  Brown White 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Brown White коричнево-белые",
+   "name_uk": "Кросівки унісекс Nike SB Brown White коричнево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1856678262852": {
+   "prom_id": 3306425353,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB  Brown White",
+   "source_name_ru": "Nike SB  Brown White 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Brown White коричнево-белые",
+   "name_uk": "Кросівки унісекс Nike SB Brown White коричнево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1856679262852": {
+   "prom_id": 3306425354,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB  Brown White",
+   "source_name_ru": "Nike SB  Brown White 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Brown White коричнево-белые",
+   "name_uk": "Кросівки унісекс Nike SB Brown White коричнево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1856664262851": {
+   "prom_id": 3306425345,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Black White Brown",
+   "source_name_ru": "Nike SB Dunk Black White Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1856665262851": {
+   "prom_id": 3306425346,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Black White Brown",
+   "source_name_ru": "Nike SB Dunk Black White Brown 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1856666262851": {
+   "prom_id": 3306425347,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Black White Brown",
+   "source_name_ru": "Nike SB Dunk Black White Brown 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1856667262851": {
+   "prom_id": 3306425348,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Black White Brown",
+   "source_name_ru": "Nike SB Dunk Black White Brown 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1856668262851": {
+   "prom_id": 3306425349,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Black White Brown",
+   "source_name_ru": "Nike SB Dunk Black White Brown 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1857956263064": {
+   "prom_id": 3306425355,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk White",
+   "source_name_ru": "Nike SB Dunk White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk White белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1857957263064": {
+   "prom_id": 3306425356,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk White",
+   "source_name_ru": "Nike SB Dunk White 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk White белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1857958263064": {
+   "prom_id": 3306425357,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk White",
+   "source_name_ru": "Nike SB Dunk White 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk White белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1857959263064": {
+   "prom_id": 3306425358,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk White",
+   "source_name_ru": "Nike SB Dunk White 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk White белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1857960263064": {
+   "prom_id": 3306425359,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk White",
+   "source_name_ru": "Nike SB Dunk White 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk White белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1514393218013": {
+   "prom_id": 3091712113,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Black White",
+   "source_name_ru": "Adidas Terrex Black White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Black White черно-белые",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Black White чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "960434139083": {
+   "prom_id": 3148732134,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Asics Gel Kahana 8 termo Grey/Black",
+   "source_name_ru": "Asics Gel Kahana 8 termo Grey/Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel Kahana 8 Grey Black серо-черные термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel Kahana 8 Grey Black сіро-чорні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1677685239956": {
+   "prom_id": 3148732020,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Termo Black",
+   "source_name_ru": "Asics Gel-Kahana 8 Termo Black 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Kahana 8 Black черные термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-Kahana 8 Black чорні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "913785130274": {
+   "prom_id": 3148725267,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Asics Gell Kahana 8 Black Fur Waterproof",
+   "source_name_ru": "Asics Gell Kahana 8 Black Fur Waterproof 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gell Kahana 8 Black Fur Waterproof черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Asics Gell Kahana 8 Black Fur Waterproof чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "749069107512": {
+   "prom_id": 3148741998,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "DC Stag Grey",
+   "source_name_ru": "DC Stag Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские DC Shoes Stag Grey серые",
+   "name_uk": "Кросівки чоловічі DC Shoes Stag Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "797892114500": {
+   "prom_id": 3304456733,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Reebok Classic",
+   "source_name_ru": "Reebok Classic",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Reebok Classic зимние",
+   "name_uk": "Кросівки чоловічі Reebok Classic зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1330460194326": {
+   "prom_id": 3148725264,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Salomon Elixir Activ Black Fur",
+   "source_name_ru": "Salomon Elixir Activ Black Fur",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon Elixir Activ Black Fur черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Salomon Elixir Activ Black Fur чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1793187254488": {
+   "prom_id": 3229049866,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe GTX Black",
+   "source_name_ru": "The North Face Glenclyffe GTX Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe GTX Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe GTX Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1445025209246": {
+   "prom_id": 3160181932,
+   "date": "2026-12-08",
+   "rules_version": "ai-v1",
+   "model": "Maison Mihara Yasuhiro Blakey OG Sole Canvas Low",
+   "source_name_ru": "Maison Mihara Yasuhiro Blakey OG Sole Canvas Low 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Mihara Yasuhiro Maison Yasuhiro Blakey OG Sole Canvas Low",
+   "name_uk": "Кросівки унісекс Mihara Yasuhiro Maison Yasuhiro Blakey OG Sole Canvas Low",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "734741105412": {
+   "prom_id": 3148739092,
+   "date": "2026-12-08",
+   "rules_version": "ai-v1",
+   "model": "New Balance 574 Black White чорні з білим",
+   "source_name_ru": "New Balance 574 Black White черные с белым 37 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 574 Black White черные с белым",
+   "name_uk": "Кросівки жіночі New Balance 574 Black White чорні з білим",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
