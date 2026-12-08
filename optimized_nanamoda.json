@@ -23776,13 +23776,13 @@
   },
   "945545137318": {
    "prom_id": 3278704824,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 GORE-TEX Black/white",
    "source_name_ru": "Asics Gel-Kahana 8 GORE-TEX Black/white 41",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Kahana 8 Gore-Tex Black White — мужские кроссовки водонепроницаемые черно-белые",
-   "name_uk": "Asics Gel-Kahana 8 Gore-Tex Black White — чоловічі кросівки водонепроникні чорно-білі",
+   "name_ru": "Asics Gel-Kahana 8 Gore-Tex Black White — унисекс кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Gore-Tex Black White — унісекс кросівки водонепроникні чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -23790,13 +23790,13 @@
   },
   "945546137318": {
    "prom_id": 3278704825,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 GORE-TEX Black/white",
    "source_name_ru": "Asics Gel-Kahana 8 GORE-TEX Black/white",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Kahana 8 Gore-Tex Black White — мужские кроссовки водонепроницаемые черно-белые",
-   "name_uk": "Asics Gel-Kahana 8 Gore-Tex Black White — чоловічі кросівки водонепроникні чорно-білі",
+   "name_ru": "Asics Gel-Kahana 8 Gore-Tex Black White — унисекс кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Gore-Tex Black White — унісекс кросівки водонепроникні чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -23804,13 +23804,13 @@
   },
   "945547137318": {
    "prom_id": 3278704826,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 GORE-TEX Black/white",
    "source_name_ru": "Asics Gel-Kahana 8 GORE-TEX Black/white",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Kahana 8 Gore-Tex Black White — мужские кроссовки водонепроницаемые черно-белые",
-   "name_uk": "Asics Gel-Kahana 8 Gore-Tex Black White — чоловічі кросівки водонепроникні чорно-білі",
+   "name_ru": "Asics Gel-Kahana 8 Gore-Tex Black White — унисекс кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Gore-Tex Black White — унісекс кросівки водонепроникні чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -23818,13 +23818,13 @@
   },
   "945548137318": {
    "prom_id": 3278704827,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 GORE-TEX Black/white",
    "source_name_ru": "Asics Gel-Kahana 8 GORE-TEX Black/white",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Kahana 8 Gore-Tex Black White — мужские кроссовки водонепроницаемые черно-белые",
-   "name_uk": "Asics Gel-Kahana 8 Gore-Tex Black White — чоловічі кросівки водонепроникні чорно-білі",
+   "name_ru": "Asics Gel-Kahana 8 Gore-Tex Black White — унисекс кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Gore-Tex Black White — унісекс кросівки водонепроникні чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -23832,13 +23832,13 @@
   },
   "945549137318": {
    "prom_id": 3278704828,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 GORE-TEX Black/white",
    "source_name_ru": "Asics Gel-Kahana 8 GORE-TEX Black/white",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Kahana 8 Gore-Tex Black White — мужские кроссовки водонепроницаемые черно-белые",
-   "name_uk": "Asics Gel-Kahana 8 Gore-Tex Black White — чоловічі кросівки водонепроникні чорно-білі",
+   "name_ru": "Asics Gel-Kahana 8 Gore-Tex Black White — унисекс кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Gore-Tex Black White — унісекс кросівки водонепроникні чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -855047,6 +855047,76 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки — зимние мужские высокие горчичные",
    "name_uk": "Кросівки — зимові чоловічі високі гірчичні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "64297788670": {
+   "prom_id": 2798885588,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Air Jordan Max Aura 4 Black\\White\\Red",
+   "source_name_ru": "Air Jordan Max Aura 4 Black\\White\\Red",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan Max Aura 4 Black\\White\\Red — мужские кроссовки черно-белые",
+   "name_uk": "Air Jordan Max Aura 4 Black\\White\\Red — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "793865113875": {
+   "prom_id": 3290283963,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 95 OG GS 'Neon' 2020",
+   "source_name_ru": "Nike Air Max 95 OG GS 'Neon' 2020",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Max 95 OG GS Neon 2020 — мужские кроссовки",
+   "name_uk": "Nike Air Max 95 OG GS Neon 2020 — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1319155192688": {
+   "prom_id": 2798859791,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "Salomon XT Pu.Re Gore-Tex Grey Mint",
+   "source_name_ru": "Salomon XT Pu.Re Gore-Tex Grey Mint",
+   "source_name_uk": null,
+   "name_ru": "Salomon XT Pu.Re Gore-Tex Grey Mint — мужские кроссовки водонепроницаемые серые",
+   "name_uk": "Salomon XT Pu.Re Gore-Tex Grey Mint — чоловічі кросівки водонепроникні сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1331756194475": {
+   "prom_id": 2798880858,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "The North Face Gore-tex Black",
+   "source_name_ru": "The North Face Gore-tex Black",
+   "source_name_uk": null,
+   "name_ru": "The North Face Gore-Tex Black — мужские кроссовки водонепроницаемые черные",
+   "name_uk": "The North Face Gore-Tex Black — чоловічі кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1348487196701": {
+   "prom_id": 2811570945,
+   "date": "2026-12-08",
+   "rules_version": "names-v6",
+   "model": "2585 UGG Funkarra",
+   "source_name_ru": "2585 UGG Funkarra 36",
+   "source_name_uk": null,
+   "name_ru": "UGG Funkarra — женские угги",
+   "name_uk": "UGG Funkarra — жіночі уггі",
    "fields": [
     "name_ru",
     "name_uk"
