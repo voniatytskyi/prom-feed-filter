@@ -425142,13 +425142,13 @@
   },
   "1348435196696": {
    "prom_id": 3147967507,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
    "model": "2581 UGG Funkette",
    "source_name_ru": "2581 UGG Funkette 39",
    "source_name_uk": null,
-   "name_ru": "Угги женские UGG Funkette",
-   "name_uk": "Уггі жіночі UGG Funkette",
+   "name_ru": "Угги унисекс UGG Funkette",
+   "name_uk": "Уггі унісекс UGG Funkette",
    "fields": [
     "name_ru",
     "name_uk"
@@ -425156,13 +425156,13 @@
   },
   "1348436196696": {
    "prom_id": 3147967508,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
    "model": "2581 UGG Funkette",
    "source_name_ru": "2581 UGG Funkette 40",
    "source_name_uk": null,
-   "name_ru": "Угги женские UGG Funkette",
-   "name_uk": "Уггі жіночі UGG Funkette",
+   "name_ru": "Угги унисекс UGG Funkette",
+   "name_uk": "Уггі унісекс UGG Funkette",
    "fields": [
     "name_ru",
     "name_uk"
@@ -425170,13 +425170,13 @@
   },
   "1348432196696": {
    "prom_id": 3147967357,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
    "model": "2581 UGG Funkette",
    "source_name_ru": "2581 UGG Funkette 36",
    "source_name_uk": null,
-   "name_ru": "Угги женские UGG Funkette",
-   "name_uk": "Уггі жіночі UGG Funkette",
+   "name_ru": "Угги унисекс UGG Funkette",
+   "name_uk": "Уггі унісекс UGG Funkette",
    "fields": [
     "name_ru",
     "name_uk"
@@ -455592,13 +455592,13 @@
   },
   "1086774158722": {
    "prom_id": 3223179093,
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "rules_version": "names-v6",
    "model": "Nike sb Dunk chocolate",
    "source_name_ru": "Nike sb Dunk chocolate 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Sb Dunk Chocolate",
-   "name_uk": "Кросівки жіночі Nike Sb Dunk Chocolate",
+   "name_ru": "Кроссовки унисекс Nike Sb Dunk Chocolate",
+   "name_uk": "Кросівки унісекс Nike Sb Dunk Chocolate",
    "fields": [
     "name_ru",
     "name_uk"
@@ -864749,6 +864749,90 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские Salomon XT-6 Termo",
    "name_uk": "Кросівки чоловічі Salomon XT-6 Termo",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1348437196696": {
+   "prom_id": 3147967509,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "2581 UGG Funkette",
+   "source_name_ru": "Угги женские UGG Funkette 41",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Funkette",
+   "name_uk": "Уггі унісекс UGG Funkette",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "2719248": {
+   "prom_id": 3147943286,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "710 black\\ violet",
+   "source_name_ru": "710 black\\ violet",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 710 black\\ Violet черные",
+   "name_uk": "Кросівки жіночі New Balance 710 black\\ Violet чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "12241211806": {
+   "prom_id": 3147939987,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "Reverce Mesa Orange",
+   "source_name_ru": "Reverce Mesa Orange",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Nike Reverce Mesa Orange оранжевые",
+   "name_uk": "Кросівки жіночі Nike Reverce Mesa Orange помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1406850204421": {
+   "prom_id": 3147968649,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 13 Retro \"Black Flint\"",
+   "source_name_ru": "Nike Air Jordan 13 Retro \"Black Flint\" 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 13 Retro Black Flint черные",
+   "name_uk": "Кросівки чоловічі Air Jordan 13 Retro Black Flint чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "931126132628": {
+   "prom_id": 3147959818,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "1795 Asics Gel-Kahana 8 | Хутро ❄️",
+   "source_name_ru": "1795 Asics Gel-Kahana 8 | Хутро ❄️",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Kahana 8 с мехом зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-Kahana 8 з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1734712247389": {
+   "prom_id": 3173769730,
+   "date": "2026-12-09",
+   "rules_version": "ai-v1",
+   "model": "Numer. Studded Black📦",
+   "source_name_ru": "Numer. Studded Black📦 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Numer. Studded Black черные",
+   "name_uk": "Кросівки жіночі Numer. Studded Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
