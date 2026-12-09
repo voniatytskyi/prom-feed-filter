@@ -97458,13 +97458,13 @@
   },
   "1513342217900": {
    "prom_id": 3296832592,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
    "model": "Nike SB Dunk sail brown",
    "source_name_ru": "Nike SB Dunk sail brown",
    "source_name_uk": null,
-   "name_ru": "Nike SB Dunk Sail Brown — мужские кроссовки коричневые",
-   "name_uk": "Nike SB Dunk Sail Brown — чоловічі кросівки коричневі",
+   "name_ru": "Nike SB Dunk Sail Brown — унисекс кроссовки коричневые",
+   "name_uk": "Nike SB Dunk Sail Brown — унісекс кросівки коричневі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -123918,13 +123918,13 @@
   },
   "1828417259083": {
    "prom_id": 3274367924,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
    "model": "UGG Lowmel Fur Caramel",
    "source_name_ru": "UGG Lowmel Fur Caramel 37 38",
    "source_name_uk": null,
-   "name_ru": "UGG Lowmel Fur Caramel — зимние женские угги с мехом",
-   "name_uk": "UGG Lowmel Fur Caramel — зимові жіночі уггі з хутром",
+   "name_ru": "UGG Lowmel Fur Caramel — зимние унисекс угги с мехом",
+   "name_uk": "UGG Lowmel Fur Caramel — зимові унісекс уггі з хутром",
    "fields": [
     "name_ru",
     "name_uk"
@@ -123932,13 +123932,13 @@
   },
   "1828418259083": {
    "prom_id": 3274367925,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
    "model": "UGG Lowmel Fur Caramel",
    "source_name_ru": "UGG Lowmel Fur Caramel",
    "source_name_uk": null,
-   "name_ru": "UGG Lowmel Fur Caramel — зимние женские угги с мехом",
-   "name_uk": "UGG Lowmel Fur Caramel — зимові жіночі уггі з хутром",
+   "name_ru": "UGG Lowmel Fur Caramel — зимние унисекс угги с мехом",
+   "name_uk": "UGG Lowmel Fur Caramel — зимові унісекс уггі з хутром",
    "fields": [
     "name_ru",
     "name_uk"
@@ -123946,13 +123946,13 @@
   },
   "1828419259083": {
    "prom_id": 3274367926,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
    "model": "UGG Lowmel Fur Caramel",
    "source_name_ru": "UGG Lowmel Fur Caramel 37 40",
    "source_name_uk": null,
-   "name_ru": "UGG Lowmel Fur Caramel — зимние женские угги с мехом",
-   "name_uk": "UGG Lowmel Fur Caramel — зимові жіночі уггі з хутром",
+   "name_ru": "UGG Lowmel Fur Caramel — зимние унисекс угги с мехом",
+   "name_uk": "UGG Lowmel Fur Caramel — зимові унісекс уггі з хутром",
    "fields": [
     "name_ru",
     "name_uk"
@@ -858183,6 +858183,132 @@
    "source_name_uk": null,
    "name_ru": "UGG Classic Ultra Mini Platform Fur Beige — зимние унисекс угги с мехом бежевые",
    "name_uk": "UGG Classic Ultra Mini Platform Fur Beige — зимові унісекс уггі з хутром бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1820507258054": {
+   "prom_id": 3263259346,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex",
+   "source_name_ru": "New Balance 9060 | Gore-Tex 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо",
+   "name_uk": "New Balance 9060 Gore-Tex — зимові унісекс кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "886915126620": {
+   "prom_id": 3170338042,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Terra Antarktik GORE-TEX Juniper Fog",
+   "source_name_ru": "Nike ACG Terra Antarktik GORE-TEX Juniper Fog",
+   "source_name_uk": null,
+   "name_ru": "Nike ACG Terra Antarktik Gore-Tex Juniper Fog — мужские кроссовки водонепроницаемые",
+   "name_uk": "Nike ACG Terra Antarktik Gore-Tex Juniper Fog — чоловічі кросівки водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1283552187595": {
+   "prom_id": 2763841040,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo 96 Beige Brown",
+   "source_name_ru": "Nike Air More Uptempo 96 Beige Brown 37 38",
+   "source_name_uk": null,
+   "name_ru": "Nike Air More Uptempo 96 Beige Brown — женские кроссовки бежево-коричневые",
+   "name_uk": "Nike Air More Uptempo 96 Beige Brown — жіночі кросівки бежево-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1098941160728": {
+   "prom_id": 2763841037,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo Pink Foam",
+   "source_name_ru": "Nike Air More Uptempo Pink Foam 39",
+   "source_name_uk": null,
+   "name_ru": "Nike Air More Uptempo Pink Foam — женские кроссовки розовые",
+   "name_uk": "Nike Air More Uptempo Pink Foam — жіночі кросівки рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1247458182507": {
+   "prom_id": 2744609450,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo White Black",
+   "source_name_ru": "Nike Air More Uptempo White Black 36 38",
+   "source_name_uk": null,
+   "name_ru": "Nike Air More Uptempo White Black — женские кроссовки бело-черные",
+   "name_uk": "Nike Air More Uptempo White Black — жіночі кросівки біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1247460182507": {
+   "prom_id": 2798921186,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo White Black",
+   "source_name_ru": "Nike Air More Uptempo White Black 40",
+   "source_name_uk": null,
+   "name_ru": "Nike Air More Uptempo White Black — женские кроссовки бело-черные",
+   "name_uk": "Nike Air More Uptempo White Black — жіночі кросівки біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "777906111731": {
+   "prom_id": 3118410823,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "NK V2K Runtekk beige",
+   "source_name_ru": "NK V2K Runtekk beige 38",
+   "source_name_uk": null,
+   "name_ru": "Nike NK V2K Runtekk Beige — женские кроссовки бежевые",
+   "name_uk": "Nike NK V2K Runtekk Beige — жіночі кросівки бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1833412259821": {
+   "prom_id": 3280049876,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "Puma Speedcat OG",
+   "source_name_ru": "Puma Speedcat OG",
+   "source_name_uk": null,
+   "name_ru": "Puma Speedcat OG — женские кроссовки",
+   "name_uk": "Puma Speedcat OG — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1818775257843": {
+   "prom_id": 3263179651,
+   "date": "2026-12-09",
+   "rules_version": "ai-v1",
+   "model": "MOERUN ХУТРО",
+   "source_name_ru": "Кроссовки Moerun — мужские с мехом 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки Moerun — мужские с мехом",
+   "name_uk": "Кросівки Moerun — чоловічі з хутром",
    "fields": [
     "name_ru",
     "name_uk"
