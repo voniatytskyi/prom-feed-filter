@@ -858313,6 +858313,48 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1331131194402": {
+   "prom_id": 2798929883,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Fur  • Black •",
+   "source_name_ru": "New Balance 9060 | Fur  • Black • 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Fur Black — зимние унисекс кроссовки с мехом черные",
+   "name_uk": "New Balance 9060 Fur Black — зимові унісекс кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "798427114574": {
+   "prom_id": 2659688484,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "Salomon Goretex",
+   "source_name_ru": "Salomon Goretex 45",
+   "source_name_uk": null,
+   "name_ru": "Salomon Gore-Tex — зимние мужские кроссовки водонепроницаемые",
+   "name_uk": "Salomon Gore-Tex — зимові чоловічі кросівки водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1795387254758": {
+   "prom_id": 3230231353,
+   "date": "2026-12-09",
+   "rules_version": "ai-v1",
+   "model": "Salomon XT-6 TERMO",
+   "source_name_ru": "Salomon XT-6 Termo — мужские кроссовки 43",
+   "source_name_uk": null,
+   "name_ru": "Salomon XT-6 Termo — мужские кроссовки",
+   "name_uk": "Salomon XT-6 Termo — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
