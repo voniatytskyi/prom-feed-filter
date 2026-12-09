@@ -858355,6 +858355,76 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1406850204421": {
+   "prom_id": 3084582406,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 13 Retro \"Black Flint\"",
+   "source_name_ru": "Nike Air Jordan 13 Retro \"Black Flint\" 41",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 13 Retro Black Flint — мужские кроссовки черные",
+   "name_uk": "Air Jordan 13 Retro Black Flint — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "931126132628": {
+   "prom_id": 2744716608,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "1795 Asics Gel-Kahana 8 | Хутро ❄️",
+   "source_name_ru": "1795 Asics Gel-Kahana 8 | Хутро ❄️",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 — зимние мужские кроссовки с мехом",
+   "name_uk": "Asics Gel-Kahana 8 — зимові чоловічі кросівки з хутром",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "2719248": {
+   "prom_id": 2744568096,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "710 black\\ violet",
+   "source_name_ru": "710 black\\ violet",
+   "source_name_uk": null,
+   "name_ru": "New Balance 710 black\\ Violet — женские кроссовки черные",
+   "name_uk": "New Balance 710 black\\ Violet — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "12241211806": {
+   "prom_id": 2744524721,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "Reverce Mesa Orange",
+   "source_name_ru": "Reverce Mesa Orange",
+   "source_name_uk": null,
+   "name_ru": "Nike Reverce Mesa Orange — женские кроссовки оранжевые",
+   "name_uk": "Nike Reverce Mesa Orange — жіночі кросівки помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1734712247389": {
+   "prom_id": 3173762523,
+   "date": "2026-12-09",
+   "rules_version": "ai-v1",
+   "model": "Numer. Studded Black📦",
+   "source_name_ru": "Numer. Studded Black📦 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки Numer. Studded Black — женские черные",
+   "name_uk": "Кросівки Numer. Studded Black — жіночі чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
