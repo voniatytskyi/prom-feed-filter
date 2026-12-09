@@ -840438,7 +840438,7 @@
   },
   "1418591205821": {
    "prom_id": 3166057341,
-   "date": "2026-12-06",
+   "date": "2026-12-09",
    "rules_version": "ai-v1",
    "model": "Moon Boot White",
    "source_name_ru": "Moon Boot White 39-41",
@@ -863811,6 +863811,818 @@
    "source_name_uk": null,
    "name_ru": "Дутики унисекс Moon Boot White белые",
    "name_uk": "Дутики унісекс Moon Boot White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1808139256508": {
+   "prom_id": 3248235353,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "Vans Sk8-Hi MTE-3 Fur W All Black",
+   "source_name_ru": "Vans Sk8-Hi MTE-3 Fur W All Black 41",
+   "source_name_uk": null,
+   "name_ru": "Кеды женские Vans Sk8-Hi MTE-3 Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кеди жіночі Vans Sk8-Hi MTE-3 Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858935263219": {
+   "prom_id": 3308477070,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Black White Grey",
+   "source_name_ru": "New Balance 9060 W Black White Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Black White Grey черно-белые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Black White Grey чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858936263219": {
+   "prom_id": 3308477071,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Black White Grey",
+   "source_name_ru": "New Balance 9060 W Black White Grey 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Black White Grey черно-белые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Black White Grey чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858937263219": {
+   "prom_id": 3308477072,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Black White Grey",
+   "source_name_ru": "New Balance 9060 W Black White Grey 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Black White Grey черно-белые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Black White Grey чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858938263219": {
+   "prom_id": 3308477073,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Black White Grey",
+   "source_name_ru": "New Balance 9060 W Black White Grey 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Black White Grey черно-белые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Black White Grey чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858939263219": {
+   "prom_id": 3308477074,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Black White Grey",
+   "source_name_ru": "New Balance 9060 W Black White Grey 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Black White Grey черно-белые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Black White Grey чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858911263215": {
+   "prom_id": 3308477060,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Grey Black Beige",
+   "source_name_ru": "New Balance 9060 W Grey Black Beige",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Grey Black Beige серо-черные",
+   "name_uk": "Кросівки жіночі New Balance 9060 Grey Black Beige сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858912263215": {
+   "prom_id": 3308477061,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Grey Black Beige",
+   "source_name_ru": "New Balance 9060 W Grey Black Beige 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Grey Black Beige серо-черные",
+   "name_uk": "Кросівки жіночі New Balance 9060 Grey Black Beige сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858913263215": {
+   "prom_id": 3308477062,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Grey Black Beige",
+   "source_name_ru": "New Balance 9060 W Grey Black Beige 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Grey Black Beige серо-черные",
+   "name_uk": "Кросівки жіночі New Balance 9060 Grey Black Beige сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858914263215": {
+   "prom_id": 3308477063,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Grey Black Beige",
+   "source_name_ru": "New Balance 9060 W Grey Black Beige 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Grey Black Beige серо-черные",
+   "name_uk": "Кросівки жіночі New Balance 9060 Grey Black Beige сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858915263215": {
+   "prom_id": 3308477064,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Grey Black Beige",
+   "source_name_ru": "New Balance 9060 W Grey Black Beige 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Grey Black Beige серо-черные",
+   "name_uk": "Кросівки жіночі New Balance 9060 Grey Black Beige сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858900263214": {
+   "prom_id": 3308477055,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Light Grey Beige",
+   "source_name_ru": "New Balance 9060 W Light Grey Beige",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Light Grey Beige светло-серые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Light Grey Beige світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858901263214": {
+   "prom_id": 3308477056,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Light Grey Beige",
+   "source_name_ru": "New Balance 9060 W Light Grey Beige 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Light Grey Beige светло-серые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Light Grey Beige світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858902263214": {
+   "prom_id": 3308477057,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Light Grey Beige",
+   "source_name_ru": "New Balance 9060 W Light Grey Beige 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Light Grey Beige светло-серые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Light Grey Beige світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858903263214": {
+   "prom_id": 3308477058,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Light Grey Beige",
+   "source_name_ru": "New Balance 9060 W Light Grey Beige 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Light Grey Beige светло-серые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Light Grey Beige світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858904263214": {
+   "prom_id": 3308477059,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Light Grey Beige",
+   "source_name_ru": "New Balance 9060 W Light Grey Beige 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Light Grey Beige светло-серые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Light Grey Beige світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858923263217": {
+   "prom_id": 3308477065,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Shadow Grey",
+   "source_name_ru": "New Balance 9060 W Shadow Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Shadow Grey серые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Shadow Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858924263217": {
+   "prom_id": 3308477066,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Shadow Grey",
+   "source_name_ru": "New Balance 9060 W Shadow Grey 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Shadow Grey серые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Shadow Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858925263217": {
+   "prom_id": 3308477067,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Shadow Grey",
+   "source_name_ru": "New Balance 9060 W Shadow Grey 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Shadow Grey серые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Shadow Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858926263217": {
+   "prom_id": 3308477068,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Shadow Grey",
+   "source_name_ru": "New Balance 9060 W Shadow Grey 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Shadow Grey серые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Shadow Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858927263217": {
+   "prom_id": 3308477069,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Shadow Grey",
+   "source_name_ru": "New Balance 9060 W Shadow Grey 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Shadow Grey серые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Shadow Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858867263209": {
+   "prom_id": 3308477050,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Joe Freshgoods W Grey White Black",
+   "source_name_ru": "New Balance 9060 x Joe Freshgoods W Grey White Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 x Joe Freshgoods Grey White Black серо-белые",
+   "name_uk": "Кросівки жіночі New Balance 9060 x Joe Freshgoods Grey White Black сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858868263209": {
+   "prom_id": 3308477051,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Joe Freshgoods W Grey White Black",
+   "source_name_ru": "New Balance 9060 x Joe Freshgoods W Grey White Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 x Joe Freshgoods Grey White Black серо-белые",
+   "name_uk": "Кросівки жіночі New Balance 9060 x Joe Freshgoods Grey White Black сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858869263209": {
+   "prom_id": 3308477052,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Joe Freshgoods W Grey White Black",
+   "source_name_ru": "New Balance 9060 x Joe Freshgoods W Grey White Black 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 x Joe Freshgoods Grey White Black серо-белые",
+   "name_uk": "Кросівки жіночі New Balance 9060 x Joe Freshgoods Grey White Black сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858870263209": {
+   "prom_id": 3308477053,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Joe Freshgoods W Grey White Black",
+   "source_name_ru": "New Balance 9060 x Joe Freshgoods W Grey White Black 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 x Joe Freshgoods Grey White Black серо-белые",
+   "name_uk": "Кросівки жіночі New Balance 9060 x Joe Freshgoods Grey White Black сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858871263209": {
+   "prom_id": 3308477054,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Joe Freshgoods W Grey White Black",
+   "source_name_ru": "New Balance 9060 x Joe Freshgoods W Grey White Black 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 x Joe Freshgoods Grey White Black серо-белые",
+   "name_uk": "Кросівки жіночі New Balance 9060 x Joe Freshgoods Grey White Black сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1262350184569": {
+   "prom_id": 3148759773,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "Merrell Ice Cap Moc 2 Black Orange Gore Tex",
+   "source_name_ru": "Merrell Ice Cap Moc 2 Black Orange Gore Tex",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Ice Cap Moc 2 Black Orange Gore-Tex черно-оранжевые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Merrell Ice Cap Moc 2 Black Orange Gore-Tex чорно-помаранчеві водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858838263206": {
+   "prom_id": 3308485890,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Black Gore Tex, термо",
+   "source_name_ru": "New Balance 530 Black Gore Tex, термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 530 Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 530 Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858840263206": {
+   "prom_id": 3308485891,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Black Gore Tex, термо",
+   "source_name_ru": "New Balance 530 Black Gore Tex, термо 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 530 Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 530 Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858841263206": {
+   "prom_id": 3308485892,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Black Gore Tex, термо",
+   "source_name_ru": "New Balance 530 Black Gore Tex, термо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 530 Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 530 Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858842263206": {
+   "prom_id": 3308485893,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Black Gore Tex, термо",
+   "source_name_ru": "New Balance 530 Black Gore Tex, термо 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 530 Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 530 Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858843263206": {
+   "prom_id": 3308485894,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Black Gore Tex, термо",
+   "source_name_ru": "New Balance 530 Black Gore Tex, термо 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 530 Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 530 Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858849263207": {
+   "prom_id": 3308485884,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Grey Gore Tex, термо",
+   "source_name_ru": "New Balance 530 Grey Gore Tex, термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 530 Grey Gore-Tex серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 530 Grey Gore-Tex сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858850263207": {
+   "prom_id": 3308485885,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Grey Gore Tex, термо",
+   "source_name_ru": "New Balance 530 Grey Gore Tex, термо 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 530 Grey Gore-Tex серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 530 Grey Gore-Tex сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858851263207": {
+   "prom_id": 3308485886,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Grey Gore Tex, термо",
+   "source_name_ru": "New Balance 530 Grey Gore Tex, термо 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 530 Grey Gore-Tex серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 530 Grey Gore-Tex сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858852263207": {
+   "prom_id": 3308485887,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Grey Gore Tex, термо",
+   "source_name_ru": "New Balance 530 Grey Gore Tex, термо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 530 Grey Gore-Tex серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 530 Grey Gore-Tex сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858853263207": {
+   "prom_id": 3308485888,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Grey Gore Tex, термо",
+   "source_name_ru": "New Balance 530 Grey Gore Tex, термо 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 530 Grey Gore-Tex серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 530 Grey Gore-Tex сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858854263207": {
+   "prom_id": 3308485889,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Grey Gore Tex, термо",
+   "source_name_ru": "New Balance 530 Grey Gore Tex, термо 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 530 Grey Gore-Tex серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 530 Grey Gore-Tex сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858860263208": {
+   "prom_id": 3308477045,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Grey Black Beige",
+   "source_name_ru": "New Balance 9060 M Grey Black Beige",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Grey Black Beige серо-черные",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Grey Black Beige сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858861263208": {
+   "prom_id": 3308477046,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Grey Black Beige",
+   "source_name_ru": "New Balance 9060 M Grey Black Beige 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Grey Black Beige серо-черные",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Grey Black Beige сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858862263208": {
+   "prom_id": 3308477047,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Grey Black Beige",
+   "source_name_ru": "New Balance 9060 M Grey Black Beige 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Grey Black Beige серо-черные",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Grey Black Beige сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858863263208": {
+   "prom_id": 3308477048,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Grey Black Beige",
+   "source_name_ru": "New Balance 9060 M Grey Black Beige 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Grey Black Beige серо-черные",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Grey Black Beige сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858864263208": {
+   "prom_id": 3308477049,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Grey Black Beige",
+   "source_name_ru": "New Balance 9060 M Grey Black Beige 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Grey Black Beige серо-черные",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Grey Black Beige сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858760263199": {
+   "prom_id": 3308477040,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Light Grey Beige",
+   "source_name_ru": "New Balance 9060 M Light Grey Beige",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Light Grey Beige светло-серые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Light Grey Beige світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858761263199": {
+   "prom_id": 3308477041,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Light Grey Beige",
+   "source_name_ru": "New Balance 9060 M Light Grey Beige 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Light Grey Beige светло-серые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Light Grey Beige світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858762263199": {
+   "prom_id": 3308477042,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Light Grey Beige",
+   "source_name_ru": "New Balance 9060 M Light Grey Beige 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Light Grey Beige светло-серые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Light Grey Beige світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858763263199": {
+   "prom_id": 3308477043,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Light Grey Beige",
+   "source_name_ru": "New Balance 9060 M Light Grey Beige 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Light Grey Beige светло-серые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Light Grey Beige світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858764263199": {
+   "prom_id": 3308477044,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Light Grey Beige",
+   "source_name_ru": "New Balance 9060 M Light Grey Beige 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Light Grey Beige светло-серые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Light Grey Beige світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858749263198": {
+   "prom_id": 3308477035,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Joe Freshgoods M Grey White Black",
+   "source_name_ru": "New Balance 9060 x Joe Freshgoods M Grey White Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 x Joe Freshgoods Grey White Black серо-белые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 x Joe Freshgoods Grey White Black сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858750263198": {
+   "prom_id": 3308477036,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Joe Freshgoods M Grey White Black",
+   "source_name_ru": "New Balance 9060 x Joe Freshgoods M Grey White Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 x Joe Freshgoods Grey White Black серо-белые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 x Joe Freshgoods Grey White Black сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858751263198": {
+   "prom_id": 3308477037,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Joe Freshgoods M Grey White Black",
+   "source_name_ru": "New Balance 9060 x Joe Freshgoods M Grey White Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 x Joe Freshgoods Grey White Black серо-белые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 x Joe Freshgoods Grey White Black сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858752263198": {
+   "prom_id": 3308477038,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Joe Freshgoods M Grey White Black",
+   "source_name_ru": "New Balance 9060 x Joe Freshgoods M Grey White Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 x Joe Freshgoods Grey White Black серо-белые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 x Joe Freshgoods Grey White Black сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858753263198": {
+   "prom_id": 3308477039,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Joe Freshgoods M Grey White Black",
+   "source_name_ru": "New Balance 9060 x Joe Freshgoods M Grey White Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 x Joe Freshgoods Grey White Black серо-белые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 x Joe Freshgoods Grey White Black сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858723263196": {
+   "prom_id": 3308482848,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Beige",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Beige",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Beige бежевые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Beige бежеві з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858724263196": {
+   "prom_id": 3308482849,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Beige",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Beige 38",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Beige бежевые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Beige бежеві з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858725263196": {
+   "prom_id": 3308482850,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Beige",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Beige 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Beige бежевые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Beige бежеві з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858726263196": {
+   "prom_id": 3308482851,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Beige",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Beige 40",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Beige бежевые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Beige бежеві з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1858727263196": {
+   "prom_id": 3308482852,
+   "date": "2026-12-09",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Beige",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Beige 41",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Beige бежевые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Beige бежеві з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
