@@ -26310,13 +26310,13 @@
   },
   "1785932253635": {
    "prom_id": 3278811008,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Pickax",
    "source_name_ru": "Asics Gel-Pickax 38",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Pickax — женские кроссовки",
-   "name_uk": "Asics Gel-Pickax — жіночі кросівки",
+   "name_ru": "Asics Gel-Pickax — унисекс кроссовки",
+   "name_uk": "Asics Gel-Pickax — унісекс кросівки",
    "fields": [
     "name_ru",
     "name_uk"
@@ -60386,13 +60386,13 @@
   },
   "1827912259012": {
    "prom_id": 3270748580,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "New Balance 9060 | Gore-Tex",
    "source_name_ru": "New Balance 9060 | Gore-Tex 43",
    "source_name_uk": null,
-   "name_ru": "New Balance 9060 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
-   "name_uk": "New Balance 9060 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "name_ru": "New Balance 9060 Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо",
+   "name_uk": "New Balance 9060 Gore-Tex — зимові унісекс кросівки водонепроникні термо",
    "fields": [
     "name_ru",
     "name_uk"
@@ -60400,13 +60400,13 @@
   },
   "1827913259012": {
    "prom_id": 3270748581,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "New Balance 9060 | Gore-Tex",
    "source_name_ru": "New Balance 9060 | Gore-Tex 44",
    "source_name_uk": null,
-   "name_ru": "New Balance 9060 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
-   "name_uk": "New Balance 9060 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "name_ru": "New Balance 9060 Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо",
+   "name_uk": "New Balance 9060 Gore-Tex — зимові унісекс кросівки водонепроникні термо",
    "fields": [
     "name_ru",
     "name_uk"
@@ -60428,13 +60428,13 @@
   },
   "1827924259013": {
    "prom_id": 3270748593,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "New Balance 9060 | Gore-Tex",
    "source_name_ru": "New Balance 9060 | Gore-Tex",
    "source_name_uk": null,
-   "name_ru": "New Balance 9060 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
-   "name_uk": "New Balance 9060 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "name_ru": "New Balance 9060 Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо",
+   "name_uk": "New Balance 9060 Gore-Tex — зимові унісекс кросівки водонепроникні термо",
    "fields": [
     "name_ru",
     "name_uk"
@@ -859051,6 +859051,20 @@
    "source_name_uk": null,
    "name_ru": "New Balance 9060 — мужские кроссовки термо",
    "name_uk": "New Balance 9060 — чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1785934253635": {
+   "prom_id": 3278811009,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax",
+   "source_name_ru": "Asics Gel-Pickax — женские кроссовки 40",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax — унисекс кроссовки",
+   "name_uk": "Asics Gel-Pickax — унісекс кросівки",
    "fields": [
     "name_ru",
     "name_uk"
