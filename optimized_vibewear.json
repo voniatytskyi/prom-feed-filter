@@ -54674,13 +54674,13 @@
   },
   "1297630189752": {
    "prom_id": 3234262492,
-   "date": "2026-12-07",
+   "date": "2026-12-10",
    "rules_version": "names-v6",
    "model": "Nike Lunar Force 1 Low Acronym Black White",
    "source_name_ru": "Nike Lunar Force 1 Low Acronym Black White 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Nike Lunar Force 1 Low Acronym Black White черно-белые",
-   "name_uk": "Кросівки унісекс Nike Lunar Force 1 Low Acronym Black White чорно-білі",
+   "name_ru": "Кроссовки женские Nike Lunar Force 1 Low Acronym Black White черно-белые",
+   "name_uk": "Кросівки жіночі Nike Lunar Force 1 Low Acronym Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -231424,7 +231424,7 @@
   },
   "832652119127": {
    "prom_id": 3147956025,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "rules_version": "ai-v1",
    "model": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020",
    "source_name_ru": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020 41",
@@ -340246,7 +340246,7 @@
   },
   "1594196228192": {
    "prom_id": 3147938397,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "rules_version": "ai-v1",
    "model": "Sandals Black",
    "source_name_ru": "Sandals Black 36",
@@ -389371,8 +389371,8 @@
    ]
   },
   "1734137247305": {
-   "prom_id": 3199858182,
-   "date": "2026-12-07",
+   "prom_id": 3309839633,
+   "date": "2026-12-10",
    "rules_version": "names-v6",
    "model": "New Balance 574 Winter Suede Haki",
    "source_name_ru": "New Balance 574 Winter Suede Haki 42",
@@ -447752,7 +447752,7 @@
   },
   "1084803158429": {
    "prom_id": 3147963195,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "rules_version": "ai-v1",
    "model": "2161 New Balance Terrace Mule",
    "source_name_ru": "2161 New Balance Terrace Mule 37",
@@ -865085,6 +865085,398 @@
    "source_name_uk": null,
    "name_ru": "Угги женские UGG Lowmel Sneaker Beige бежевые",
    "name_uk": "Уггі жіночі UGG Lowmel Sneaker Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "910870129893": {
+   "prom_id": 3309787873,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica II Edge Blue",
+   "source_name_ru": "Reebok Zig Kinetica II Edge Blue",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Reebok Zig Kinetica II Edge Blue синие",
+   "name_uk": "Кросівки чоловічі Reebok Zig Kinetica II Edge Blue сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1440964208734": {
+   "prom_id": 3309748064,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "UGG Lowmel Lo 'Campfire'",
+   "source_name_ru": "UGG Lowmel Lo 'Campfire'",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Lowmel Lo Campfire",
+   "name_uk": "Уггі жіночі UGG Lowmel Lo Campfire",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "30552337819": {
+   "prom_id": 3270703053,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan Retro 4 Ma Maniere Beige Brown",
+   "source_name_ru": "Nike Air Jordan Retro 4 Ma Maniere Beige Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan Retro 4 Ma Maniere Beige Brown бежево-коричневые",
+   "name_uk": "Кросівки жіночі Air Jordan Retro 4 Ma Maniere Beige Brown бежево-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1627697232606": {
+   "prom_id": 3309825942,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’",
+   "source_name_ru": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Golden Goose Super-Star Bordeaux Glitter Dream Makers",
+   "name_uk": "Кросівки жіночі Golden Goose Super-Star Bordeaux Glitter Dream Makers",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1627698232606": {
+   "prom_id": 3309825943,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’",
+   "source_name_ru": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’ 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Golden Goose Super-Star Bordeaux Glitter Dream Makers",
+   "name_uk": "Кросівки жіночі Golden Goose Super-Star Bordeaux Glitter Dream Makers",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1627699232606": {
+   "prom_id": 3309825944,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’",
+   "source_name_ru": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’ 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Golden Goose Super-Star Bordeaux Glitter Dream Makers",
+   "name_uk": "Кросівки жіночі Golden Goose Super-Star Bordeaux Glitter Dream Makers",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1627700232606": {
+   "prom_id": 3309825945,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’",
+   "source_name_ru": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’ 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Golden Goose Super-Star Bordeaux Glitter Dream Makers",
+   "name_uk": "Кросівки жіночі Golden Goose Super-Star Bordeaux Glitter Dream Makers",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1627701232606": {
+   "prom_id": 3309826110,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’",
+   "source_name_ru": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’ 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Golden Goose Super-Star Bordeaux Glitter Dream Makers",
+   "name_uk": "Кросівки жіночі Golden Goose Super-Star Bordeaux Glitter Dream Makers",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1793027254468": {
+   "prom_id": 3309777909,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "5 Wolf Grey",
+   "source_name_ru": "5 Wolf Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Jordan 5 Wolf Grey серые",
+   "name_uk": "Кросівки жіночі Jordan 5 Wolf Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1793029254468": {
+   "prom_id": 3309777911,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "5 Wolf Grey",
+   "source_name_ru": "5 Wolf Grey 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Jordan 5 Wolf Grey серые",
+   "name_uk": "Кросівки жіночі Jordan 5 Wolf Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1793031254468": {
+   "prom_id": 3309777912,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "5 Wolf Grey",
+   "source_name_ru": "5 Wolf Grey 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Jordan 5 Wolf Grey серые",
+   "name_uk": "Кросівки жіночі Jordan 5 Wolf Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1793028254468": {
+   "prom_id": 3309777910,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "5 Wolf Grey",
+   "source_name_ru": "5 Wolf Grey 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Jordan 5 Wolf Grey серые",
+   "name_uk": "Кросівки жіночі Jordan 5 Wolf Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "872904124479": {
+   "prom_id": 3309737651,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Air Jordan 4 White Thunder",
+   "source_name_ru": "Air Jordan 4 White Thunder",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Air Jordan 4 White Thunder белые",
+   "name_uk": "Кросівки унісекс Air Jordan 4 White Thunder білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "872905124479": {
+   "prom_id": 3309737652,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Air Jordan 4 White Thunder",
+   "source_name_ru": "Air Jordan 4 White Thunder 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Air Jordan 4 White Thunder белые",
+   "name_uk": "Кросівки унісекс Air Jordan 4 White Thunder білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "872906124479": {
+   "prom_id": 3309737653,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Air Jordan 4 White Thunder",
+   "source_name_ru": "Air Jordan 4 White Thunder 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Air Jordan 4 White Thunder белые",
+   "name_uk": "Кросівки унісекс Air Jordan 4 White Thunder білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "872907124479": {
+   "prom_id": 3309737654,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Air Jordan 4 White Thunder",
+   "source_name_ru": "Air Jordan 4 White Thunder 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Air Jordan 4 White Thunder белые",
+   "name_uk": "Кросівки унісекс Air Jordan 4 White Thunder білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "872908124479": {
+   "prom_id": 3309737655,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Air Jordan 4 White Thunder",
+   "source_name_ru": "Air Jordan 4 White Thunder 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Air Jordan 4 White Thunder белые",
+   "name_uk": "Кросівки унісекс Air Jordan 4 White Thunder білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "872909124479": {
+   "prom_id": 3309737656,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Air Jordan 4 White Thunder",
+   "source_name_ru": "Air Jordan 4 White Thunder 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Air Jordan 4 White Thunder белые",
+   "name_uk": "Кросівки унісекс Air Jordan 4 White Thunder білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "872910124479": {
+   "prom_id": 3309737657,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Air Jordan 4 White Thunder",
+   "source_name_ru": "Air Jordan 4 White Thunder 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Air Jordan 4 White Thunder белые",
+   "name_uk": "Кросівки унісекс Air Jordan 4 White Thunder білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "872911124479": {
+   "prom_id": 3309737658,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Air Jordan 4 White Thunder",
+   "source_name_ru": "Air Jordan 4 White Thunder 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Air Jordan 4 White Thunder белые",
+   "name_uk": "Кросівки унісекс Air Jordan 4 White Thunder білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "872912124479": {
+   "prom_id": 3309737659,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Air Jordan 4 White Thunder",
+   "source_name_ru": "Air Jordan 4 White Thunder 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Air Jordan 4 White Thunder белые",
+   "name_uk": "Кросівки унісекс Air Jordan 4 White Thunder білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1257611183946": {
+   "prom_id": 3309787876,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Hoka Skyline-Float X Gore-Tex Black White",
+   "source_name_ru": "Hoka Skyline-Float X Gore-Tex Black White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Hoka Skyline-Float X Gore-Tex Black White черно-белые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Hoka Skyline-Float X Gore-Tex Black White чорно-білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1344094196162": {
+   "prom_id": 3309787877,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Air Zoom Gaiadone  Gtx Gore-Tex Winter Fur",
+   "source_name_ru": "Nike ACG Air Zoom Gaiadone  Gtx Gore-Tex Winter Fur",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike ACG Air Zoom Gaiadone GTX Gore-Tex Winter Fur водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Nike ACG Air Zoom Gaiadone GTX Gore-Tex Winter Fur водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "910906129898": {
+   "prom_id": 3309787874,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica Mid II Edge GORE TEX   All Black",
+   "source_name_ru": "Reebok Zig Kinetica Mid II Edge GORE TEX   All Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Reebok Zig Kinetica Mid II Edge Gore-Tex All Black черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Reebok Zig Kinetica Mid II Edge Gore-Tex All Black чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "910907129898": {
+   "prom_id": 3309787875,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica Mid II Edge GORE TEX   All Black",
+   "source_name_ru": "Reebok Zig Kinetica Mid II Edge GORE TEX   All Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Reebok Zig Kinetica Mid II Edge Gore-Tex All Black черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Reebok Zig Kinetica Mid II Edge Gore-Tex All Black чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1825902258754": {
+   "prom_id": 3269722602,
+   "date": "2026-12-10",
+   "rules_version": "ai-v1",
+   "model": "9060 ТЕРМО",
+   "source_name_ru": "9060 ТЕРМО 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 термо",
+   "name_uk": "Кросівки чоловічі New Balance 9060 термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1825904258754": {
+   "prom_id": 3269722604,
+   "date": "2026-12-10",
+   "rules_version": "ai-v1",
+   "model": "9060 ТЕРМО",
+   "source_name_ru": "9060 ТЕРМО 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 термо",
+   "name_uk": "Кросівки чоловічі New Balance 9060 термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1825906258754": {
+   "prom_id": 3269722606,
+   "date": "2026-12-10",
+   "rules_version": "ai-v1",
+   "model": "9060 ТЕРМО",
+   "source_name_ru": "9060 ТЕРМО 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 термо",
+   "name_uk": "Кросівки чоловічі New Balance 9060 термо",
    "fields": [
     "name_ru",
     "name_uk"
