@@ -504732,7 +504732,7 @@
   },
   "1594196228192": {
    "prom_id": 3029316846,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "rules_version": "ai-v1",
    "model": "Sandals Black",
    "source_name_ru": "Sandals Black 36",
@@ -637339,14 +637339,14 @@
    ]
   },
   "1734137247305": {
-   "prom_id": 3201382262,
-   "date": "2026-12-03",
+   "prom_id": 3309839511,
+   "date": "2026-12-10",
    "rules_version": "names-v6",
    "model": "New Balance 574 Winter Suede Haki",
    "source_name_ru": "New Balance 574 Winter Suede Haki 42",
    "source_name_uk": null,
-   "name_ru": "New Balance 574 Winter Suede Haki — зимние мужские кроссовки",
-   "name_uk": "New Balance 574 Winter Suede Haki — зимові чоловічі кросівки",
+   "name_ru": "New Balance 574 Winter Suede Haki — зимние унисекс кроссовки",
+   "name_uk": "New Balance 574 Winter Suede Haki — зимові унісекс кросівки",
    "fields": [
     "name_ru",
     "name_uk"
@@ -858701,6 +858701,356 @@
    "source_name_uk": null,
    "name_ru": "UGG Lowmel Sneaker Beige — женские угги бежевые",
    "name_uk": "UGG Lowmel Sneaker Beige — жіночі уггі бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "910870129893": {
+   "prom_id": 3309778027,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica II Edge Blue",
+   "source_name_ru": "Reebok Zig Kinetica II Edge Blue",
+   "source_name_uk": null,
+   "name_ru": "Reebok Zig Kinetica II Edge Blue — мужские кроссовки синие",
+   "name_uk": "Reebok Zig Kinetica II Edge Blue — чоловічі кросівки сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "30552337819": {
+   "prom_id": 3277669573,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan Retro 4 Ma Maniere Beige Brown",
+   "source_name_ru": "Nike Air Jordan Retro 4 Ma Maniere Beige Brown",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan Retro 4 Ma Maniere Beige Brown — женские кроссовки бежево-коричневые",
+   "name_uk": "Air Jordan Retro 4 Ma Maniere Beige Brown — жіночі кросівки бежево-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860407263425": {
+   "prom_id": 3309729869,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Ремінь Arc'teryx Conveyor",
+   "source_name_ru": "Ремень Arc'teryx Conveyor",
+   "source_name_uk": null,
+   "name_ru": "Arc'teryx Conveyor — ремень",
+   "name_uk": "Arc'teryx Conveyor — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860408263425": {
+   "prom_id": 3309729870,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Ремінь Arc'teryx Conveyor",
+   "source_name_ru": "Ремень Arc'teryx Conveyor M",
+   "source_name_uk": null,
+   "name_ru": "Arc'teryx Conveyor — ремень",
+   "name_uk": "Arc'teryx Conveyor — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860409263425": {
+   "prom_id": 3309729871,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Ремінь Arc'teryx Conveyor",
+   "source_name_ru": "Ремень Arc'teryx Conveyor L",
+   "source_name_uk": null,
+   "name_ru": "Arc'teryx Conveyor — ремень",
+   "name_uk": "Arc'teryx Conveyor — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1627697232606": {
+   "prom_id": 3309824936,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’",
+   "source_name_ru": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’",
+   "source_name_uk": null,
+   "name_ru": "Golden Goose Super-Star Bordeaux Glitter Dream Makers — женские кроссовки",
+   "name_uk": "Golden Goose Super-Star Bordeaux Glitter Dream Makers — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1627698232606": {
+   "prom_id": 3309824937,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’",
+   "source_name_ru": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’ 37",
+   "source_name_uk": null,
+   "name_ru": "Golden Goose Super-Star Bordeaux Glitter Dream Makers — женские кроссовки",
+   "name_uk": "Golden Goose Super-Star Bordeaux Glitter Dream Makers — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1627699232606": {
+   "prom_id": 3309824938,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’",
+   "source_name_ru": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’ 38",
+   "source_name_uk": null,
+   "name_ru": "Golden Goose Super-Star Bordeaux Glitter Dream Makers — женские кроссовки",
+   "name_uk": "Golden Goose Super-Star Bordeaux Glitter Dream Makers — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1627700232606": {
+   "prom_id": 3309824939,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’",
+   "source_name_ru": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’ 39",
+   "source_name_uk": null,
+   "name_ru": "Golden Goose Super-Star Bordeaux Glitter Dream Makers — женские кроссовки",
+   "name_uk": "Golden Goose Super-Star Bordeaux Glitter Dream Makers — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1627701232606": {
+   "prom_id": 3309824940,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’",
+   "source_name_ru": "Golden Goose Super-Star Bordeaux Glitter ‘Dream Makers’ 40",
+   "source_name_uk": null,
+   "name_ru": "Golden Goose Super-Star Bordeaux Glitter Dream Makers — женские кроссовки",
+   "name_uk": "Golden Goose Super-Star Bordeaux Glitter Dream Makers — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1257611183946": {
+   "prom_id": 3309778031,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Hoka Skyline-Float X Gore-Tex Black White",
+   "source_name_ru": "Hoka Skyline-Float X Gore-Tex Black White",
+   "source_name_uk": null,
+   "name_ru": "Hoka Skyline-Float X Gore-Tex Black White — мужские кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Hoka Skyline-Float X Gore-Tex Black White — чоловічі кросівки водонепроникні чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1793027254468": {
+   "prom_id": 3309767203,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "5 Wolf Grey",
+   "source_name_ru": "5 Wolf Grey",
+   "source_name_uk": null,
+   "name_ru": "Jordan 5 Wolf Grey — женские кроссовки серые",
+   "name_uk": "Jordan 5 Wolf Grey — жіночі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1793029254468": {
+   "prom_id": 3309767205,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "5 Wolf Grey",
+   "source_name_ru": "5 Wolf Grey 38",
+   "source_name_uk": null,
+   "name_ru": "Jordan 5 Wolf Grey — женские кроссовки серые",
+   "name_uk": "Jordan 5 Wolf Grey — жіночі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1793031254468": {
+   "prom_id": 3309767206,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "5 Wolf Grey",
+   "source_name_ru": "5 Wolf Grey 40",
+   "source_name_uk": null,
+   "name_ru": "Jordan 5 Wolf Grey — женские кроссовки серые",
+   "name_uk": "Jordan 5 Wolf Grey — жіночі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1793028254468": {
+   "prom_id": 3309767204,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "5 Wolf Grey",
+   "source_name_ru": "5 Wolf Grey 37",
+   "source_name_uk": null,
+   "name_ru": "Jordan 5 Wolf Grey — женские кроссовки серые",
+   "name_uk": "Jordan 5 Wolf Grey — жіночі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1344094196162": {
+   "prom_id": 3309778032,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Air Zoom Gaiadone  Gtx Gore-Tex Winter Fur",
+   "source_name_ru": "Nike ACG Air Zoom Gaiadone  Gtx Gore-Tex Winter Fur",
+   "source_name_uk": null,
+   "name_ru": "Nike ACG Air Zoom Gaiadone GTX Gore-Tex Winter Fur — зимние мужские кроссовки водонепроницаемые с мехом",
+   "name_uk": "Nike ACG Air Zoom Gaiadone GTX Gore-Tex Winter Fur — зимові чоловічі кросівки водонепроникні з хутром",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "808490116057": {
+   "prom_id": 3309757427,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Nike Air Force  Winter Grey Red",
+   "source_name_ru": "Nike Air Force  Winter Grey Red",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Force Winter Grey Red — зимние унисекс кроссовки серо-красные",
+   "name_uk": "Nike Air Force Winter Grey Red — зимові унісекс кросівки сіро-червоні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "808491116057": {
+   "prom_id": 3309757428,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Nike Air Force  Winter Grey Red",
+   "source_name_ru": "Nike Air Force  Winter Grey Red 40",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Force Winter Grey Red — зимние унисекс кроссовки серо-красные",
+   "name_uk": "Nike Air Force Winter Grey Red — зимові унісекс кросівки сіро-червоні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "808494116057": {
+   "prom_id": 3309757429,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Nike Air Force  Winter Grey Red",
+   "source_name_ru": "Nike Air Force  Winter Grey Red 43",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Force Winter Grey Red — зимние унисекс кроссовки серо-красные",
+   "name_uk": "Nike Air Force Winter Grey Red — зимові унісекс кросівки сіро-червоні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "49888067031": {
+   "prom_id": 3309843963,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro Eire \"Green White Orange\"",
+   "source_name_ru": "Nike SB Dunk Low Pro Eire \"Green White Orange\"",
+   "source_name_uk": null,
+   "name_ru": "Nike SB Dunk Low Pro Eire Green White Orange — мужские кроссовки зелено-белые",
+   "name_uk": "Nike SB Dunk Low Pro Eire Green White Orange — чоловічі кросівки зелено-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "910906129898": {
+   "prom_id": 3309778029,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica Mid II Edge GORE TEX   All Black",
+   "source_name_ru": "Reebok Zig Kinetica Mid II Edge GORE TEX   All Black",
+   "source_name_uk": null,
+   "name_ru": "Reebok Zig Kinetica Mid II Edge Gore-Tex All Black — мужские кроссовки водонепроницаемые черные",
+   "name_uk": "Reebok Zig Kinetica Mid II Edge Gore-Tex All Black — чоловічі кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "910907129898": {
+   "prom_id": 3309778030,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica Mid II Edge GORE TEX   All Black",
+   "source_name_ru": "Reebok Zig Kinetica Mid II Edge GORE TEX   All Black",
+   "source_name_uk": null,
+   "name_ru": "Reebok Zig Kinetica Mid II Edge Gore-Tex All Black — мужские кроссовки водонепроницаемые черные",
+   "name_uk": "Reebok Zig Kinetica Mid II Edge Gore-Tex All Black — чоловічі кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1825902258754": {
+   "prom_id": 3269710391,
+   "date": "2026-12-10",
+   "rules_version": "ai-v1",
+   "model": "9060 ТЕРМО",
+   "source_name_ru": "9060 ТЕРМО 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 — мужские кроссовки термо",
+   "name_uk": "New Balance 9060 — чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1825904258754": {
+   "prom_id": 3269710393,
+   "date": "2026-12-10",
+   "rules_version": "ai-v1",
+   "model": "9060 ТЕРМО",
+   "source_name_ru": "9060 ТЕРМО 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 — мужские кроссовки термо",
+   "name_uk": "New Balance 9060 — чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1825906258754": {
+   "prom_id": 3269710395,
+   "date": "2026-12-10",
+   "rules_version": "ai-v1",
+   "model": "9060 ТЕРМО",
+   "source_name_ru": "9060 ТЕРМО 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 — мужские кроссовки термо",
+   "name_uk": "New Balance 9060 — чоловічі кросівки термо",
    "fields": [
     "name_ru",
     "name_uk"
