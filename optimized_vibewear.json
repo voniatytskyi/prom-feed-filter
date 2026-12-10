@@ -7074,13 +7074,13 @@
   },
   "1426577206798": {
    "prom_id": 3278732909,
-   "date": "2026-12-03",
-   "rules_version": "names-v4",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "2747 Alo Yoga Runner",
    "source_name_ru": "2747 Alo Yoga Runner 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Alo Yoga Runner",
-   "name_uk": "Кросівки жіночі Alo Yoga Runner",
+   "name_ru": "Кроссовки унисекс Alo Yoga Runner",
+   "name_uk": "Кросівки унісекс Alo Yoga Runner",
    "fields": [
     "name_ru",
     "name_uk"
@@ -109106,13 +109106,13 @@
   },
   "1826672258840": {
    "prom_id": 3269775229,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "Кросівки Nike Initiator Cordura Black Green ЗИМА",
    "source_name_ru": "Кроссовки Nike Initiator Cordura Black Green ЗИМА 41 44",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Initiator Cordura Black Green черно-зеленые с мехом зимние",
-   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Black Green чорно-зелені з хутром зимові",
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura Black Green черно-зеленые зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Black Green чорно-зелені зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -109120,13 +109120,13 @@
   },
   "1826674258840": {
    "prom_id": 3269775231,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "Кросівки Nike Initiator Cordura Black Green ЗИМА",
    "source_name_ru": "Кроссовки Nike Initiator Cordura Black Green ЗИМА 41 46",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Initiator Cordura Black Green черно-зеленые с мехом зимние",
-   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Black Green чорно-зелені з хутром зимові",
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura Black Green черно-зеленые зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Black Green чорно-зелені зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -109134,13 +109134,13 @@
   },
   "1826660258839": {
    "prom_id": 3269775234,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "Кросівки Nike Initiator Cordura Black ЗИМА",
    "source_name_ru": "Кроссовки Nike Initiator Cordura Black ЗИМА 41 43",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Initiator Cordura Black черные с мехом зимние",
-   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Black чорні з хутром зимові",
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura Black черные зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Black чорні зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -109148,13 +109148,13 @@
   },
   "1826694258842": {
    "prom_id": 3269775247,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "Кросівки Nike Initiator Cordura Brown ЗИМА",
    "source_name_ru": "Кроссовки Nike Initiator Cordura Brown ЗИМА 41 44",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Initiator Cordura Brown коричневые с мехом зимние",
-   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Brown коричневі з хутром зимові",
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura Brown коричневые зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Brown коричневі зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -109162,13 +109162,13 @@
   },
   "1826696258842": {
    "prom_id": 3269775249,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "Кросівки Nike Initiator Cordura Brown ЗИМА",
    "source_name_ru": "Кроссовки Nike Initiator Cordura Brown ЗИМА 41 46",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Initiator Cordura Brown коричневые с мехом зимние",
-   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Brown коричневі з хутром зимові",
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura Brown коричневые зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Brown коричневі зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -109274,13 +109274,13 @@
   },
   "1826680258841": {
    "prom_id": 3269775238,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "Кросівки Nike Initiator Cordura Gray ЗИМА (сірі)",
    "source_name_ru": "Кроссовки Nike Initiator Cordura Gray ЗимА (серые) 41",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Initiator Cordura Gray серые с мехом зимние",
-   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Gray сірі з хутром зимові",
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura Gray серые зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Gray сірі зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -109288,13 +109288,13 @@
   },
   "1826683258841": {
    "prom_id": 3269775241,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "Кросівки Nike Initiator Cordura Gray ЗИМА (сірі)",
    "source_name_ru": "Кроссовки Nike Initiator Cordura Gray ЗимА (серые) 41 44",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Initiator Cordura Gray серые с мехом зимние",
-   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Gray сірі з хутром зимові",
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura Gray серые зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Gray сірі зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -109302,13 +109302,13 @@
   },
   "1826684258841": {
    "prom_id": 3269775242,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "Кросівки Nike Initiator Cordura Gray ЗИМА (сірі)",
    "source_name_ru": "Кроссовки Nike Initiator Cordura Gray ЗимА (серые) 41 45",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Initiator Cordura Gray серые с мехом зимние",
-   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Gray сірі з хутром зимові",
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura Gray серые зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Gray сірі зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -576566,13 +576566,13 @@
   },
   "1348541196706": {
    "prom_id": 3147967540,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
    "model": "2589 UGG Classic Mini Dipper",
    "source_name_ru": "2589 UGG Classic Mini Dipper 40",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Classic Mini Dipper",
-   "name_uk": "Уггі чоловічі UGG Classic Mini Dipper",
+   "name_ru": "Угги унисекс UGG Classic Mini Dipper",
+   "name_uk": "Уггі унісекс UGG Classic Mini Dipper",
    "fields": [
     "name_ru",
     "name_uk"
@@ -865519,6 +865519,146 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки унисекс Asics Gel-Pickax",
    "name_uk": "Кросівки унісекс Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1826671258840": {
+   "prom_id": 3269775228,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike Initiator Cordura Black Green ЗИМА",
+   "source_name_ru": "Кроссовки Nike Initiator Cordura Black Green ЗИМА 41 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura Black Green черно-зеленые зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Black Green чорно-зелені зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1826658258839": {
+   "prom_id": 3269775232,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike Initiator Cordura Black ЗИМА",
+   "source_name_ru": "Кроссовки Nike Initiator Cordura Black ЗИМА 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura Black черные зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Black чорні зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1826662258839": {
+   "prom_id": 3269775236,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike Initiator Cordura Black ЗИМА",
+   "source_name_ru": "Кроссовки Nike Initiator Cordura Black ЗИМА 41 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura Black черные зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Black чорні зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1826663258839": {
+   "prom_id": 3269775237,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike Initiator Cordura Black ЗИМА",
+   "source_name_ru": "Кроссовки Nike Initiator Cordura Black ЗИМА 41 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura Black черные зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Black чорні зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "960422139081": {
+   "prom_id": 3148732157,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Asics Gel Kahana 8 termo Black-Gray",
+   "source_name_ru": "Asics Gel Kahana 8 termo Black-Gray",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel Kahana 8 Black-Gray черно-серые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel Kahana 8 Black-Gray чорно-сірі термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1782713253262": {
+   "prom_id": 3219211700,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Columbia Firecamp III Big Size GTX Black",
+   "source_name_ru": "Columbia Firecamp III Big Size GTX Black 47",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Columbia Firecamp III Big Size GTX Black черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Columbia Firecamp III Big Size GTX Black чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1821328258160": {
+   "prom_id": 3264556296,
+   "date": "2026-12-10",
+   "rules_version": "names-v6",
+   "model": "Nike Initiator Cordura",
+   "source_name_ru": "Nike Initiator Cordura 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1828571259106": {
+   "prom_id": 3274282612,
+   "date": "2026-12-10",
+   "rules_version": "ai-v1",
+   "model": "New Balance 574❄️",
+   "source_name_ru": "Кроссовки мужские New Balance 574 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574",
+   "name_uk": "Кросівки чоловічі New Balance 574",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1828573259107": {
+   "prom_id": 3274282602,
+   "date": "2026-12-10",
+   "rules_version": "ai-v1",
+   "model": "New Balance 574❄️",
+   "source_name_ru": "New Balance 574❄️ 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574",
+   "name_uk": "Кросівки чоловічі New Balance 574",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1308043191182": {
+   "prom_id": 3197036137,
+   "date": "2026-12-10",
+   "rules_version": "ai-v1",
+   "model": "Nike WTX-5",
+   "source_name_ru": "Кроссовки мужские Nike WTX-5 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike WTX-5",
+   "name_uk": "Кросівки чоловічі Nike WTX-5",
    "fields": [
     "name_ru",
     "name_uk"
