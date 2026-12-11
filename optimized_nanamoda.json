@@ -862471,6 +862471,20 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1792901254446": {
+   "prom_id": 3229031678,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "ASICS Gel-Pickax Coyote Black",
+   "source_name_ru": "ASICS Gel-Pickax Coyote Black 41",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax Coyote Black — мужские кроссовки черные",
+   "name_uk": "Asics Gel-Pickax Coyote Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
