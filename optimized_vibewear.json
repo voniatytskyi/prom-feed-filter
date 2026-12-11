@@ -134180,8 +134180,8 @@
   },
   "1824242258564": {
    "prom_id": 3268042591,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
    "model": "UGG tasman platform brown",
    "source_name_ru": "UGG tasman platform brown 41",
    "source_name_uk": null,
@@ -171868,13 +171868,13 @@
   },
   "1390637202527": {
    "prom_id": 3147968028,
-   "date": "2026-12-07",
+   "date": "2026-12-11",
    "rules_version": "names-v6",
    "model": "Air Jordan 4 Retro \"Cozy Girl\" (HV0823-200)",
    "source_name_ru": "Air Jordan 4 Retro \"Cozy Girl\" (HV0823-200) 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Air Jordan 4 Retro Cozy Girl HV0823-200",
-   "name_uk": "Кросівки унісекс Air Jordan 4 Retro Cozy Girl HV0823-200",
+   "name_ru": "Кроссовки женские Air Jordan 4 Retro Cozy Girl HV0823-200",
+   "name_uk": "Кросівки жіночі Air Jordan 4 Retro Cozy Girl HV0823-200",
    "fields": [
     "name_ru",
     "name_uk"
@@ -171882,13 +171882,13 @@
   },
   "1390638202527": {
    "prom_id": 3147968029,
-   "date": "2026-12-07",
+   "date": "2026-12-11",
    "rules_version": "names-v6",
    "model": "Air Jordan 4 Retro \"Cozy Girl\" (HV0823-200)",
    "source_name_ru": "Air Jordan 4 Retro \"Cozy Girl\" (HV0823-200) 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Air Jordan 4 Retro Cozy Girl HV0823-200",
-   "name_uk": "Кросівки унісекс Air Jordan 4 Retro Cozy Girl HV0823-200",
+   "name_ru": "Кроссовки женские Air Jordan 4 Retro Cozy Girl HV0823-200",
+   "name_uk": "Кросівки жіночі Air Jordan 4 Retro Cozy Girl HV0823-200",
    "fields": [
     "name_ru",
     "name_uk"
@@ -171896,13 +171896,13 @@
   },
   "1390639202527": {
    "prom_id": 3147968030,
-   "date": "2026-12-07",
+   "date": "2026-12-11",
    "rules_version": "names-v6",
    "model": "Air Jordan 4 Retro \"Cozy Girl\" (HV0823-200)",
    "source_name_ru": "Air Jordan 4 Retro \"Cozy Girl\" (HV0823-200) 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Air Jordan 4 Retro Cozy Girl HV0823-200",
-   "name_uk": "Кросівки унісекс Air Jordan 4 Retro Cozy Girl HV0823-200",
+   "name_ru": "Кроссовки женские Air Jordan 4 Retro Cozy Girl HV0823-200",
+   "name_uk": "Кросівки жіночі Air Jordan 4 Retro Cozy Girl HV0823-200",
    "fields": [
     "name_ru",
     "name_uk"
@@ -293696,7 +293696,7 @@
   },
   "740971106311": {
    "prom_id": 3147933696,
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black” 38",
@@ -529161,9 +529161,9 @@
    ]
   },
   "1559522223461": {
-   "prom_id": 3148626667,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "prom_id": 3311378767,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
    "model": "Lacoste Elite Active T",
    "source_name_ru": "Lacoste Elite Active T 45",
    "source_name_uk": null,
@@ -721088,13 +721088,13 @@
   },
   "997722144827": {
    "prom_id": 3202766554,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
    "model": "UGG Funkarra Platform Chocolate",
    "source_name_ru": "UGG Funkarra Platform Chocolate 37",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Funkarra Platform Chocolate",
-   "name_uk": "Уггі унісекс UGG Funkarra Platform Chocolate",
+   "name_ru": "Угги женские UGG Funkarra Platform Chocolate",
+   "name_uk": "Уггі жіночі UGG Funkarra Platform Chocolate",
    "fields": [
     "name_ru",
     "name_uk"
@@ -721928,8 +721928,8 @@
   },
   "1317809192558": {
    "prom_id": 3147967121,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
    "model": "Ugg Pumped Slide Beige",
    "source_name_ru": "Ugg Pumped Slide Beige 41",
    "source_name_uk": null,
@@ -865981,6 +865981,2708 @@
    "source_name_uk": null,
    "name_ru": "Угги женские UGG Tasman Hybrid Brown Mini коричневые",
    "name_uk": "Уггі жіночі UGG Tasman Hybrid Brown Mini коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1781454253105": {
+   "prom_id": 3311455678,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Костюм Alo yoga basic black (трійка лосіни+топ+кофта)",
+   "source_name_ru": "Костюм Alo yoga basic black (тройка лосины+топ+кофта)",
+   "source_name_uk": null,
+   "name_ru": "Костюм Alo Yoga Basic Black черный",
+   "name_uk": "Костюм Alo Yoga Basic Black чорний",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1634567233642": {
+   "prom_id": 3311451862,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Asics Onitsuka Tiger black leather",
+   "source_name_ru": "Asics Onitsuka Tiger black leather",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Onitsuka Tiger Black Leather черные",
+   "name_uk": "Кросівки жіночі Asics Onitsuka Tiger Black Leather чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1592783227967": {
+   "prom_id": 3148626444,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Gazelle Beige White",
+   "source_name_ru": "Gazelle Beige White 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Gazelle Beige White бежево-белые",
+   "name_uk": "Кросівки жіночі Adidas Gazelle Beige White бежево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1592784227967": {
+   "prom_id": 3311378764,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Gazelle Beige White",
+   "source_name_ru": "Gazelle Beige White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Gazelle Beige White бежево-белые",
+   "name_uk": "Кросівки жіночі Adidas Gazelle Beige White бежево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1592785227967": {
+   "prom_id": 3148626445,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Gazelle Beige White",
+   "source_name_ru": "Gazelle Beige White 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Gazelle Beige White бежево-белые",
+   "name_uk": "Кросівки жіночі Adidas Gazelle Beige White бежево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1001854145887": {
+   "prom_id": 3311400288,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Air jordan 4 x KAWS GREY premium",
+   "source_name_ru": "Air jordan 4 x KAWS GREY premium",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 4 x KAWS GREY серые",
+   "name_uk": "Кросівки жіночі Air Jordan 4 x KAWS GREY сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1848754261696": {
+   "prom_id": 3311378610,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Air force High Хутро - ❄️",
+   "source_name_ru": "Nike Air force High Хутро - ❄️",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Nike Air Force High с мехом зимние",
+   "name_uk": "Кросівки жіночі Nike Air Force High з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1283552187595": {
+   "prom_id": 3311489761,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo 96 Beige Brown",
+   "source_name_ru": "Nike Air More Uptempo 96 Beige Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Nike Air More Uptempo 96 Beige Brown бежево-коричневые",
+   "name_uk": "Кросівки жіночі Nike Air More Uptempo 96 Beige Brown бежево-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1294395189286": {
+   "prom_id": 3311489762,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo Cream Pink",
+   "source_name_ru": "Nike Air More Uptempo Cream Pink",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Nike Air More Uptempo Cream Pink кремовые",
+   "name_uk": "Кросівки жіночі Nike Air More Uptempo Cream Pink кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1247458182507": {
+   "prom_id": 3311489760,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo White Black",
+   "source_name_ru": "Nike Air More Uptempo White Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Nike Air More Uptempo White Black бело-черные",
+   "name_uk": "Кросівки жіночі Nike Air More Uptempo White Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1099790160871": {
+   "prom_id": 3311489759,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo White Rush Fuchsia",
+   "source_name_ru": "Nike Air More Uptempo White Rush Fuchsia",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Nike Air More Uptempo White Rush Fuchsia белые",
+   "name_uk": "Кросівки жіночі Nike Air More Uptempo White Rush Fuchsia білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860653263456": {
+   "prom_id": 3311400393,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Campus 00s Green Хутро",
+   "source_name_ru": "Adidas Campus 00s Green Хутро",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Campus 00s Green зеленые с мехом зимние",
+   "name_uk": "Кросівки унісекс Adidas Campus 00s Green зелені з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860654263456": {
+   "prom_id": 3311400394,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Campus 00s Green Хутро",
+   "source_name_ru": "Adidas Campus 00s Green Хутро 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Campus 00s Green зеленые с мехом зимние",
+   "name_uk": "Кросівки унісекс Adidas Campus 00s Green зелені з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860655263456": {
+   "prom_id": 3311400395,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Campus 00s Green Хутро",
+   "source_name_ru": "Adidas Campus 00s Green Хутро 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Campus 00s Green зеленые с мехом зимние",
+   "name_uk": "Кросівки унісекс Adidas Campus 00s Green зелені з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860656263456": {
+   "prom_id": 3311400396,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Campus 00s Green Хутро",
+   "source_name_ru": "Adidas Campus 00s Green Хутро 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Campus 00s Green зеленые с мехом зимние",
+   "name_uk": "Кросівки унісекс Adidas Campus 00s Green зелені з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860657263456": {
+   "prom_id": 3311400397,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Campus 00s Green Хутро",
+   "source_name_ru": "Adidas Campus 00s Green Хутро 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Campus 00s Green зеленые с мехом зимние",
+   "name_uk": "Кросівки унісекс Adidas Campus 00s Green зелені з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860659263456": {
+   "prom_id": 3311400398,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Campus 00s Green Хутро",
+   "source_name_ru": "Adidas Campus 00s Green Хутро 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Campus 00s Green зеленые с мехом зимние",
+   "name_uk": "Кросівки унісекс Adidas Campus 00s Green зелені з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1820490258053": {
+   "prom_id": 3311413091,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex",
+   "source_name_ru": "New Balance 9060 | Gore-Tex",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1820491258053": {
+   "prom_id": 3311413092,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex",
+   "source_name_ru": "New Balance 9060 | Gore-Tex 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1820492258053": {
+   "prom_id": 3311413093,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex",
+   "source_name_ru": "New Balance 9060 | Gore-Tex 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1820493258053": {
+   "prom_id": 3311413094,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex",
+   "source_name_ru": "New Balance 9060 | Gore-Tex 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1820494258053": {
+   "prom_id": 3311413095,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex",
+   "source_name_ru": "New Balance 9060 | Gore-Tex 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1820495258053": {
+   "prom_id": 3311413096,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex",
+   "source_name_ru": "New Balance 9060 | Gore-Tex 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1820496258053": {
+   "prom_id": 3311413097,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex",
+   "source_name_ru": "New Balance 9060 | Gore-Tex 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1820497258053": {
+   "prom_id": 3311413098,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex",
+   "source_name_ru": "New Balance 9060 | Gore-Tex 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1820498258053": {
+   "prom_id": 3311413099,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex",
+   "source_name_ru": "New Balance 9060 | Gore-Tex 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1820499258053": {
+   "prom_id": 3311413100,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex",
+   "source_name_ru": "New Balance 9060 | Gore-Tex 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "817104117162": {
+   "prom_id": 3311403556,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Air Force 1 x Supreme Black",
+   "source_name_ru": "Nike Air Force 1 x Supreme Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Air Force 1 x Supreme Black черные",
+   "name_uk": "Кросівки унісекс Nike Air Force 1 x Supreme Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1595298228361": {
+   "prom_id": 3311493618,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Sb Dunk Sail Burgundy Crush",
+   "source_name_ru": "Nike Sb Dunk Sail Burgundy Crush",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Sb Dunk Sail Burgundy Crush бордовые",
+   "name_uk": "Кросівки унісекс Nike Sb Dunk Sail Burgundy Crush бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1595299228361": {
+   "prom_id": 3311493619,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Sb Dunk Sail Burgundy Crush",
+   "source_name_ru": "Nike Sb Dunk Sail Burgundy Crush 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Sb Dunk Sail Burgundy Crush бордовые",
+   "name_uk": "Кросівки унісекс Nike Sb Dunk Sail Burgundy Crush бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1595300228361": {
+   "prom_id": 3311493620,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Sb Dunk Sail Burgundy Crush",
+   "source_name_ru": "Nike Sb Dunk Sail Burgundy Crush 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Sb Dunk Sail Burgundy Crush бордовые",
+   "name_uk": "Кросівки унісекс Nike Sb Dunk Sail Burgundy Crush бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1595301228361": {
+   "prom_id": 3311493621,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Sb Dunk Sail Burgundy Crush",
+   "source_name_ru": "Nike Sb Dunk Sail Burgundy Crush 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Sb Dunk Sail Burgundy Crush бордовые",
+   "name_uk": "Кросівки унісекс Nike Sb Dunk Sail Burgundy Crush бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1595302228361": {
+   "prom_id": 3311493622,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Sb Dunk Sail Burgundy Crush",
+   "source_name_ru": "Nike Sb Dunk Sail Burgundy Crush 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Sb Dunk Sail Burgundy Crush бордовые",
+   "name_uk": "Кросівки унісекс Nike Sb Dunk Sail Burgundy Crush бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859863263342": {
+   "prom_id": 3311511361,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven White Beige",
+   "source_name_ru": "Premiata Steven White Beige",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Premiata Steven White Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Premiata Steven White Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859864263342": {
+   "prom_id": 3311511362,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven White Beige",
+   "source_name_ru": "Premiata Steven White Beige 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Premiata Steven White Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Premiata Steven White Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859865263342": {
+   "prom_id": 3311511363,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven White Beige",
+   "source_name_ru": "Premiata Steven White Beige 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Premiata Steven White Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Premiata Steven White Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859866263342": {
+   "prom_id": 3311511364,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven White Beige",
+   "source_name_ru": "Premiata Steven White Beige 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Premiata Steven White Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Premiata Steven White Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859867263342": {
+   "prom_id": 3311511762,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven White Beige",
+   "source_name_ru": "Premiata Steven White Beige 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Premiata Steven White Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Premiata Steven White Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859868263342": {
+   "prom_id": 3311511763,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven White Beige",
+   "source_name_ru": "Premiata Steven White Beige 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Premiata Steven White Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Premiata Steven White Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859874263343": {
+   "prom_id": 3311511764,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven White Grey",
+   "source_name_ru": "Premiata Steven White Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Premiata Steven White Grey бело-серые",
+   "name_uk": "Кросівки унісекс Premiata Steven White Grey біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859875263343": {
+   "prom_id": 3311511765,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven White Grey",
+   "source_name_ru": "Premiata Steven White Grey 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Premiata Steven White Grey бело-серые",
+   "name_uk": "Кросівки унісекс Premiata Steven White Grey біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859876263343": {
+   "prom_id": 3311511767,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven White Grey",
+   "source_name_ru": "Premiata Steven White Grey 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Premiata Steven White Grey бело-серые",
+   "name_uk": "Кросівки унісекс Premiata Steven White Grey біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859877263343": {
+   "prom_id": 3311511768,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven White Grey",
+   "source_name_ru": "Premiata Steven White Grey 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Premiata Steven White Grey бело-серые",
+   "name_uk": "Кросівки унісекс Premiata Steven White Grey біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859878263343": {
+   "prom_id": 3311511769,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven White Grey",
+   "source_name_ru": "Premiata Steven White Grey 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Premiata Steven White Grey бело-серые",
+   "name_uk": "Кросівки унісекс Premiata Steven White Grey біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859879263343": {
+   "prom_id": 3311511770,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven White Grey",
+   "source_name_ru": "Premiata Steven White Grey 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Premiata Steven White Grey бело-серые",
+   "name_uk": "Кросівки унісекс Premiata Steven White Grey біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860545263441": {
+   "prom_id": 3311511799,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost GTX All Black",
+   "source_name_ru": "Adidas Pureboost GTX All Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX All Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX All Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860546263441": {
+   "prom_id": 3311511800,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost GTX All Black",
+   "source_name_ru": "Adidas Pureboost GTX All Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX All Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX All Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860547263441": {
+   "prom_id": 3311511801,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost GTX All Black",
+   "source_name_ru": "Adidas Pureboost GTX All Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX All Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX All Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860548263441": {
+   "prom_id": 3311511802,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost GTX All Black",
+   "source_name_ru": "Adidas Pureboost GTX All Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX All Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX All Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860549263441": {
+   "prom_id": 3311511803,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost GTX All Black",
+   "source_name_ru": "Adidas Pureboost GTX All Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX All Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX All Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860550263441": {
+   "prom_id": 3311511804,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost GTX All Black",
+   "source_name_ru": "Adidas Pureboost GTX All Black 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX All Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX All Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860601263447": {
+   "prom_id": 3311511817,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Black Orange",
+   "source_name_ru": "Adidas Pureboost New GTX Black Orange",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Black Orange черно-оранжевые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Black Orange чорно-помаранчеві водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860602263447": {
+   "prom_id": 3311511818,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Black Orange",
+   "source_name_ru": "Adidas Pureboost New GTX Black Orange 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Black Orange черно-оранжевые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Black Orange чорно-помаранчеві водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860603263447": {
+   "prom_id": 3311511819,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Black Orange",
+   "source_name_ru": "Adidas Pureboost New GTX Black Orange 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Black Orange черно-оранжевые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Black Orange чорно-помаранчеві водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860604263447": {
+   "prom_id": 3311511820,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Black Orange",
+   "source_name_ru": "Adidas Pureboost New GTX Black Orange 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Black Orange черно-оранжевые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Black Orange чорно-помаранчеві водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860605263447": {
+   "prom_id": 3311511821,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Black Orange",
+   "source_name_ru": "Adidas Pureboost New GTX Black Orange 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Black Orange черно-оранжевые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Black Orange чорно-помаранчеві водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860606263447": {
+   "prom_id": 3311512165,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Black Orange",
+   "source_name_ru": "Adidas Pureboost New GTX Black Orange 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Black Orange черно-оранжевые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Black Orange чорно-помаранчеві водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860568263444": {
+   "prom_id": 3311512375,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Black White",
+   "source_name_ru": "Adidas Pureboost New GTX Black White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Black White черно-белые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Black White чорно-білі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860570263444": {
+   "prom_id": 3311512376,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Black White",
+   "source_name_ru": "Adidas Pureboost New GTX Black White 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Black White черно-белые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Black White чорно-білі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860571263444": {
+   "prom_id": 3311512377,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Black White",
+   "source_name_ru": "Adidas Pureboost New GTX Black White 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Black White черно-белые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Black White чорно-білі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860572263444": {
+   "prom_id": 3311512378,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Black White",
+   "source_name_ru": "Adidas Pureboost New GTX Black White 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Black White черно-белые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Black White чорно-білі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860590263446": {
+   "prom_id": 3311511811,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Brown Khaki Black",
+   "source_name_ru": "Adidas Pureboost New GTX Brown Khaki Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Brown Khaki Black коричнево-хаки водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Brown Khaki Black коричнево-хакі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860591263446": {
+   "prom_id": 3311511812,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Brown Khaki Black",
+   "source_name_ru": "Adidas Pureboost New GTX Brown Khaki Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Brown Khaki Black коричнево-хаки водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Brown Khaki Black коричнево-хакі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860592263446": {
+   "prom_id": 3311511813,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Brown Khaki Black",
+   "source_name_ru": "Adidas Pureboost New GTX Brown Khaki Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Brown Khaki Black коричнево-хаки водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Brown Khaki Black коричнево-хакі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860593263446": {
+   "prom_id": 3311511814,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Brown Khaki Black",
+   "source_name_ru": "Adidas Pureboost New GTX Brown Khaki Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Brown Khaki Black коричнево-хаки водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Brown Khaki Black коричнево-хакі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860594263446": {
+   "prom_id": 3311511815,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Brown Khaki Black",
+   "source_name_ru": "Adidas Pureboost New GTX Brown Khaki Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Brown Khaki Black коричнево-хаки водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Brown Khaki Black коричнево-хакі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860595263446": {
+   "prom_id": 3311511816,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Brown Khaki Black",
+   "source_name_ru": "Adidas Pureboost New GTX Brown Khaki Black 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Brown Khaki Black коричнево-хаки водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Brown Khaki Black коричнево-хакі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860556263442": {
+   "prom_id": 3311511805,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Grey Black",
+   "source_name_ru": "Adidas Pureboost New GTX Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Grey Black серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Grey Black сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860557263442": {
+   "prom_id": 3311511806,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Grey Black",
+   "source_name_ru": "Adidas Pureboost New GTX Grey Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Grey Black серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Grey Black сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860558263442": {
+   "prom_id": 3311511807,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Grey Black",
+   "source_name_ru": "Adidas Pureboost New GTX Grey Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Grey Black серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Grey Black сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860559263442": {
+   "prom_id": 3311511808,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Grey Black",
+   "source_name_ru": "Adidas Pureboost New GTX Grey Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Grey Black серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Grey Black сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860560263442": {
+   "prom_id": 3311511809,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Grey Black",
+   "source_name_ru": "Adidas Pureboost New GTX Grey Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Grey Black серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Grey Black сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860561263442": {
+   "prom_id": 3311511810,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Pureboost New GTX Grey Black",
+   "source_name_ru": "Adidas Pureboost New GTX Grey Black 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Pureboost GTX Grey Black серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Pureboost GTX Grey Black сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860375263421": {
+   "prom_id": 3311511781,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX All Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX All Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX All Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX All Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860376263421": {
+   "prom_id": 3311511782,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX All Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX All Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX All Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX All Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860377263421": {
+   "prom_id": 3311511783,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX All Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX All Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX All Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX All Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860378263421": {
+   "prom_id": 3311511784,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX All Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX All Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX All Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX All Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860379263421": {
+   "prom_id": 3311511785,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX All Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX All Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX All Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX All Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860380263421": {
+   "prom_id": 3311511786,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX All Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX All Black 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX All Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX All Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860386263422": {
+   "prom_id": 3311512360,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860388263422": {
+   "prom_id": 3311512361,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860389263422": {
+   "prom_id": 3311512362,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860390263422": {
+   "prom_id": 3311512363,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860391263422": {
+   "prom_id": 3311512364,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Black 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Black черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Black чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860426263427": {
+   "prom_id": 3311512365,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Brown Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Brown Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Brown Black коричнево-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Brown Black коричнево-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860428263427": {
+   "prom_id": 3311512366,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Brown Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Brown Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Brown Black коричнево-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Brown Black коричнево-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860429263427": {
+   "prom_id": 3311512367,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Brown Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Brown Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Brown Black коричнево-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Brown Black коричнево-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860430263427": {
+   "prom_id": 3311512368,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Brown Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Brown Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Brown Black коричнево-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Brown Black коричнево-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860431263427": {
+   "prom_id": 3311512369,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Brown Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Brown Black 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Brown Black коричнево-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Brown Black коричнево-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860397263423": {
+   "prom_id": 3311511787,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Grey Black Brown",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Grey Black Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Grey Black Brown серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Grey Black Brown сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860398263423": {
+   "prom_id": 3311511788,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Grey Black Brown",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Grey Black Brown 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Grey Black Brown серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Grey Black Brown сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860399263423": {
+   "prom_id": 3311511789,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Grey Black Brown",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Grey Black Brown 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Grey Black Brown серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Grey Black Brown сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860400263423": {
+   "prom_id": 3311511790,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Grey Black Brown",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Grey Black Brown 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Grey Black Brown серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Grey Black Brown сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860401263423": {
+   "prom_id": 3311511791,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Grey Black Brown",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Grey Black Brown 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Grey Black Brown серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Grey Black Brown сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860402263423": {
+   "prom_id": 3311511792,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Grey Black Brown",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Grey Black Brown 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Grey Black Brown серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Grey Black Brown сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860415263426": {
+   "prom_id": 3311511793,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Grey Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Grey Black серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Grey Black сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860416263426": {
+   "prom_id": 3311511794,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Grey Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Grey Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Grey Black серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Grey Black сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860417263426": {
+   "prom_id": 3311511795,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Grey Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Grey Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Grey Black серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Grey Black сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860418263426": {
+   "prom_id": 3311511796,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Grey Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Grey Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Grey Black серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Grey Black сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860419263426": {
+   "prom_id": 3311511797,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Grey Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Grey Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Grey Black серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Grey Black сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860420263426": {
+   "prom_id": 3311511798,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker New GTX Grey Black",
+   "source_name_ru": "Adidas Terrex Freehiker New GTX Grey Black 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Terrex Freehiker GTX Grey Black серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Adidas Terrex Freehiker GTX Grey Black сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1230191179966": {
+   "prom_id": 3311396556,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Asics Gel Nyc Gore-tex Termo",
+   "source_name_ru": "Asics Gel Nyc Gore-tex Termo",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel Nyc Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel Nyc Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1220285178522": {
+   "prom_id": 3148679734,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax • Black •",
+   "source_name_ru": "Asics Gel-Pickax • Black • 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax Black черные термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax Black чорні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105353161818": {
+   "prom_id": 3311387206,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "💎 Bottega Veneta Nappa Intrecciato Classic Jodie Brown/Gold",
+   "source_name_ru": "💎 Bottega Veneta Nappa Intrecciato Classic Jodie Brown/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Bottega Veneta Nappa Intrecciato Classic Jodie Brown Gold коричневые",
+   "name_uk": "Кросівки чоловічі Bottega Veneta Nappa Intrecciato Classic Jodie Brown Gold коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861499263562": {
+   "prom_id": 3311396285,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861500263562": {
+   "prom_id": 3311396286,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861501263562": {
+   "prom_id": 3311396287,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861502263562": {
+   "prom_id": 3311396288,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861503263562": {
+   "prom_id": 3311396289,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861504263562": {
+   "prom_id": 3311396290,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861505263563": {
+   "prom_id": 3311396291,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861506263563": {
+   "prom_id": 3311396292,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861507263563": {
+   "prom_id": 3311396293,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861508263563": {
+   "prom_id": 3311396294,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861509263563": {
+   "prom_id": 3311396295,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861510263563": {
+   "prom_id": 3311396296,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861511263564": {
+   "prom_id": 3311396297,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861512263564": {
+   "prom_id": 3311396298,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861513263564": {
+   "prom_id": 3311396299,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861514263564": {
+   "prom_id": 3311396300,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861515263564": {
+   "prom_id": 3311396301,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861516263564": {
+   "prom_id": 3311396302,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860459263430": {
+   "prom_id": 3311512370,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active GTX Dark Khaki Grey",
+   "source_name_ru": "Lacoste Elite Active GTX Dark Khaki Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active GTX Dark Khaki Grey хаки водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active GTX Dark Khaki Grey хакі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860460263430": {
+   "prom_id": 3311512371,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active GTX Dark Khaki Grey",
+   "source_name_ru": "Lacoste Elite Active GTX Dark Khaki Grey 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active GTX Dark Khaki Grey хаки водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active GTX Dark Khaki Grey хакі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860461263430": {
+   "prom_id": 3311512372,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active GTX Dark Khaki Grey",
+   "source_name_ru": "Lacoste Elite Active GTX Dark Khaki Grey 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active GTX Dark Khaki Grey хаки водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active GTX Dark Khaki Grey хакі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860462263430": {
+   "prom_id": 3311512373,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active GTX Dark Khaki Grey",
+   "source_name_ru": "Lacoste Elite Active GTX Dark Khaki Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active GTX Dark Khaki Grey хаки водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active GTX Dark Khaki Grey хакі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860463263430": {
+   "prom_id": 3311512374,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active GTX Dark Khaki Grey",
+   "source_name_ru": "Lacoste Elite Active GTX Dark Khaki Grey 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active GTX Dark Khaki Grey хаки водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active GTX Dark Khaki Grey хакі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1697855242869": {
+   "prom_id": 3148650628,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Merrell Ice Cap Moc II Black Orange ND",
+   "source_name_ru": "Merrell Ice Cap Moc II Black Orange ND",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Ice Cap Moc II Black Orange черно-оранжевые",
+   "name_uk": "Кросівки чоловічі Merrell Ice Cap Moc II Black Orange чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1787348253804": {
+   "prom_id": 3311396557,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "❄New Balance 1906 r High Cordura❄",
+   "source_name_ru": "❄New Balance 1906 r High Cordura❄",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 r High Cordura зимние",
+   "name_uk": "Кросівки чоловічі New Balance 1906 r High Cordura зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "893509127496": {
+   "prom_id": 3311396725,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906R Cordura Magnet",
+   "source_name_ru": "New Balance 1906R Cordura Magnet",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906R Cordura Magnet",
+   "name_uk": "Кросівки чоловічі New Balance 1906R Cordura Magnet",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861869263606": {
+   "prom_id": 3311403553,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New balance 574 legacy Stone Island ХУТРО ❄",
+   "source_name_ru": "New balance 574 legacy Stone Island ХУТРО ❄",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574 Legacy Stone Island с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 574 Legacy Stone Island з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861870263606": {
+   "prom_id": 3311403554,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New balance 574 legacy Stone Island ХУТРО ❄",
+   "source_name_ru": "New balance 574 legacy Stone Island ХУТРО ❄ 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574 Legacy Stone Island с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 574 Legacy Stone Island з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861871263606": {
+   "prom_id": 3311403555,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New balance 574 legacy Stone Island ХУТРО ❄",
+   "source_name_ru": "New balance 574 legacy Stone Island ХУТРО ❄ 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574 Legacy Stone Island с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 574 Legacy Stone Island з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1651844235935": {
+   "prom_id": 3148734057,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Beige",
+   "source_name_ru": "New Balance 9060 Beige",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Beige бежевые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860646263454": {
+   "prom_id": 3311515598,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Cordura, Gore-Tex «Black»",
+   "source_name_ru": "New Balance 9060 x Cordura, Gore-Tex «Black»",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 x Cordura Gore-Tex Black черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 x Cordura Gore-Tex Black чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860647263454": {
+   "prom_id": 3311515599,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Cordura, Gore-Tex «Black»",
+   "source_name_ru": "New Balance 9060 x Cordura, Gore-Tex «Black» 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 x Cordura Gore-Tex Black черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 x Cordura Gore-Tex Black чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860648263454": {
+   "prom_id": 3311515600,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Cordura, Gore-Tex «Black»",
+   "source_name_ru": "New Balance 9060 x Cordura, Gore-Tex «Black» 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 x Cordura Gore-Tex Black черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 x Cordura Gore-Tex Black чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860649263454": {
+   "prom_id": 3311515601,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 x Cordura, Gore-Tex «Black»",
+   "source_name_ru": "New Balance 9060 x Cordura, Gore-Tex «Black» 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 x Cordura Gore-Tex Black черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 x Cordura Gore-Tex Black чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1298566189895": {
+   "prom_id": 3148732139,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Mountain Fly Black Termo Waterproof",
+   "source_name_ru": "Nike ACG Mountain Fly Black Termo Waterproof 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike ACG Mountain Fly Black Waterproof черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike ACG Mountain Fly Black Waterproof чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "981765142245": {
+   "prom_id": 3148725192,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Mountain Fly Gore-Tex Fur Black/Beige",
+   "source_name_ru": "Nike ACG Mountain Fly Gore-Tex Fur Black/Beige 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike ACG Mountain Fly Gore-Tex Fur Black Beige черно-бежевые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Nike ACG Mountain Fly Gore-Tex Fur Black Beige чорно-бежеві водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1316408192376": {
+   "prom_id": 3311378768,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Air Force Winter❄️",
+   "source_name_ru": "Nike Air Force Winter❄️",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Force Winter зимние",
+   "name_uk": "Кросівки чоловічі Nike Air Force Winter зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1390700202533": {
+   "prom_id": 3311511771,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black",
+   "source_name_ru": "Premiata Mick Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Premiata Mick Black черные",
+   "name_uk": "Кросівки чоловічі Premiata Mick Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1390701202533": {
+   "prom_id": 3311511772,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black",
+   "source_name_ru": "Premiata Mick Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Premiata Mick Black черные",
+   "name_uk": "Кросівки чоловічі Premiata Mick Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1390702202533": {
+   "prom_id": 3311511773,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black",
+   "source_name_ru": "Premiata Mick Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Premiata Mick Black черные",
+   "name_uk": "Кросівки чоловічі Premiata Mick Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1390703202533": {
+   "prom_id": 3311511774,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black",
+   "source_name_ru": "Premiata Mick Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Premiata Mick Black черные",
+   "name_uk": "Кросівки чоловічі Premiata Mick Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1390704202533": {
+   "prom_id": 3311511775,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black",
+   "source_name_ru": "Premiata Mick Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Premiata Mick Black черные",
+   "name_uk": "Кросівки чоловічі Premiata Mick Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859923263347": {
+   "prom_id": 3311511776,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black",
+   "source_name_ru": "Premiata Mick Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Premiata Mick Black черные",
+   "name_uk": "Кросівки чоловічі Premiata Mick Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859924263347": {
+   "prom_id": 3311511777,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black",
+   "source_name_ru": "Premiata Mick Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Premiata Mick Black черные",
+   "name_uk": "Кросівки чоловічі Premiata Mick Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859925263347": {
+   "prom_id": 3311511778,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black",
+   "source_name_ru": "Premiata Mick Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Premiata Mick Black черные",
+   "name_uk": "Кросівки чоловічі Premiata Mick Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859926263347": {
+   "prom_id": 3311511779,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black",
+   "source_name_ru": "Premiata Mick Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Premiata Mick Black черные",
+   "name_uk": "Кросівки чоловічі Premiata Mick Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1859927263347": {
+   "prom_id": 3311511780,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black",
+   "source_name_ru": "Premiata Mick Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Premiata Mick Black черные",
+   "name_uk": "Кросівки чоловічі Premiata Mick Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "816978117150": {
+   "prom_id": 2896220836,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Reebok Classic M All Black",
+   "source_name_ru": "Reebok Classic M All Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Reebok Classic All Black черные",
+   "name_uk": "Кросівки чоловічі Reebok Classic All Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861879263607": {
+   "prom_id": 3311455580,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Khaki",
+   "source_name_ru": "The North Face Glenclyffe Khaki",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Khaki хаки",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Khaki хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861880263607": {
+   "prom_id": 3311455581,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Khaki",
+   "source_name_ru": "The North Face Glenclyffe Khaki 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Khaki хаки",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Khaki хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861881263607": {
+   "prom_id": 3311455582,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Khaki",
+   "source_name_ru": "The North Face Glenclyffe Khaki 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Khaki хаки",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Khaki хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861882263607": {
+   "prom_id": 3311455583,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Khaki",
+   "source_name_ru": "The North Face Glenclyffe Khaki 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Khaki хаки",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Khaki хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861883263607": {
+   "prom_id": 3311455584,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Khaki",
+   "source_name_ru": "The North Face Glenclyffe Khaki 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Khaki хаки",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Khaki хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1334866194860": {
+   "prom_id": 3311314884,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Storm Fit Black",
+   "source_name_ru": "Nike Storm Fit Black",
+   "source_name_uk": null,
+   "name_ru": "Куртка Nike Storm Fit Black",
+   "name_uk": "Куртка Nike Storm Fit Black",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105529161848": {
+   "prom_id": 3311387202,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "💎 Dior Rider Backpack Black Dior Oblique Jacquard/Silver",
+   "source_name_ru": "💎 Dior Rider Backpack Black Dior Oblique Jacquard/Silver",
+   "source_name_uk": null,
+   "name_ru": "Рюкзак Dior Rider Backpack Black Oblique Jacquard Silver",
+   "name_uk": "Рюкзак Dior Rider Backpack Black Oblique Jacquard Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105528161847": {
+   "prom_id": 3311387201,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "💎 Dior Rider Backpack Blue Dior Oblique Jacquard/Silver",
+   "source_name_ru": "💎 Dior Rider Backpack Blue Dior Oblique Jacquard/Silver",
+   "source_name_uk": null,
+   "name_ru": "Рюкзак Dior Rider Backpack Blue Oblique Jacquard Silver",
+   "name_uk": "Рюкзак Dior Rider Backpack Blue Oblique Jacquard Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1506805216925": {
+   "prom_id": 3311387208,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Juliet Shoulder Bag in Glazed Leather Black/Silver",
+   "source_name_ru": "💎 Coach Juliet Shoulder Bag in Glazed Leather Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Сумка Coach Juliet Shoulder Bag in Glazed Leather Black Silver",
+   "name_uk": "Сумка Coach Juliet Shoulder Bag in Glazed Leather Black Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1211011177143": {
+   "prom_id": 3311387203,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "💎 Dior Lady D-Joy Micro Bag Black/Gold",
+   "source_name_ru": "💎 Dior Lady D-Joy Micro Bag Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Dior Lady D-Joy Micro Bag Black Gold",
+   "name_uk": "Сумка Dior Lady D-Joy Micro Bag Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1211035177147": {
+   "prom_id": 3311387204,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "💎 Dior Lady D-Joy Small Bag Black/Gold",
+   "source_name_ru": "💎 Dior Lady D-Joy Small Bag Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Dior Lady D-Joy Small Bag Black Gold",
+   "name_uk": "Сумка Dior Lady D-Joy Small Bag Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1211047177149": {
+   "prom_id": 3311387205,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "💎 Dior Lady D-Joy Small Bag White/Gold",
+   "source_name_ru": "💎 Dior Lady D-Joy Small Bag White/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Dior Lady D-Joy Small Bag White Gold",
+   "name_uk": "Сумка Dior Lady D-Joy Small Bag White Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "721715103676": {
+   "prom_id": 3311387200,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "💎 Dior Small Lady Bag Black Patent Calfskin/Silver (інший ремінець)",
+   "source_name_ru": "💎 Dior Small Lady Bag Black Patent Calfskin/Silver (другой ремешок)",
+   "source_name_uk": null,
+   "name_ru": "Сумка Dior Small Lady Bag Black Patent Calfskin Silver",
+   "name_uk": "Сумка Dior Small Lady Bag Black Patent Calfskin Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1489558214593": {
+   "prom_id": 3311387191,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "💎 Louis Vuitton Félicie Pochette Bag Bicolor Eden Milk/Gold",
+   "source_name_ru": "💎 Louis Vuitton Félicie Pochette Bag Bicolor Eden Milk/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Louis Vuitton Félicie Pochette Bag Bicolor Eden Milk Gold",
+   "name_uk": "Сумка Louis Vuitton Félicie Pochette Bag Bicolor Eden Milk Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1338206195329": {
+   "prom_id": 3311387189,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "💎 Louis Vuitton Félicie Pochette Bag Monogram Empreinte Leather Black/Gold",
+   "source_name_ru": "💎 Louis Vuitton Félicie Pochette Bag Monogram Empreinte Leather Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Louis Vuitton Félicie Pochette Bag Monogram Empreinte Leather Black Gold",
+   "name_uk": "Сумка Louis Vuitton Félicie Pochette Bag Monogram Empreinte Leather Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "896776127962": {
+   "prom_id": 3311387187,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "💎 Louis Vuitton Loop Handbag Monogram Brown in Coated Canvas with Gold",
+   "source_name_ru": "💎 Louis Vuitton Loop Handbag Monogram Brown in Coated Canvas with Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Louis Vuitton Loop Handbag Monogram Brown in Coated Canvas With Gold",
+   "name_uk": "Сумка Louis Vuitton Loop Handbag Monogram Brown in Coated Canvas With Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "45652260244": {
+   "prom_id": 3311387186,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "💎 Louis Vuitton New Wave Multi Pochette Bag Black/Gold",
+   "source_name_ru": "💎 Louis Vuitton New Wave Multi Pochette Bag Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Louis Vuitton New Wave Multi Pochette Bag Black Gold",
+   "name_uk": "Сумка Louis Vuitton New Wave Multi Pochette Bag Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1793931254579": {
+   "prom_id": 3311315277,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "3206 UGG Lowmel",
+   "source_name_ru": "3206 UGG Lowmel",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Lowmel",
+   "name_uk": "Уггі жіночі UGG Lowmel",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "964585139696": {
+   "prom_id": 3147959086,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Ugg tazz Plat Sand",
+   "source_name_ru": "Ugg tazz Plat Sand 40",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Tazz Plat Sand",
+   "name_uk": "Уггі жіночі UGG Tazz Plat Sand",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860432263428": {
+   "prom_id": 3311451553,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "DiorAlps Black Boot",
+   "source_name_ru": "DiorAlps Black Boot",
+   "source_name_uk": null,
+   "name_ru": "Ботинки унисекс Dior DiorAlps Black Boot черные",
+   "name_uk": "Черевики унісекс Dior DiorAlps Black Boot чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860433263428": {
+   "prom_id": 3311451554,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "DiorAlps Black Boot",
+   "source_name_ru": "DiorAlps Black Boot 37",
+   "source_name_uk": null,
+   "name_ru": "Ботинки унисекс Dior DiorAlps Black Boot черные",
+   "name_uk": "Черевики унісекс Dior DiorAlps Black Boot чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860437263428": {
+   "prom_id": 3311451555,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "DiorAlps Black Boot",
+   "source_name_ru": "DiorAlps Black Boot 41",
+   "source_name_uk": null,
+   "name_ru": "Ботинки унисекс Dior DiorAlps Black Boot черные",
+   "name_uk": "Черевики унісекс Dior DiorAlps Black Boot чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860443263429": {
+   "prom_id": 3311451556,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "DiorAlps Grey White Boot",
+   "source_name_ru": "DiorAlps Grey White Boot",
+   "source_name_uk": null,
+   "name_ru": "Ботинки унисекс Dior DiorAlps Grey White Boot серо-белые",
+   "name_uk": "Черевики унісекс Dior DiorAlps Grey White Boot сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860448263429": {
+   "prom_id": 3311451557,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "DiorAlps Grey White Boot",
+   "source_name_ru": "DiorAlps Grey White Boot 41",
+   "source_name_uk": null,
+   "name_ru": "Ботинки унисекс Dior DiorAlps Grey White Boot серо-белые",
+   "name_uk": "Черевики унісекс Dior DiorAlps Grey White Boot сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "17778217982": {
+   "prom_id": 3311400289,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Nike Dunk SB Black LUX + додаткові шнурки",
+   "source_name_ru": "Nike Dunk SB Black LUX + дополнительные шнурки",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Dunk SB Black черные дополнительные шнурки",
+   "name_uk": "Кросівки унісекс Nike Dunk SB Black чорні додаткові шнурки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "64258688610": {
+   "prom_id": 3283130204,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Nike Jordan 1 Low OG \"Travis Scott\" Black + дод шнурки",
+   "source_name_ru": "Nike Jordan 1 Low OG \"Travis Scott\" Black + дод шнурки 38 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки Air Jordan 1 Low OG Travis Scott Black черные с дополнительными шнурками",
+   "name_uk": "Кросівки Air Jordan 1 Low OG Travis Scott Black чорні з додатковими шнурками",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1710585244636": {
+   "prom_id": 3311378613,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Puma Suede XL beige  + додаткові шнурки",
+   "source_name_ru": "Puma Suede XL beige + дополнительные шнурки",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Puma Suede XL Beige бежевые дополнительные шнурки",
+   "name_uk": "Кросівки жіночі Puma Suede XL Beige бежеві додаткові шнурки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1092630159678": {
+   "prom_id": 3311378612,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Puma Suede XL pink + додаткові шнурки",
+   "source_name_ru": "Puma Suede XL pink + дополнительные шнурки",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Puma Suede XL Pink розовые дополнительные шнурки",
+   "name_uk": "Кросівки жіночі Puma Suede XL Pink рожеві додаткові шнурки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1590424227520": {
+   "prom_id": 3311400493,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060 brown без забруднень",
+   "source_name_ru": "New Balance 9060 brown без забруднень",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Brown коричневые без загрязнений",
+   "name_uk": "Кросівки жіночі New Balance 9060 Brown коричневі без забруднень",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1457375210757": {
+   "prom_id": 3148737242,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Nike Air Max Plus TNPO Black чорні",
+   "source_name_ru": "Nike Air Max Plus TNPO Black черные 37 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Nike Air Max Plus TNPO Black черные",
+   "name_uk": "Кросівки жіночі Nike Air Max Plus TNPO Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "992434143968": {
+   "prom_id": 3311493623,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Nike Air Force White білі",
+   "source_name_ru": "Nike Air Force White белые",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Nike Air Force White белые",
+   "name_uk": "Кросівки жіночі Nike Air Force White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "992435143968": {
+   "prom_id": 3311493624,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Nike Air Force White білі",
+   "source_name_ru": "Nike Air Force White белые",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Nike Air Force White белые",
+   "name_uk": "Кросівки жіночі Nike Air Force White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "992436143968": {
+   "prom_id": 3311493625,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Nike Air Force White білі",
+   "source_name_ru": "Nike Air Force White белые",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Nike Air Force White белые",
+   "name_uk": "Кросівки жіночі Nike Air Force White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "791270113495": {
+   "prom_id": 3243635712,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Columbia Goretex Black чорні, термо",
+   "source_name_ru": "Columbia Goretex Black черные, термо 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Columbia Goretex Black черные термо",
+   "name_uk": "Кросівки чоловічі Columbia Goretex Black чорні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "964141139608": {
+   "prom_id": 3148662196,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Jordan 1",
+   "source_name_ru": "Jordan 1 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Jordan 1",
+   "name_uk": "Кросівки чоловічі Jordan 1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1241761181748": {
+   "prom_id": 3221468061,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "New Balance 1906 R",
+   "source_name_ru": "New Balance 1906 R 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 R",
+   "name_uk": "Кросівки чоловічі New Balance 1906 R",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "853755121805": {
+   "prom_id": 3195709254,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "new balance осінь",
+   "source_name_ru": "New balance осень 40 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance демисезонные",
+   "name_uk": "Кросівки чоловічі New Balance демісезонні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1795389254758": {
+   "prom_id": 3230234050,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Salomon XT-6 TERMO",
+   "source_name_ru": "Salomon XT-6 TERMO 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Termo",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Termo",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1260536184352": {
+   "prom_id": 3220645960,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Salomon xt-6 Black чорні, термо",
+   "source_name_ru": "Salomon xt-6 Black черные, термо 41 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon Xt-6 Black черные термо",
+   "name_uk": "Кросівки чоловічі Salomon Xt-6 Black чорні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1384891201714": {
+   "prom_id": 3148740102,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "The North Face Goretex Black чорні, термо",
+   "source_name_ru": "The North Face Goretex Black черные, термо 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Goretex Black черные термо",
+   "name_uk": "Кросівки чоловічі The North Face Goretex Black чорні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1819529257946": {
+   "prom_id": 3264605938,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "UGG Black",
+   "source_name_ru": "UGG Black 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Black черные",
+   "name_uk": "Уггі унісекс UGG Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
