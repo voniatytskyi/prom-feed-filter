@@ -11,6 +11,9 @@ brand: gucci|гуч+[іи]
 brand: moncler|монклер
 brand: hugo\s*boss|хуго\s*бос
 brand: brunello|cucinelli|кучинел|zegna
+# скарги 07–11.12.2026 (обидва магазини); колаборації теж — у назві ТМ правовласника
+brand: calvin\s*klein|кельв[іи]н\s*кл[яе]йн
+brand: stone\s*island|стон\s*айленд
 
 # --- Ознаки копій: Prom вилучає такі товари як заборонені ---
 phrase: (^|[^а-яіїєґёa-z])(в|у)\s+стил[еію]
