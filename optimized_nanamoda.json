@@ -23538,13 +23538,13 @@
   },
   "977600141612": {
    "prom_id": 3240686881,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Black/White line Gor-Tex + термо",
    "source_name_ru": "Asics Gel-Kahana 8 Black/White line Gor-Tex + термо 37",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Kahana 8 Black White Line Gore-Tex — зимние женские кроссовки водонепроницаемые термо черно-белые",
-   "name_uk": "Asics Gel-Kahana 8 Black White Line Gore-Tex — зимові жіночі кросівки водонепроникні термо чорно-білі",
+   "name_ru": "Asics Gel-Kahana 8 Black White Line Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Black White Line Gore-Tex — зимові унісекс кросівки водонепроникні термо чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -23552,13 +23552,13 @@
   },
   "977601141612": {
    "prom_id": 3240686882,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Black/White line Gor-Tex + термо",
    "source_name_ru": "Asics Gel-Kahana 8 Black/White line Gor-Tex + термо 38",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Kahana 8 Black White Line Gore-Tex — зимние женские кроссовки водонепроницаемые термо черно-белые",
-   "name_uk": "Asics Gel-Kahana 8 Black White Line Gore-Tex — зимові жіночі кросівки водонепроникні термо чорно-білі",
+   "name_ru": "Asics Gel-Kahana 8 Black White Line Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Black White Line Gore-Tex — зимові унісекс кросівки водонепроникні термо чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -758904,7 +758904,7 @@
    "prom_id": 3085860901,
    "date": "2026-12-11",
    "rules_version": "ai-v1",
-   "model": "Футболка Salomon Expand",
+   "model": "Футболка Salomon Expand — Жовта",
    "source_name_ru": "Платье Salomon Expand",
    "source_name_uk": null,
    "name_ru": "Salomon Expand — футболка",
@@ -862481,6 +862481,118 @@
    "source_name_uk": null,
    "name_ru": "Asics Gel-Pickax Coyote Black — мужские кроссовки черные",
    "name_uk": "Asics Gel-Pickax Coyote Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "977602141612": {
+   "prom_id": 3240686883,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Black/White line Gor-Tex + термо",
+   "source_name_ru": "Asics Gel-Kahana 8 Black/White line Gor-Tex + термо 39",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Black White Line Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Black White Line Gore-Tex — зимові унісекс кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "977604141612": {
+   "prom_id": 2744666103,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Black/White line Gor-Tex + термо",
+   "source_name_ru": "Asics Gel-Kahana 8 Black/White line Gor-Tex + термо 41",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Black White Line Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Black White Line Gore-Tex — зимові унісекс кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1801659255730": {
+   "prom_id": 3239490340,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro \"Black\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro \"Black\" 41",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro Black — мужские кроссовки черные",
+   "name_uk": "Air Jordan 5 Retro Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1801660255730": {
+   "prom_id": 3239490454,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro \"Black\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro \"Black\" 42",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro Black — мужские кроссовки черные",
+   "name_uk": "Air Jordan 5 Retro Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1385309201769": {
+   "prom_id": 2840036176,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5-- x PSG",
+   "source_name_ru": "Nike Air Jordan 5-- x PSG 42",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5-- x PSG — мужские кроссовки",
+   "name_uk": "Air Jordan 5-- x PSG — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1373522200043": {
+   "prom_id": 2827639890,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Black white Gor-Tex + термо",
+   "source_name_ru": "Asics Gel-Kahana 8 Black Gor-Tex + термо",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Black White Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Black White Gore-Tex — зимові унісекс кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1373523200043": {
+   "prom_id": 2827639891,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Black white Gor-Tex + термо",
+   "source_name_ru": "Asics Gel-Kahana 8 Black Gor-Tex + термо 39",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Black White Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Black White Gore-Tex — зимові унісекс кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1839191260532": {
+   "prom_id": 3286100262,
+   "date": "2026-12-11",
+   "rules_version": "ai-v1",
+   "model": "Зимові чорні кеди з натуральної шкіри та замші",
+   "source_name_ru": "Зимние черные кеды из натуральной кожи и замши 41",
+   "source_name_uk": null,
+   "name_ru": "Кеды — зимние мужские из натуральной кожи и замши черные",
+   "name_uk": "Кеди — зимові чоловічі з натуральної шкіри та замші чорні",
    "fields": [
     "name_ru",
     "name_uk"
