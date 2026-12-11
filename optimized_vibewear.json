@@ -868687,6 +868687,34 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1792901254446": {
+   "prom_id": 3229035588,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "ASICS Gel-Pickax Coyote Black",
+   "source_name_ru": "ASICS Gel-Pickax Coyote Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax Coyote Black черные",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax Coyote Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1298432189882": {
+   "prom_id": 3148732143,
+   "date": "2026-12-11",
+   "rules_version": "names-v6",
+   "model": "Salomon Odyssey Elmt Black Termo",
+   "source_name_ru": "Salomon Odyssey Elmt Black Termo",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon Odyssey Elmt Black черные термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon Odyssey Elmt Black чорні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
