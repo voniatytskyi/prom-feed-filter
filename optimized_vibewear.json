@@ -870941,6 +870941,62 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1348510196703": {
+   "prom_id": 3147967522,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "2587 UGG Funkarra",
+   "source_name_ru": "2587 UGG Funkarra 37",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Funkarra",
+   "name_uk": "Уггі жіночі UGG Funkarra",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1348511196703": {
+   "prom_id": 3147967523,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "2587 UGG Funkarra",
+   "source_name_ru": "Угги женские UGG Funkarra 38",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Funkarra",
+   "name_uk": "Уггі жіночі UGG Funkarra",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1348512196703": {
+   "prom_id": 3147967524,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "2587 UGG Funkarra",
+   "source_name_ru": "2587 UGG Funkarra 39",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Funkarra",
+   "name_uk": "Уггі жіночі UGG Funkarra",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1348513196703": {
+   "prom_id": 3147967525,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "2587 UGG Funkarra",
+   "source_name_ru": "Угги женские UGG Funkarra 40",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Funkarra",
+   "name_uk": "Уггі жіночі UGG Funkarra",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
