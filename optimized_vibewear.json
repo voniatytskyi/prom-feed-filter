@@ -18764,13 +18764,13 @@
   },
   "1342051195912": {
    "prom_id": 3269684936,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
    "model": "Vomero Roam Beige",
    "source_name_ru": "Vomero Roam Beige 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Vomero Roam Beige бежевые",
-   "name_uk": "Кросівки жіночі Nike Vomero Roam Beige бежеві",
+   "name_ru": "Кроссовки унисекс Nike Vomero Roam Beige бежевые",
+   "name_uk": "Кросівки унісекс Nike Vomero Roam Beige бежеві",
    "fields": [
     "name_ru",
     "name_uk"
@@ -870867,6 +870867,76 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские бело-черные зимние с надписями",
    "name_uk": "Кросівки чоловічі біло-чорні зимові з написами",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1342047195912": {
+   "prom_id": 3147921759,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Vomero Roam Beige",
+   "source_name_ru": "Vomero Roam Beige 36",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Vomero Roam Beige бежевые",
+   "name_uk": "Кросівки унісекс Nike Vomero Roam Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1342049195912": {
+   "prom_id": 3269684935,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Vomero Roam Beige",
+   "source_name_ru": "Vomero Roam Beige 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Vomero Roam Beige бежевые",
+   "name_uk": "Кросівки унісекс Nike Vomero Roam Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1342052195912": {
+   "prom_id": 3269684937,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Vomero Roam Beige",
+   "source_name_ru": "Vomero Roam Beige 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Vomero Roam Beige бежевые",
+   "name_uk": "Кросівки унісекс Nike Vomero Roam Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1342050195912": {
+   "prom_id": 3147921761,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Vomero Roam Beige",
+   "source_name_ru": "Vomero Roam Beige 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Vomero Roam Beige бежевые",
+   "name_uk": "Кросівки унісекс Nike Vomero Roam Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1839207260534": {
+   "prom_id": 3286105926,
+   "date": "2026-12-12",
+   "rules_version": "ai-v1",
+   "model": "Зимові коричневі лофери із натуральної замші",
+   "source_name_ru": "Зимние коричневые лоферы из натуральной замши 41",
+   "source_name_uk": null,
+   "name_ru": "Лоферы мужские коричневые зимние из натуральной замши",
+   "name_uk": "Лофери чоловічі коричневі зимові з натуральної замші",
    "fields": [
     "name_ru",
     "name_uk"
