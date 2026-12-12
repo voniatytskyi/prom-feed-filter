@@ -148515,8 +148515,8 @@
    ]
   },
   "14573714158": {
-   "prom_id": 2745170070,
-   "date": "2026-12-03",
+   "prom_id": 3312756021,
+   "date": "2026-12-12",
    "rules_version": "names-v6",
    "model": "Nike Air Jordan 4  Retro \"Black Cat\"",
    "source_name_ru": "Nike Air Jordan 4  Retro \"Black Cat\" 44",
@@ -172582,7 +172582,7 @@
   },
   "740971106311": {
    "prom_id": 3135680502,
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black” 38",
@@ -172596,7 +172596,7 @@
   },
   "740972106311": {
    "prom_id": 3184765898,
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black”",
@@ -172610,7 +172610,7 @@
   },
   "740973106311": {
    "prom_id": 3184765899,
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black”",
@@ -447093,8 +447093,8 @@
    ]
   },
   "789004113144": {
-   "prom_id": 2744634352,
-   "date": "2026-12-03",
+   "prom_id": 3312807254,
+   "date": "2026-12-12",
    "rules_version": "names-v6",
    "model": "Air Jordan Retro 4 Military Black",
    "source_name_ru": "Air Jordan Retro 4 Military Black 44",
@@ -862789,6 +862789,1322 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки — зимние мужские высокие бело-серые",
    "name_uk": "Кросівки — зимові чоловічі високі біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1436600208185": {
+   "prom_id": 2878923793,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Adidas Edge Runner Black Pink",
+   "source_name_ru": "Adidas Edge Runner Black Pink 40",
+   "source_name_uk": null,
+   "name_ru": "Adidas Edge Runner Black Pink — женские кроссовки черно-розовые",
+   "name_uk": "Adidas Edge Runner Black Pink — жіночі кросівки чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "789003113144": {
+   "prom_id": 3308368975,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Air Jordan Retro 4 Military Black",
+   "source_name_ru": "Air Jordan Retro 4 Military Black",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan Retro 4 Military Black — унисекс кроссовки черные",
+   "name_uk": "Air Jordan Retro 4 Military Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862276263696": {
+   "prom_id": 3313010174,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial Grey Blue",
+   "source_name_ru": "Adidas Handball Spezial Grey Blue",
+   "source_name_uk": null,
+   "name_ru": "Adidas Handball Spezial Grey Blue — унисекс кроссовки серо-синие",
+   "name_uk": "Adidas Handball Spezial Grey Blue — унісекс кросівки сіро-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862277263696": {
+   "prom_id": 3313010175,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial Grey Blue",
+   "source_name_ru": "Adidas Handball Spezial Grey Blue 37",
+   "source_name_uk": null,
+   "name_ru": "Adidas Handball Spezial Grey Blue — унисекс кроссовки серо-синие",
+   "name_uk": "Adidas Handball Spezial Grey Blue — унісекс кросівки сіро-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862278263696": {
+   "prom_id": 3313010176,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial Grey Blue",
+   "source_name_ru": "Adidas Handball Spezial Grey Blue 38",
+   "source_name_uk": null,
+   "name_ru": "Adidas Handball Spezial Grey Blue — унисекс кроссовки серо-синие",
+   "name_uk": "Adidas Handball Spezial Grey Blue — унісекс кросівки сіро-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862279263696": {
+   "prom_id": 3313010177,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial Grey Blue",
+   "source_name_ru": "Adidas Handball Spezial Grey Blue 39",
+   "source_name_uk": null,
+   "name_ru": "Adidas Handball Spezial Grey Blue — унисекс кроссовки серо-синие",
+   "name_uk": "Adidas Handball Spezial Grey Blue — унісекс кросівки сіро-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862280263696": {
+   "prom_id": 3313010178,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial Grey Blue",
+   "source_name_ru": "Adidas Handball Spezial Grey Blue 40",
+   "source_name_uk": null,
+   "name_ru": "Adidas Handball Spezial Grey Blue — унисекс кроссовки серо-синие",
+   "name_uk": "Adidas Handball Spezial Grey Blue — унісекс кросівки сіро-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862281263696": {
+   "prom_id": 3313010179,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial Grey Blue",
+   "source_name_ru": "Adidas Handball Spezial Grey Blue 41",
+   "source_name_uk": null,
+   "name_ru": "Adidas Handball Spezial Grey Blue — унисекс кроссовки серо-синие",
+   "name_uk": "Adidas Handball Spezial Grey Blue — унісекс кросівки сіро-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1406883204424": {
+   "prom_id": 3312843851,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 13 Retro-- \"Black Cat\"",
+   "source_name_ru": "Nike Air Jordan 13 Retro-- \"Black Cat\"",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 13 Retro-- Black Cat — мужские кроссовки черные",
+   "name_uk": "Air Jordan 13 Retro-- Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1406884204424": {
+   "prom_id": 3312843852,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 13 Retro-- \"Black Cat\"",
+   "source_name_ru": "Nike Air Jordan 13 Retro-- \"Black Cat\" 42",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 13 Retro-- Black Cat — мужские кроссовки черные",
+   "name_uk": "Air Jordan 13 Retro-- Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1406885204424": {
+   "prom_id": 3312843853,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 13 Retro-- \"Black Cat\"",
+   "source_name_ru": "Nike Air Jordan 13 Retro-- \"Black Cat\" 43",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 13 Retro-- Black Cat — мужские кроссовки черные",
+   "name_uk": "Air Jordan 13 Retro-- Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1406886204424": {
+   "prom_id": 3312843854,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 13 Retro-- \"Black Cat\"",
+   "source_name_ru": "Nike Air Jordan 13 Retro-- \"Black Cat\" 44",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 13 Retro-- Black Cat — мужские кроссовки черные",
+   "name_uk": "Air Jordan 13 Retro-- Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1406887204424": {
+   "prom_id": 3312843855,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 13 Retro-- \"Black Cat\"",
+   "source_name_ru": "Nike Air Jordan 13 Retro-- \"Black Cat\" 45",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 13 Retro-- Black Cat — мужские кроссовки черные",
+   "name_uk": "Air Jordan 13 Retro-- Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1789953254090": {
+   "prom_id": 3312973171,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC total black Gore-Tex",
+   "source_name_ru": "Asics Gel NYC total black Gore-Tex",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel NYC Total Black Gore-Tex — унисекс кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel NYC Total Black Gore-Tex — унісекс кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1789954254090": {
+   "prom_id": 3312973172,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC total black Gore-Tex",
+   "source_name_ru": "Asics Gel NYC total black Gore-Tex 37",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel NYC Total Black Gore-Tex — унисекс кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel NYC Total Black Gore-Tex — унісекс кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1789955254090": {
+   "prom_id": 3312973173,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC total black Gore-Tex",
+   "source_name_ru": "Asics Gel NYC total black Gore-Tex 38",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel NYC Total Black Gore-Tex — унисекс кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel NYC Total Black Gore-Tex — унісекс кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1789956254090": {
+   "prom_id": 3312973174,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC total black Gore-Tex",
+   "source_name_ru": "Asics Gel NYC total black Gore-Tex 39",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel NYC Total Black Gore-Tex — унисекс кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel NYC Total Black Gore-Tex — унісекс кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1789957254090": {
+   "prom_id": 3312973175,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC total black Gore-Tex",
+   "source_name_ru": "Asics Gel NYC total black Gore-Tex 40",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel NYC Total Black Gore-Tex — унисекс кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel NYC Total Black Gore-Tex — унісекс кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1789958254090": {
+   "prom_id": 3312973176,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC total black Gore-Tex",
+   "source_name_ru": "Asics Gel NYC total black Gore-Tex 41",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel NYC Total Black Gore-Tex — унисекс кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel NYC Total Black Gore-Tex — унісекс кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1789959254090": {
+   "prom_id": 3312973692,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC total black Gore-Tex",
+   "source_name_ru": "Asics Gel NYC total black Gore-Tex 42",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel NYC Total Black Gore-Tex — унисекс кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel NYC Total Black Gore-Tex — унісекс кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1789960254090": {
+   "prom_id": 3312973693,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC total black Gore-Tex",
+   "source_name_ru": "Asics Gel NYC total black Gore-Tex 43",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel NYC Total Black Gore-Tex — унисекс кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel NYC Total Black Gore-Tex — унісекс кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1789961254090": {
+   "prom_id": 3312973694,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC total black Gore-Tex",
+   "source_name_ru": "Asics Gel NYC total black Gore-Tex 44",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel NYC Total Black Gore-Tex — унисекс кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel NYC Total Black Gore-Tex — унісекс кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1789962254090": {
+   "prom_id": 3312973695,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC total black Gore-Tex",
+   "source_name_ru": "Asics Gel NYC total black Gore-Tex 45",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel NYC Total Black Gore-Tex — унисекс кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel NYC Total Black Gore-Tex — унісекс кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1320324192815": {
+   "prom_id": 3312827573,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 \"All Black Gore-Tex\"",
+   "source_name_ru": "Asics Gel-Kahana 8 \"All Black Gore-Tex\"",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 All Black Gore-Tex — мужские кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel-Kahana 8 All Black Gore-Tex — чоловічі кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1320325192815": {
+   "prom_id": 3312827574,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 \"All Black Gore-Tex\"",
+   "source_name_ru": "Asics Gel-Kahana 8 \"All Black Gore-Tex\" 42",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 All Black Gore-Tex — мужские кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel-Kahana 8 All Black Gore-Tex — чоловічі кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1320326192815": {
+   "prom_id": 3312827575,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 \"All Black Gore-Tex\"",
+   "source_name_ru": "Asics Gel-Kahana 8 \"All Black Gore-Tex\" 43",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 All Black Gore-Tex — мужские кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel-Kahana 8 All Black Gore-Tex — чоловічі кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1320327192815": {
+   "prom_id": 3312827576,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 \"All Black Gore-Tex\"",
+   "source_name_ru": "Asics Gel-Kahana 8 \"All Black Gore-Tex\" 44",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 All Black Gore-Tex — мужские кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel-Kahana 8 All Black Gore-Tex — чоловічі кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1320328192815": {
+   "prom_id": 3312827577,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 \"All Black Gore-Tex\"",
+   "source_name_ru": "Asics Gel-Kahana 8 \"All Black Gore-Tex\" 45",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 All Black Gore-Tex — мужские кроссовки водонепроницаемые черные",
+   "name_uk": "Asics Gel-Kahana 8 All Black Gore-Tex — чоловічі кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862738263743": {
+   "prom_id": 3313013289,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX All Black",
+   "source_name_ru": "Columbia Climber Snow GTX All Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX All Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Columbia Climber Snow GTX All Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862739263743": {
+   "prom_id": 3313013290,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX All Black",
+   "source_name_ru": "Columbia Climber Snow GTX All Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX All Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Columbia Climber Snow GTX All Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862740263743": {
+   "prom_id": 3313013291,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX All Black",
+   "source_name_ru": "Columbia Climber Snow GTX All Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX All Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Columbia Climber Snow GTX All Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862741263743": {
+   "prom_id": 3313013292,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX All Black",
+   "source_name_ru": "Columbia Climber Snow GTX All Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX All Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Columbia Climber Snow GTX All Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862742263743": {
+   "prom_id": 3313013293,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX All Black",
+   "source_name_ru": "Columbia Climber Snow GTX All Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX All Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Columbia Climber Snow GTX All Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862842263753": {
+   "prom_id": 3313013358,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Black Grey",
+   "source_name_ru": "Columbia Climber Snow GTX Black Grey",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Black Grey — зимние мужские кроссовки водонепроницаемые термо черно-серые",
+   "name_uk": "Columbia Climber Snow GTX Black Grey — зимові чоловічі кросівки водонепроникні термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862843263753": {
+   "prom_id": 3313013359,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Black Grey",
+   "source_name_ru": "Columbia Climber Snow GTX Black Grey",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Black Grey — зимние мужские кроссовки водонепроницаемые термо черно-серые",
+   "name_uk": "Columbia Climber Snow GTX Black Grey — зимові чоловічі кросівки водонепроникні термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862844263753": {
+   "prom_id": 3313013360,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Black Grey",
+   "source_name_ru": "Columbia Climber Snow GTX Black Grey",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Black Grey — зимние мужские кроссовки водонепроницаемые термо черно-серые",
+   "name_uk": "Columbia Climber Snow GTX Black Grey — зимові чоловічі кросівки водонепроникні термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862845263753": {
+   "prom_id": 3313013361,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Black Grey",
+   "source_name_ru": "Columbia Climber Snow GTX Black Grey",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Black Grey — зимние мужские кроссовки водонепроницаемые термо черно-серые",
+   "name_uk": "Columbia Climber Snow GTX Black Grey — зимові чоловічі кросівки водонепроникні термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862846263753": {
+   "prom_id": 3313013362,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Black Grey",
+   "source_name_ru": "Columbia Climber Snow GTX Black Grey",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Black Grey — зимние мужские кроссовки водонепроницаемые термо черно-серые",
+   "name_uk": "Columbia Climber Snow GTX Black Grey — зимові чоловічі кросівки водонепроникні термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862793263748": {
+   "prom_id": 3313013299,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Black",
+   "source_name_ru": "Columbia Climber Snow GTX Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Columbia Climber Snow GTX Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862794263748": {
+   "prom_id": 3313013300,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Black",
+   "source_name_ru": "Columbia Climber Snow GTX Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Columbia Climber Snow GTX Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862795263748": {
+   "prom_id": 3313013301,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Black",
+   "source_name_ru": "Columbia Climber Snow GTX Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Columbia Climber Snow GTX Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862796263748": {
+   "prom_id": 3313013302,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Black",
+   "source_name_ru": "Columbia Climber Snow GTX Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Columbia Climber Snow GTX Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862797263748": {
+   "prom_id": 3313013303,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Black",
+   "source_name_ru": "Columbia Climber Snow GTX Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Columbia Climber Snow GTX Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862866263757": {
+   "prom_id": 3313013363,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Brown Black",
+   "source_name_ru": "Columbia Climber Snow GTX Brown Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Brown Black — зимние мужские кроссовки водонепроницаемые термо коричнево-черные",
+   "name_uk": "Columbia Climber Snow GTX Brown Black — зимові чоловічі кросівки водонепроникні термо коричнево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862867263757": {
+   "prom_id": 3313013364,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Brown Black",
+   "source_name_ru": "Columbia Climber Snow GTX Brown Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Brown Black — зимние мужские кроссовки водонепроницаемые термо коричнево-черные",
+   "name_uk": "Columbia Climber Snow GTX Brown Black — зимові чоловічі кросівки водонепроникні термо коричнево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862868263757": {
+   "prom_id": 3313013365,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Brown Black",
+   "source_name_ru": "Columbia Climber Snow GTX Brown Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Brown Black — зимние мужские кроссовки водонепроницаемые термо коричнево-черные",
+   "name_uk": "Columbia Climber Snow GTX Brown Black — зимові чоловічі кросівки водонепроникні термо коричнево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862869263757": {
+   "prom_id": 3313013366,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Brown Black",
+   "source_name_ru": "Columbia Climber Snow GTX Brown Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Brown Black — зимние мужские кроссовки водонепроницаемые термо коричнево-черные",
+   "name_uk": "Columbia Climber Snow GTX Brown Black — зимові чоловічі кросівки водонепроникні термо коричнево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862870263757": {
+   "prom_id": 3313013367,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Brown Black",
+   "source_name_ru": "Columbia Climber Snow GTX Brown Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Brown Black — зимние мужские кроссовки водонепроницаемые термо коричнево-черные",
+   "name_uk": "Columbia Climber Snow GTX Brown Black — зимові чоловічі кросівки водонепроникні термо коричнево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862771263746": {
+   "prom_id": 3313013294,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Dark Grey Black",
+   "source_name_ru": "Columbia Climber Snow GTX Dark Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Dark Grey Black — зимние мужские кроссовки водонепроницаемые термо темно-серо-черные",
+   "name_uk": "Columbia Climber Snow GTX Dark Grey Black — зимові чоловічі кросівки водонепроникні термо темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862772263746": {
+   "prom_id": 3313013295,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Dark Grey Black",
+   "source_name_ru": "Columbia Climber Snow GTX Dark Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Dark Grey Black — зимние мужские кроссовки водонепроницаемые термо темно-серо-черные",
+   "name_uk": "Columbia Climber Snow GTX Dark Grey Black — зимові чоловічі кросівки водонепроникні термо темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862773263746": {
+   "prom_id": 3313013296,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Dark Grey Black",
+   "source_name_ru": "Columbia Climber Snow GTX Dark Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Dark Grey Black — зимние мужские кроссовки водонепроницаемые термо темно-серо-черные",
+   "name_uk": "Columbia Climber Snow GTX Dark Grey Black — зимові чоловічі кросівки водонепроникні термо темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862774263746": {
+   "prom_id": 3313013297,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Dark Grey Black",
+   "source_name_ru": "Columbia Climber Snow GTX Dark Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Dark Grey Black — зимние мужские кроссовки водонепроницаемые термо темно-серо-черные",
+   "name_uk": "Columbia Climber Snow GTX Dark Grey Black — зимові чоловічі кросівки водонепроникні термо темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862775263746": {
+   "prom_id": 3313013298,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Dark Grey Black",
+   "source_name_ru": "Columbia Climber Snow GTX Dark Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Dark Grey Black — зимние мужские кроссовки водонепроницаемые термо темно-серо-черные",
+   "name_uk": "Columbia Climber Snow GTX Dark Grey Black — зимові чоловічі кросівки водонепроникні термо темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862820263751": {
+   "prom_id": 3313013304,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Khaki Grey Black",
+   "source_name_ru": "Columbia Climber Snow GTX Khaki Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Khaki Grey Black — зимние мужские кроссовки водонепроницаемые термо хаки",
+   "name_uk": "Columbia Climber Snow GTX Khaki Grey Black — зимові чоловічі кросівки водонепроникні термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862821263751": {
+   "prom_id": 3313013305,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Khaki Grey Black",
+   "source_name_ru": "Columbia Climber Snow GTX Khaki Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Khaki Grey Black — зимние мужские кроссовки водонепроницаемые термо хаки",
+   "name_uk": "Columbia Climber Snow GTX Khaki Grey Black — зимові чоловічі кросівки водонепроникні термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862822263751": {
+   "prom_id": 3313013306,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Khaki Grey Black",
+   "source_name_ru": "Columbia Climber Snow GTX Khaki Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Khaki Grey Black — зимние мужские кроссовки водонепроницаемые термо хаки",
+   "name_uk": "Columbia Climber Snow GTX Khaki Grey Black — зимові чоловічі кросівки водонепроникні термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862823263751": {
+   "prom_id": 3313013307,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Khaki Grey Black",
+   "source_name_ru": "Columbia Climber Snow GTX Khaki Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Khaki Grey Black — зимние мужские кроссовки водонепроницаемые термо хаки",
+   "name_uk": "Columbia Climber Snow GTX Khaki Grey Black — зимові чоловічі кросівки водонепроникні термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862824263751": {
+   "prom_id": 3313013308,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Columbia Climber Snow GTX Khaki Grey Black",
+   "source_name_ru": "Columbia Climber Snow GTX Khaki Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Columbia Climber Snow GTX Khaki Grey Black — зимние мужские кроссовки водонепроницаемые термо хаки",
+   "name_uk": "Columbia Climber Snow GTX Khaki Grey Black — зимові чоловічі кросівки водонепроникні термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862201263683": {
+   "prom_id": 3312851527,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Golden Ball Dark Brown 📦",
+   "source_name_ru": "Golden Ball Dark Brown 📦",
+   "source_name_uk": null,
+   "name_ru": "Golden Goose Ball Dark Brown — женские кроссовки коричневые",
+   "name_uk": "Golden Goose Ball Dark Brown — жіночі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862202263683": {
+   "prom_id": 3312851528,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Golden Ball Dark Brown 📦",
+   "source_name_ru": "Golden Ball Dark Brown 📦 37",
+   "source_name_uk": null,
+   "name_ru": "Golden Goose Ball Dark Brown — женские кроссовки коричневые",
+   "name_uk": "Golden Goose Ball Dark Brown — жіночі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862203263683": {
+   "prom_id": 3312851529,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Golden Ball Dark Brown 📦",
+   "source_name_ru": "Golden Ball Dark Brown 📦 38",
+   "source_name_uk": null,
+   "name_ru": "Golden Goose Ball Dark Brown — женские кроссовки коричневые",
+   "name_uk": "Golden Goose Ball Dark Brown — жіночі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862204263683": {
+   "prom_id": 3312851530,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Golden Ball Dark Brown 📦",
+   "source_name_ru": "Golden Ball Dark Brown 📦 39",
+   "source_name_uk": null,
+   "name_ru": "Golden Goose Ball Dark Brown — женские кроссовки коричневые",
+   "name_uk": "Golden Goose Ball Dark Brown — жіночі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862205263683": {
+   "prom_id": 3312851531,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Golden Ball Dark Brown 📦",
+   "source_name_ru": "Golden Ball Dark Brown 📦 40",
+   "source_name_uk": null,
+   "name_ru": "Golden Goose Ball Dark Brown — женские кроссовки коричневые",
+   "name_uk": "Golden Goose Ball Dark Brown — жіночі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507906217105": {
+   "prom_id": 3312947939,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "💎 Louis Vuitton Capucines Mini Bag in Burgundy/Gold",
+   "source_name_ru": "💎 Louis Vuitton Capucines Mini Bag in Burgundy/Gold",
+   "source_name_uk": null,
+   "name_ru": "Louis Vuitton Capucines Mini Bag in Burgundy Gold — сумка",
+   "name_uk": "Louis Vuitton Capucines Mini Bag in Burgundy Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862100263643": {
+   "prom_id": 3313011382,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862101263643": {
+   "prom_id": 3313011383,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862102263643": {
+   "prom_id": 3313011384,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862103263643": {
+   "prom_id": 3313011385,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862104263643": {
+   "prom_id": 3313011386,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862105263643": {
+   "prom_id": 3313011387,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458661210898": {
+   "prom_id": 3278835665,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Nike Zoom Vomero Roam Black",
+   "source_name_ru": "Nike Zoom Vomero Roam Black",
+   "source_name_uk": null,
+   "name_ru": "Nike Zoom Vomero Roam Black — мужские кроссовки черные",
+   "name_uk": "Nike Zoom Vomero Roam Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105213161782": {
+   "prom_id": 3312947941,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "💎 Prada Aimée Large Leather Shoulder Bag Black/Gold",
+   "source_name_ru": "💎 Prada Aimée Large Leather Shoulder Bag Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Prada Aimée Large Leather Shoulder Bag Black Gold — сумка",
+   "name_uk": "Prada Aimée Large Leather Shoulder Bag Black Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1566450224277": {
+   "prom_id": 3312972764,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black White",
+   "source_name_ru": "Premiata Mick Black White",
+   "source_name_uk": null,
+   "name_ru": "Premiata Mick Black White — мужские кроссовки черно-белые",
+   "name_uk": "Premiata Mick Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1566451224277": {
+   "prom_id": 3312972765,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black White",
+   "source_name_ru": "Premiata Mick Black White 42",
+   "source_name_uk": null,
+   "name_ru": "Premiata Mick Black White — мужские кроссовки черно-белые",
+   "name_uk": "Premiata Mick Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1566452224277": {
+   "prom_id": 3312972766,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black White",
+   "source_name_ru": "Premiata Mick Black White 43",
+   "source_name_uk": null,
+   "name_ru": "Premiata Mick Black White — мужские кроссовки черно-белые",
+   "name_uk": "Premiata Mick Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1566453224277": {
+   "prom_id": 3312972767,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black White",
+   "source_name_ru": "Premiata Mick Black White 44",
+   "source_name_uk": null,
+   "name_ru": "Premiata Mick Black White — мужские кроссовки черно-белые",
+   "name_uk": "Premiata Mick Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1566454224277": {
+   "prom_id": 3312972768,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Black White",
+   "source_name_ru": "Premiata Mick Black White 45",
+   "source_name_uk": null,
+   "name_ru": "Premiata Mick Black White — мужские кроссовки черно-белые",
+   "name_uk": "Premiata Mick Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860140263374": {
+   "prom_id": 3312972769,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Grey",
+   "source_name_ru": "Premiata Mick Grey",
+   "source_name_uk": null,
+   "name_ru": "Premiata Mick Grey — мужские кроссовки серые",
+   "name_uk": "Premiata Mick Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860141263374": {
+   "prom_id": 3312972770,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Grey",
+   "source_name_ru": "Premiata Mick Grey 42",
+   "source_name_uk": null,
+   "name_ru": "Premiata Mick Grey — мужские кроссовки серые",
+   "name_uk": "Premiata Mick Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860142263374": {
+   "prom_id": 3312972771,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Grey",
+   "source_name_ru": "Premiata Mick Grey 43",
+   "source_name_uk": null,
+   "name_ru": "Premiata Mick Grey — мужские кроссовки серые",
+   "name_uk": "Premiata Mick Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860143263374": {
+   "prom_id": 3312972772,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Grey",
+   "source_name_ru": "Premiata Mick Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Premiata Mick Grey — мужские кроссовки серые",
+   "name_uk": "Premiata Mick Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1860144263374": {
+   "prom_id": 3312972773,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Premiata Mick Grey",
+   "source_name_ru": "Premiata Mick Grey 45",
+   "source_name_uk": null,
+   "name_ru": "Premiata Mick Grey — мужские кроссовки серые",
+   "name_uk": "Premiata Mick Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862088263642": {
+   "prom_id": 3312965632,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "PREMIATA Moerun Black White",
+   "source_name_ru": "PREMIATA Moerun Black White",
+   "source_name_uk": null,
+   "name_ru": "Premiata Moerun Black White — мужские кроссовки черно-белые",
+   "name_uk": "Premiata Moerun Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862089263642": {
+   "prom_id": 3312965633,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "PREMIATA Moerun Black White",
+   "source_name_ru": "PREMIATA Moerun Black White 41",
+   "source_name_uk": null,
+   "name_ru": "Premiata Moerun Black White — мужские кроссовки черно-белые",
+   "name_uk": "Premiata Moerun Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862090263642": {
+   "prom_id": 3312965634,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "PREMIATA Moerun Black White",
+   "source_name_ru": "PREMIATA Moerun Black White 42",
+   "source_name_uk": null,
+   "name_ru": "Premiata Moerun Black White — мужские кроссовки черно-белые",
+   "name_uk": "Premiata Moerun Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862091263642": {
+   "prom_id": 3312965635,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "PREMIATA Moerun Black White",
+   "source_name_ru": "PREMIATA Moerun Black White 43",
+   "source_name_uk": null,
+   "name_ru": "Premiata Moerun Black White — мужские кроссовки черно-белые",
+   "name_uk": "Premiata Moerun Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862092263642": {
+   "prom_id": 3312965636,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "PREMIATA Moerun Black White",
+   "source_name_ru": "PREMIATA Moerun Black White 44",
+   "source_name_uk": null,
+   "name_ru": "Premiata Moerun Black White — мужские кроссовки черно-белые",
+   "name_uk": "Premiata Moerun Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1862093263642": {
+   "prom_id": 3312965637,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "PREMIATA Moerun Black White",
+   "source_name_ru": "PREMIATA Moerun Black White 45",
+   "source_name_uk": null,
+   "name_ru": "Premiata Moerun Black White — мужские кроссовки черно-белые",
+   "name_uk": "Premiata Moerun Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1793830254568": {
+   "prom_id": 3312995474,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Salomon Elixir Mid GTX Fur Black",
+   "source_name_ru": "Salomon Elixir Mid GTX Fur Black",
+   "source_name_uk": null,
+   "name_ru": "Salomon Elixir Mid GTX Fur Black — зимние мужские кроссовки водонепроницаемые с мехом черные",
+   "name_uk": "Salomon Elixir Mid GTX Fur Black — зимові чоловічі кросівки водонепроникні з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1298432189882": {
+   "prom_id": 2771862483,
+   "date": "2026-12-12",
+   "rules_version": "names-v6",
+   "model": "Salomon Odyssey Elmt Black Termo",
+   "source_name_ru": "Salomon Odyssey Elmt Black Termo 42",
+   "source_name_uk": null,
+   "name_ru": "Salomon Odyssey Elmt Black — зимние мужские кроссовки термо черные",
+   "name_uk": "Salomon Odyssey Elmt Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1272719185937": {
+   "prom_id": 2752367307,
+   "date": "2026-12-12",
+   "rules_version": "ai-v1",
+   "model": "Nike(хутро) ❄️",
+   "source_name_ru": "Nike(хутро) ❄️ 41",
+   "source_name_uk": null,
+   "name_ru": "Nike — зимние мужские кроссовки с мехом",
+   "name_uk": "Nike — зимові чоловічі кросівки з хутром",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1809606256677": {
+   "prom_id": 3249354162,
+   "date": "2026-12-12",
+   "rules_version": "ai-v1",
+   "model": "Зимові біло-сірі високі кросівки",
+   "source_name_ru": "Зимние бело-серые высокие кроссовки 41 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки — зимние мужские высокие бело-серые",
+   "name_uk": "Кросівки — зимові чоловічі високі біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1809608256677": {
+   "prom_id": 3249354164,
+   "date": "2026-12-12",
+   "rules_version": "ai-v1",
+   "model": "Зимові біло-сірі високі кросівки",
+   "source_name_ru": "Зимние бело-серые высокие кроссовки 41 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки — зимние мужские высокие бело-серые",
+   "name_uk": "Кросівки — зимові чоловічі високі біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1769489251468": {
+   "prom_id": 3203835294,
+   "date": "2026-12-12",
+   "rules_version": "ai-v1",
+   "model": "Зимові білі з чорним кросівки з надписами",
+   "source_name_ru": "Зимние белые с черным кроссовки с надписями 40 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки — зимние мужские с надписями бело-черные",
+   "name_uk": "Кросівки — зимові чоловічі з написами біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
