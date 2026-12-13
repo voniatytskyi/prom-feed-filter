@@ -54688,7 +54688,7 @@
   },
   "1297633189752": {
    "prom_id": 3234262494,
-   "date": "2026-12-07",
+   "date": "2026-12-13",
    "rules_version": "names-v6",
    "model": "Nike Lunar Force 1 Low Acronym Black White",
    "source_name_ru": "Nike Lunar Force 1 Low Acronym Black White 43",
@@ -871469,6 +871469,510 @@
    "source_name_uk": null,
    "name_ru": "Ботинки мужские Timberland TIM. Black черные",
    "name_uk": "Черевики чоловічі Timberland TIM. Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "796864114383": {
+   "prom_id": 3313961745,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan Retro 4 White Gray",
+   "source_name_ru": "Nike Air Jordan Retro 4 White Gray",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan Retro 4 White Gray бело-серые зимние",
+   "name_uk": "Кросівки жіночі Air Jordan Retro 4 White Gray біло-сірі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1316411192377": {
+   "prom_id": 3313966421,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC Pink White Cream",
+   "source_name_ru": "Asics Gel NYC Pink White Cream",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel NYC Pink White Cream розово-белые",
+   "name_uk": "Кросівки унісекс Asics Gel NYC Pink White Cream рожево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1316412192377": {
+   "prom_id": 3313966422,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC Pink White Cream",
+   "source_name_ru": "Asics Gel NYC Pink White Cream 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel NYC Pink White Cream розово-белые",
+   "name_uk": "Кросівки унісекс Asics Gel NYC Pink White Cream рожево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1316413192377": {
+   "prom_id": 3313966423,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC Pink White Cream",
+   "source_name_ru": "Asics Gel NYC Pink White Cream 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel NYC Pink White Cream розово-белые",
+   "name_uk": "Кросівки унісекс Asics Gel NYC Pink White Cream рожево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1316414192377": {
+   "prom_id": 3313966424,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC Pink White Cream",
+   "source_name_ru": "Asics Gel NYC Pink White Cream 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel NYC Pink White Cream розово-белые",
+   "name_uk": "Кросівки унісекс Asics Gel NYC Pink White Cream рожево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1316415192377": {
+   "prom_id": 3313966425,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC Pink White Cream",
+   "source_name_ru": "Asics Gel NYC Pink White Cream 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel NYC Pink White Cream розово-белые",
+   "name_uk": "Кросівки унісекс Asics Gel NYC Pink White Cream рожево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1316416192377": {
+   "prom_id": 3313966426,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "Asics Gel NYC Pink White Cream",
+   "source_name_ru": "Asics Gel NYC Pink White Cream 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel NYC Pink White Cream розово-белые",
+   "name_uk": "Кросівки унісекс Asics Gel NYC Pink White Cream рожево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1864278263975": {
+   "prom_id": 3313966168,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Brown Black Grey",
+   "source_name_ru": "New Balance 9060 Brown Black Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Brown Black Grey коричнево-черные",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Brown Black Grey коричнево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1864279263975": {
+   "prom_id": 3313966169,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Brown Black Grey",
+   "source_name_ru": "New Balance 9060 Brown Black Grey 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Brown Black Grey коричнево-черные",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Brown Black Grey коричнево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1864280263975": {
+   "prom_id": 3313966170,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Brown Black Grey",
+   "source_name_ru": "New Balance 9060 Brown Black Grey 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Brown Black Grey коричнево-черные",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Brown Black Grey коричнево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1864281263975": {
+   "prom_id": 3313966171,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Brown Black Grey",
+   "source_name_ru": "New Balance 9060 Brown Black Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Brown Black Grey коричнево-черные",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Brown Black Grey коричнево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1864282263975": {
+   "prom_id": 3313966172,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Brown Black Grey",
+   "source_name_ru": "New Balance 9060 Brown Black Grey 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Brown Black Grey коричнево-черные",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Brown Black Grey коричнево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1864283263975": {
+   "prom_id": 3313966173,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Brown Black Grey",
+   "source_name_ru": "New Balance 9060 Brown Black Grey 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Brown Black Grey коричнево-черные",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Brown Black Grey коричнево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "63639687733": {
+   "prom_id": 3313931807,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "🦁 Coach Track Belt Bag Grey",
+   "source_name_ru": "🦁 Coach Track Belt Bag Grey",
+   "source_name_uk": null,
+   "name_ru": "Сумка Coach Track Belt Bag Grey",
+   "name_uk": "Сумка Coach Track Belt Bag Grey",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863711263922": {
+   "prom_id": 3313964750,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Black",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Black",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Black черные с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863712263922": {
+   "prom_id": 3313964751,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Black",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Black 38",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Black черные с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863713263922": {
+   "prom_id": 3313964752,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Black",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Black 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Black черные с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863714263922": {
+   "prom_id": 3313964753,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Black",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Black 40",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Black черные с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863715263922": {
+   "prom_id": 3313964754,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Black",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Black 41",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Black черные с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863722263923": {
+   "prom_id": 3313964755,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Chocolate Brown",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Chocolate Brown",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Chocolate Brown коричневые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Chocolate Brown коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863723263923": {
+   "prom_id": 3313964756,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Chocolate Brown",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Chocolate Brown 38",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Chocolate Brown коричневые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Chocolate Brown коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863724263923": {
+   "prom_id": 3313964757,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Chocolate Brown",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Chocolate Brown 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Chocolate Brown коричневые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Chocolate Brown коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863725263923": {
+   "prom_id": 3313964758,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Chocolate Brown",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Chocolate Brown 40",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Chocolate Brown коричневые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Chocolate Brown коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863726263923": {
+   "prom_id": 3313964759,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Ultra Mini Platform Fur Chocolate Brown",
+   "source_name_ru": "UGG Classic Ultra Mini Platform Fur Chocolate Brown 41",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Classic Ultra Mini Platform Fur Chocolate Brown коричневые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Classic Ultra Mini Platform Fur Chocolate Brown коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863733263924": {
+   "prom_id": 3313964760,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Tazz Platform Knit Fur Beige",
+   "source_name_ru": "UGG Tazz Platform Knit Fur Beige",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Tazz Platform Knit Fur Beige бежевые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Tazz Platform Knit Fur Beige бежеві з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863734263924": {
+   "prom_id": 3313964761,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Tazz Platform Knit Fur Beige",
+   "source_name_ru": "UGG Tazz Platform Knit Fur Beige 38",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Tazz Platform Knit Fur Beige бежевые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Tazz Platform Knit Fur Beige бежеві з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863735263924": {
+   "prom_id": 3313964762,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Tazz Platform Knit Fur Beige",
+   "source_name_ru": "UGG Tazz Platform Knit Fur Beige 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Tazz Platform Knit Fur Beige бежевые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Tazz Platform Knit Fur Beige бежеві з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863736263924": {
+   "prom_id": 3313964763,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Tazz Platform Knit Fur Beige",
+   "source_name_ru": "UGG Tazz Platform Knit Fur Beige 40",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Tazz Platform Knit Fur Beige бежевые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Tazz Platform Knit Fur Beige бежеві з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1863737263924": {
+   "prom_id": 3313964764,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "UGG Tazz Platform Knit Fur Beige",
+   "source_name_ru": "UGG Tazz Platform Knit Fur Beige 41",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Tazz Platform Knit Fur Beige бежевые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Tazz Platform Knit Fur Beige бежеві з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1001481145775": {
+   "prom_id": 3148660252,
+   "date": "2026-12-13",
+   "rules_version": "ai-v1",
+   "model": "New Balance 574",
+   "source_name_ru": "New Balance 574 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574",
+   "name_uk": "Кросівки чоловічі New Balance 574",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1001482145775": {
+   "prom_id": 3148660253,
+   "date": "2026-12-13",
+   "rules_version": "ai-v1",
+   "model": "New Balance 574",
+   "source_name_ru": "New Balance 574 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574",
+   "name_uk": "Кросівки чоловічі New Balance 574",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1612864230656": {
+   "prom_id": 3313936765,
+   "date": "2026-12-13",
+   "rules_version": "ai-v1",
+   "model": "New Balance 574",
+   "source_name_ru": "New Balance 574",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574",
+   "name_uk": "Кросівки чоловічі New Balance 574",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1612865230656": {
+   "prom_id": 3313936766,
+   "date": "2026-12-13",
+   "rules_version": "ai-v1",
+   "model": "New Balance 574",
+   "source_name_ru": "New Balance 574",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574",
+   "name_uk": "Кросівки чоловічі New Balance 574",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1612866230656": {
+   "prom_id": 3313936767,
+   "date": "2026-12-13",
+   "rules_version": "ai-v1",
+   "model": "New Balance 574",
+   "source_name_ru": "New Balance 574",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574",
+   "name_uk": "Кросівки чоловічі New Balance 574",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1612867230656": {
+   "prom_id": 3313936768,
+   "date": "2026-12-13",
+   "rules_version": "ai-v1",
+   "model": "New Balance 574",
+   "source_name_ru": "New Balance 574",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574",
+   "name_uk": "Кросівки чоловічі New Balance 574",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1612868230656": {
+   "prom_id": 3313936769,
+   "date": "2026-12-13",
+   "rules_version": "ai-v1",
+   "model": "New Balance 574",
+   "source_name_ru": "New Balance 574",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574",
+   "name_uk": "Кросівки чоловічі New Balance 574",
    "fields": [
     "name_ru",
     "name_uk"
