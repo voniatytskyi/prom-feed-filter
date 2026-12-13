@@ -23482,13 +23482,13 @@
   },
   "1284693187730": {
    "prom_id": 3270742049,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Black White Gore TEX",
    "source_name_ru": "Asics Gel-Kahana 8 Black White Gore TEX",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Kahana 8 Black White Gore-Tex — мужские кроссовки водонепроницаемые черно-белые",
-   "name_uk": "Asics Gel-Kahana 8 Black White Gore-Tex — чоловічі кросівки водонепроникні чорно-білі",
+   "name_ru": "Asics Gel-Kahana 8 Black White Gore-Tex — унисекс кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Black White Gore-Tex — унісекс кросівки водонепроникні чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -23496,13 +23496,13 @@
   },
   "1284694187730": {
    "prom_id": 3270742050,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Black White Gore TEX",
    "source_name_ru": "Asics Gel-Kahana 8 Black White Gore TEX",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Kahana 8 Black White Gore-Tex — мужские кроссовки водонепроницаемые черно-белые",
-   "name_uk": "Asics Gel-Kahana 8 Black White Gore-Tex — чоловічі кросівки водонепроникні чорно-білі",
+   "name_ru": "Asics Gel-Kahana 8 Black White Gore-Tex — унисекс кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Black White Gore-Tex — унісекс кросівки водонепроникні чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -23510,13 +23510,13 @@
   },
   "1284695187730": {
    "prom_id": 3270742051,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Black White Gore TEX",
    "source_name_ru": "Asics Gel-Kahana 8 Black White Gore TEX",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Kahana 8 Black White Gore-Tex — мужские кроссовки водонепроницаемые черно-белые",
-   "name_uk": "Asics Gel-Kahana 8 Black White Gore-Tex — чоловічі кросівки водонепроникні чорно-білі",
+   "name_ru": "Asics Gel-Kahana 8 Black White Gore-Tex — унисекс кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Black White Gore-Tex — унісекс кросівки водонепроникні чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -23524,13 +23524,13 @@
   },
   "1284696187730": {
    "prom_id": 3270742052,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Black White Gore TEX",
    "source_name_ru": "Asics Gel-Kahana 8 Black White Gore TEX",
    "source_name_uk": null,
-   "name_ru": "Asics Gel-Kahana 8 Black White Gore-Tex — мужские кроссовки водонепроницаемые черно-белые",
-   "name_uk": "Asics Gel-Kahana 8 Black White Gore-Tex — чоловічі кросівки водонепроникні чорно-білі",
+   "name_ru": "Asics Gel-Kahana 8 Black White Gore-Tex — унисекс кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Black White Gore-Tex — унісекс кросівки водонепроникні чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -865323,6 +865323,20 @@
    "source_name_uk": null,
    "name_ru": "Nike ACG Terra Antarktik Gore-Tex Black White — мужские кроссовки водонепроницаемые черно-белые",
    "name_uk": "Nike ACG Terra Antarktik Gore-Tex Black White — чоловічі кросівки водонепроникні чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1284692187730": {
+   "prom_id": 2798860127,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Black White Gore TEX",
+   "source_name_ru": "Asics Gel-Kahana 8 Black White Gore TEX 41",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Black White Gore-Tex — унисекс кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Asics Gel-Kahana 8 Black White Gore-Tex — унісекс кросівки водонепроникні чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
