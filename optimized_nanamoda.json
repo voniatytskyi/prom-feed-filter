@@ -66014,13 +66014,13 @@
   },
   "815116116901": {
    "prom_id": 3274335961,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
    "model": "Nike ACG Terra Antarktik Gore-Tex Black White",
    "source_name_ru": "Nike ACG Terra Antarktik Gore-Tex Black White 40 43",
    "source_name_uk": null,
-   "name_ru": "Nike ACG Terra Antarktik Gore-Tex Black White — зимние мужские кроссовки водонепроницаемые черно-белые",
-   "name_uk": "Nike ACG Terra Antarktik Gore-Tex Black White — зимові чоловічі кросівки водонепроникні чорно-білі",
+   "name_ru": "Nike ACG Terra Antarktik Gore-Tex Black White — мужские кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Nike ACG Terra Antarktik Gore-Tex Black White — чоловічі кросівки водонепроникні чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -104360,13 +104360,13 @@
   },
   "1835038259995": {
    "prom_id": 3281641249,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
    "model": "Nike Zoom  ACG Black Gore Tex термо",
    "source_name_ru": "Nike Zoom  ACG Black Gore Tex термо 41",
    "source_name_uk": null,
-   "name_ru": "Nike Zoom ACG Black Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черные",
-   "name_uk": "Nike Zoom ACG Black Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорні",
+   "name_ru": "Nike Zoom ACG Black Gore-Tex — зимние мужские кроссовки водонепроницаемые с мехом термо черные",
+   "name_uk": "Nike Zoom ACG Black Gore-Tex — зимові чоловічі кросівки водонепроникні з хутром термо чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -104374,13 +104374,13 @@
   },
   "1835039259995": {
    "prom_id": 3281641250,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
    "model": "Nike Zoom  ACG Black Gore Tex термо",
    "source_name_ru": "Nike Zoom  ACG Black Gore Tex термо",
    "source_name_uk": null,
-   "name_ru": "Nike Zoom ACG Black Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черные",
-   "name_uk": "Nike Zoom ACG Black Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорні",
+   "name_ru": "Nike Zoom ACG Black Gore-Tex — зимние мужские кроссовки водонепроницаемые с мехом термо черные",
+   "name_uk": "Nike Zoom ACG Black Gore-Tex — зимові чоловічі кросівки водонепроникні з хутром термо чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -104388,13 +104388,13 @@
   },
   "1835040259995": {
    "prom_id": 3281641251,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
    "model": "Nike Zoom  ACG Black Gore Tex термо",
    "source_name_ru": "Nike Zoom  ACG Black Gore Tex термо",
    "source_name_uk": null,
-   "name_ru": "Nike Zoom ACG Black Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черные",
-   "name_uk": "Nike Zoom ACG Black Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорні",
+   "name_ru": "Nike Zoom ACG Black Gore-Tex — зимние мужские кроссовки водонепроницаемые с мехом термо черные",
+   "name_uk": "Nike Zoom ACG Black Gore-Tex — зимові чоловічі кросівки водонепроникні з хутром термо чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -104402,13 +104402,13 @@
   },
   "1835041259995": {
    "prom_id": 3281641252,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
    "model": "Nike Zoom  ACG Black Gore Tex термо",
    "source_name_ru": "Nike Zoom  ACG Black Gore Tex термо",
    "source_name_uk": null,
-   "name_ru": "Nike Zoom ACG Black Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черные",
-   "name_uk": "Nike Zoom ACG Black Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорні",
+   "name_ru": "Nike Zoom ACG Black Gore-Tex — зимние мужские кроссовки водонепроницаемые с мехом термо черные",
+   "name_uk": "Nike Zoom ACG Black Gore-Tex — зимові чоловічі кросівки водонепроникні з хутром термо чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -865281,6 +865281,48 @@
    "source_name_uk": null,
    "name_ru": "New Balance 574 — мужские кроссовки",
    "name_uk": "New Balance 574 — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "815113116901": {
+   "prom_id": 2861308856,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Terra Antarktik Gore-Tex Black White",
+   "source_name_ru": "Nike ACG Terra Antarktik Gore-Tex Black White 40",
+   "source_name_uk": null,
+   "name_ru": "Nike ACG Terra Antarktik Gore-Tex Black White — мужские кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Nike ACG Terra Antarktik Gore-Tex Black White — чоловічі кросівки водонепроникні чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "815114116901": {
+   "prom_id": 2852824944,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Terra Antarktik Gore-Tex Black White",
+   "source_name_ru": "Nike ACG Terra Antarktik Gore-Tex Black White",
+   "source_name_uk": null,
+   "name_ru": "Nike ACG Terra Antarktik Gore-Tex Black White — мужские кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Nike ACG Terra Antarktik Gore-Tex Black White — чоловічі кросівки водонепроникні чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "815115116901": {
+   "prom_id": 2852824945,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Terra Antarktik Gore-Tex Black White",
+   "source_name_ru": "Nike ACG Terra Antarktik Gore-Tex Black White 40 42",
+   "source_name_uk": null,
+   "name_ru": "Nike ACG Terra Antarktik Gore-Tex Black White — мужские кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Nike ACG Terra Antarktik Gore-Tex Black White — чоловічі кросівки водонепроникні чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
