@@ -81386,13 +81386,13 @@
   },
   "1284693187730": {
    "prom_id": 3270758379,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Black White Gore TEX",
    "source_name_ru": "Asics Gel-Kahana 8 Black White Gore TEX 42",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Asics Gel-Kahana 8 Black White Gore-Tex черно-белые водонепроницаемые",
-   "name_uk": "Кросівки чоловічі Asics Gel-Kahana 8 Black White Gore-Tex чорно-білі водонепроникні",
+   "name_ru": "Кроссовки унисекс Asics Gel-Kahana 8 Black White Gore-Tex черно-белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Asics Gel-Kahana 8 Black White Gore-Tex чорно-білі водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -81400,13 +81400,13 @@
   },
   "1284694187730": {
    "prom_id": 3270758380,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Black White Gore TEX",
    "source_name_ru": "Asics Gel-Kahana 8 Black White Gore TEX 43",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Asics Gel-Kahana 8 Black White Gore-Tex черно-белые водонепроницаемые",
-   "name_uk": "Кросівки чоловічі Asics Gel-Kahana 8 Black White Gore-Tex чорно-білі водонепроникні",
+   "name_ru": "Кроссовки унисекс Asics Gel-Kahana 8 Black White Gore-Tex черно-белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Asics Gel-Kahana 8 Black White Gore-Tex чорно-білі водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -81414,13 +81414,13 @@
   },
   "1284695187730": {
    "prom_id": 3270758381,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Black White Gore TEX",
    "source_name_ru": "Asics Gel-Kahana 8 Black White Gore TEX 44",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Asics Gel-Kahana 8 Black White Gore-Tex черно-белые водонепроницаемые",
-   "name_uk": "Кросівки чоловічі Asics Gel-Kahana 8 Black White Gore-Tex чорно-білі водонепроникні",
+   "name_ru": "Кроссовки унисекс Asics Gel-Kahana 8 Black White Gore-Tex черно-белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Asics Gel-Kahana 8 Black White Gore-Tex чорно-білі водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -81428,13 +81428,13 @@
   },
   "1284696187730": {
    "prom_id": 3270758382,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Black White Gore TEX",
    "source_name_ru": "Asics Gel-Kahana 8 Black White Gore TEX 45",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Asics Gel-Kahana 8 Black White Gore-Tex черно-белые водонепроницаемые",
-   "name_uk": "Кросівки чоловічі Asics Gel-Kahana 8 Black White Gore-Tex чорно-білі водонепроникні",
+   "name_ru": "Кроссовки унисекс Asics Gel-Kahana 8 Black White Gore-Tex черно-белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Asics Gel-Kahana 8 Black White Gore-Tex чорно-білі водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -872071,6 +872071,20 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские Nike ACG Terra Antarktik Gore-Tex Black White черно-белые водонепроницаемые",
    "name_uk": "Кросівки чоловічі Nike ACG Terra Antarktik Gore-Tex Black White чорно-білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1284692187730": {
+   "prom_id": 3148662566,
+   "date": "2026-12-13",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Black White Gore TEX",
+   "source_name_ru": "Asics Gel-Kahana 8 Black White Gore TEX 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel-Kahana 8 Black White Gore-Tex черно-белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Asics Gel-Kahana 8 Black White Gore-Tex чорно-білі водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
