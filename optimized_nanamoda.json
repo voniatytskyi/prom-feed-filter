@@ -865775,6 +865775,90 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "897036128019": {
+   "prom_id": 2744563344,
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
+   "model": "🦁 Burberry Black Nylon Crossbody Bag",
+   "source_name_ru": "🦁 Burberry Black Nylon Crossbody Bag",
+   "source_name_uk": null,
+   "name_ru": "Burberry Black Nylon Crossbody Bag — сумка",
+   "name_uk": "Burberry Black Nylon Crossbody Bag — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105617161866": {
+   "prom_id": 2744563422,
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
+   "model": "🦁 Burberry Trench Crossbody Bag Brown",
+   "source_name_ru": "🦁 Burberry Trench Crossbody Bag",
+   "source_name_uk": null,
+   "name_ru": "Burberry Trench Crossbody Bag Brown — сумка",
+   "name_uk": "Burberry Trench Crossbody Bag Brown — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1316295192365": {
+   "prom_id": 2798914528,
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
+   "model": "Nike Air Force Winter❄️",
+   "source_name_ru": "Nike Air Force Winter❄️ 44",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Force Winter — зимние мужские кроссовки",
+   "name_uk": "Nike Air Force Winter — зимові чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "50625968124": {
+   "prom_id": 2798914541,
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
+   "model": "Nike air force❄️",
+   "source_name_ru": "Nike air force❄️ 43",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Force — зимние мужские кроссовки",
+   "name_uk": "Nike Air Force — зимові чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "50625768124": {
+   "prom_id": 2744529639,
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
+   "model": "Nike air force❄️",
+   "source_name_ru": "Nike air force❄️ 41",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Force — зимние мужские кроссовки",
+   "name_uk": "Nike Air Force — зимові чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1363411198539": {
+   "prom_id": 2816963530,
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Mid  Winter Fur",
+   "source_name_ru": "Salomon XT-6 Mid  Winter Fur 45",
+   "source_name_uk": null,
+   "name_ru": "Salomon XT-6 Mid Winter Fur — зимние мужские кроссовки с мехом",
+   "name_uk": "Salomon XT-6 Mid Winter Fur — зимові чоловічі кросівки з хутром",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
