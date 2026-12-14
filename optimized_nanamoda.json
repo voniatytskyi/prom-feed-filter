@@ -50208,13 +50208,13 @@
   },
   "1830024259285": {
    "prom_id": 3275738878,
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "rules_version": "names-v6",
    "model": "New Balance 530 Cordura Black, термо",
    "source_name_ru": "New Balance 530 Cordura Black, термо",
    "source_name_uk": null,
-   "name_ru": "New Balance 530 Cordura Black — зимние унисекс кроссовки термо черные",
-   "name_uk": "New Balance 530 Cordura Black — зимові унісекс кросівки термо чорні",
+   "name_ru": "New Balance 530 Cordura Black — зимние женские кроссовки термо черные",
+   "name_uk": "New Balance 530 Cordura Black — зимові жіночі кросівки термо чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -50222,13 +50222,13 @@
   },
   "1830026259285": {
    "prom_id": 3275738880,
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "rules_version": "names-v6",
    "model": "New Balance 530 Cordura Black, термо",
    "source_name_ru": "New Balance 530 Cordura Black, термо",
    "source_name_uk": null,
-   "name_ru": "New Balance 530 Cordura Black — зимние унисекс кроссовки термо черные",
-   "name_uk": "New Balance 530 Cordura Black — зимові унісекс кросівки термо чорні",
+   "name_ru": "New Balance 530 Cordura Black — зимние женские кроссовки термо черные",
+   "name_uk": "New Balance 530 Cordura Black — зимові жіночі кросівки термо чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -865715,6 +865715,62 @@
    "source_name_uk": null,
    "name_ru": "The North Face — штаны спортивные",
    "name_uk": "The North Face — штани спортивні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "995426144499": {
+   "prom_id": 2746116800,
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro Dj Khaled Peach",
+   "source_name_ru": "Nike Air Jordan 5 Retro Dj Khaled Peach 39",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro Dj Khaled Peach — унисекс кроссовки",
+   "name_uk": "Air Jordan 5 Retro Dj Khaled Peach — унісекс кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1749036248917": {
+   "prom_id": 3183270557,
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max SNDR Black",
+   "source_name_ru": "Nike Air Max SNDR Black 42",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Max SNDR Black — мужские кроссовки черные",
+   "name_uk": "Nike Air Max SNDR Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1749039248917": {
+   "prom_id": 3183270560,
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max SNDR Black",
+   "source_name_ru": "Nike Air Max SNDR Black 45",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Max SNDR Black — мужские кроссовки черные",
+   "name_uk": "Nike Air Max SNDR Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1679097240187": {
+   "prom_id": 3277695866,
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
+   "model": "Nike Zoom Winflo Termo Black",
+   "source_name_ru": "Nike Zoom Winflo Termo Black",
+   "source_name_uk": null,
+   "name_ru": "Nike Zoom Winflo Black — зимние мужские кроссовки термо черные",
+   "name_uk": "Nike Zoom Winflo Black — зимові чоловічі кросівки термо чорні",
    "fields": [
     "name_ru",
     "name_uk"
