@@ -552374,8 +552374,8 @@
   },
   "1757446249925": {
    "prom_id": 3209293890,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
    "model": "3164 Nike Air Zoom Vomero Roam",
    "source_name_ru": "3164 Nike Air Zoom Vomero Roam 40 41",
    "source_name_uk": null,
@@ -872393,6 +872393,20 @@
    "source_name_uk": null,
    "name_ru": "Штаны The North Face спортивные",
    "name_uk": "Штани The North Face спортивні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1679097240187": {
+   "prom_id": 3148732061,
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
+   "model": "Nike Zoom Winflo Termo Black",
+   "source_name_ru": "Nike Zoom Winflo Termo Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Zoom Winflo Black черные термо зимние",
+   "name_uk": "Кросівки чоловічі Nike Zoom Winflo Black чорні термо зимові",
    "fields": [
     "name_ru",
     "name_uk"
