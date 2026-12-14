@@ -147298,13 +147298,13 @@
   },
   "1767353251198": {
    "prom_id": 3201572920,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
    "model": "Dior B9S Skate",
    "source_name_ru": "Dior B9S Skate 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Dior B9S Skate",
-   "name_uk": "Кросівки жіночі Dior B9S Skate",
+   "name_ru": "Кроссовки унисекс Dior B9S Skate",
+   "name_uk": "Кросівки унісекс Dior B9S Skate",
    "fields": [
     "name_ru",
     "name_uk"
@@ -147312,13 +147312,13 @@
   },
   "1767354251198": {
    "prom_id": 3201572921,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
    "model": "Dior B9S Skate",
    "source_name_ru": "Dior B9S Skate 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Dior B9S Skate",
-   "name_uk": "Кросівки жіночі Dior B9S Skate",
+   "name_ru": "Кроссовки унисекс Dior B9S Skate",
+   "name_uk": "Кросівки унісекс Dior B9S Skate",
    "fields": [
     "name_ru",
     "name_uk"
@@ -147326,13 +147326,13 @@
   },
   "1767355251198": {
    "prom_id": 3201572922,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
    "model": "Dior B9S Skate",
    "source_name_ru": "Dior B9S Skate 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Dior B9S Skate",
-   "name_uk": "Кросівки жіночі Dior B9S Skate",
+   "name_ru": "Кроссовки унисекс Dior B9S Skate",
+   "name_uk": "Кросівки унісекс Dior B9S Skate",
    "fields": [
     "name_ru",
     "name_uk"
@@ -147340,13 +147340,13 @@
   },
   "1767356251198": {
    "prom_id": 3201572923,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
    "model": "Dior B9S Skate",
    "source_name_ru": "Dior B9S Skate 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Dior B9S Skate",
-   "name_uk": "Кросівки жіночі Dior B9S Skate",
+   "name_ru": "Кроссовки унисекс Dior B9S Skate",
+   "name_uk": "Кросівки унісекс Dior B9S Skate",
    "fields": [
     "name_ru",
     "name_uk"
@@ -872407,6 +872407,20 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские Nike Zoom Winflo Black черные термо зимние",
    "name_uk": "Кросівки чоловічі Nike Zoom Winflo Black чорні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1767357251198": {
+   "prom_id": 3201572924,
+   "date": "2026-12-14",
+   "rules_version": "names-v6",
+   "model": "Dior B9S Skate",
+   "source_name_ru": "Кроссовки женские Dior B9S Skate 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Dior B9S Skate",
+   "name_uk": "Кросівки унісекс Dior B9S Skate",
    "fields": [
     "name_ru",
     "name_uk"
