@@ -85656,8 +85656,8 @@
   },
   "1377732200672": {
    "prom_id": 3287236756,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-15",
+   "rules_version": "names-v6",
    "model": "Nike Initiator Cordura | Fur • Black Gray •",
    "source_name_ru": "Nike Initiator Cordura | Fur • Black Gray •",
    "source_name_uk": null,
@@ -199658,13 +199658,13 @@
   },
   "1726787246481": {
    "prom_id": 3210985371,
-   "date": "2026-12-07",
+   "date": "2026-12-15",
    "rules_version": "names-v6",
    "model": "New Balance 9060 Cordura Black Dark Blue",
    "source_name_ru": "New Balance 9060 Cordura Black Dark Blue",
    "source_name_uk": null,
-   "name_ru": "New Balance 9060 Cordura Black Dark Blue — зимние унисекс кроссовки черно-синие",
-   "name_uk": "New Balance 9060 Cordura Black Dark Blue — зимові унісекс кросівки чорно-сині",
+   "name_ru": "New Balance 9060 Cordura Black Dark Blue — унисекс кроссовки черно-синие",
+   "name_uk": "New Balance 9060 Cordura Black Dark Blue — унісекс кросівки чорно-сині",
    "fields": [
     "name_ru",
     "name_uk"
@@ -199686,13 +199686,13 @@
   },
   "1726792246481": {
    "prom_id": 3168486745,
-   "date": "2026-12-07",
+   "date": "2026-12-15",
    "rules_version": "names-v6",
    "model": "New Balance 9060 Cordura Black Dark Blue",
    "source_name_ru": "New Balance 9060 Cordura Black Dark Blue",
    "source_name_uk": null,
-   "name_ru": "New Balance 9060 Cordura Black Dark Blue — зимние унисекс кроссовки черно-синие",
-   "name_uk": "New Balance 9060 Cordura Black Dark Blue — зимові унісекс кросівки чорно-сині",
+   "name_ru": "New Balance 9060 Cordura Black Dark Blue — унисекс кроссовки черно-синие",
+   "name_uk": "New Balance 9060 Cordura Black Dark Blue — унісекс кросівки чорно-сині",
    "fields": [
     "name_ru",
     "name_uk"
@@ -199700,13 +199700,13 @@
   },
   "1726793246481": {
    "prom_id": 3168486746,
-   "date": "2026-12-07",
+   "date": "2026-12-15",
    "rules_version": "names-v6",
    "model": "New Balance 9060 Cordura Black Dark Blue",
    "source_name_ru": "New Balance 9060 Cordura Black Dark Blue",
    "source_name_uk": null,
-   "name_ru": "New Balance 9060 Cordura Black Dark Blue — зимние унисекс кроссовки черно-синие",
-   "name_uk": "New Balance 9060 Cordura Black Dark Blue — зимові унісекс кросівки чорно-сині",
+   "name_ru": "New Balance 9060 Cordura Black Dark Blue — унисекс кроссовки черно-синие",
+   "name_uk": "New Balance 9060 Cordura Black Dark Blue — унісекс кросівки чорно-сині",
    "fields": [
     "name_ru",
     "name_uk"
@@ -199714,13 +199714,13 @@
   },
   "1726794246481": {
    "prom_id": 3168486747,
-   "date": "2026-12-07",
+   "date": "2026-12-15",
    "rules_version": "names-v6",
    "model": "New Balance 9060 Cordura Black Dark Blue",
    "source_name_ru": "New Balance 9060 Cordura Black Dark Blue",
    "source_name_uk": null,
-   "name_ru": "New Balance 9060 Cordura Black Dark Blue — зимние унисекс кроссовки черно-синие",
-   "name_uk": "New Balance 9060 Cordura Black Dark Blue — зимові унісекс кросівки чорно-сині",
+   "name_ru": "New Balance 9060 Cordura Black Dark Blue — унисекс кроссовки черно-синие",
+   "name_uk": "New Balance 9060 Cordura Black Dark Blue — унісекс кросівки чорно-сині",
    "fields": [
     "name_ru",
     "name_uk"
@@ -199728,13 +199728,13 @@
   },
   "1726795246481": {
    "prom_id": 3168486748,
-   "date": "2026-12-07",
+   "date": "2026-12-15",
    "rules_version": "names-v6",
    "model": "New Balance 9060 Cordura Black Dark Blue",
    "source_name_ru": "New Balance 9060 Cordura Black Dark Blue",
    "source_name_uk": null,
-   "name_ru": "New Balance 9060 Cordura Black Dark Blue — зимние унисекс кроссовки черно-синие",
-   "name_uk": "New Balance 9060 Cordura Black Dark Blue — зимові унісекс кросівки чорно-сині",
+   "name_ru": "New Balance 9060 Cordura Black Dark Blue — унисекс кроссовки черно-синие",
+   "name_uk": "New Balance 9060 Cordura Black Dark Blue — унісекс кросівки чорно-сині",
    "fields": [
     "name_ru",
     "name_uk"
@@ -868375,6 +868375,20 @@
    "source_name_uk": null,
    "name_ru": "UGG Black — унисекс угги черные",
    "name_uk": "UGG Black — унісекс уггі чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1377731200672": {
+   "prom_id": 3287236755,
+   "date": "2026-12-15",
+   "rules_version": "names-v6",
+   "model": "Nike Initiator Cordura | Fur • Black Gray •",
+   "source_name_ru": "Nike Initiator Cordura | Fur • Black Gray • 43",
+   "source_name_uk": null,
+   "name_ru": "Nike Initiator Cordura Fur Black Gray — зимние мужские кроссовки с мехом черно-серые",
+   "name_uk": "Nike Initiator Cordura Fur Black Gray — зимові чоловічі кросівки з хутром чорно-сірі",
    "fields": [
     "name_ru",
     "name_uk"
