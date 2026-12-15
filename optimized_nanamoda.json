@@ -867973,6 +867973,20 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1397118203305": {
+   "prom_id": 2854571409,
+   "date": "2026-12-15",
+   "rules_version": "ai-v1",
+   "model": "Fashion Shoes дутики Black",
+   "source_name_ru": "Дутики Fashion Shoes Black — женские черные 39",
+   "source_name_uk": null,
+   "name_ru": "Дутики Fashion Shoes Black — женские черные",
+   "name_uk": "Дутики Fashion Shoes Black — жіночі чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
