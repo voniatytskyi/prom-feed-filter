@@ -109190,8 +109190,8 @@
   },
   "1377732200672": {
    "prom_id": 3287257906,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-15",
+   "rules_version": "names-v6",
    "model": "Nike Initiator Cordura | Fur • Black Gray •",
    "source_name_ru": "Nike Initiator Cordura | Fur • Black Gray • 43 44",
    "source_name_uk": null,
@@ -133298,8 +133298,8 @@
   },
   "1828408259081": {
    "prom_id": 3274382386,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-15",
+   "rules_version": "names-v6",
    "model": "UGG Lowmel Fur Chocolate Brown",
    "source_name_ru": "UGG Lowmel Fur Chocolate Brown 39 41",
    "source_name_uk": null,
@@ -589404,13 +589404,13 @@
   },
   "1633597233525": {
    "prom_id": 3147926768,
-   "date": "2026-12-07",
+   "date": "2026-12-15",
    "rules_version": "names-v6",
    "model": "New Balance 1906A Inkwell Sea Salt",
    "source_name_ru": "New Balance 1906A Inkwell Sea Salt 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские New Balance 1906A Inkwell Sea Salt",
-   "name_uk": "Кросівки жіночі New Balance 1906A Inkwell Sea Salt",
+   "name_ru": "Кроссовки унисекс New Balance 1906A Inkwell Sea Salt",
+   "name_uk": "Кросівки унісекс New Balance 1906A Inkwell Sea Salt",
    "fields": [
     "name_ru",
     "name_uk"
@@ -589418,13 +589418,13 @@
   },
   "1633599233525": {
    "prom_id": 3147926770,
-   "date": "2026-12-07",
+   "date": "2026-12-15",
    "rules_version": "names-v6",
    "model": "New Balance 1906A Inkwell Sea Salt",
    "source_name_ru": "New Balance 1906A Inkwell Sea Salt 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские New Balance 1906A Inkwell Sea Salt",
-   "name_uk": "Кросівки жіночі New Balance 1906A Inkwell Sea Salt",
+   "name_ru": "Кроссовки унисекс New Balance 1906A Inkwell Sea Salt",
+   "name_uk": "Кросівки унісекс New Balance 1906A Inkwell Sea Salt",
    "fields": [
     "name_ru",
     "name_uk"
@@ -864966,7 +864966,7 @@
   },
   "1781412253100": {
    "prom_id": 3219213012,
-   "date": "2026-12-10",
+   "date": "2026-12-15",
    "rules_version": "names-v6",
    "model": "Nike Jordan 4 Black хутро",
    "source_name_ru": "Nike Jordan 4 Black хутро 43",
@@ -874759,6 +874759,62 @@
    "source_name_uk": null,
    "name_ru": "Угги женские UGG Lowmel Sneaker Black черные",
    "name_uk": "Уггі жіночі UGG Lowmel Sneaker Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1377731200672": {
+   "prom_id": 3287257905,
+   "date": "2026-12-15",
+   "rules_version": "names-v6",
+   "model": "Nike Initiator Cordura | Fur • Black Gray •",
+   "source_name_ru": "Nike Initiator Cordura | Fur • Black Gray • 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Initiator Cordura Fur Black Gray черно-серые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Nike Initiator Cordura Fur Black Gray чорно-сірі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1781413253100": {
+   "prom_id": 3219213013,
+   "date": "2026-12-15",
+   "rules_version": "names-v6",
+   "model": "Nike Jordan 4 Black хутро",
+   "source_name_ru": "Nike Jordan 4 Black хутро 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Jordan 4 Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Nike Jordan 4 Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1828405259081": {
+   "prom_id": 3274382383,
+   "date": "2026-12-15",
+   "rules_version": "names-v6",
+   "model": "UGG Lowmel Fur Chocolate Brown",
+   "source_name_ru": "UGG Lowmel Fur Chocolate Brown 39 38",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Fur Chocolate Brown коричневые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Fur Chocolate Brown коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1828406259081": {
+   "prom_id": 3274382384,
+   "date": "2026-12-15",
+   "rules_version": "names-v6",
+   "model": "UGG Lowmel Fur Chocolate Brown",
+   "source_name_ru": "UGG Lowmel Fur Chocolate Brown 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Fur Chocolate Brown коричневые с мехом зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Fur Chocolate Brown коричневі з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
