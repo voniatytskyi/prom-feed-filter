@@ -30,10 +30,11 @@ jobs:
       - name: Restore previous output
         env:
           FEEDS: ${{ secrets.FEEDS }}
+          FEEDS_OVERRIDE: ${{ secrets.FEEDS_OVERRIDE }}
         run: |
           mkdir -p output
           BASE="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}"
-          echo "$FEEDS" | grep -v '^\s*#' | awk 'NF{print $1}' | while read -r key; do
+          printf '%s\n%s\n' "$FEEDS" "$FEEDS_OVERRIDE" | grep -v '^\s*#' | awk 'NF{print $1}' | while read -r key; do
             dir=$(dirname "$key"); name=$(basename "$key")
             mkdir -p "output/$dir"
             curl -fsSL -m 120 -o "output/$dir/$name.xml" "$BASE/$dir/$name.xml" || rm -f "output/$dir/$name.xml"
@@ -45,6 +46,7 @@ jobs:
       - name: Filter feeds
         env:
           FEEDS: ${{ secrets.FEEDS }}
+          FEEDS_OVERRIDE: ${{ secrets.FEEDS_OVERRIDE }}
         run: |
           python filter_feeds.py || echo "::warning::Деякі фіди не оновлено — опубліковано попередню версію"
           touch output/.nojekyll

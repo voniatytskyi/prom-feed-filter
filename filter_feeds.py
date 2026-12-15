@@ -285,15 +285,19 @@ def download(url: str, tries: int = 3) -> str:
 def read_feeds():
     # На GitHub посилання з ключами лежать у секреті FEEDS (той самий формат, що й feeds.txt),
     # щоб вони не потрапили у публічний репозиторій.
+    # FEEDS_OVERRIDE (необов'язковий секрет) — рядки в тому самому форматі; рядок з тим самим
+    # «магазин/назва» замінює посилання з FEEDS, новий — додається. Так можна змінити посилання
+    # одного магазину, не переписуючи весь секрет FEEDS.
     text = os.environ.get("FEEDS") or FEEDS_FILE.read_text(encoding="utf-8")
-    feeds = []
+    text += "\n" + os.environ.get("FEEDS_OVERRIDE", "")
+    feeds = {}
     for line in text.splitlines():
         line = line.strip()
         if not line or line.startswith("#"):
             continue
         key, url = line.split(None, 1)
-        feeds.append((key.strip("/"), url.strip()))
-    return feeds
+        feeds[key.strip("/")] = url.strip()
+    return list(feeds.items())
 
 
 def process(name: str, xml: str) -> bool:
