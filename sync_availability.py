@@ -28,7 +28,7 @@ API = "https://my.prom.ua/api/v1/products/edit_by_external_id"
 STORES = ("vibewear", "nanamoda", "vintex")
 MAX_CHANGES = int(os.environ.get("SYNC_MAX_CHANGES", "1500"))
 BATCH = 50
-HIDE_EMPTY_STORES = {"nanamoda"}  # модель без жодного розміру в наявності ховається з вітрини, з'явився розмір — показується знову
+HIDE_EMPTY_STORES = {"nanamoda", "vibewear"}  # модель без жодного розміру в наявності ховається з вітрини, з'явився розмір — показується знову
 READY_STORES = {"vintex"}      # магазини, де товари в наявності мають статус «Готово до відправки» (in_stock)
 
 
