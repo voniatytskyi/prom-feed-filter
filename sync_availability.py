@@ -28,6 +28,7 @@ API = "https://my.prom.ua/api/v1/products/edit_by_external_id"
 STORES = ("vibewear", "nanamoda", "vintex")
 MAX_CHANGES = int(os.environ.get("SYNC_MAX_CHANGES", "1500"))
 BATCH = 50
+HIDE_EMPTY_STORES = {"nanamoda"}  # модель без жодного розміру в наявності ховається з вітрини, з'явився розмір — показується знову
 READY_STORES = {"vintex"}      # магазини, де товари в наявності мають статус «Готово до відправки» (in_stock)
 
 
@@ -102,10 +103,26 @@ def plan(prev: dict, new: dict) -> tuple:
     return core, payload
 
 
-def send(token: str, payload: dict, ready: bool = False) -> dict:
+def model_status(new: dict, payload: dict) -> dict:
+    """ext_id -> on_display / not_on_display: модель (group_id) видима, якщо хоч один її розмір у наявності."""
+    model_av = {}
+    for ext, (av, g) in new.items():
+        key = g or ext
+        model_av[key] = model_av.get(key, False) or av
+    out = {}
+    for ext in payload:
+        key = (new[ext][1] or ext) if ext in new else ext
+        out[ext] = "on_display" if model_av.get(key, False) else "not_on_display"
+    return out
+
+
+def send(token: str, payload: dict, ready: bool = False, status: dict = None) -> dict:
     stats = {"ok": 0, "not_found": 0, "errors": 0}
     samples = []
     items = [{"id": e, "presence": "available" if av else "not_available"} for e, av in payload.items()]
+    if status:
+        for it in items:
+            it["status"] = status[it["id"]]
     if ready:
         for it in items:
             if it["presence"] == "available":
@@ -168,7 +185,11 @@ def main() -> int:
             continue
         if mode != "live" or not payload:
             continue
-        stats, samples = send(token, payload, ready=store in READY_STORES)
+        status = model_status(new, payload) if store in HIDE_EMPTY_STORES else None
+        if status:
+            hid = sum(1 for v in status.values() if v == "not_on_display")
+            print(f"[{store}] моделі без розмірів: ховаю {hid} позицій, показую {len(status) - hid}")
+        stats, samples = send(token, payload, ready=store in READY_STORES, status=status)
         same = len(payload) - stats["ok"] - stats["not_found"] - stats["errors"]
         print(f"[{store}] змінено на Prom: {stats['ok']}, вже був правильний статус: {max(same, 0)}, "
               f"немає в магазині: {stats['not_found']}, помилок: {stats['errors']}")
