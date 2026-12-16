@@ -876975,6 +876975,48 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1457576210779": {
+   "prom_id": 3147961652,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "2848 Nike Air Jordan Spizike",
+   "source_name_ru": "2848 Nike Air Jordan Spizike 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan Spizike",
+   "name_uk": "Кросівки чоловічі Air Jordan Spizike",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1791030254203": {
+   "prom_id": 3226604470,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Fur All Black",
+   "source_name_ru": "New Balance 9060 Fur All Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Fur All Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Fur All Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1773801252061": {
+   "prom_id": 3208425988,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Timberland GreenStride Motion 6 GTX Grey Black",
+   "source_name_ru": "Timberland GreenStride Motion 6 GTX Grey Black 42",
+   "source_name_uk": null,
+   "name_ru": "Ботинки мужские Timberland GreenStride Motion 6 GTX Grey Black серо-черные водонепроницаемые",
+   "name_uk": "Черевики чоловічі Timberland GreenStride Motion 6 GTX Grey Black сіро-чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
