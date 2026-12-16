@@ -35914,8 +35914,8 @@
   },
   "1808004256496": {
    "prom_id": 3248183081,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "GG Ballstar Black (Хутро)",
    "source_name_ru": "GG Ballstar Black (Хутро) 38",
    "source_name_uk": null,
@@ -163916,13 +163916,13 @@
   },
   "1260312184326": {
    "prom_id": 3147937296,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "Vomero Roam White Black",
    "source_name_ru": "Vomero Roam White Black 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Vomero Roam White Black бело-черные",
-   "name_uk": "Кросівки жіночі Nike Vomero Roam White Black біло-чорні",
+   "name_ru": "Кроссовки унисекс Nike Vomero Roam White Black бело-черные",
+   "name_uk": "Кросівки унісекс Nike Vomero Roam White Black біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -163930,13 +163930,13 @@
   },
   "1260313184326": {
    "prom_id": 3147937297,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "Vomero Roam White Black",
    "source_name_ru": "Vomero Roam White Black 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Vomero Roam White Black бело-черные",
-   "name_uk": "Кросівки жіночі Nike Vomero Roam White Black біло-чорні",
+   "name_ru": "Кроссовки унисекс Nike Vomero Roam White Black бело-черные",
+   "name_uk": "Кросівки унісекс Nike Vomero Roam White Black біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -163944,13 +163944,13 @@
   },
   "1260314184326": {
    "prom_id": 3147937298,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "Vomero Roam White Black",
    "source_name_ru": "Vomero Roam White Black 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Vomero Roam White Black бело-черные",
-   "name_uk": "Кросівки жіночі Nike Vomero Roam White Black біло-чорні",
+   "name_ru": "Кроссовки унисекс Nike Vomero Roam White Black бело-черные",
+   "name_uk": "Кросівки унісекс Nike Vomero Roam White Black біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -472952,7 +472952,7 @@
   },
   "762903109409": {
    "prom_id": 3147923812,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "rules_version": "ai-v1",
    "model": "Celine loafers black",
    "source_name_ru": "Celine loafers black 41",
@@ -574662,8 +574662,8 @@
   },
   "983896142586": {
    "prom_id": 3147946606,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "UGG Classic Mini Dipper 'Chestnut' 1168170-CHE",
    "source_name_ru": "UGG Classic Mini Dipper 'Chestnut' 1168170-CHE 41",
    "source_name_uk": null,
@@ -877013,6 +877013,132 @@
    "source_name_uk": null,
    "name_ru": "Ботинки мужские Timberland GreenStride Motion 6 GTX Grey Black серо-черные водонепроницаемые",
    "name_uk": "Черевики чоловічі Timberland GreenStride Motion 6 GTX Grey Black сіро-чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1469963212264": {
+   "prom_id": 3219072777,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Air Jordan 5 Retro 'Wolf Grey' 2026 DD0587 002 📦",
+   "source_name_ru": "Air Jordan 5 Retro 'Wolf Grey' 2026 DD0587 002 📦 43 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro Wolf Grey 2026 DD0587 002 серые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro Wolf Grey 2026 DD0587 002 сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1277493186714": {
+   "prom_id": 3232413358,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "5 Silver Wings",
+   "source_name_ru": "5 Silver Wings 41 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Jordan 5 Silver Wings серебристые",
+   "name_uk": "Кросівки чоловічі Jordan 5 Silver Wings сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1277494186714": {
+   "prom_id": 3232413359,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "5 Silver Wings",
+   "source_name_ru": "5 Silver Wings 41 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Jordan 5 Silver Wings серебристые",
+   "name_uk": "Кросівки чоловічі Jordan 5 Silver Wings сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1277496186714": {
+   "prom_id": 3232413361,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "5 Silver Wings",
+   "source_name_ru": "5 Silver Wings 41 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Jordan 5 Silver Wings серебристые",
+   "name_uk": "Кросівки чоловічі Jordan 5 Silver Wings сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "932311132767": {
+   "prom_id": 3147960840,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "1805 New Balance 990 | Gore-Tex | Термо",
+   "source_name_ru": "1805 New Balance 990 | Gore-Tex | Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 990 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 990 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "887311126678": {
+   "prom_id": 3226511211,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "1730 Nike Rivah | Gore-Tex | Хутро ❄️",
+   "source_name_ru": "1730 Nike Rivah | Gore-Tex | Хутро ❄️ 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Rivah Gore-Tex водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Nike Rivah Gore-Tex водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "887315126678": {
+   "prom_id": 3226511215,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "1730 Nike Rivah | Gore-Tex | Хутро ❄️",
+   "source_name_ru": "1730 Nike Rivah | Gore-Tex | Хутро ❄️ 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Rivah Gore-Tex водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Nike Rivah Gore-Tex водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1822011258249": {
+   "prom_id": 3265799859,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low",
+   "source_name_ru": "Nike SB Dunk Low 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low зимние",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1747481248738": {
+   "prom_id": 3183210536,
+   "date": "2026-12-16",
+   "rules_version": "ai-v1",
+   "model": "FIYI V2 ТЕРМО",
+   "source_name_ru": "FIYI V2 ТЕРМО 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские FIYI V2 термо",
+   "name_uk": "Кросівки чоловічі FIYI V2 термо",
    "fields": [
     "name_ru",
     "name_uk"
