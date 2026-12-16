@@ -31294,8 +31294,8 @@
   },
   "781539112191": {
    "prom_id": 3295903326,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kayano 14 Black Silver",
    "source_name_ru": "Asics Gel-Kayano 14 Black Silver 42",
    "source_name_uk": null,
@@ -262784,8 +262784,8 @@
   },
   "1784507253485": {
    "prom_id": 3221471354,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "Nike P-6000 black grey red",
    "source_name_ru": "Nike P-6000 black grey red 42",
    "source_name_uk": null,
@@ -875109,6 +875109,1840 @@
    "source_name_uk": null,
    "name_ru": "Ботинки мужские Timberland TIM. Supre Ginger",
    "name_uk": "Черевики чоловічі Timberland TIM. Supre Ginger",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1077454157199": {
+   "prom_id": 3317486563,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey/brown",
+   "source_name_ru": "New Balance 9060 Grey/brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Grey Brown серо-коричневые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Grey Brown сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1077455157199": {
+   "prom_id": 3317486564,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey/brown",
+   "source_name_ru": "New Balance 9060 Grey/brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Grey Brown серо-коричневые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Grey Brown сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1077458157199": {
+   "prom_id": 3317486565,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey/brown",
+   "source_name_ru": "New Balance 9060 Grey/brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Grey Brown серо-коричневые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Grey Brown сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59776382680": {
+   "prom_id": 3317510461,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Balenciaga Hourglass Continental Wallet Black/Gold",
+   "source_name_ru": "💵 Balenciaga Hourglass Continental Wallet Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Balenciaga Hourglass Continental Wallet Black Gold",
+   "name_uk": "Гаманець Balenciaga Hourglass Continental Wallet Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105655161884": {
+   "prom_id": 3317510467,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Bottega Veneta Intrecciato Bi-Fold Wallet",
+   "source_name_ru": "💵 Bottega Veneta Intrecciato Bi-Fold Wallet",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Bottega Veneta Intrecciato Bi-Fold Wallet",
+   "name_uk": "Гаманець Bottega Veneta Intrecciato Bi-Fold Wallet",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59778682683": {
+   "prom_id": 3317510462,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Burberry Credit Card Wallet Brown/Black/Gold",
+   "source_name_ru": "💵 Burberry Credit Card Wallet Brown/Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Burberry Credit Card Wallet Brown Black Gold",
+   "name_uk": "Гаманець Burberry Credit Card Wallet Brown Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "54733374408": {
+   "prom_id": 3317510446,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Chanel Wallet Boy Black/Silver",
+   "source_name_ru": "💵 Chanel Wallet Boy Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Chanel Wallet Boy Black Silver",
+   "name_uk": "Гаманець Chanel Wallet Boy Black Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59755882625": {
+   "prom_id": 3317510450,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Coach Accordion Wallet In Signature Grey/Silver",
+   "source_name_ru": "💵 Coach Accordion Wallet In Signature Grey/Silver",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Coach Accordion Wallet In Signature Grey Silver",
+   "name_uk": "Гаманець Coach Accordion Wallet In Signature Grey Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59757382630": {
+   "prom_id": 3317510454,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Coach Accordion Zip Long Wallet Embossed Black/Silver",
+   "source_name_ru": "💵 Coach Accordion Zip Long Wallet Embossed Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Coach Accordion Zip Long Wallet Embossed Black Silver",
+   "name_uk": "Гаманець Coach Accordion Zip Long Wallet Embossed Black Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1013737147797": {
+   "prom_id": 3317510463,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Coach Boxed 3 In 1 Wallet Gift Set In Signature Canvas Black Logo/Silver",
+   "source_name_ru": "💵 Coach Boxed 3 In 1 Wallet Gift Set In Signature Canvas Black Logo/Silver",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Coach Boxed 3 In 1 Wallet Gift Set In Signature Canvas Black Logo Silver",
+   "name_uk": "Гаманець Coach Boxed 3 In 1 Wallet Gift Set In Signature Canvas Black Logo Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59755982626": {
+   "prom_id": 3317510451,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Coach Dempsey Large Wallet In Signature Jacquard Beige/Gold",
+   "source_name_ru": "💵 Coach Dempsey Large Wallet In Signature Jacquard Beige/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Coach Dempsey Large Wallet In Signature Jacquard Beige Gold",
+   "name_uk": "Гаманець Coach Dempsey Large Wallet In Signature Jacquard Beige Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59757182628": {
+   "prom_id": 3317510452,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Coach Dempsey Large Wallet In Signature Jacquard Black/Gold",
+   "source_name_ru": "💵 Coach Dempsey Large Wallet In Signature Jacquard Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Coach Dempsey Large Wallet In Signature Jacquard Black Gold",
+   "name_uk": "Гаманець Coach Dempsey Large Wallet In Signature Jacquard Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59757282629": {
+   "prom_id": 3317510453,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Coach Dempsey Large Wallet In Signature Jacquard Blue/Gold",
+   "source_name_ru": "💵 Coach Dempsey Large Wallet In Signature Jacquard Blue/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Coach Dempsey Large Wallet In Signature Jacquard Blue Gold",
+   "name_uk": "Гаманець Coach Dempsey Large Wallet In Signature Jacquard Blue Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105661161890": {
+   "prom_id": 3317510471,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Coach Essential Slim Accordion Zip Wallet with Signature Canvas Interior Black",
+   "source_name_ru": "💵 Coach Essential Slim Accordion Zip Wallet with Signature Canvas Interior Black",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Coach Essential Slim Accordion Zip Wallet With Signature Canvas Interior Black",
+   "name_uk": "Гаманець Coach Essential Slim Accordion Zip Wallet With Signature Canvas Interior Black",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59754182618": {
+   "prom_id": 3317510448,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Coach Round Fastener Long Wallet Signature Ginger/Gold",
+   "source_name_ru": "💵 Coach Round Fastener Long Wallet Signature Ginger/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Coach Round Fastener Long Wallet Signature Ginger Gold",
+   "name_uk": "Гаманець Coach Round Fastener Long Wallet Signature Ginger Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59754482621": {
+   "prom_id": 3317510449,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Coach Signature PVC Slim Envelope Wallet Black/Brown/Gold",
+   "source_name_ru": "💵 Coach Signature PVC Slim Envelope Wallet Black/Brown/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Coach Signature PVC Slim Envelope Wallet Black Brown Gold",
+   "name_uk": "Гаманець Coach Signature PVC Slim Envelope Wallet Black Brown Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "54733174406": {
+   "prom_id": 3317510444,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Coach Wallet Dark Brown/Black/Gold",
+   "source_name_ru": "💵 Coach Wallet Dark Brown/Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Coach Wallet Dark Brown Black Gold",
+   "name_uk": "Гаманець Coach Wallet Dark Brown Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105657161886": {
+   "prom_id": 3317510468,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Christian Dior Lady Dior Voyageur Wallet Black/Gold",
+   "source_name_ru": "💵 Christian Dior Lady Dior Voyageur Wallet Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Dior Christian Lady Voyageur Wallet Black Gold",
+   "name_uk": "Гаманець Dior Christian Lady Voyageur Wallet Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1013761147801": {
+   "prom_id": 3317510464,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Aerogram Portefeuille Brazza NM Bi-fold Coin Purse Mini Black",
+   "source_name_ru": "💵 Louis Vuitton Aerogram Portefeuille Brazza NM Bi-fold Coin Purse Mini Black",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Louis Vuitton Aerogram Portefeuille Brazza NM Bi-fold Coin Purse Mini Black",
+   "name_uk": "Гаманець Louis Vuitton Aerogram Portefeuille Brazza NM Bi-fold Coin Purse Mini Black",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59757482631": {
+   "prom_id": 3317510455,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Clemence Wallet Bicolor Beige/Cream/Gold",
+   "source_name_ru": "💵 Louis Vuitton Clemence Wallet Bicolor Beige/Cream/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Louis Vuitton Clemence Wallet Bicolor Beige Cream Gold",
+   "name_uk": "Гаманець Louis Vuitton Clemence Wallet Bicolor Beige Cream Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59757582632": {
+   "prom_id": 3317510456,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Clemence Wallet Bicolor Black/Cream/Gold",
+   "source_name_ru": "💵 Louis Vuitton Clemence Wallet Bicolor Black/Cream/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Louis Vuitton Clemence Wallet Bicolor Black Cream Gold",
+   "name_uk": "Гаманець Louis Vuitton Clemence Wallet Bicolor Black Cream Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105659161888": {
+   "prom_id": 3317510469,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Multiple Wallet Monogram Taurillon Leather Black",
+   "source_name_ru": "💵 Louis Vuitton Multiple Wallet Monogram Taurillon Leather Black",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Louis Vuitton Multiple Wallet Monogram Taurillon Leather Black",
+   "name_uk": "Гаманець Louis Vuitton Multiple Wallet Monogram Taurillon Leather Black",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "54733274407": {
+   "prom_id": 3317510445,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Sarah Wallet Black/Gold",
+   "source_name_ru": "💵 Louis Vuitton Sarah Wallet Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Louis Vuitton Sarah Wallet Black Gold",
+   "name_uk": "Гаманець Louis Vuitton Sarah Wallet Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59760282639": {
+   "prom_id": 3317510457,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Slender Wallet Black Embossed Leather",
+   "source_name_ru": "💵 Louis Vuitton Slender Wallet Black Embossed Leather",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Louis Vuitton Slender Wallet Black Embossed Leather",
+   "name_uk": "Гаманець Louis Vuitton Slender Wallet Black Embossed Leather",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105660161889": {
+   "prom_id": 3317510470,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Zippy Taurillon Shadow Black/Silver",
+   "source_name_ru": "💵 Louis Vuitton Zippy Taurillon Shadow Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Louis Vuitton Zippy Taurillon Shadow Black Silver",
+   "name_uk": "Гаманець Louis Vuitton Zippy Taurillon Shadow Black Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "54733474409": {
+   "prom_id": 3317510447,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Zippy Vertical Wallet Black Canvas/Gold",
+   "source_name_ru": "💵 Louis Vuitton Zippy Vertical Wallet Black Canvas/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Louis Vuitton Zippy Vertical Wallet Black Canvas Gold",
+   "name_uk": "Гаманець Louis Vuitton Zippy Vertical Wallet Black Canvas Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105654161883": {
+   "prom_id": 3317510466,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Miu Miu Large Matelassé Nappa Leather Black/Gold (інший надпис)",
+   "source_name_ru": "💵 Miu Miu Large Matelassé Napa Leather Black/Gold (другая надпись)",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Miu Miu Large Matelassé Nappa Leather Black Gold",
+   "name_uk": "Гаманець Miu Miu Large Matelassé Nappa Leather Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59769082667": {
+   "prom_id": 3317510458,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Prada Large Leather Wallet Black/Gold",
+   "source_name_ru": "💵 Prada Large Leather Wallet Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Prada Large Leather Wallet Black Gold",
+   "name_uk": "Гаманець Prada Large Leather Wallet Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865762264163": {
+   "prom_id": 3317478753,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "GG Ball Star Grey in Glitter (Хутро)",
+   "source_name_ru": "GG Ball Star Grey in Glitter (Хутро)",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Golden Goose GG Ball Star Grey in Glitter серые с мехом зимние",
+   "name_uk": "Кросівки унісекс Golden Goose GG Ball Star Grey in Glitter сірі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865763264163": {
+   "prom_id": 3317478754,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "GG Ball Star Grey in Glitter (Хутро)",
+   "source_name_ru": "GG Ball Star Grey in Glitter (Хутро) 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Golden Goose GG Ball Star Grey in Glitter серые с мехом зимние",
+   "name_uk": "Кросівки унісекс Golden Goose GG Ball Star Grey in Glitter сірі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865764264163": {
+   "prom_id": 3317478755,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "GG Ball Star Grey in Glitter (Хутро)",
+   "source_name_ru": "GG Ball Star Grey in Glitter (Хутро) 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Golden Goose GG Ball Star Grey in Glitter серые с мехом зимние",
+   "name_uk": "Кросівки унісекс Golden Goose GG Ball Star Grey in Glitter сірі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865765264163": {
+   "prom_id": 3317478756,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "GG Ball Star Grey in Glitter (Хутро)",
+   "source_name_ru": "GG Ball Star Grey in Glitter (Хутро) 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Golden Goose GG Ball Star Grey in Glitter серые с мехом зимние",
+   "name_uk": "Кросівки унісекс Golden Goose GG Ball Star Grey in Glitter сірі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865766264163": {
+   "prom_id": 3317478757,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "GG Ball Star Grey in Glitter (Хутро)",
+   "source_name_ru": "GG Ball Star Grey in Glitter (Хутро) 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Golden Goose GG Ball Star Grey in Glitter серые с мехом зимние",
+   "name_uk": "Кросівки унісекс Golden Goose GG Ball Star Grey in Glitter сірі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865767264163": {
+   "prom_id": 3317478758,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "GG Ball Star Grey in Glitter (Хутро)",
+   "source_name_ru": "GG Ball Star Grey in Glitter (Хутро) 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Golden Goose GG Ball Star Grey in Glitter серые с мехом зимние",
+   "name_uk": "Кросівки унісекс Golden Goose GG Ball Star Grey in Glitter сірі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866204264232": {
+   "prom_id": 3317519800,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex  • Brown •",
+   "source_name_ru": "New Balance 9060 | Gore-Tex  • Brown •",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex Brown коричневые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex Brown коричневі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866205264232": {
+   "prom_id": 3317519801,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex  • Brown •",
+   "source_name_ru": "New Balance 9060 | Gore-Tex  • Brown • 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex Brown коричневые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex Brown коричневі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866206264232": {
+   "prom_id": 3317519802,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex  • Brown •",
+   "source_name_ru": "New Balance 9060 | Gore-Tex  • Brown • 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex Brown коричневые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex Brown коричневі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866207264232": {
+   "prom_id": 3317519803,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex  • Brown •",
+   "source_name_ru": "New Balance 9060 | Gore-Tex  • Brown • 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex Brown коричневые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex Brown коричневі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866208264232": {
+   "prom_id": 3317519804,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex  • Brown •",
+   "source_name_ru": "New Balance 9060 | Gore-Tex  • Brown • 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Gore-Tex Brown коричневые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс New Balance 9060 Gore-Tex Brown коричневі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865553264142": {
+   "prom_id": 3317525271,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND",
+   "source_name_ru": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс On LOEWE Cloudtilt 2.0 Triple Black черные",
+   "name_uk": "Кросівки унісекс On LOEWE Cloudtilt 2.0 Triple Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865554264142": {
+   "prom_id": 3317525272,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND",
+   "source_name_ru": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс On LOEWE Cloudtilt 2.0 Triple Black черные",
+   "name_uk": "Кросівки унісекс On LOEWE Cloudtilt 2.0 Triple Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865555264142": {
+   "prom_id": 3317525273,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND",
+   "source_name_ru": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс On LOEWE Cloudtilt 2.0 Triple Black черные",
+   "name_uk": "Кросівки унісекс On LOEWE Cloudtilt 2.0 Triple Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865556264142": {
+   "prom_id": 3317525274,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND",
+   "source_name_ru": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс On LOEWE Cloudtilt 2.0 Triple Black черные",
+   "name_uk": "Кросівки унісекс On LOEWE Cloudtilt 2.0 Triple Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865557264142": {
+   "prom_id": 3317525275,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND",
+   "source_name_ru": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс On LOEWE Cloudtilt 2.0 Triple Black черные",
+   "name_uk": "Кросівки унісекс On LOEWE Cloudtilt 2.0 Triple Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865558264142": {
+   "prom_id": 3317525276,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND",
+   "source_name_ru": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс On LOEWE Cloudtilt 2.0 Triple Black черные",
+   "name_uk": "Кросівки унісекс On LOEWE Cloudtilt 2.0 Triple Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865559264142": {
+   "prom_id": 3317525277,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND",
+   "source_name_ru": "On Running × LOEWE Cloudtilt 2.0 Triple Black ND 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс On LOEWE Cloudtilt 2.0 Triple Black черные",
+   "name_uk": "Кросівки унісекс On LOEWE Cloudtilt 2.0 Triple Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865951264190": {
+   "prom_id": 3317550204,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL All Black",
+   "source_name_ru": "Adidas Response CL All Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL All Black черные",
+   "name_uk": "Кросівки чоловічі Adidas Response CL All Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865952264190": {
+   "prom_id": 3317550205,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL All Black",
+   "source_name_ru": "Adidas Response CL All Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL All Black черные",
+   "name_uk": "Кросівки чоловічі Adidas Response CL All Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865953264190": {
+   "prom_id": 3317550206,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL All Black",
+   "source_name_ru": "Adidas Response CL All Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL All Black черные",
+   "name_uk": "Кросівки чоловічі Adidas Response CL All Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865954264190": {
+   "prom_id": 3317550207,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL All Black",
+   "source_name_ru": "Adidas Response CL All Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL All Black черные",
+   "name_uk": "Кросівки чоловічі Adidas Response CL All Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865955264190": {
+   "prom_id": 3317550208,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL All Black",
+   "source_name_ru": "Adidas Response CL All Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL All Black черные",
+   "name_uk": "Кросівки чоловічі Adidas Response CL All Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865973264192": {
+   "prom_id": 3317550214,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Dark Grey Beige",
+   "source_name_ru": "Adidas Response CL Dark Grey Beige",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Dark Grey Beige темно-серо-бежевые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Dark Grey Beige темно-сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865974264192": {
+   "prom_id": 3317550215,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Dark Grey Beige",
+   "source_name_ru": "Adidas Response CL Dark Grey Beige 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Dark Grey Beige темно-серо-бежевые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Dark Grey Beige темно-сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865975264192": {
+   "prom_id": 3317550216,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Dark Grey Beige",
+   "source_name_ru": "Adidas Response CL Dark Grey Beige 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Dark Grey Beige темно-серо-бежевые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Dark Grey Beige темно-сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865976264192": {
+   "prom_id": 3317550217,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Dark Grey Beige",
+   "source_name_ru": "Adidas Response CL Dark Grey Beige 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Dark Grey Beige темно-серо-бежевые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Dark Grey Beige темно-сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865977264192": {
+   "prom_id": 3317550218,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Dark Grey Beige",
+   "source_name_ru": "Adidas Response CL Dark Grey Beige 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Dark Grey Beige темно-серо-бежевые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Dark Grey Beige темно-сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865995264194": {
+   "prom_id": 3317550224,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Grey White",
+   "source_name_ru": "Adidas Response CL Grey White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Grey White серо-белые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Grey White сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865996264194": {
+   "prom_id": 3317550225,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Grey White",
+   "source_name_ru": "Adidas Response CL Grey White 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Grey White серо-белые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Grey White сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865997264194": {
+   "prom_id": 3317550226,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Grey White",
+   "source_name_ru": "Adidas Response CL Grey White 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Grey White серо-белые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Grey White сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865998264194": {
+   "prom_id": 3317550227,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Grey White",
+   "source_name_ru": "Adidas Response CL Grey White 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Grey White серо-белые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Grey White сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865999264194": {
+   "prom_id": 3317550228,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Grey White",
+   "source_name_ru": "Adidas Response CL Grey White 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Grey White серо-белые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Grey White сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866006264195": {
+   "prom_id": 3317550229,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Pale Grey White",
+   "source_name_ru": "Adidas Response CL Pale Grey White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Pale Grey White серо-белые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Pale Grey White сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866007264195": {
+   "prom_id": 3317550230,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Pale Grey White",
+   "source_name_ru": "Adidas Response CL Pale Grey White 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Pale Grey White серо-белые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Pale Grey White сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866008264195": {
+   "prom_id": 3317550231,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Pale Grey White",
+   "source_name_ru": "Adidas Response CL Pale Grey White 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Pale Grey White серо-белые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Pale Grey White сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866009264195": {
+   "prom_id": 3317550232,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Pale Grey White",
+   "source_name_ru": "Adidas Response CL Pale Grey White 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Pale Grey White серо-белые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Pale Grey White сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866010264195": {
+   "prom_id": 3317550233,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL Pale Grey White",
+   "source_name_ru": "Adidas Response CL Pale Grey White 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL Pale Grey White серо-белые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL Pale Grey White сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865984264193": {
+   "prom_id": 3317550219,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL White Silver Black",
+   "source_name_ru": "Adidas Response CL White Silver Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL White Silver Black бело-серебристые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL White Silver Black біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865985264193": {
+   "prom_id": 3317550220,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL White Silver Black",
+   "source_name_ru": "Adidas Response CL White Silver Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL White Silver Black бело-серебристые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL White Silver Black біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865986264193": {
+   "prom_id": 3317550221,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL White Silver Black",
+   "source_name_ru": "Adidas Response CL White Silver Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL White Silver Black бело-серебристые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL White Silver Black біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865987264193": {
+   "prom_id": 3317550222,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL White Silver Black",
+   "source_name_ru": "Adidas Response CL White Silver Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL White Silver Black бело-серебристые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL White Silver Black біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865988264193": {
+   "prom_id": 3317550223,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL White Silver Black",
+   "source_name_ru": "Adidas Response CL White Silver Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL White Silver Black бело-серебристые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL White Silver Black біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865962264191": {
+   "prom_id": 3317550209,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL White Silver Blue",
+   "source_name_ru": "Adidas Response CL White Silver Blue",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL White Silver Blue бело-серебристые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL White Silver Blue біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865963264191": {
+   "prom_id": 3317550210,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL White Silver Blue",
+   "source_name_ru": "Adidas Response CL White Silver Blue 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL White Silver Blue бело-серебристые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL White Silver Blue біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865964264191": {
+   "prom_id": 3317550211,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL White Silver Blue",
+   "source_name_ru": "Adidas Response CL White Silver Blue 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL White Silver Blue бело-серебристые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL White Silver Blue біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865965264191": {
+   "prom_id": 3317550212,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL White Silver Blue",
+   "source_name_ru": "Adidas Response CL White Silver Blue 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL White Silver Blue бело-серебристые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL White Silver Blue біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865966264191": {
+   "prom_id": 3317550213,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Adidas Response CL White Silver Blue",
+   "source_name_ru": "Adidas Response CL White Silver Blue 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Response CL White Silver Blue бело-серебристые",
+   "name_uk": "Кросівки чоловічі Adidas Response CL White Silver Blue біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866196264230": {
+   "prom_id": 3317510438,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Black White •",
+   "source_name_ru": "Merrell Agility | Fur  • Black White •",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Black White черно-белые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Black White чорно-білі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866197264230": {
+   "prom_id": 3317510439,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Black White •",
+   "source_name_ru": "Merrell Agility | Fur  • Black White • 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Black White черно-белые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Black White чорно-білі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866198264230": {
+   "prom_id": 3317510440,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Black White •",
+   "source_name_ru": "Merrell Agility | Fur  • Black White • 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Black White черно-белые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Black White чорно-білі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866199264230": {
+   "prom_id": 3317510441,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Black White •",
+   "source_name_ru": "Merrell Agility | Fur  • Black White • 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Black White черно-белые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Black White чорно-білі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866200264230": {
+   "prom_id": 3317510442,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Black White •",
+   "source_name_ru": "Merrell Agility | Fur  • Black White • 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Black White черно-белые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Black White чорно-білі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866201264230": {
+   "prom_id": 3317510443,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Black White •",
+   "source_name_ru": "Merrell Agility | Fur  • Black White • 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Black White черно-белые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Black White чорно-білі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866147264225": {
+   "prom_id": 3317510426,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Black •",
+   "source_name_ru": "Merrell Agility | Fur  • Black •",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866148264225": {
+   "prom_id": 3317510427,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Black •",
+   "source_name_ru": "Merrell Agility | Fur  • Black • 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866149264225": {
+   "prom_id": 3317510428,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Black •",
+   "source_name_ru": "Merrell Agility | Fur  • Black • 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866150264225": {
+   "prom_id": 3317510429,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Black •",
+   "source_name_ru": "Merrell Agility | Fur  • Black • 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866151264225": {
+   "prom_id": 3317510430,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Black •",
+   "source_name_ru": "Merrell Agility | Fur  • Black • 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866152264225": {
+   "prom_id": 3317510431,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Black •",
+   "source_name_ru": "Merrell Agility | Fur  • Black • 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866163264227": {
+   "prom_id": 3317510432,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Grey Black •",
+   "source_name_ru": "Merrell Agility | Fur  • Grey Black •",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Grey Black серо-черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Grey Black сіро-чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866164264227": {
+   "prom_id": 3317510433,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Grey Black •",
+   "source_name_ru": "Merrell Agility | Fur  • Grey Black • 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Grey Black серо-черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Grey Black сіро-чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866165264227": {
+   "prom_id": 3317510434,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Grey Black •",
+   "source_name_ru": "Merrell Agility | Fur  • Grey Black • 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Grey Black серо-черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Grey Black сіро-чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866166264227": {
+   "prom_id": 3317510435,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Grey Black •",
+   "source_name_ru": "Merrell Agility | Fur  • Grey Black • 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Grey Black серо-черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Grey Black сіро-чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866167264227": {
+   "prom_id": 3317510436,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Grey Black •",
+   "source_name_ru": "Merrell Agility | Fur  • Grey Black • 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Grey Black серо-черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Grey Black сіро-чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866168264227": {
+   "prom_id": 3317510437,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Merrell Agility | Fur  • Grey Black •",
+   "source_name_ru": "Merrell Agility | Fur  • Grey Black • 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Merrell Agility Fur Grey Black серо-черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Merrell Agility Fur Grey Black сіро-чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866113264222": {
+   "prom_id": 3317519613,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906 | Fur  • Black •",
+   "source_name_ru": "New Balance 1906 | Fur  • Black •",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 1906 Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866114264222": {
+   "prom_id": 3317519614,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906 | Fur  • Black •",
+   "source_name_ru": "New Balance 1906 | Fur  • Black • 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 1906 Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866115264222": {
+   "prom_id": 3317519615,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906 | Fur  • Black •",
+   "source_name_ru": "New Balance 1906 | Fur  • Black • 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 1906 Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866116264222": {
+   "prom_id": 3317519616,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906 | Fur  • Black •",
+   "source_name_ru": "New Balance 1906 | Fur  • Black • 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 1906 Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866117264222": {
+   "prom_id": 3317519617,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906 | Fur  • Black •",
+   "source_name_ru": "New Balance 1906 | Fur  • Black • 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 1906 Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866118264222": {
+   "prom_id": 3317519618,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906 | Fur  • Black •",
+   "source_name_ru": "New Balance 1906 | Fur  • Black • 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 1906 Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866135264224": {
+   "prom_id": 3317519619,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906 | Fur  • Brown •",
+   "source_name_ru": "New Balance 1906 | Fur  • Brown •",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 Fur Brown коричневые с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 1906 Fur Brown коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866136264224": {
+   "prom_id": 3317519620,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906 | Fur  • Brown •",
+   "source_name_ru": "New Balance 1906 | Fur  • Brown • 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 Fur Brown коричневые с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 1906 Fur Brown коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866137264224": {
+   "prom_id": 3317519621,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906 | Fur  • Brown •",
+   "source_name_ru": "New Balance 1906 | Fur  • Brown • 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 Fur Brown коричневые с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 1906 Fur Brown коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866138264224": {
+   "prom_id": 3317519622,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906 | Fur  • Brown •",
+   "source_name_ru": "New Balance 1906 | Fur  • Brown • 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 Fur Brown коричневые с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 1906 Fur Brown коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866139264224": {
+   "prom_id": 3317519623,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906 | Fur  • Brown •",
+   "source_name_ru": "New Balance 1906 | Fur  • Brown • 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 Fur Brown коричневые с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 1906 Fur Brown коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866140264224": {
+   "prom_id": 3317519624,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906 | Fur  • Brown •",
+   "source_name_ru": "New Balance 1906 | Fur  • Brown • 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 1906 Fur Brown коричневые с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 1906 Fur Brown коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865900264180": {
+   "prom_id": 3317559460,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Nike V5 RNR Black Gore-tex термо",
+   "source_name_ru": "Nike V5 RNR Black Gore-tex термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike V5 RNR Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike V5 RNR Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865901264180": {
+   "prom_id": 3317559461,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Nike V5 RNR Black Gore-tex термо",
+   "source_name_ru": "Nike V5 RNR Black Gore-tex термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike V5 RNR Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike V5 RNR Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865902264180": {
+   "prom_id": 3317559462,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Nike V5 RNR Black Gore-tex термо",
+   "source_name_ru": "Nike V5 RNR Black Gore-tex термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike V5 RNR Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike V5 RNR Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865903264180": {
+   "prom_id": 3317559463,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Nike V5 RNR Black Gore-tex термо",
+   "source_name_ru": "Nike V5 RNR Black Gore-tex термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike V5 RNR Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike V5 RNR Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865904264180": {
+   "prom_id": 3317559464,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Nike V5 RNR Black Gore-tex термо",
+   "source_name_ru": "Nike V5 RNR Black Gore-tex термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike V5 RNR Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike V5 RNR Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865535264139": {
+   "prom_id": 3317525278,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Low Gore-Tex Black White ND",
+   "source_name_ru": "The North Face Glenclyffe Low Gore-Tex Black White ND",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Low Gore-Tex Black White черно-белые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Low Gore-Tex Black White чорно-білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865536264139": {
+   "prom_id": 3317525279,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Low Gore-Tex Black White ND",
+   "source_name_ru": "The North Face Glenclyffe Low Gore-Tex Black White ND 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Low Gore-Tex Black White черно-белые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Low Gore-Tex Black White чорно-білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865537264139": {
+   "prom_id": 3317525280,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Low Gore-Tex Black White ND",
+   "source_name_ru": "The North Face Glenclyffe Low Gore-Tex Black White ND 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Low Gore-Tex Black White черно-белые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Low Gore-Tex Black White чорно-білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865538264139": {
+   "prom_id": 3317525281,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Low Gore-Tex Black White ND",
+   "source_name_ru": "The North Face Glenclyffe Low Gore-Tex Black White ND 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Low Gore-Tex Black White черно-белые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Low Gore-Tex Black White чорно-білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865539264139": {
+   "prom_id": 3317525282,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Low Gore-Tex Black White ND",
+   "source_name_ru": "The North Face Glenclyffe Low Gore-Tex Black White ND 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Low Gore-Tex Black White черно-белые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Low Gore-Tex Black White чорно-білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105668161897": {
+   "prom_id": 3317514672,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💫 Burberry Reversible Grainy Leather Belt Black/Gold",
+   "source_name_ru": "💫 Burberry Reversible Grainy Leather Belt Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Ремень Burberry Reversible Grainy Leather Belt Black Gold",
+   "name_uk": "Ремінь Burberry Reversible Grainy Leather Belt Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105667161896": {
+   "prom_id": 3317514671,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💫 Burberry Reversible Grainy Leather Belt Black/Silver",
+   "source_name_ru": "💫 Burberry Reversible Grainy Leather Belt Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Ремень Burberry Reversible Grainy Leather Belt Black Silver",
+   "name_uk": "Ремінь Burberry Reversible Grainy Leather Belt Black Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "799202114688": {
+   "prom_id": 3317514670,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Belt Kit Beige Canvas/Gold Fittings",
+   "source_name_ru": "💫 Coach Belt Kit Beige Canvas/Gold Fittings",
+   "source_name_uk": null,
+   "name_ru": "Ремень Coach Belt Kit Beige Canvas Gold Fittings",
+   "name_uk": "Ремінь Coach Belt Kit Beige Canvas Gold Fittings",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866049264205": {
+   "prom_id": 3317514668,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💫 Coach C Hardware Reversible Belt CanvasBrown/Black/Gold",
+   "source_name_ru": "💫 Coach C Hardware Reversible Belt CanvasBrown/Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Ремень Coach C Hardware Reversible Belt CanvasBrown Black Gold",
+   "name_uk": "Ремінь Coach C Hardware Reversible Belt CanvasBrown Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866050264205": {
+   "prom_id": 3317514669,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💫 Coach C Hardware Reversible Belt CanvasBrown/Black/Gold",
+   "source_name_ru": "💫 Coach C Hardware Reversible Belt CanvasBrown/Black/Gold 125 cm",
+   "source_name_uk": null,
+   "name_ru": "Ремень Coach C Hardware Reversible Belt CanvasBrown Black Gold",
+   "name_uk": "Ремінь Coach C Hardware Reversible Belt CanvasBrown Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866054264206": {
+   "prom_id": 3317514665,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Sculpted C Buckle Belt Beige/Gold",
+   "source_name_ru": "💫 Coach Sculpted C Buckle Belt Beige/Gold",
+   "source_name_uk": null,
+   "name_ru": "Ремень Coach Sculpted C Buckle Belt Beige Gold",
+   "name_uk": "Ремінь Coach Sculpted C Buckle Belt Beige Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866055264206": {
+   "prom_id": 3317514666,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Sculpted C Buckle Belt Beige/Gold",
+   "source_name_ru": "💫 Coach Sculpted C Buckle Belt Beige/Gold 100 cm",
+   "source_name_uk": null,
+   "name_ru": "Ремень Coach Sculpted C Buckle Belt Beige Gold",
+   "name_uk": "Ремінь Coach Sculpted C Buckle Belt Beige Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866056264206": {
+   "prom_id": 3317514667,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Sculpted C Buckle Belt Beige/Gold",
+   "source_name_ru": "💫 Coach Sculpted C Buckle Belt Beige/Gold 105 cm",
+   "source_name_uk": null,
+   "name_ru": "Ремень Coach Sculpted C Buckle Belt Beige Gold",
+   "name_uk": "Ремінь Coach Sculpted C Buckle Belt Beige Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866043264203": {
+   "prom_id": 3317514662,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Sculpted C Buckle Belt Brown/Gold",
+   "source_name_ru": "💫 Coach Sculpted C Buckle Belt Brown/Gold",
+   "source_name_uk": null,
+   "name_ru": "Ремень Coach Sculpted C Buckle Belt Brown Gold",
+   "name_uk": "Ремінь Coach Sculpted C Buckle Belt Brown Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866044264203": {
+   "prom_id": 3317514663,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Sculpted C Buckle Belt Brown/Gold",
+   "source_name_ru": "💫 Coach Sculpted C Buckle Belt Brown/Gold 100 cm",
+   "source_name_uk": null,
+   "name_ru": "Ремень Coach Sculpted C Buckle Belt Brown Gold",
+   "name_uk": "Ремінь Coach Sculpted C Buckle Belt Brown Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866045264203": {
+   "prom_id": 3317514664,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Sculpted C Buckle Belt Brown/Gold",
+   "source_name_ru": "💫 Coach Sculpted C Buckle Belt Brown/Gold 105 cm",
+   "source_name_uk": null,
+   "name_ru": "Ремень Coach Sculpted C Buckle Belt Brown Gold",
+   "name_uk": "Ремінь Coach Sculpted C Buckle Belt Brown Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105669161898": {
+   "prom_id": 3317514673,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💫 Louis Vuitton Shadow 40mm Belt Black/Gold",
+   "source_name_ru": "💫 Louis Vuitton Shadow 40mm Belt Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Ремень Louis Vuitton Shadow 40mm Belt Black Gold",
+   "name_uk": "Ремінь Louis Vuitton Shadow 40mm Belt Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1776752252447": {
+   "prom_id": 3317486468,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "UGG Tasman Hybrid Beige",
+   "source_name_ru": "UGG Tasman Hybrid Beige",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Tasman Hybrid Beige бежевые",
+   "name_uk": "Уггі жіночі UGG Tasman Hybrid Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "763572109509": {
+   "prom_id": 3148740790,
+   "date": "2026-12-16",
+   "rules_version": "ai-v1",
+   "model": "Fashion Shoes дутики Black",
+   "source_name_ru": "Fashion Shoes дутики Black 39",
+   "source_name_uk": null,
+   "name_ru": "Дутики женские Fashion Shoes Black черные",
+   "name_uk": "Дутики жіночі Fashion Shoes Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1397118203305": {
+   "prom_id": 3317556592,
+   "date": "2026-12-16",
+   "rules_version": "ai-v1",
+   "model": "Fashion Shoes дутики Black",
+   "source_name_ru": "Fashion Shoes дутики Black",
+   "source_name_uk": null,
+   "name_ru": "Дутики женские Fashion Shoes Black черные",
+   "name_uk": "Дутики жіночі Fashion Shoes Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
