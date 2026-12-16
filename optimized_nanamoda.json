@@ -870269,6 +870269,34 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1249074182744": {
+   "prom_id": 2744646843,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906R Cordura GTX Grey",
+   "source_name_ru": "New Balance 1906R Cordura GTX Grey",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura GTX Grey — зимние мужские кроссовки водонепроницаемые термо серые",
+   "name_uk": "New Balance 1906R Cordura GTX Grey — зимові чоловічі кросівки водонепроникні термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1791030254203": {
+   "prom_id": 3226603130,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Fur All Black",
+   "source_name_ru": "New Balance 9060 Fur All Black 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Fur All Black — зимние мужские кроссовки с мехом черные",
+   "name_uk": "New Balance 9060 Fur All Black — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
