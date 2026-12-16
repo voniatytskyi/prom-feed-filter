@@ -37062,8 +37062,8 @@
   },
   "1808004256496": {
    "prom_id": 3249330650,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "GG Ballstar Black (Хутро)",
    "source_name_ru": "GG Ballstar Black (Хутро) 38",
    "source_name_uk": null,
@@ -870405,6 +870405,34 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки FIYI V2 — мужские термо",
    "name_uk": "Кросівки FIYI V2 — чоловічі термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1469963212264": {
+   "prom_id": 3219055812,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Air Jordan 5 Retro 'Wolf Grey' 2026 DD0587 002 📦",
+   "source_name_ru": "Air Jordan 5 Retro 'Wolf Grey' 2026 DD0587 002 📦 43 42",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro Wolf Grey 2026 DD0587 002 — мужские кроссовки серые",
+   "name_uk": "Air Jordan 5 Retro Wolf Grey 2026 DD0587 002 — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1822011258249": {
+   "prom_id": 3265847139,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low",
+   "source_name_ru": "Nike SB Dunk Low 42",
+   "source_name_uk": null,
+   "name_ru": "Nike SB Dunk Low — зимние мужские кроссовки",
+   "name_uk": "Nike SB Dunk Low — зимові чоловічі кросівки",
    "fields": [
     "name_ru",
     "name_uk"
