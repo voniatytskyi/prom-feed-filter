@@ -387398,13 +387398,13 @@
   },
   "1260574184356": {
    "prom_id": 3147938421,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "2002R Grey Black",
    "source_name_ru": "2002R Grey Black 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 2002R Grey Black серо-черные",
-   "name_uk": "Кросівки чоловічі New Balance 2002R Grey Black сіро-чорні",
+   "name_ru": "Кроссовки унисекс New Balance 2002R Grey Black серо-черные",
+   "name_uk": "Кросівки унісекс New Balance 2002R Grey Black сіро-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -387412,13 +387412,13 @@
   },
   "1260575184356": {
    "prom_id": 3147938422,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "2002R Grey Black",
    "source_name_ru": "2002R Grey Black 41",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 2002R Grey Black серо-черные",
-   "name_uk": "Кросівки чоловічі New Balance 2002R Grey Black сіро-чорні",
+   "name_ru": "Кроссовки унисекс New Balance 2002R Grey Black серо-черные",
+   "name_uk": "Кросівки унісекс New Balance 2002R Grey Black сіро-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -387426,13 +387426,13 @@
   },
   "1260576184356": {
    "prom_id": 3147938423,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "2002R Grey Black",
    "source_name_ru": "2002R Grey Black 42",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 2002R Grey Black серо-черные",
-   "name_uk": "Кросівки чоловічі New Balance 2002R Grey Black сіро-чорні",
+   "name_ru": "Кроссовки унисекс New Balance 2002R Grey Black серо-черные",
+   "name_uk": "Кросівки унісекс New Balance 2002R Grey Black сіро-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -387440,13 +387440,13 @@
   },
   "1260578184356": {
    "prom_id": 3147938425,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "2002R Grey Black",
    "source_name_ru": "2002R Grey Black 44",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 2002R Grey Black серо-черные",
-   "name_uk": "Кросівки чоловічі New Balance 2002R Grey Black сіро-чорні",
+   "name_ru": "Кроссовки унисекс New Balance 2002R Grey Black серо-черные",
+   "name_uk": "Кросівки унісекс New Balance 2002R Grey Black сіро-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -876943,6 +876943,34 @@
    "source_name_uk": null,
    "name_ru": "Дутики женские Fashion Shoes Black черные",
    "name_uk": "Дутики жіночі Fashion Shoes Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1260573184356": {
+   "prom_id": 3147938420,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "2002R Grey Black",
+   "source_name_ru": "2002R Grey Black 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 2002R Grey Black серо-черные",
+   "name_uk": "Кросівки унісекс New Balance 2002R Grey Black сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1260577184356": {
+   "prom_id": 3147938424,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "2002R Grey Black",
+   "source_name_ru": "2002R Grey Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 2002R Grey Black серо-черные",
+   "name_uk": "Кросівки унісекс New Balance 2002R Grey Black сіро-чорні",
    "fields": [
     "name_ru",
     "name_uk"
