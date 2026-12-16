@@ -870297,6 +870297,118 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1452595210231": {
+   "prom_id": 3189224961,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax Black Grey",
+   "source_name_ru": "Asics Gel-Pickax Black Grey 38",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax Black Grey — женские кроссовки черно-серые",
+   "name_uk": "Asics Gel-Pickax Black Grey — жіночі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59762982656": {
+   "prom_id": 3044006885,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Black/Gold",
+   "source_name_ru": "💵 Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Black Gold — кошелек",
+   "name_uk": "Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Black Gold — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1054960154211": {
+   "prom_id": 2744568530,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Belt Kit Grey Canvas/Black Fittings",
+   "source_name_ru": "💫 Coach Belt Kit Grey Canvas/Black Fittings",
+   "source_name_uk": null,
+   "name_ru": "Coach Belt Kit Grey Canvas Black Fittings — ремень",
+   "name_uk": "Coach Belt Kit Grey Canvas Black Fittings — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1262433184579": {
+   "prom_id": 2744760365,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "New Balance 740 Gore-Tex",
+   "source_name_ru": "New Balance 740 Gore-Tex",
+   "source_name_uk": null,
+   "name_ru": "New Balance 740 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "New Balance 740 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "62948186770": {
+   "prom_id": 2744633752,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Mountain Fly Gore-Tex All Black",
+   "source_name_ru": "Nike ACG Mountain Fly Gore-Tex All Black 41",
+   "source_name_uk": null,
+   "name_ru": "Nike ACG Mountain Fly Gore-Tex All Black — мужские кроссовки водонепроницаемые черные",
+   "name_uk": "Nike ACG Mountain Fly Gore-Tex All Black — чоловічі кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105652161881": {
+   "prom_id": 2744534896,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "💵 Prada Saffiano Leather Wallet Crocodile Embossed in Black",
+   "source_name_ru": "💵 Prada Saffiano Leather Wallet Crocodile Embossed in Black",
+   "source_name_uk": null,
+   "name_ru": "Prada Saffiano Leather Wallet Crocodile Embossed in Black — кошелек",
+   "name_uk": "Prada Saffiano Leather Wallet Crocodile Embossed in Black — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1747481248738": {
+   "prom_id": 3184796412,
+   "date": "2026-12-16",
+   "rules_version": "ai-v1",
+   "model": "FIYI V2 ТЕРМО",
+   "source_name_ru": "FIYI V2 ТЕРМО 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки FIYI V2 — мужские термо",
+   "name_uk": "Кросівки FIYI V2 — чоловічі термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1747493248740": {
+   "prom_id": 3184796400,
+   "date": "2026-12-16",
+   "rules_version": "ai-v1",
+   "model": "FIYI V2 ТЕРМО",
+   "source_name_ru": "FIYI V2 ТЕРМО 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки FIYI V2 — мужские термо",
+   "name_uk": "Кросівки FIYI V2 — чоловічі термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
