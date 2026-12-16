@@ -619322,8 +619322,8 @@
   },
   "1331211194411": {
    "prom_id": 3151990006,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "Balenciaga Track Signature White 📦",
    "source_name_ru": "Balenciaga Track Signature White 📦 42",
    "source_name_uk": null,
@@ -877139,6 +877139,76 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские FIYI V2 термо",
    "name_uk": "Кросівки чоловічі FIYI V2 термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1827191258899": {
+   "prom_id": 3270842172,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 High Black ЗИМА",
+   "source_name_ru": "Кроссовки New Balance 574 High Black ЗИМА 41 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574 High Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 574 High Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1827193258899": {
+   "prom_id": 3270842174,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 High Black ЗИМА",
+   "source_name_ru": "Кроссовки New Balance 574 High Black ЗИМА 41 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 574 High Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 574 High Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "866562123479": {
+   "prom_id": 3202749141,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "UGG Neumel Platform Zip Slipper Black",
+   "source_name_ru": "UGG Neumel Platform Zip Slipper Black 40",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Neumel Platform Zip Slipper Black черные",
+   "name_uk": "Уггі унісекс UGG Neumel Platform Zip Slipper Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "866563123479": {
+   "prom_id": 3202749142,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "UGG Neumel Platform Zip Slipper Black",
+   "source_name_ru": "UGG Neumel Platform Zip Slipper Black 41",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Neumel Platform Zip Slipper Black черные",
+   "name_uk": "Уггі унісекс UGG Neumel Platform Zip Slipper Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "866561123479": {
+   "prom_id": 3202749140,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "UGG Neumel Platform Zip Slipper Black",
+   "source_name_ru": "UGG Neumel Platform Zip Slipper Black 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Neumel Platform Zip Slipper Black черные",
+   "name_uk": "Уггі унісекс UGG Neumel Platform Zip Slipper Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
