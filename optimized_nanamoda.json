@@ -9944,13 +9944,13 @@
   },
   "1685691240957": {
    "prom_id": 3252257072,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "Adidas Superstar  • Black White •",
    "source_name_ru": "Adidas Superstar  • Black White • 43",
    "source_name_uk": null,
-   "name_ru": "Adidas Superstar Black White — мужские кроссовки черно-белые",
-   "name_uk": "Adidas Superstar Black White — чоловічі кросівки чорно-білі",
+   "name_ru": "Adidas Superstar Black White — унисекс кроссовки черно-белые",
+   "name_uk": "Adidas Superstar Black White — унісекс кросівки чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -9958,13 +9958,13 @@
   },
   "1685692240957": {
    "prom_id": 3252257073,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "Adidas Superstar  • Black White •",
    "source_name_ru": "Adidas Superstar  • Black White •",
    "source_name_uk": null,
-   "name_ru": "Adidas Superstar Black White — мужские кроссовки черно-белые",
-   "name_uk": "Adidas Superstar Black White — чоловічі кросівки чорно-білі",
+   "name_ru": "Adidas Superstar Black White — унисекс кроссовки черно-белые",
+   "name_uk": "Adidas Superstar Black White — унісекс кросівки чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -9972,13 +9972,13 @@
   },
   "1685693240957": {
    "prom_id": 3252257074,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "Adidas Superstar  • Black White •",
    "source_name_ru": "Adidas Superstar  • Black White •",
    "source_name_uk": null,
-   "name_ru": "Adidas Superstar Black White — мужские кроссовки черно-белые",
-   "name_uk": "Adidas Superstar Black White — чоловічі кросівки чорно-білі",
+   "name_ru": "Adidas Superstar Black White — унисекс кроссовки черно-белые",
+   "name_uk": "Adidas Superstar Black White — унісекс кросівки чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -10952,13 +10952,13 @@
   },
   "1685710240959": {
    "prom_id": 3295903196,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
    "model": "Adidas Superstar  • White Black •",
    "source_name_ru": "Adidas Superstar  • White Black •",
    "source_name_uk": null,
-   "name_ru": "Adidas Superstar White Black — женские кроссовки бело-черные",
-   "name_uk": "Adidas Superstar White Black — жіночі кросівки біло-чорні",
+   "name_ru": "Adidas Superstar White Black — унисекс кроссовки бело-черные",
+   "name_uk": "Adidas Superstar White Black — унісекс кросівки біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -870433,6 +870433,48 @@
    "source_name_uk": null,
    "name_ru": "Nike SB Dunk Low — зимние мужские кроссовки",
    "name_uk": "Nike SB Dunk Low — зимові чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1827191258899": {
+   "prom_id": 3270835411,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 High Black ЗИМА",
+   "source_name_ru": "Кроссовки New Balance 574 High Black ЗИМА 41 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 High Black — зимние мужские кроссовки с мехом черные",
+   "name_uk": "New Balance 574 High Black — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1827193258899": {
+   "prom_id": 3270835413,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 High Black ЗИМА",
+   "source_name_ru": "Кроссовки New Balance 574 High Black ЗИМА 41 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 High Black — зимние мужские кроссовки с мехом черные",
+   "name_uk": "New Balance 574 High Black — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "13938313489": {
+   "prom_id": 3268820195,
+   "date": "2026-12-16",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 95 Sneakerboot \"Black\"",
+   "source_name_ru": "Nike Air Max 95 Sneakerboot \"Black\" 43",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Max 95 Sneakerboot Black — мужские ботинки черные",
+   "name_uk": "Nike Air Max 95 Sneakerboot Black — чоловічі черевики чорні",
    "fields": [
     "name_ru",
     "name_uk"
