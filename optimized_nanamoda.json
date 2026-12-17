@@ -873615,6 +873615,20 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1789718254058": {
+   "prom_id": 3224760092,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "ELITE ACTIVE T",
+   "source_name_ru": "ELITE ACTIVE T 41",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active T — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active T — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
