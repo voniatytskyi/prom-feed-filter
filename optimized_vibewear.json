@@ -7144,13 +7144,13 @@
   },
   "1372983199981": {
    "prom_id": 3234173271,
-   "date": "2026-12-03",
-   "rules_version": "names-v4",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "2697 Asics Gel-Nimbus 10.1",
    "source_name_ru": "2697 Asics Gel-Nimbus 10.1 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Asics Gel-Nimbus 10.1",
-   "name_uk": "Кросівки жіночі Asics Gel-Nimbus 10.1",
+   "name_ru": "Кроссовки унисекс Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки унісекс Asics Gel-Nimbus 10.1",
    "fields": [
     "name_ru",
     "name_uk"
@@ -7158,13 +7158,13 @@
   },
   "1372985199981": {
    "prom_id": 3234173272,
-   "date": "2026-12-03",
-   "rules_version": "names-v4",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "2697 Asics Gel-Nimbus 10.1",
    "source_name_ru": "2697 Asics Gel-Nimbus 10.1 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Asics Gel-Nimbus 10.1",
-   "name_uk": "Кросівки жіночі Asics Gel-Nimbus 10.1",
+   "name_ru": "Кроссовки унисекс Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки унісекс Asics Gel-Nimbus 10.1",
    "fields": [
     "name_ru",
     "name_uk"
@@ -291526,13 +291526,13 @@
   },
   "1365693198883": {
    "prom_id": 3147964724,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "2651 Asics Gel-Nimbus 10.1",
    "source_name_ru": "2651 Asics Gel-Nimbus 10.1",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Asics Gel-Nimbus 10.1",
-   "name_uk": "Кросівки жіночі Asics Gel-Nimbus 10.1",
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
    "fields": [
     "name_ru",
     "name_uk"
@@ -449418,13 +449418,13 @@
   },
   "777345111669": {
    "prom_id": 3147954757,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "1501 Nike Air Max DN",
    "source_name_ru": "1501 Nike Air Max DN",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Air Max DN",
-   "name_uk": "Кросівки жіночі Nike Air Max DN",
+   "name_ru": "Кроссовки унисекс Nike Air Max DN",
+   "name_uk": "Кросівки унісекс Nike Air Max DN",
    "fields": [
     "name_ru",
     "name_uk"
@@ -596796,13 +596796,13 @@
   },
   "1112940162886": {
    "prom_id": 3199904798,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "2228 Nike Air Max DN x Supreme",
    "source_name_ru": "2228 Nike Air Max DN x Supreme",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Air Max DN x Supreme",
-   "name_uk": "Кросівки жіночі Nike Air Max DN x Supreme",
+   "name_ru": "Кроссовки унисекс Nike Air Max DN x Supreme",
+   "name_uk": "Кросівки унісекс Nike Air Max DN x Supreme",
    "fields": [
     "name_ru",
     "name_uk"
@@ -880107,6 +880107,34 @@
    "source_name_uk": null,
    "name_ru": "Ремень Yves Saint Laurent Belt Black Gold 2.0 черно-золотый",
    "name_uk": "Ремінь Yves Saint Laurent Belt Black Gold 2.0 чорно-золотий",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1829812259262": {
+   "prom_id": 3274299150,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1400290203680": {
+   "prom_id": 3166040759,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 \"Black/Phantom\"GORE-TEX",
+   "source_name_ru": "Salomon XT-6 \"Black/Phantom\"GORE-TEX 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Black Phantom Gore-Tex черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Black Phantom Gore-Tex чорні водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
