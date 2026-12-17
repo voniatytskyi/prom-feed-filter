@@ -208058,7 +208058,7 @@
   },
   "1084804158429": {
    "prom_id": 2744737017,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "2161 New Balance Terrace Mule",
    "source_name_ru": "2161 New Balance Terrace Mule 38",
@@ -613301,8 +613301,8 @@
    ]
   },
   "1270658185666": {
-   "prom_id": 2753478379,
-   "date": "2026-12-03",
+   "prom_id": 3319981527,
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Columbia Fairbanks Omni-Heat Boots black",
    "source_name_ru": "Columbia Fairbanks Omni-Heat Boots black 45",
@@ -870825,6 +870825,748 @@
    "source_name_uk": null,
    "name_ru": "UGG Lowmel Chestnut — женские угги рыжие",
    "name_uk": "UGG Lowmel Chestnut — жіночі уггі руді",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507679217059": {
+   "prom_id": 3320139338,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange",
+   "source_name_ru": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange — мужские кроссовки черно-оранжевые",
+   "name_uk": "Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange — чоловічі кросівки чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507680217059": {
+   "prom_id": 3320139339,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange",
+   "source_name_ru": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange 42",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange — мужские кроссовки черно-оранжевые",
+   "name_uk": "Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange — чоловічі кросівки чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507681217059": {
+   "prom_id": 3320139340,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange",
+   "source_name_ru": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange 43",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange — мужские кроссовки черно-оранжевые",
+   "name_uk": "Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange — чоловічі кросівки чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507682217059": {
+   "prom_id": 3320139341,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange",
+   "source_name_ru": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange 44",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange — мужские кроссовки черно-оранжевые",
+   "name_uk": "Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange — чоловічі кросівки чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507683217059": {
+   "prom_id": 3320139342,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange",
+   "source_name_ru": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange 45",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange — мужские кроссовки черно-оранжевые",
+   "name_uk": "Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange — чоловічі кросівки чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867124264361": {
+   "prom_id": 3320130584,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867125264361": {
+   "prom_id": 3320130585,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termо 42",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867126264361": {
+   "prom_id": 3320130586,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termо 43",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867127264361": {
+   "prom_id": 3320130587,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termо 44",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867128264361": {
+   "prom_id": 3320130588,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termо 45",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867129264361": {
+   "prom_id": 3320130589,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termо 46",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867141264363": {
+   "prom_id": 3320130590,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867142264363": {
+   "prom_id": 3320130591,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 42",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867143264363": {
+   "prom_id": 3320130592,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 43",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867144264363": {
+   "prom_id": 3320130593,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 44",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867145264363": {
+   "prom_id": 3320130594,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 45",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867146264363": {
+   "prom_id": 3320130595,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 46",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867147264364": {
+   "prom_id": 3320130596,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867148264364": {
+   "prom_id": 3320130597,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 42",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867149264364": {
+   "prom_id": 3320130598,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 43",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867150264364": {
+   "prom_id": 3320130599,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 44",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867151264364": {
+   "prom_id": 3320130600,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 45",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867152264364": {
+   "prom_id": 3320130601,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 46",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-1130 Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "Asics Gel-1130 Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866661264294": {
+   "prom_id": 3320121397,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Balenciaga Thin Belt in Black Calfskin Silver(інше пакування)",
+   "source_name_ru": "💫 Balenciaga Thin Belt in Black Calfskin Silver(другая упаковка)",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Thin Belt in Black Calfskin Silver — ремень",
+   "name_uk": "Balenciaga Thin Belt in Black Calfskin Silver — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866662264294": {
+   "prom_id": 3320121398,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Balenciaga Thin Belt in Black Calfskin Silver(інше пакування)",
+   "source_name_ru": "💫 Balenciaga Thin Belt in Black Calfskin Silver(другая упаковка) 105 cm",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Thin Belt in Black Calfskin Silver — ремень",
+   "name_uk": "Balenciaga Thin Belt in Black Calfskin Silver — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866663264294": {
+   "prom_id": 3320121399,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Balenciaga Thin Belt in Black Calfskin Silver(інше пакування)",
+   "source_name_ru": "💫 Balenciaga Thin Belt in Black Calfskin Silver(другая упаковка) 110 cm",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Thin Belt in Black Calfskin Silver — ремень",
+   "name_uk": "Balenciaga Thin Belt in Black Calfskin Silver — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105662161891": {
+   "prom_id": 3320121236,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Bottega Veneta Intrecciato Bi-Fold Wallet Large Black",
+   "source_name_ru": "💵 Bottega Veneta Intrecciato Bi-Fold Wallet Large Black",
+   "source_name_uk": null,
+   "name_ru": "Bottega Veneta Intrecciato Bi-Fold Wallet Large Black — кошелек",
+   "name_uk": "Bottega Veneta Intrecciato Bi-Fold Wallet Large Black — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1013778147808": {
+   "prom_id": 3320116860,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Bottega Veneta Intrecciato Piccolo Zip Black/Silver",
+   "source_name_ru": "💵 Bottega Veneta Intrecciato Piccolo Zip Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Bottega Veneta Intrecciato Piccolo Zip Black Silver — кошелек",
+   "name_uk": "Bottega Veneta Intrecciato Piccolo Zip Black Silver — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59761782654": {
+   "prom_id": 3320116852,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Ginger/Gold",
+   "source_name_ru": "💵 Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Ginger/Gold",
+   "source_name_uk": null,
+   "name_ru": "Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Ginger Gold — кошелек",
+   "name_uk": "Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Ginger Gold — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867207264372": {
+   "prom_id": 3320121401,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Celine Vivienne Belt 25 Black/Gold",
+   "source_name_ru": "💫 Celine Vivienne Belt 25 Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Celine Vivienne Belt 25 Black Gold — ремень",
+   "name_uk": "Celine Vivienne Belt 25 Black Gold — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867208264372": {
+   "prom_id": 3320121402,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Celine Vivienne Belt 25 Black/Gold",
+   "source_name_ru": "💫 Celine Vivienne Belt 25 Black/Gold 100 см",
+   "source_name_uk": null,
+   "name_ru": "Celine Vivienne Belt 25 Black Gold — ремень",
+   "name_uk": "Celine Vivienne Belt 25 Black Gold — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867209264372": {
+   "prom_id": 3320121403,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Celine Vivienne Belt 25 Black/Gold",
+   "source_name_ru": "💫 Celine Vivienne Belt 25 Black/Gold 105 см",
+   "source_name_uk": null,
+   "name_ru": "Celine Vivienne Belt 25 Black Gold — ремень",
+   "name_uk": "Celine Vivienne Belt 25 Black Gold — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867187264369": {
+   "prom_id": 3320121408,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫  Celine Vivienne Belt 25 Burgundy/Gold",
+   "source_name_ru": "💫  Celine Vivienne Belt 25 Burgundy/Gold",
+   "source_name_uk": null,
+   "name_ru": "Celine Vivienne Belt 25 Burgundy Gold — ремень",
+   "name_uk": "Celine Vivienne Belt 25 Burgundy Gold — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867188264369": {
+   "prom_id": 3320121409,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫  Celine Vivienne Belt 25 Burgundy/Gold",
+   "source_name_ru": "💫  Celine Vivienne Belt 25 Burgundy/Gold 110 см",
+   "source_name_uk": null,
+   "name_ru": "Celine Vivienne Belt 25 Burgundy Gold — ремень",
+   "name_uk": "Celine Vivienne Belt 25 Burgundy Gold — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59763082657": {
+   "prom_id": 3320116853,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Celine Zipped Wallet Cuir Triomphe in Textile and Calfskin Beige/Brown/Gold",
+   "source_name_ru": "💵 Celine Zipped Wallet Cuir Triomphe in Textile and Calfskin Beige/Brown/Gold",
+   "source_name_uk": null,
+   "name_ru": "Celine Zipped Wallet Cuir Triomphe in Textile and Calfskin Beige Brown Gold — кошелек",
+   "name_uk": "Celine Zipped Wallet Cuir Triomphe in Textile and Calfskin Beige Brown Gold — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "799201114687": {
+   "prom_id": 3320121411,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Chanel Leather Belt Black/Silver",
+   "source_name_ru": "💫 Chanel Leather Belt Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Chanel Leather Belt Black Silver — ремень",
+   "name_uk": "Chanel Leather Belt Black Silver — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1054959154210": {
+   "prom_id": 3320121412,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Belt Kit Black Polished Pebble Leather/Black Fittings",
+   "source_name_ru": "💫 Coach Belt Kit Black Polished Pebble Leather/Black Fittings",
+   "source_name_uk": null,
+   "name_ru": "Coach Belt Kit Black Polished Pebble Leather Fittings — ремень",
+   "name_uk": "Coach Belt Kit Black Polished Pebble Leather Fittings — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105663161892": {
+   "prom_id": 3320121413,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Belt Kit Brown Canvas/Gold Fittings",
+   "source_name_ru": "💫 Coach Belt Kit Brown Canvas/Gold Fittings",
+   "source_name_uk": null,
+   "name_ru": "Coach Belt Kit Brown Canvas Gold Fittings — ремень",
+   "name_uk": "Coach Belt Kit Brown Canvas Gold Fittings — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105664161893": {
+   "prom_id": 3320121414,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Belt Kit Grey Canvas/Black Fittings",
+   "source_name_ru": "💫 Coach Belt Kit Grey Canvas/Black Fittings",
+   "source_name_uk": null,
+   "name_ru": "Coach Belt Kit Grey Canvas Black Fittings — ремень",
+   "name_uk": "Coach Belt Kit Grey Canvas Black Fittings — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105656161885": {
+   "prom_id": 3320121235,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Christian Dior 30 Montaigne Dahlia Purse in Black/Gold",
+   "source_name_ru": "💵 Christian Dior 30 Montaigne Dahlia Purse in Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Dior Christian 30 Montaigne Dahlia Purse in Black Gold — кошелек",
+   "name_uk": "Dior Christian 30 Montaigne Dahlia Purse in Black Gold — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59779982686": {
+   "prom_id": 3320116854,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Fendi Black Leather Wallet/Gold",
+   "source_name_ru": "💵 Fendi Black Leather Wallet/Gold",
+   "source_name_uk": null,
+   "name_ru": "Fendi Black Leather Wallet Gold — кошелек",
+   "name_uk": "Fendi Black Leather Wallet Gold — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59463882136": {
+   "prom_id": 3320121410,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Loewe Anagram Belt in Pebble Grain Calfskin Black/Silver",
+   "source_name_ru": "💫 Loewe Anagram Belt in Pebble Grain Calfskin Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Loewe Anagram Belt in Pebble Grain Calfskin Black Silver — ремень",
+   "name_uk": "Loewe Anagram Belt in Pebble Grain Calfskin Black Silver — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1013762147802": {
+   "prom_id": 3320116858,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Loewe Anagram Continental Wallet in Pebble Grain Calfskin Black/Gold",
+   "source_name_ru": "💵 Loewe Anagram Continental Wallet in Pebble Grain Calfskin Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Loewe Anagram Continental Wallet in Pebble Grain Calfskin Black Gold — кошелек",
+   "name_uk": "Loewe Anagram Continental Wallet in Pebble Grain Calfskin Black Gold — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "897106128049": {
+   "prom_id": 3320116856,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Loewe Two-tone Leather Wallet Black/Silver",
+   "source_name_ru": "💵 Loewe Two-tone Leather Wallet Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Loewe Two-tone Leather Wallet Black Silver — кошелек",
+   "name_uk": "Loewe Two-tone Leather Wallet Black Silver — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1013749147799": {
+   "prom_id": 3320116857,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Aerogram Portefeuille Brazza NM Bi-fold Coin Purse Large Black",
+   "source_name_ru": "💵 Louis Vuitton Aerogram Portefeuille Brazza NM Bi-fold Coin Purse Large Black",
+   "source_name_uk": null,
+   "name_ru": "Louis Vuitton Aerogram Portefeuille Brazza NM Bi-fold Coin Purse Large Black — кошелек",
+   "name_uk": "Louis Vuitton Aerogram Portefeuille Brazza NM Bi-fold Coin Purse Large Black — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866671264296": {
+   "prom_id": 3320121404,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Louis Vuitton Leather Belt Black/Black",
+   "source_name_ru": "💫 Louis Vuitton Leather Belt Black/Black",
+   "source_name_uk": null,
+   "name_ru": "Louis Vuitton Leather Belt Black — ремень",
+   "name_uk": "Louis Vuitton Leather Belt Black — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866672264296": {
+   "prom_id": 3320121405,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Louis Vuitton Leather Belt Black/Black",
+   "source_name_ru": "💫 Louis Vuitton Leather Belt Black/Black 125 cm",
+   "source_name_uk": null,
+   "name_ru": "Louis Vuitton Leather Belt Black — ремень",
+   "name_uk": "Louis Vuitton Leather Belt Black — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59757682633": {
+   "prom_id": 3320116848,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Zippy Vertical Wallet Beige Canvas/Gold",
+   "source_name_ru": "💵 Louis Vuitton Zippy Vertical Wallet Beige Canvas/Gold",
+   "source_name_uk": null,
+   "name_ru": "Louis Vuitton Zippy Vertical Wallet Beige Canvas Gold — кошелек",
+   "name_uk": "Louis Vuitton Zippy Vertical Wallet Beige Canvas Gold — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59760682643": {
+   "prom_id": 3320116851,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Zippy Vertical Wallet Brown Canvas/Gold",
+   "source_name_ru": "💵 Louis Vuitton Zippy Vertical Wallet Brown Canvas/Gold",
+   "source_name_uk": null,
+   "name_ru": "Louis Vuitton Zippy Vertical Wallet Brown Canvas Gold — кошелек",
+   "name_uk": "Louis Vuitton Zippy Vertical Wallet Brown Canvas Gold — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59760582642": {
+   "prom_id": 3320116850,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Zippy Wallet Damier Black Embossed Leather/Silver",
+   "source_name_ru": "💵 Louis Vuitton Zippy Wallet Damier Black Embossed Leather/Silver",
+   "source_name_uk": null,
+   "name_ru": "Louis Vuitton Zippy Wallet Damier Black Embossed Leather Silver — кошелек",
+   "name_uk": "Louis Vuitton Zippy Wallet Damier Black Embossed Leather Silver — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59760382640": {
+   "prom_id": 3320116849,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Zippy Wallet Damier Brown/Gold",
+   "source_name_ru": "💵 Louis Vuitton Zippy Wallet Damier Brown/Gold",
+   "source_name_uk": null,
+   "name_ru": "Louis Vuitton Zippy Wallet Damier Brown Gold — кошелек",
+   "name_uk": "Louis Vuitton Zippy Wallet Damier Brown Gold — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1719183245607": {
+   "prom_id": 3320159533,
+   "date": "2026-12-17",
+   "rules_version": "ai-v1",
+   "model": "💫 Yves Saint Laurent Belt Black/Gold 2.0",
+   "source_name_ru": "💫 Yves Saint Laurent Belt Black/Gold 2.0",
+   "source_name_uk": null,
+   "name_ru": "Yves Saint Laurent Belt Black Gold 2.0 — ремень черно-золотый",
+   "name_uk": "Yves Saint Laurent Belt Black Gold 2.0 — ремінь чорно-золотий",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1669098238780": {
+   "prom_id": 3320121395,
+   "date": "2026-12-17",
+   "rules_version": "ai-v1",
+   "model": "💫 Yves Saint Laurent Belt Black/Silver",
+   "source_name_ru": "💫 Yves Saint Laurent Belt Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Yves Saint Laurent Belt Black Silver — ремень черно-серебряный",
+   "name_uk": "Yves Saint Laurent Belt Black Silver — ремінь чорно-срібний",
    "fields": [
     "name_ru",
     "name_uk"
