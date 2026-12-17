@@ -483536,8 +483536,8 @@
   },
   "1741890248136": {
    "prom_id": 3177473873,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "New Balance 9060 | Gore-Tex",
    "source_name_ru": "New Balance 9060 | Gore-Tex 41",
    "source_name_uk": null,
@@ -880303,6 +880303,34 @@
    "source_name_uk": null,
    "name_ru": "Штаны мужские Arc'teryx Gamma MX Cargo Black черные карго",
    "name_uk": "Штани чоловічі Arc'teryx Gamma MX Cargo Black чорні карго",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1827012258874": {
+   "prom_id": 3270607775,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "9 bred black",
+   "source_name_ru": "9 bred black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Jordan 9 Bred Black черные",
+   "name_uk": "Кросівки чоловічі Jordan 9 Bred Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1789718254058": {
+   "prom_id": 3226529753,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "ELITE ACTIVE T",
+   "source_name_ru": "ELITE ACTIVE T 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active T",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active T",
    "fields": [
     "name_ru",
     "name_uk"
