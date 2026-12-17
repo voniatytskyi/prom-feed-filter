@@ -147620,7 +147620,7 @@
   },
   "2597237": {
    "prom_id": 3147955403,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Slippers green",
    "source_name_ru": "Slippers green 36",
@@ -877573,6 +877573,2540 @@
    "source_name_uk": null,
    "name_ru": "Ремень Yves Saint Laurent Belt Black Silver черно-серебряный",
    "name_uk": "Ремінь Yves Saint Laurent Belt Black Silver чорно-срібний",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105662161891": {
+   "prom_id": 3319959696,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Bottega Veneta Intrecciato Bi-Fold Wallet Large Black",
+   "source_name_ru": "💵 Bottega Veneta Intrecciato Bi-Fold Wallet Large Black",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Bottega Veneta Intrecciato Bi-Fold Wallet Large Black",
+   "name_uk": "Гаманець Bottega Veneta Intrecciato Bi-Fold Wallet Large Black",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1013778147808": {
+   "prom_id": 3319959691,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Bottega Veneta Intrecciato Piccolo Zip Black/Silver",
+   "source_name_ru": "💵 Bottega Veneta Intrecciato Piccolo Zip Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Bottega Veneta Intrecciato Piccolo Zip Black Silver",
+   "name_uk": "Гаманець Bottega Veneta Intrecciato Piccolo Zip Black Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59762982656": {
+   "prom_id": 3319959684,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Black/Gold",
+   "source_name_ru": "💵 Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Black Gold",
+   "name_uk": "Гаманець Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59761782654": {
+   "prom_id": 3319959683,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Ginger/Gold",
+   "source_name_ru": "💵 Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Ginger/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Ginger Gold",
+   "name_uk": "Гаманець Celine Large Zipped Wallet Cuir Triomphe in Smooth Calfskin Ginger Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59763082657": {
+   "prom_id": 3319959685,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Celine Zipped Wallet Cuir Triomphe in Textile and Calfskin Beige/Brown/Gold",
+   "source_name_ru": "💵 Celine Zipped Wallet Cuir Triomphe in Textile and Calfskin Beige/Brown/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Celine Zipped Wallet Cuir Triomphe in Textile and Calfskin Beige Brown Gold",
+   "name_uk": "Гаманець Celine Zipped Wallet Cuir Triomphe in Textile and Calfskin Beige Brown Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105656161885": {
+   "prom_id": 3319959695,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Christian Dior 30 Montaigne Dahlia Purse in Black/Gold",
+   "source_name_ru": "💵 Christian Dior 30 Montaigne Dahlia Purse in Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Dior Christian 30 Montaigne Dahlia Purse in Black Gold",
+   "name_uk": "Гаманець Dior Christian 30 Montaigne Dahlia Purse in Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59779982686": {
+   "prom_id": 3319959686,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Fendi Black Leather Wallet/Gold",
+   "source_name_ru": "💵 Fendi Black Leather Wallet/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Fendi Black Leather Wallet Gold",
+   "name_uk": "Гаманець Fendi Black Leather Wallet Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1013762147802": {
+   "prom_id": 3319959689,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Loewe Anagram Continental Wallet in Pebble Grain Calfskin Black/Gold",
+   "source_name_ru": "💵 Loewe Anagram Continental Wallet in Pebble Grain Calfskin Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Loewe Anagram Continental Wallet in Pebble Grain Calfskin Black Gold",
+   "name_uk": "Гаманець Loewe Anagram Continental Wallet in Pebble Grain Calfskin Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "897106128049": {
+   "prom_id": 3319959687,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Loewe Two-tone Leather Wallet Black/Silver",
+   "source_name_ru": "💵 Loewe Two-tone Leather Wallet Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Loewe Two-tone Leather Wallet Black Silver",
+   "name_uk": "Гаманець Loewe Two-tone Leather Wallet Black Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1013749147799": {
+   "prom_id": 3319959688,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Aerogram Portefeuille Brazza NM Bi-fold Coin Purse Large Black",
+   "source_name_ru": "💵 Louis Vuitton Aerogram Portefeuille Brazza NM Bi-fold Coin Purse Large Black",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Louis Vuitton Aerogram Portefeuille Brazza NM Bi-fold Coin Purse Large Black",
+   "name_uk": "Гаманець Louis Vuitton Aerogram Portefeuille Brazza NM Bi-fold Coin Purse Large Black",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59757682633": {
+   "prom_id": 3319959679,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Zippy Vertical Wallet Beige Canvas/Gold",
+   "source_name_ru": "💵 Louis Vuitton Zippy Vertical Wallet Beige Canvas/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Louis Vuitton Zippy Vertical Wallet Beige Canvas Gold",
+   "name_uk": "Гаманець Louis Vuitton Zippy Vertical Wallet Beige Canvas Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59760682643": {
+   "prom_id": 3319959682,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Zippy Vertical Wallet Brown Canvas/Gold",
+   "source_name_ru": "💵 Louis Vuitton Zippy Vertical Wallet Brown Canvas/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Louis Vuitton Zippy Vertical Wallet Brown Canvas Gold",
+   "name_uk": "Гаманець Louis Vuitton Zippy Vertical Wallet Brown Canvas Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59760582642": {
+   "prom_id": 3319959681,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Zippy Wallet Damier Black Embossed Leather/Silver",
+   "source_name_ru": "💵 Louis Vuitton Zippy Wallet Damier Black Embossed Leather/Silver",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Louis Vuitton Zippy Wallet Damier Black Embossed Leather Silver",
+   "name_uk": "Гаманець Louis Vuitton Zippy Wallet Damier Black Embossed Leather Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59760382640": {
+   "prom_id": 3319959680,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Louis Vuitton Zippy Wallet Damier Brown/Gold",
+   "source_name_ru": "💵 Louis Vuitton Zippy Wallet Damier Brown/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Louis Vuitton Zippy Wallet Damier Brown Gold",
+   "name_uk": "Гаманець Louis Vuitton Zippy Wallet Damier Brown Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105652161881": {
+   "prom_id": 3319959694,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💵 Prada Saffiano Leather Wallet Crocodile Embossed in Black",
+   "source_name_ru": "💵 Prada Saffiano Leather Wallet Crocodile Embossed in Black",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Prada Saffiano Leather Wallet Crocodile Embossed in Black",
+   "name_uk": "Гаманець Prada Saffiano Leather Wallet Crocodile Embossed in Black",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866586264283": {
+   "prom_id": 3320124710,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Cream Core Black",
+   "source_name_ru": "Adidas Handball Spezial W Cream Core Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Cream Core Black кремовые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Cream Core Black кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866587264283": {
+   "prom_id": 3320124711,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Cream Core Black",
+   "source_name_ru": "Adidas Handball Spezial W Cream Core Black 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Cream Core Black кремовые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Cream Core Black кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866588264283": {
+   "prom_id": 3320124712,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Cream Core Black",
+   "source_name_ru": "Adidas Handball Spezial W Cream Core Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Cream Core Black кремовые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Cream Core Black кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866589264283": {
+   "prom_id": 3320124713,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Cream Core Black",
+   "source_name_ru": "Adidas Handball Spezial W Cream Core Black 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Cream Core Black кремовые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Cream Core Black кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866590264283": {
+   "prom_id": 3320124714,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Cream Core Black",
+   "source_name_ru": "Adidas Handball Spezial W Cream Core Black 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Cream Core Black кремовые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Cream Core Black кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866591264283": {
+   "prom_id": 3320124715,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Cream Core Black",
+   "source_name_ru": "Adidas Handball Spezial W Cream Core Black 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Cream Core Black кремовые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Cream Core Black кремові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866608264285": {
+   "prom_id": 3320124722,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Grey Four",
+   "source_name_ru": "Adidas Handball Spezial W Grey Four",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Grey Four серые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Grey Four сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866609264285": {
+   "prom_id": 3320124723,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Grey Four",
+   "source_name_ru": "Adidas Handball Spezial W Grey Four 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Grey Four серые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Grey Four сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866610264285": {
+   "prom_id": 3320124724,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Grey Four",
+   "source_name_ru": "Adidas Handball Spezial W Grey Four 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Grey Four серые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Grey Four сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866611264285": {
+   "prom_id": 3320124725,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Grey Four",
+   "source_name_ru": "Adidas Handball Spezial W Grey Four 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Grey Four серые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Grey Four сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866612264285": {
+   "prom_id": 3320124726,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Grey Four",
+   "source_name_ru": "Adidas Handball Spezial W Grey Four 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Grey Four серые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Grey Four сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866613264285": {
+   "prom_id": 3320124727,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Grey Four",
+   "source_name_ru": "Adidas Handball Spezial W Grey Four 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Grey Four серые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Grey Four сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866575264282": {
+   "prom_id": 3320124704,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Navy Gum",
+   "source_name_ru": "Adidas Handball Spezial W Navy Gum",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Navy Gum темно-синие",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Navy Gum темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866576264282": {
+   "prom_id": 3320124705,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Navy Gum",
+   "source_name_ru": "Adidas Handball Spezial W Navy Gum 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Navy Gum темно-синие",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Navy Gum темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866577264282": {
+   "prom_id": 3320124706,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Navy Gum",
+   "source_name_ru": "Adidas Handball Spezial W Navy Gum 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Navy Gum темно-синие",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Navy Gum темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866578264282": {
+   "prom_id": 3320124707,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Navy Gum",
+   "source_name_ru": "Adidas Handball Spezial W Navy Gum 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Navy Gum темно-синие",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Navy Gum темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866579264282": {
+   "prom_id": 3320124708,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Navy Gum",
+   "source_name_ru": "Adidas Handball Spezial W Navy Gum 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Navy Gum темно-синие",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Navy Gum темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866580264282": {
+   "prom_id": 3320124709,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Navy Gum",
+   "source_name_ru": "Adidas Handball Spezial W Navy Gum 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Navy Gum темно-синие",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Navy Gum темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866619264286": {
+   "prom_id": 3320124728,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Preloved Yellow",
+   "source_name_ru": "Adidas Handball Spezial W Preloved Yellow",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Preloved Yellow желтые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Preloved Yellow жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866620264286": {
+   "prom_id": 3320124729,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Preloved Yellow",
+   "source_name_ru": "Adidas Handball Spezial W Preloved Yellow 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Preloved Yellow желтые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Preloved Yellow жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866621264286": {
+   "prom_id": 3320124730,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Preloved Yellow",
+   "source_name_ru": "Adidas Handball Spezial W Preloved Yellow 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Preloved Yellow желтые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Preloved Yellow жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866622264286": {
+   "prom_id": 3320124731,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Preloved Yellow",
+   "source_name_ru": "Adidas Handball Spezial W Preloved Yellow 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Preloved Yellow желтые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Preloved Yellow жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866623264286": {
+   "prom_id": 3320124732,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Preloved Yellow",
+   "source_name_ru": "Adidas Handball Spezial W Preloved Yellow 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Preloved Yellow желтые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Preloved Yellow жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866624264286": {
+   "prom_id": 3320124733,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Preloved Yellow",
+   "source_name_ru": "Adidas Handball Spezial W Preloved Yellow 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Preloved Yellow желтые",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Preloved Yellow жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866597264284": {
+   "prom_id": 3320124716,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Sky Blue Gam",
+   "source_name_ru": "Adidas Handball Spezial W Sky Blue Gam",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Sky Blue Gam синие",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Sky Blue Gam сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866598264284": {
+   "prom_id": 3320124717,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Sky Blue Gam",
+   "source_name_ru": "Adidas Handball Spezial W Sky Blue Gam 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Sky Blue Gam синие",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Sky Blue Gam сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866599264284": {
+   "prom_id": 3320124718,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Sky Blue Gam",
+   "source_name_ru": "Adidas Handball Spezial W Sky Blue Gam 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Sky Blue Gam синие",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Sky Blue Gam сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866600264284": {
+   "prom_id": 3320124719,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Sky Blue Gam",
+   "source_name_ru": "Adidas Handball Spezial W Sky Blue Gam 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Sky Blue Gam синие",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Sky Blue Gam сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866601264284": {
+   "prom_id": 3320124720,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Sky Blue Gam",
+   "source_name_ru": "Adidas Handball Spezial W Sky Blue Gam 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Sky Blue Gam синие",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Sky Blue Gam сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866602264284": {
+   "prom_id": 3320124721,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial W Sky Blue Gam",
+   "source_name_ru": "Adidas Handball Spezial W Sky Blue Gam 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas Handball Spezial Sky Blue Gam синие",
+   "name_uk": "Кросівки жіночі Adidas Handball Spezial Sky Blue Gam сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1004893146499": {
+   "prom_id": 3320125187,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar Classic Black",
+   "source_name_ru": "Adidas Superstar Classic Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar Classic Black черные",
+   "name_uk": "Кросівки унісекс Adidas Superstar Classic Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1004894146499": {
+   "prom_id": 3320125188,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar Classic Black",
+   "source_name_ru": "Adidas Superstar Classic Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar Classic Black черные",
+   "name_uk": "Кросівки унісекс Adidas Superstar Classic Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1004895146499": {
+   "prom_id": 3320125189,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar Classic Black",
+   "source_name_ru": "Adidas Superstar Classic Black 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar Classic Black черные",
+   "name_uk": "Кросівки унісекс Adidas Superstar Classic Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1004896146499": {
+   "prom_id": 3320125190,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar Classic Black",
+   "source_name_ru": "Adidas Superstar Classic Black 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar Classic Black черные",
+   "name_uk": "Кросівки унісекс Adidas Superstar Classic Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1004897146499": {
+   "prom_id": 3320125191,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar Classic Black",
+   "source_name_ru": "Adidas Superstar Classic Black 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar Classic Black черные",
+   "name_uk": "Кросівки унісекс Adidas Superstar Classic Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "810039116255": {
+   "prom_id": 3320125182,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Black",
+   "source_name_ru": "Adidas Superstar White Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar White Black бело-черные",
+   "name_uk": "Кросівки унісекс Adidas Superstar White Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "810040116255": {
+   "prom_id": 3320125183,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Black",
+   "source_name_ru": "Adidas Superstar White Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar White Black бело-черные",
+   "name_uk": "Кросівки унісекс Adidas Superstar White Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "810041116255": {
+   "prom_id": 3320125184,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Black",
+   "source_name_ru": "Adidas Superstar White Black 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar White Black бело-черные",
+   "name_uk": "Кросівки унісекс Adidas Superstar White Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "810042116255": {
+   "prom_id": 3320125185,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Black",
+   "source_name_ru": "Adidas Superstar White Black 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar White Black бело-черные",
+   "name_uk": "Кросівки унісекс Adidas Superstar White Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "810043116255": {
+   "prom_id": 3320125186,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Black",
+   "source_name_ru": "Adidas Superstar White Black 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar White Black бело-черные",
+   "name_uk": "Кросівки унісекс Adidas Superstar White Black біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1316821192423": {
+   "prom_id": 3320125192,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Pink",
+   "source_name_ru": "Adidas Superstar White Pink",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar White Pink бело-розовые",
+   "name_uk": "Кросівки унісекс Adidas Superstar White Pink біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1316822192423": {
+   "prom_id": 3320125193,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Pink",
+   "source_name_ru": "Adidas Superstar White Pink 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar White Pink бело-розовые",
+   "name_uk": "Кросівки унісекс Adidas Superstar White Pink біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1316823192423": {
+   "prom_id": 3320125194,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Pink",
+   "source_name_ru": "Adidas Superstar White Pink 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar White Pink бело-розовые",
+   "name_uk": "Кросівки унісекс Adidas Superstar White Pink біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1316824192423": {
+   "prom_id": 3320125195,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Pink",
+   "source_name_ru": "Adidas Superstar White Pink 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar White Pink бело-розовые",
+   "name_uk": "Кросівки унісекс Adidas Superstar White Pink біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867351264390": {
+   "prom_id": 3320121501,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Particle Pink White",
+   "source_name_ru": "Nike SB Dunk Low Particle Pink White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Particle Pink White розово-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Particle Pink White рожево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867352264390": {
+   "prom_id": 3320121502,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Particle Pink White",
+   "source_name_ru": "Nike SB Dunk Low Particle Pink White 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Particle Pink White розово-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Particle Pink White рожево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867353264390": {
+   "prom_id": 3320121503,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Particle Pink White",
+   "source_name_ru": "Nike SB Dunk Low Particle Pink White 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Particle Pink White розово-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Particle Pink White рожево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867354264390": {
+   "prom_id": 3320121504,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Particle Pink White",
+   "source_name_ru": "Nike SB Dunk Low Particle Pink White 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Particle Pink White розово-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Particle Pink White рожево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867355264390": {
+   "prom_id": 3320121505,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Particle Pink White",
+   "source_name_ru": "Nike SB Dunk Low Particle Pink White 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Particle Pink White розово-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Particle Pink White рожево-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867318264387": {
+   "prom_id": 3320121486,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro Black White Gum",
+   "source_name_ru": "Nike SB Dunk Low Pro Black White Gum",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Pro Black White Gum черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Pro Black White Gum чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867319264387": {
+   "prom_id": 3320121487,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro Black White Gum",
+   "source_name_ru": "Nike SB Dunk Low Pro Black White Gum 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Pro Black White Gum черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Pro Black White Gum чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867320264387": {
+   "prom_id": 3320121488,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro Black White Gum",
+   "source_name_ru": "Nike SB Dunk Low Pro Black White Gum 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Pro Black White Gum черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Pro Black White Gum чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867321264387": {
+   "prom_id": 3320121489,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro Black White Gum",
+   "source_name_ru": "Nike SB Dunk Low Pro Black White Gum 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Pro Black White Gum черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Pro Black White Gum чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867322264387": {
+   "prom_id": 3320121490,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro Black White Gum",
+   "source_name_ru": "Nike SB Dunk Low Pro Black White Gum 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Pro Black White Gum черно-белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Pro Black White Gum чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867307264386": {
+   "prom_id": 3320121481,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro Pumice Grey",
+   "source_name_ru": "Nike SB Dunk Low Pro Pumice Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Pro Pumice Grey серые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Pro Pumice Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867308264386": {
+   "prom_id": 3320121482,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro Pumice Grey",
+   "source_name_ru": "Nike SB Dunk Low Pro Pumice Grey 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Pro Pumice Grey серые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Pro Pumice Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867309264386": {
+   "prom_id": 3320121483,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro Pumice Grey",
+   "source_name_ru": "Nike SB Dunk Low Pro Pumice Grey 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Pro Pumice Grey серые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Pro Pumice Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867310264386": {
+   "prom_id": 3320121484,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro Pumice Grey",
+   "source_name_ru": "Nike SB Dunk Low Pro Pumice Grey 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Pro Pumice Grey серые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Pro Pumice Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867311264386": {
+   "prom_id": 3320121485,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro Pumice Grey",
+   "source_name_ru": "Nike SB Dunk Low Pro Pumice Grey 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low Pro Pumice Grey серые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low Pro Pumice Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867340264389": {
+   "prom_id": 3320121496,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Burgundy",
+   "source_name_ru": "Nike SB Dunk Low White Burgundy",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Burgundy бело-бордовые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Burgundy біло-бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867341264389": {
+   "prom_id": 3320121497,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Burgundy",
+   "source_name_ru": "Nike SB Dunk Low White Burgundy 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Burgundy бело-бордовые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Burgundy біло-бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867342264389": {
+   "prom_id": 3320121498,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Burgundy",
+   "source_name_ru": "Nike SB Dunk Low White Burgundy 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Burgundy бело-бордовые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Burgundy біло-бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867343264389": {
+   "prom_id": 3320121499,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Burgundy",
+   "source_name_ru": "Nike SB Dunk Low White Burgundy 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Burgundy бело-бордовые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Burgundy біло-бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867344264389": {
+   "prom_id": 3320121500,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Burgundy",
+   "source_name_ru": "Nike SB Dunk Low White Burgundy 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Burgundy бело-бордовые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Burgundy біло-бордові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867362264391": {
+   "prom_id": 3320121506,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Grey",
+   "source_name_ru": "Nike SB Dunk Low White Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Grey бело-серые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Grey біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867363264391": {
+   "prom_id": 3320121507,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Grey",
+   "source_name_ru": "Nike SB Dunk Low White Grey 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Grey бело-серые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Grey біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867364264391": {
+   "prom_id": 3320121508,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Grey",
+   "source_name_ru": "Nike SB Dunk Low White Grey 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Grey бело-серые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Grey біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867365264391": {
+   "prom_id": 3320121509,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Grey",
+   "source_name_ru": "Nike SB Dunk Low White Grey 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Grey бело-серые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Grey біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867366264391": {
+   "prom_id": 3320121510,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Grey",
+   "source_name_ru": "Nike SB Dunk Low White Grey 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Grey бело-серые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Grey біло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867329264388": {
+   "prom_id": 3320121491,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White",
+   "source_name_ru": "Nike SB Dunk Low White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867330264388": {
+   "prom_id": 3320121492,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White",
+   "source_name_ru": "Nike SB Dunk Low White 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867331264388": {
+   "prom_id": 3320121493,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White",
+   "source_name_ru": "Nike SB Dunk Low White 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867332264388": {
+   "prom_id": 3320121494,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White",
+   "source_name_ru": "Nike SB Dunk Low White 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867333264388": {
+   "prom_id": 3320121495,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White",
+   "source_name_ru": "Nike SB Dunk Low White 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White белые",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866646264288": {
+   "prom_id": 3320124956,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial M Brown Beige Gum",
+   "source_name_ru": "Adidas Handball Spezial M Brown Beige Gum",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Handball Spezial Brown Beige Gum коричнево-бежевые",
+   "name_uk": "Кросівки чоловічі Adidas Handball Spezial Brown Beige Gum коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866647264288": {
+   "prom_id": 3320124957,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial M Brown Beige Gum",
+   "source_name_ru": "Adidas Handball Spezial M Brown Beige Gum 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Handball Spezial Brown Beige Gum коричнево-бежевые",
+   "name_uk": "Кросівки чоловічі Adidas Handball Spezial Brown Beige Gum коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866648264288": {
+   "prom_id": 3320124958,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial M Brown Beige Gum",
+   "source_name_ru": "Adidas Handball Spezial M Brown Beige Gum 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Handball Spezial Brown Beige Gum коричнево-бежевые",
+   "name_uk": "Кросівки чоловічі Adidas Handball Spezial Brown Beige Gum коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866649264288": {
+   "prom_id": 3320124959,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial M Brown Beige Gum",
+   "source_name_ru": "Adidas Handball Spezial M Brown Beige Gum 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Handball Spezial Brown Beige Gum коричнево-бежевые",
+   "name_uk": "Кросівки чоловічі Adidas Handball Spezial Brown Beige Gum коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866650264288": {
+   "prom_id": 3320124960,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial M Brown Beige Gum",
+   "source_name_ru": "Adidas Handball Spezial M Brown Beige Gum 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Handball Spezial Brown Beige Gum коричнево-бежевые",
+   "name_uk": "Кросівки чоловічі Adidas Handball Spezial Brown Beige Gum коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866635264287": {
+   "prom_id": 3320124951,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial M Grey Four",
+   "source_name_ru": "Adidas Handball Spezial M Grey Four",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Handball Spezial Grey Four серые",
+   "name_uk": "Кросівки чоловічі Adidas Handball Spezial Grey Four сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866636264287": {
+   "prom_id": 3320124952,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial M Grey Four",
+   "source_name_ru": "Adidas Handball Spezial M Grey Four 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Handball Spezial Grey Four серые",
+   "name_uk": "Кросівки чоловічі Adidas Handball Spezial Grey Four сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866637264287": {
+   "prom_id": 3320124953,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial M Grey Four",
+   "source_name_ru": "Adidas Handball Spezial M Grey Four 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Handball Spezial Grey Four серые",
+   "name_uk": "Кросівки чоловічі Adidas Handball Spezial Grey Four сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866638264287": {
+   "prom_id": 3320124954,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial M Grey Four",
+   "source_name_ru": "Adidas Handball Spezial M Grey Four 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Handball Spezial Grey Four серые",
+   "name_uk": "Кросівки чоловічі Adidas Handball Spezial Grey Four сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866639264287": {
+   "prom_id": 3320124955,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Handball Spezial M Grey Four",
+   "source_name_ru": "Adidas Handball Spezial M Grey Four 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Handball Spezial Grey Four серые",
+   "name_uk": "Кросівки чоловічі Adidas Handball Spezial Grey Four сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507679217059": {
+   "prom_id": 3320031662,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange",
+   "source_name_ru": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange черно-оранжевые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507680217059": {
+   "prom_id": 3320031663,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange",
+   "source_name_ru": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange черно-оранжевые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507681217059": {
+   "prom_id": 3320031664,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange",
+   "source_name_ru": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange черно-оранжевые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507682217059": {
+   "prom_id": 3320031665,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange",
+   "source_name_ru": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange черно-оранжевые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1507683217059": {
+   "prom_id": 3320031666,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange",
+   "source_name_ru": "⭐️ Nike Air Jordan 5 Retro GORE‑TEX “Off‑Noir” Black/Orange 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange черно-оранжевые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro GORE‑TEX Off‑Noir Black Orange чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867124264361": {
+   "prom_id": 3319995044,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867125264361": {
+   "prom_id": 3319995045,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termо 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867126264361": {
+   "prom_id": 3319995046,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termо 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867127264361": {
+   "prom_id": 3319995047,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867128264361": {
+   "prom_id": 3319995048,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termо 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867129264361": {
+   "prom_id": 3319995049,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termо",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termо 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867141264363": {
+   "prom_id": 3319995050,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867142264363": {
+   "prom_id": 3319995051,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867143264363": {
+   "prom_id": 3319995052,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867144264363": {
+   "prom_id": 3319995053,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867145264363": {
+   "prom_id": 3319995054,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867146264363": {
+   "prom_id": 3319995055,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867147264364": {
+   "prom_id": 3319995056,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867148264364": {
+   "prom_id": 3319995057,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867149264364": {
+   "prom_id": 3319995058,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867150264364": {
+   "prom_id": 3319995059,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867151264364": {
+   "prom_id": 3319995060,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867152264364": {
+   "prom_id": 3319995061,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-1130 Gore-Tex Termo",
+   "source_name_ru": "Asics Gel-1130 Gore-Tex Termo 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-1130 Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel-1130 Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867095264358": {
+   "prom_id": 3320137772,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Grey Black Gore Tex , Термо",
+   "source_name_ru": "Nike P-6000 Grey Black Gore Tex , Термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Grey Black Gore-Tex серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Grey Black Gore-Tex сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867096264358": {
+   "prom_id": 3320137773,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Grey Black Gore Tex , Термо",
+   "source_name_ru": "Nike P-6000 Grey Black Gore Tex , Термо 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Grey Black Gore-Tex серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Grey Black Gore-Tex сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867097264358": {
+   "prom_id": 3320137774,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Grey Black Gore Tex , Термо",
+   "source_name_ru": "Nike P-6000 Grey Black Gore Tex , Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Grey Black Gore-Tex серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Grey Black Gore-Tex сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867098264358": {
+   "prom_id": 3320137775,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Grey Black Gore Tex , Термо",
+   "source_name_ru": "Nike P-6000 Grey Black Gore Tex , Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Grey Black Gore-Tex серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Grey Black Gore-Tex сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867099264358": {
+   "prom_id": 3320137776,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Grey Black Gore Tex , Термо",
+   "source_name_ru": "Nike P-6000 Grey Black Gore Tex , Термо 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Grey Black Gore-Tex серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Grey Black Gore-Tex сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867100264358": {
+   "prom_id": 3320137777,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Grey Black Gore Tex , Термо",
+   "source_name_ru": "Nike P-6000 Grey Black Gore Tex , Термо 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Grey Black Gore-Tex серо-черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Grey Black Gore-Tex сіро-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867073264356": {
+   "prom_id": 3320137765,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Light Grey Green Gore Tex, Термо",
+   "source_name_ru": "Nike P-6000 Light Grey Green Gore Tex, Термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Light Grey Green Gore-Tex светло-серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Light Grey Green Gore-Tex світло-сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867074264356": {
+   "prom_id": 3320137766,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Light Grey Green Gore Tex, Термо",
+   "source_name_ru": "Nike P-6000 Light Grey Green Gore Tex, Термо 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Light Grey Green Gore-Tex светло-серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Light Grey Green Gore-Tex світло-сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867075264356": {
+   "prom_id": 3320137767,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Light Grey Green Gore Tex, Термо",
+   "source_name_ru": "Nike P-6000 Light Grey Green Gore Tex, Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Light Grey Green Gore-Tex светло-серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Light Grey Green Gore-Tex світло-сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867076264356": {
+   "prom_id": 3320137768,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Light Grey Green Gore Tex, Термо",
+   "source_name_ru": "Nike P-6000 Light Grey Green Gore Tex, Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Light Grey Green Gore-Tex светло-серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Light Grey Green Gore-Tex світло-сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867077264356": {
+   "prom_id": 3320137769,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Light Grey Green Gore Tex, Термо",
+   "source_name_ru": "Nike P-6000 Light Grey Green Gore Tex, Термо 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Light Grey Green Gore-Tex светло-серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Light Grey Green Gore-Tex світло-сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867078264356": {
+   "prom_id": 3320137771,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Light Grey Green Gore Tex, Термо",
+   "source_name_ru": "Nike P-6000 Light Grey Green Gore Tex, Термо 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Light Grey Green Gore-Tex светло-серые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Light Grey Green Gore-Tex світло-сірі водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867084264357": {
+   "prom_id": 3320137778,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Total Black Gore Tex, Термо",
+   "source_name_ru": "Nike P-6000 Total Black Gore Tex, Термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Total Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Total Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867086264357": {
+   "prom_id": 3320137779,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Total Black Gore Tex, Термо",
+   "source_name_ru": "Nike P-6000 Total Black Gore Tex, Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Total Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Total Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867087264357": {
+   "prom_id": 3320137780,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Total Black Gore Tex, Термо",
+   "source_name_ru": "Nike P-6000 Total Black Gore Tex, Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Total Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Total Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867088264357": {
+   "prom_id": 3320137781,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Total Black Gore Tex, Термо",
+   "source_name_ru": "Nike P-6000 Total Black Gore Tex, Термо 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Total Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Total Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867089264357": {
+   "prom_id": 3320137782,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Total Black Gore Tex, Термо",
+   "source_name_ru": "Nike P-6000 Total Black Gore Tex, Термо 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Total Black Gore-Tex черные водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Total Black Gore-Tex чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867410264395": {
+   "prom_id": 3320121526,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Black White Gum",
+   "source_name_ru": "Nike SB Dunk Low Pro M Black White Gum",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Black White Gum черно-белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Black White Gum чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867411264395": {
+   "prom_id": 3320121527,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Black White Gum",
+   "source_name_ru": "Nike SB Dunk Low Pro M Black White Gum 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Black White Gum черно-белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Black White Gum чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867412264395": {
+   "prom_id": 3320121528,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Black White Gum",
+   "source_name_ru": "Nike SB Dunk Low Pro M Black White Gum 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Black White Gum черно-белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Black White Gum чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867413264395": {
+   "prom_id": 3320121529,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Black White Gum",
+   "source_name_ru": "Nike SB Dunk Low Pro M Black White Gum 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Black White Gum черно-белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Black White Gum чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867414264395": {
+   "prom_id": 3320121530,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Black White Gum",
+   "source_name_ru": "Nike SB Dunk Low Pro M Black White Gum 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Black White Gum черно-белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Black White Gum чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867399264394": {
+   "prom_id": 3320121521,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Black White",
+   "source_name_ru": "Nike SB Dunk Low Pro M Black White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Black White черно-белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Black White чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867400264394": {
+   "prom_id": 3320121522,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Black White",
+   "source_name_ru": "Nike SB Dunk Low Pro M Black White 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Black White черно-белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Black White чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867401264394": {
+   "prom_id": 3320121523,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Black White",
+   "source_name_ru": "Nike SB Dunk Low Pro M Black White 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Black White черно-белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Black White чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867402264394": {
+   "prom_id": 3320121524,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Black White",
+   "source_name_ru": "Nike SB Dunk Low Pro M Black White 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Black White черно-белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Black White чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867403264394": {
+   "prom_id": 3320121525,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Black White",
+   "source_name_ru": "Nike SB Dunk Low Pro M Black White 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Black White черно-белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Black White чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867377264392": {
+   "prom_id": 3320121511,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Dark Grey Black",
+   "source_name_ru": "Nike SB Dunk Low Pro M Dark Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Dark Grey Black темно-серо-черные",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Dark Grey Black темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867378264392": {
+   "prom_id": 3320121512,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Dark Grey Black",
+   "source_name_ru": "Nike SB Dunk Low Pro M Dark Grey Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Dark Grey Black темно-серо-черные",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Dark Grey Black темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867379264392": {
+   "prom_id": 3320121513,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Dark Grey Black",
+   "source_name_ru": "Nike SB Dunk Low Pro M Dark Grey Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Dark Grey Black темно-серо-черные",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Dark Grey Black темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867380264392": {
+   "prom_id": 3320121514,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Dark Grey Black",
+   "source_name_ru": "Nike SB Dunk Low Pro M Dark Grey Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Dark Grey Black темно-серо-черные",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Dark Grey Black темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867381264392": {
+   "prom_id": 3320121515,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Dark Grey Black",
+   "source_name_ru": "Nike SB Dunk Low Pro M Dark Grey Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Dark Grey Black темно-серо-черные",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Dark Grey Black темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867388264393": {
+   "prom_id": 3320121516,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Light Smoke Grey",
+   "source_name_ru": "Nike SB Dunk Low Pro M Light Smoke Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Light Smoke Grey серые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Light Smoke Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867389264393": {
+   "prom_id": 3320121517,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Light Smoke Grey",
+   "source_name_ru": "Nike SB Dunk Low Pro M Light Smoke Grey 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Light Smoke Grey серые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Light Smoke Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867390264393": {
+   "prom_id": 3320121518,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Light Smoke Grey",
+   "source_name_ru": "Nike SB Dunk Low Pro M Light Smoke Grey 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Light Smoke Grey серые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Light Smoke Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867391264393": {
+   "prom_id": 3320121519,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Light Smoke Grey",
+   "source_name_ru": "Nike SB Dunk Low Pro M Light Smoke Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Light Smoke Grey серые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Light Smoke Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867392264393": {
+   "prom_id": 3320121520,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low Pro M Light Smoke Grey",
+   "source_name_ru": "Nike SB Dunk Low Pro M Light Smoke Grey 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Pro Light Smoke Grey серые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Pro Light Smoke Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867421264396": {
+   "prom_id": 3320121531,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low M White",
+   "source_name_ru": "Nike SB Dunk Low M White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low White белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867422264396": {
+   "prom_id": 3320121532,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low M White",
+   "source_name_ru": "Nike SB Dunk Low M White 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low White белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867423264396": {
+   "prom_id": 3320121533,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low M White",
+   "source_name_ru": "Nike SB Dunk Low M White 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low White белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867424264396": {
+   "prom_id": 3320121534,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low M White",
+   "source_name_ru": "Nike SB Dunk Low M White 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low White белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867425264396": {
+   "prom_id": 3320121535,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low M White",
+   "source_name_ru": "Nike SB Dunk Low M White 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low White белые",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866661264294": {
+   "prom_id": 3319976013,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Balenciaga Thin Belt in Black Calfskin Silver(інше пакування)",
+   "source_name_ru": "💫 Balenciaga Thin Belt in Black Calfskin Silver(другая упаковка)",
+   "source_name_uk": null,
+   "name_ru": "Ремень Balenciaga Thin Belt in Black Calfskin Silver",
+   "name_uk": "Ремінь Balenciaga Thin Belt in Black Calfskin Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866662264294": {
+   "prom_id": 3319976014,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Balenciaga Thin Belt in Black Calfskin Silver(інше пакування)",
+   "source_name_ru": "💫 Balenciaga Thin Belt in Black Calfskin Silver(другая упаковка) 105 cm",
+   "source_name_uk": null,
+   "name_ru": "Ремень Balenciaga Thin Belt in Black Calfskin Silver",
+   "name_uk": "Ремінь Balenciaga Thin Belt in Black Calfskin Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866663264294": {
+   "prom_id": 3319976015,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Balenciaga Thin Belt in Black Calfskin Silver(інше пакування)",
+   "source_name_ru": "💫 Balenciaga Thin Belt in Black Calfskin Silver(другая упаковка) 110 cm",
+   "source_name_uk": null,
+   "name_ru": "Ремень Balenciaga Thin Belt in Black Calfskin Silver",
+   "name_uk": "Ремінь Balenciaga Thin Belt in Black Calfskin Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867207264372": {
+   "prom_id": 3319976016,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Celine Vivienne Belt 25 Black/Gold",
+   "source_name_ru": "💫 Celine Vivienne Belt 25 Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Ремень Celine Vivienne Belt 25 Black Gold",
+   "name_uk": "Ремінь Celine Vivienne Belt 25 Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867208264372": {
+   "prom_id": 3319976017,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Celine Vivienne Belt 25 Black/Gold",
+   "source_name_ru": "💫 Celine Vivienne Belt 25 Black/Gold 100 см",
+   "source_name_uk": null,
+   "name_ru": "Ремень Celine Vivienne Belt 25 Black Gold",
+   "name_uk": "Ремінь Celine Vivienne Belt 25 Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867209264372": {
+   "prom_id": 3319976018,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Celine Vivienne Belt 25 Black/Gold",
+   "source_name_ru": "💫 Celine Vivienne Belt 25 Black/Gold 105 см",
+   "source_name_uk": null,
+   "name_ru": "Ремень Celine Vivienne Belt 25 Black Gold",
+   "name_uk": "Ремінь Celine Vivienne Belt 25 Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867187264369": {
+   "prom_id": 3319976023,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫  Celine Vivienne Belt 25 Burgundy/Gold",
+   "source_name_ru": "💫  Celine Vivienne Belt 25 Burgundy/Gold",
+   "source_name_uk": null,
+   "name_ru": "Ремень Celine Vivienne Belt 25 Burgundy Gold",
+   "name_uk": "Ремінь Celine Vivienne Belt 25 Burgundy Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867188264369": {
+   "prom_id": 3319976024,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫  Celine Vivienne Belt 25 Burgundy/Gold",
+   "source_name_ru": "💫  Celine Vivienne Belt 25 Burgundy/Gold 110 см",
+   "source_name_uk": null,
+   "name_ru": "Ремень Celine Vivienne Belt 25 Burgundy Gold",
+   "name_uk": "Ремінь Celine Vivienne Belt 25 Burgundy Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "799201114687": {
+   "prom_id": 3319976026,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Chanel Leather Belt Black/Silver",
+   "source_name_ru": "💫 Chanel Leather Belt Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Ремень Chanel Leather Belt Black Silver",
+   "name_uk": "Ремінь Chanel Leather Belt Black Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1054959154210": {
+   "prom_id": 3319976027,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Belt Kit Black Polished Pebble Leather/Black Fittings",
+   "source_name_ru": "💫 Coach Belt Kit Black Polished Pebble Leather/Black Fittings",
+   "source_name_uk": null,
+   "name_ru": "Ремень Coach Belt Kit Black Polished Pebble Leather Fittings",
+   "name_uk": "Ремінь Coach Belt Kit Black Polished Pebble Leather Fittings",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105663161892": {
+   "prom_id": 3319976029,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Belt Kit Brown Canvas/Gold Fittings",
+   "source_name_ru": "💫 Coach Belt Kit Brown Canvas/Gold Fittings",
+   "source_name_uk": null,
+   "name_ru": "Ремень Coach Belt Kit Brown Canvas Gold Fittings",
+   "name_uk": "Ремінь Coach Belt Kit Brown Canvas Gold Fittings",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1054960154211": {
+   "prom_id": 3319976028,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Belt Kit Grey Canvas/Black Fittings",
+   "source_name_ru": "💫 Coach Belt Kit Grey Canvas/Black Fittings",
+   "source_name_uk": null,
+   "name_ru": "Ремень Coach Belt Kit Grey Canvas Black Fittings",
+   "name_uk": "Ремінь Coach Belt Kit Grey Canvas Black Fittings",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1105664161893": {
+   "prom_id": 3319976030,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Coach Belt Kit Grey Canvas/Black Fittings",
+   "source_name_ru": "💫 Coach Belt Kit Grey Canvas/Black Fittings",
+   "source_name_uk": null,
+   "name_ru": "Ремень Coach Belt Kit Grey Canvas Black Fittings",
+   "name_uk": "Ремінь Coach Belt Kit Grey Canvas Black Fittings",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59463882136": {
+   "prom_id": 3319976025,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Loewe Anagram Belt in Pebble Grain Calfskin Black/Silver",
+   "source_name_ru": "💫 Loewe Anagram Belt in Pebble Grain Calfskin Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Ремень Loewe Anagram Belt in Pebble Grain Calfskin Black Silver",
+   "name_uk": "Ремінь Loewe Anagram Belt in Pebble Grain Calfskin Black Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866671264296": {
+   "prom_id": 3319976019,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Louis Vuitton Leather Belt Black/Black",
+   "source_name_ru": "💫 Louis Vuitton Leather Belt Black/Black",
+   "source_name_uk": null,
+   "name_ru": "Ремень Louis Vuitton Leather Belt Black",
+   "name_uk": "Ремінь Louis Vuitton Leather Belt Black",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866672264296": {
+   "prom_id": 3319976020,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "💫 Louis Vuitton Leather Belt Black/Black",
+   "source_name_ru": "💫 Louis Vuitton Leather Belt Black/Black 125 cm",
+   "source_name_uk": null,
+   "name_ru": "Ремень Louis Vuitton Leather Belt Black",
+   "name_uk": "Ремінь Louis Vuitton Leather Belt Black",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1719183245607": {
+   "prom_id": 3320055915,
+   "date": "2026-12-17",
+   "rules_version": "ai-v1",
+   "model": "💫 Yves Saint Laurent Belt Black/Gold 2.0",
+   "source_name_ru": "💫 Yves Saint Laurent Belt Black/Gold 2.0",
+   "source_name_uk": null,
+   "name_ru": "Ремень Yves Saint Laurent Belt Black Gold 2.0 черно-золотый",
+   "name_uk": "Ремінь Yves Saint Laurent Belt Black Gold 2.0 чорно-золотий",
    "fields": [
     "name_ru",
     "name_uk"
