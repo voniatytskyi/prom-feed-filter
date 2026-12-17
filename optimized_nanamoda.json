@@ -45140,13 +45140,13 @@
   },
   "1798450255192": {
    "prom_id": 3234185215,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "Moon Boot Black Glow",
    "source_name_ru": "Moon Boot Black Glow",
    "source_name_uk": null,
-   "name_ru": "Moon Boot Black Glow — женские ботинки черные",
-   "name_uk": "Moon Boot Black Glow — жіночі черевики чорні",
+   "name_ru": "Moon Boot Black Glow — унисекс ботинки черные",
+   "name_uk": "Moon Boot Black Glow — унісекс черевики чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -123372,13 +123372,13 @@
   },
   "1825521258711": {
    "prom_id": 3269776030,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "UGG Lo Lowmel Sneaker  Chestnut",
    "source_name_ru": "UGG Lo Lowmel Sneaker  Chestnut",
    "source_name_uk": null,
-   "name_ru": "UGG Lo Lowmel Sneaker Chestnut — зимние унисекс угги рыжие",
-   "name_uk": "UGG Lo Lowmel Sneaker Chestnut — зимові унісекс уггі руді",
+   "name_ru": "UGG Lo Lowmel Sneaker Chestnut — зимние женские угги рыжие",
+   "name_uk": "UGG Lo Lowmel Sneaker Chestnut — зимові жіночі уггі руді",
    "fields": [
     "name_ru",
     "name_uk"
@@ -123414,13 +123414,13 @@
   },
   "1830517259374": {
    "prom_id": 3275756157,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "UGG Lo Lowmel Sneaker  Chestnut",
    "source_name_ru": "UGG Lo Lowmel Sneaker  Chestnut 36 37",
    "source_name_uk": null,
-   "name_ru": "UGG Lo Lowmel Sneaker Chestnut — зимние унисекс угги рыжие",
-   "name_uk": "UGG Lo Lowmel Sneaker Chestnut — зимові унісекс уггі руді",
+   "name_ru": "UGG Lo Lowmel Sneaker Chestnut — зимние женские угги рыжие",
+   "name_uk": "UGG Lo Lowmel Sneaker Chestnut — зимові жіночі уггі руді",
    "fields": [
     "name_ru",
     "name_uk"
@@ -873429,6 +873429,188 @@
    "source_name_uk": null,
    "name_ru": "Nike P-6000 — мужские кроссовки термо",
    "name_uk": "Nike P-6000 — чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1798451255192": {
+   "prom_id": 3234185216,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Moon Boot Black Glow",
+   "source_name_ru": "Moon Boot Black Glow — женские ботинки черные 39/41",
+   "source_name_uk": null,
+   "name_ru": "Moon Boot Black Glow — унисекс ботинки черные",
+   "name_uk": "Moon Boot Black Glow — унісекс черевики чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1830518259374": {
+   "prom_id": 3275756158,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "UGG Lo Lowmel Sneaker  Chestnut",
+   "source_name_ru": "UGG Lo Lowmel Sneaker  Chestnut 36 38",
+   "source_name_uk": null,
+   "name_ru": "UGG Lo Lowmel Sneaker Chestnut — зимние женские угги рыжие",
+   "name_uk": "UGG Lo Lowmel Sneaker Chestnut — зимові жіночі уггі руді",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1830520259374": {
+   "prom_id": 3275756160,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "UGG Lo Lowmel Sneaker  Chestnut",
+   "source_name_ru": "UGG Lo Lowmel Sneaker  Chestnut 36 40",
+   "source_name_uk": null,
+   "name_ru": "UGG Lo Lowmel Sneaker Chestnut — зимние женские угги рыжие",
+   "name_uk": "UGG Lo Lowmel Sneaker Chestnut — зимові жіночі уггі руді",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1825520258711": {
+   "prom_id": 3269776029,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "UGG Lo Lowmel Sneaker  Chestnut",
+   "source_name_ru": "UGG Lo Lowmel Sneaker  Chestnut",
+   "source_name_uk": null,
+   "name_ru": "UGG Lo Lowmel Sneaker Chestnut — зимние женские угги рыжие",
+   "name_uk": "UGG Lo Lowmel Sneaker Chestnut — зимові жіночі уггі руді",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1385342201772": {
+   "prom_id": 3287247189,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 3 \"Black Cat\"",
+   "source_name_ru": "Nike Air Jordan 3 \"Black Cat\" 42",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 3 Black Cat — мужские кроссовки черные",
+   "name_uk": "Air Jordan 3 Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "972090140829": {
+   "prom_id": 2659694548,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 White black",
+   "source_name_ru": "New Balance 530 White black 36",
+   "source_name_uk": null,
+   "name_ru": "New Balance 530 White Black — зимние женские кроссовки бело-черные",
+   "name_uk": "New Balance 530 White Black — зимові жіночі кросівки біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1361020198251": {
+   "prom_id": 2861308511,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike Suede Winter",
+   "source_name_ru": "Nike Suede Winter 40 42",
+   "source_name_uk": null,
+   "name_ru": "Nike Suede Winter — зимние мужские кроссовки",
+   "name_uk": "Nike Suede Winter — зимові чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1372255199869": {
+   "prom_id": 2826735023,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Dipper Boot Mid Black",
+   "source_name_ru": "UGG Classic Dipper Boot Mid Black 38 36",
+   "source_name_uk": null,
+   "name_ru": "UGG Classic Dipper Boot Mid Black — женские угги черные",
+   "name_uk": "UGG Classic Dipper Boot Mid Black — жіночі уггі чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1372258199869": {
+   "prom_id": 2826735026,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Dipper Boot Mid Black",
+   "source_name_ru": "UGG Classic Dipper Boot Mid Black 38 39",
+   "source_name_uk": null,
+   "name_ru": "UGG Classic Dipper Boot Mid Black — женские угги черные",
+   "name_uk": "UGG Classic Dipper Boot Mid Black — жіночі уггі чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1372314199877": {
+   "prom_id": 2826733876,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Ugg Neumel Chelsea Platform Chestnut",
+   "source_name_ru": "Ugg Neumel Chelsea Platform Chestnut",
+   "source_name_uk": null,
+   "name_ru": "UGG Neumel Chelsea Platform Chestnut — женские угги рыжие",
+   "name_uk": "UGG Neumel Chelsea Platform Chestnut — жіночі уггі руді",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1765300250943": {
+   "prom_id": 3199845332,
+   "date": "2026-12-17",
+   "rules_version": "ai-v1",
+   "model": "Штани карго Arc'teryx Gamma MX — Чорні",
+   "source_name_ru": "Arc’teryx Gamma MX Cargo Black XXXL",
+   "source_name_uk": null,
+   "name_ru": "Arc'teryx Gamma MX Cargo Black — мужские штаны карго черные",
+   "name_uk": "Arc'teryx Gamma MX Cargo Black — чоловічі штани карго чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1767594251225": {
+   "prom_id": 3287302441,
+   "date": "2026-12-17",
+   "rules_version": "ai-v1",
+   "model": "Columbia Goretex Black чорні, термо",
+   "source_name_ru": "Columbia Goretex Black черные, термо 44 45",
+   "source_name_uk": null,
+   "name_ru": "Columbia Goretex Black — мужские кроссовки термо черные",
+   "name_uk": "Columbia Goretex Black — чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1825957258759": {
+   "prom_id": 3269710372,
+   "date": "2026-12-17",
+   "rules_version": "ai-v1",
+   "model": "9060 ТЕРМО",
+   "source_name_ru": "9060 ТЕРМО 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 — мужские кроссовки термо",
+   "name_uk": "New Balance 9060 — чоловічі кросівки термо",
    "fields": [
     "name_ru",
     "name_uk"
