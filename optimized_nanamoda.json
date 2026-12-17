@@ -873335,6 +873335,104 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1829812259262": {
+   "prom_id": 3274281173,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1400290203680": {
+   "prom_id": 2857086399,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 \"Black/Phantom\"GORE-TEX",
+   "source_name_ru": "Salomon XT-6 \"Black/Phantom\"GORE-TEX 42",
+   "source_name_uk": null,
+   "name_ru": "Salomon XT-6 Black Phantom Gore-Tex — мужские кроссовки водонепроницаемые черные",
+   "name_uk": "Salomon XT-6 Black Phantom Gore-Tex — чоловічі кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "999280145091": {
+   "prom_id": 2874569249,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Tazz Platform Brown (Chockolate)",
+   "source_name_ru": "Tazz Platform Brown (Chockolate) 36",
+   "source_name_uk": null,
+   "name_ru": "UGG Tazz Platform Brown Chockolate — зимние женские угги коричневые",
+   "name_uk": "UGG Tazz Platform Brown Chockolate — зимові жіночі уггі коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "999282145091": {
+   "prom_id": 2874569251,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Tazz Platform Brown (Chockolate)",
+   "source_name_ru": "Tazz Platform Brown (Chockolate)",
+   "source_name_uk": null,
+   "name_ru": "UGG Tazz Platform Brown Chockolate — зимние женские угги коричневые",
+   "name_uk": "UGG Tazz Platform Brown Chockolate — зимові жіночі уггі коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "999284145091": {
+   "prom_id": 2874569253,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Tazz Platform Brown (Chockolate)",
+   "source_name_ru": "Tazz Platform Brown (Chockolate) 40",
+   "source_name_uk": null,
+   "name_ru": "UGG Tazz Platform Brown Chockolate — зимние женские угги коричневые",
+   "name_uk": "UGG Tazz Platform Brown Chockolate — зимові жіночі уггі коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "999283145091": {
+   "prom_id": 2874569252,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Tazz Platform Brown (Chockolate)",
+   "source_name_ru": "Tazz Platform Brown (Chockolate) 39",
+   "source_name_uk": null,
+   "name_ru": "UGG Tazz Platform Brown Chockolate — зимние женские угги коричневые",
+   "name_uk": "UGG Tazz Platform Brown Chockolate — зимові жіночі уггі коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1776749252446": {
+   "prom_id": 3211939337,
+   "date": "2026-12-17",
+   "rules_version": "ai-v1",
+   "model": "P-6000 ТЕРМО",
+   "source_name_ru": "P-6000 ТЕРМО 45",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 — мужские кроссовки термо",
+   "name_uk": "Nike P-6000 — чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
