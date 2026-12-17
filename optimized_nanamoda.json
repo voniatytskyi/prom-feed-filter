@@ -18414,7 +18414,7 @@
   },
   "1464415211654": {
    "prom_id": 3240682890,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Air Jordan Retro 1 Low x Flagment x Trawis Scott",
    "source_name_ru": "Nike Air Jordan Retro 1 Low x Flagment x Trawis Scott",
@@ -18442,7 +18442,7 @@
   },
   "1464418211654": {
    "prom_id": 3240682892,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Air Jordan Retro 1 Low x Flagment x Trawis Scott",
    "source_name_ru": "Nike Air Jordan Retro 1 Low x Flagment x Trawis Scott",
@@ -18456,7 +18456,7 @@
   },
   "1464419211654": {
    "prom_id": 3240682893,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Air Jordan Retro 1 Low x Flagment x Trawis Scott",
    "source_name_ru": "Nike Air Jordan Retro 1 Low x Flagment x Trawis Scott",
@@ -18708,13 +18708,13 @@
   },
   "1434812207931": {
    "prom_id": 3277653707,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "Air Jordan Retro 13 Triple Black",
    "source_name_ru": "Air Jordan Retro 13 Triple Black 45",
    "source_name_uk": null,
-   "name_ru": "Air Jordan Retro 13 Triple Black — унисекс кроссовки черные",
-   "name_uk": "Air Jordan Retro 13 Triple Black — унісекс кросівки чорні",
+   "name_ru": "Air Jordan Retro 13 Triple Black — мужские кроссовки черные",
+   "name_uk": "Air Jordan Retro 13 Triple Black — чоловічі кросівки чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -18736,13 +18736,13 @@
   },
   "1434813207931": {
    "prom_id": 3287142186,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "Air Jordan Retro 13 Triple Black",
    "source_name_ru": "Air Jordan Retro 13 Triple Black",
    "source_name_uk": null,
-   "name_ru": "Air Jordan Retro 13 Triple Black — унисекс кроссовки черные",
-   "name_uk": "Air Jordan Retro 13 Triple Black — унісекс кросівки чорні",
+   "name_ru": "Air Jordan Retro 13 Triple Black — мужские кроссовки черные",
+   "name_uk": "Air Jordan Retro 13 Triple Black — чоловічі кросівки чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -28704,7 +28704,7 @@
   },
   "1369573199462": {
    "prom_id": 3287184120,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES BLACK premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES BLACK premium (9)",
@@ -28718,7 +28718,7 @@
   },
   "1369606199465": {
    "prom_id": 3306340656,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT PLATFORM MULES CHESTNUT premium",
    "source_name_ru": "BALENCIAGA ALASKA SOFT PLATFORM MULES CHESTNUT premium 40",
@@ -39470,7 +39470,7 @@
   },
   "1098429160625": {
    "prom_id": 3245118132,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Jordan 5 Retro Low Dongdan",
    "source_name_ru": "Jordan 5 Retro Low Dongdan",
@@ -39484,7 +39484,7 @@
   },
   "1098430160625": {
    "prom_id": 3245118133,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Jordan 5 Retro Low Dongdan",
    "source_name_ru": "Jordan 5 Retro Low Dongdan",
@@ -45392,13 +45392,13 @@
   },
   "1839912260633": {
    "prom_id": 3287322595,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "Moon Boot Icon Low Shearling",
    "source_name_ru": "Moon Boot Icon Low Shearling 35/38",
    "source_name_uk": null,
-   "name_ru": "Moon Boot Icon Low Shearling — унисекс ботинки",
-   "name_uk": "Moon Boot Icon Low Shearling — унісекс черевики",
+   "name_ru": "Moon Boot Icon Low Shearling — женские ботинки",
+   "name_uk": "Moon Boot Icon Low Shearling — жіночі черевики",
    "fields": [
     "name_ru",
     "name_uk"
@@ -58244,13 +58244,13 @@
   },
   "1574195225430": {
    "prom_id": 3249356766,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "New Balance 9060 chocolate brown v2",
    "source_name_ru": "New Balance 9060 chocolate brown v2 37",
    "source_name_uk": null,
-   "name_ru": "New Balance 9060 Chocolate Brown v2 — унисекс кроссовки коричневые",
-   "name_uk": "New Balance 9060 Chocolate Brown v2 — унісекс кросівки коричневі",
+   "name_ru": "New Balance 9060 Chocolate Brown v2 — женские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Chocolate Brown v2 — жіночі кросівки коричневі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -59924,13 +59924,13 @@
   },
   "1788004253876": {
    "prom_id": 3295898418,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "New Balance 9060 | Fur",
    "source_name_ru": "New Balance 9060 | Fur 43",
    "source_name_uk": null,
-   "name_ru": "New Balance 9060 Fur — зимние унисекс кроссовки с мехом",
-   "name_uk": "New Balance 9060 Fur — зимові унісекс кросівки з хутром",
+   "name_ru": "New Balance 9060 Fur — зимние мужские кроссовки с мехом",
+   "name_uk": "New Balance 9060 Fur — зимові чоловічі кросівки з хутром",
    "fields": [
     "name_ru",
     "name_uk"
@@ -59938,13 +59938,13 @@
   },
   "1788005253876": {
    "prom_id": 3295898419,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "New Balance 9060 | Fur",
    "source_name_ru": "New Balance 9060 | Fur 44",
    "source_name_uk": null,
-   "name_ru": "New Balance 9060 Fur — зимние унисекс кроссовки с мехом",
-   "name_uk": "New Balance 9060 Fur — зимові унісекс кросівки з хутром",
+   "name_ru": "New Balance 9060 Fur — зимние мужские кроссовки с мехом",
+   "name_uk": "New Balance 9060 Fur — зимові чоловічі кросівки з хутром",
    "fields": [
     "name_ru",
     "name_uk"
@@ -59952,13 +59952,13 @@
   },
   "1788007253876": {
    "prom_id": 3295898420,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "New Balance 9060 | Fur",
    "source_name_ru": "New Balance 9060 | Fur 46",
    "source_name_uk": null,
-   "name_ru": "New Balance 9060 Fur — зимние унисекс кроссовки с мехом",
-   "name_uk": "New Balance 9060 Fur — зимові унісекс кросівки з хутром",
+   "name_ru": "New Balance 9060 Fur — зимние мужские кроссовки с мехом",
+   "name_uk": "New Balance 9060 Fur — зимові чоловічі кросівки з хутром",
    "fields": [
     "name_ru",
     "name_uk"
@@ -71012,13 +71012,13 @@
   },
   "1814898257381": {
    "prom_id": 3265669748,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
    "model": "3257 Nike Air Max 1 x TNF Gore-Tex",
    "source_name_ru": "3257 Nike Air Max 1 x TNF Gore-Tex",
    "source_name_uk": null,
-   "name_ru": "Nike Air Max 1 x TNF Gore-Tex — мужские кроссовки водонепроницаемые",
-   "name_uk": "Nike Air Max 1 x TNF Gore-Tex — чоловічі кросівки водонепроникні",
+   "name_ru": "Nike Air Max 1 x TNF Gore-Tex — женские кроссовки водонепроницаемые",
+   "name_uk": "Nike Air Max 1 x TNF Gore-Tex — жіночі кросівки водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -140704,7 +140704,7 @@
   },
   "783868112500": {
    "prom_id": 2744758480,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Adidas Samba x KSENIASCHNAIDER",
    "source_name_ru": "Adidas Samba x KSENIASCHNAIDER",
@@ -140718,7 +140718,7 @@
   },
   "783869112500": {
    "prom_id": 2744758481,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Adidas Samba x KSENIASCHNAIDER",
    "source_name_ru": "Adidas Samba x KSENIASCHNAIDER",
@@ -140732,7 +140732,7 @@
   },
   "783870112500": {
    "prom_id": 2744758482,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Adidas Samba x KSENIASCHNAIDER",
    "source_name_ru": "Adidas Samba x KSENIASCHNAIDER",
@@ -140746,7 +140746,7 @@
   },
   "783871112500": {
    "prom_id": 2744758483,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Adidas Samba x KSENIASCHNAIDER",
    "source_name_ru": "Adidas Samba x KSENIASCHNAIDER",
@@ -147536,7 +147536,7 @@
   },
   "1063115155278": {
    "prom_id": 2744568275,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Air Jordan 1 Retro Low OG SP Travis Scott Velvet",
    "source_name_ru": "Nike Air Jordan 1 Retro Low OG SP Travis Scott Velvet",
@@ -147550,7 +147550,7 @@
   },
   "1063116155278": {
    "prom_id": 2744568276,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Air Jordan 1 Retro Low OG SP Travis Scott Velvet",
    "source_name_ru": "Nike Air Jordan 1 Retro Low OG SP Travis Scott Velvet",
@@ -147564,7 +147564,7 @@
   },
   "1063117155278": {
    "prom_id": 2808723651,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Air Jordan 1 Retro Low OG SP Travis Scott Velvet",
    "source_name_ru": "Nike Air Jordan 1 Retro Low OG SP Travis Scott Velvet",
@@ -147578,7 +147578,7 @@
   },
   "1063118155278": {
    "prom_id": 2744568277,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Air Jordan 1 Retro Low OG SP Travis Scott Velvet",
    "source_name_ru": "Nike Air Jordan 1 Retro Low OG SP Travis Scott Velvet",
@@ -149118,7 +149118,7 @@
   },
   "995428144499": {
    "prom_id": 2746116802,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Air Jordan 5 Retro Dj Khaled Peach",
    "source_name_ru": "Nike Air Jordan 5 Retro Dj Khaled Peach",
@@ -166744,7 +166744,7 @@
   },
   "1345603196339": {
    "prom_id": 3118375590,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "2551 Balenciaga 3XL Sandals",
    "source_name_ru": "2551 Balenciaga 3XL Sandals 40",
@@ -169180,7 +169180,7 @@
   },
   "1640150": {
    "prom_id": 2744478325,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Slippers Champion Pink",
    "source_name_ru": "Slippers Champion Pink 36",
@@ -169194,7 +169194,7 @@
   },
   "1641150": {
    "prom_id": 2744478326,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Slippers Champion Pink",
    "source_name_ru": "Slippers Champion Pink",
@@ -169292,7 +169292,7 @@
   },
   "1692756241919": {
    "prom_id": 3191537737,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "CHNL CC Velcro Sandals  White",
    "source_name_ru": "CHNL CC Velcro Sandals  White 37",
@@ -169306,7 +169306,7 @@
   },
   "1692757241919": {
    "prom_id": 3191537738,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "CHNL CC Velcro Sandals  White",
    "source_name_ru": "CHNL CC Velcro Sandals  White",
@@ -169320,7 +169320,7 @@
   },
   "1692758241919": {
    "prom_id": 3191537739,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "CHNL CC Velcro Sandals  White",
    "source_name_ru": "CHNL CC Velcro Sandals  White",
@@ -169334,7 +169334,7 @@
   },
   "1692759241919": {
    "prom_id": 3191537740,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "CHNL CC Velcro Sandals  White",
    "source_name_ru": "CHNL CC Velcro Sandals  White",
@@ -172078,7 +172078,7 @@
   },
   "10784210335": {
    "prom_id": 2744492801,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Christian Dior Explorer Loafers Black",
    "source_name_ru": "Christian Dior Explorer Loafers Black",
@@ -172246,7 +172246,7 @@
   },
   "1264992184952": {
    "prom_id": 3044037184,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "👕 Dior Cotton T-Shirts Grey",
    "source_name_ru": "👕 Dior Cotton T-Shirts Grey",
@@ -172554,7 +172554,7 @@
   },
   "740969106311": {
    "prom_id": 3184765896,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black”",
@@ -172568,7 +172568,7 @@
   },
   "740970106311": {
    "prom_id": 3184765897,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black”",
@@ -172582,7 +172582,7 @@
   },
   "740971106311": {
    "prom_id": 3135680502,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black” 38",
@@ -172596,7 +172596,7 @@
   },
   "740972106311": {
    "prom_id": 3184765898,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black”",
@@ -172610,7 +172610,7 @@
   },
   "740973106311": {
    "prom_id": 3184765899,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black”",
@@ -177804,7 +177804,7 @@
   },
   "1216190178021": {
    "prom_id": 3148611714,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "💎 Louis Vuitton x Murakami Takashi Neverfull MM(інша підкладка) White/Multicolor/Gold",
    "source_name_ru": "💎 Louis Vuitton x Murakami Takashi Neverfull MM(другая подкладка) 43 х 28 х 17 см",
@@ -207960,7 +207960,7 @@
   },
   "5736522": {
    "prom_id": 3168412413,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "New Balance Slippers Black",
    "source_name_ru": "New Balance Slippers Black",
@@ -208044,7 +208044,7 @@
   },
   "1084803158429": {
    "prom_id": 2744737016,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "2161 New Balance Terrace Mule",
    "source_name_ru": "2161 New Balance Terrace Mule 37",
@@ -246978,7 +246978,7 @@
   },
   "1727668246608": {
    "prom_id": 3169256520,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Runtekk Pink Flowers",
    "source_name_ru": "Nike Runtekk Pink Flowers",
@@ -246992,7 +246992,7 @@
   },
   "1727669246608": {
    "prom_id": 3169256521,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Runtekk Pink Flowers",
    "source_name_ru": "Nike Runtekk Pink Flowers",
@@ -247006,7 +247006,7 @@
   },
   "1727670246608": {
    "prom_id": 3169256522,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Runtekk Pink Flowers",
    "source_name_ru": "Nike Runtekk Pink Flowers",
@@ -247020,7 +247020,7 @@
   },
   "1727671246608": {
    "prom_id": 3169256523,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Runtekk Pink Flowers",
    "source_name_ru": "Nike Runtekk Pink Flowers",
@@ -247034,7 +247034,7 @@
   },
   "1727672246608": {
    "prom_id": 3169256524,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Runtekk Pink Flowers",
    "source_name_ru": "Nike Runtekk Pink Flowers",
@@ -247314,7 +247314,7 @@
   },
   "1482245213762": {
    "prom_id": 2918877867,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "NIKE SB DUNK x OTOMO KATSUHIRO | OLD BLUE premium (4)",
    "source_name_ru": "NIKE SB DUNK x OTOMO KATSUHIRO | OLD BLUE premium (4)",
@@ -247328,7 +247328,7 @@
   },
   "1482246213762": {
    "prom_id": 2918877868,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "NIKE SB DUNK x OTOMO KATSUHIRO | OLD BLUE premium (4)",
    "source_name_ru": "NIKE SB DUNK x OTOMO KATSUHIRO | OLD BLUE premium (4)",
@@ -247342,7 +247342,7 @@
   },
   "1482247213762": {
    "prom_id": 2918877869,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "NIKE SB DUNK x OTOMO KATSUHIRO | OLD BLUE premium (4)",
    "source_name_ru": "NIKE SB DUNK x OTOMO KATSUHIRO | OLD BLUE premium (4)",
@@ -247356,7 +247356,7 @@
   },
   "1482248213762": {
    "prom_id": 2918877870,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "NIKE SB DUNK x OTOMO KATSUHIRO | OLD BLUE premium (4)",
    "source_name_ru": "NIKE SB DUNK x OTOMO KATSUHIRO | OLD BLUE premium (4)",
@@ -247370,7 +247370,7 @@
   },
   "1482249213762": {
    "prom_id": 2918877871,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "NIKE SB DUNK x OTOMO KATSUHIRO | OLD BLUE premium (4)",
    "source_name_ru": "NIKE SB DUNK x OTOMO KATSUHIRO | OLD BLUE premium (4)",
@@ -247398,7 +247398,7 @@
   },
   "1482251213762": {
    "prom_id": 2918877873,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "NIKE SB DUNK x OTOMO KATSUHIRO | OLD BLUE premium (4)",
    "source_name_ru": "NIKE SB DUNK x OTOMO KATSUHIRO | OLD BLUE premium (4)",
@@ -257338,7 +257338,7 @@
   },
   "1558527223360": {
    "prom_id": 3221470442,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "⭐️ Nike V2K Runtekk Pink Flowers",
    "source_name_ru": "⭐️ Nike V2K Runtekk Pink Flowers",
@@ -257352,7 +257352,7 @@
   },
   "1558528223360": {
    "prom_id": 3221470443,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "⭐️ Nike V2K Runtekk Pink Flowers",
    "source_name_ru": "⭐️ Nike V2K Runtekk Pink Flowers",
@@ -257366,7 +257366,7 @@
   },
   "1558529223360": {
    "prom_id": 3221470444,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "⭐️ Nike V2K Runtekk Pink Flowers",
    "source_name_ru": "⭐️ Nike V2K Runtekk Pink Flowers",
@@ -267292,7 +267292,7 @@
   },
   "10533010083": {
    "prom_id": 2744506452,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Prada Platform Leather Loafers",
    "source_name_ru": "Prada Platform Leather Loafers",
@@ -279402,7 +279402,7 @@
   },
   "1574144": {
    "prom_id": 2744478321,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Versace Chain React Sandal Black",
    "source_name_ru": "Versace Chain React Sandal Black 36",
@@ -316054,7 +316054,7 @@
   },
   "1595530228391": {
    "prom_id": 3031548743,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Black",
    "source_name_ru": "Balenciaga 3XL Sandals Black 39",
@@ -316068,7 +316068,7 @@
   },
   "1595531228391": {
    "prom_id": 3031548744,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Black",
    "source_name_ru": "Balenciaga 3XL Sandals Black",
@@ -316082,7 +316082,7 @@
   },
   "1595534228391": {
    "prom_id": 3031548747,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Black",
    "source_name_ru": "Balenciaga 3XL Sandals Black",
@@ -316404,7 +316404,7 @@
   },
   "1369580199463": {
    "prom_id": 2823188011,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9) 36",
@@ -316418,7 +316418,7 @@
   },
   "1369581199463": {
    "prom_id": 2823188012,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
@@ -316432,7 +316432,7 @@
   },
   "1369582199463": {
    "prom_id": 2823188013,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
@@ -316446,7 +316446,7 @@
   },
   "1369583199463": {
    "prom_id": 2823188014,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
@@ -316460,7 +316460,7 @@
   },
   "1369584199463": {
    "prom_id": 2823188015,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
@@ -316474,7 +316474,7 @@
   },
   "1369585199463": {
    "prom_id": 2823188016,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
@@ -318840,7 +318840,7 @@
   },
   "16667116673": {
    "prom_id": 2744478332,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Chanel Dad Sandal Beige",
    "source_name_ru": "Chanel Dad Sandal Beige 39",
@@ -318910,7 +318910,7 @@
   },
   "1696394242346": {
    "prom_id": 3216968007,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "CHNL Chanel Quilted Double Strap Sandals Black",
    "source_name_ru": "CHNL Chanel Quilted Double Strap Sandals Black 36",
@@ -318924,7 +318924,7 @@
   },
   "1696396242346": {
    "prom_id": 3216968008,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "CHNL Chanel Quilted Double Strap Sandals Black",
    "source_name_ru": "CHNL Chanel Quilted Double Strap Sandals Black",
@@ -318938,7 +318938,7 @@
   },
   "1696397242346": {
    "prom_id": 3216968009,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "CHNL Chanel Quilted Double Strap Sandals Black",
    "source_name_ru": "CHNL Chanel Quilted Double Strap Sandals Black",
@@ -318952,7 +318952,7 @@
   },
   "16420816398": {
    "prom_id": 2744478323,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Chanel Sandals White",
    "source_name_ru": "Chanel Sandals White 37",
@@ -321892,7 +321892,7 @@
   },
   "733114105202": {
    "prom_id": 2744504978,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Cr. Dior Sandal Black",
    "source_name_ru": "Cr. Dior Sandal Black",
@@ -321906,7 +321906,7 @@
   },
   "794529113979": {
    "prom_id": 2744504940,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Dway Slippers Blue",
    "source_name_ru": "Dior Dway Slippers Blue 37",
@@ -321920,7 +321920,7 @@
   },
   "794530113979": {
    "prom_id": 2744504941,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Dway Slippers Blue",
    "source_name_ru": "Dior Dway Slippers Blue",
@@ -321976,7 +321976,7 @@
   },
   "1213293177565": {
    "prom_id": 3091760058,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Loro Piana Summer Charms Walk Sandals Burgundy",
    "source_name_ru": "Loro Piana Summer Charms Walk Sandals Burgundy 37",
@@ -321990,7 +321990,7 @@
   },
   "1213297177565": {
    "prom_id": 3186847621,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Loro Piana Summer Charms Walk Sandals Burgundy",
    "source_name_ru": "Loro Piana Summer Charms Walk Sandals Burgundy",
@@ -322102,7 +322102,7 @@
   },
   "760714109138": {
    "prom_id": 2744502906,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Premium “Leopard Black”",
    "source_name_ru": "Dior Sandals Premium “Leopard Black” 37",
@@ -322116,7 +322116,7 @@
   },
   "760715109138": {
    "prom_id": 2744502907,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Premium “Leopard Black”",
    "source_name_ru": "Dior Sandals Premium “Leopard Black”",
@@ -322130,7 +322130,7 @@
   },
   "760716109138": {
    "prom_id": 2744502908,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Premium “Leopard Black”",
    "source_name_ru": "Dior Sandals Premium “Leopard Black”",
@@ -322144,7 +322144,7 @@
   },
   "760717109138": {
    "prom_id": 2744502909,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Premium “Leopard Black”",
    "source_name_ru": "Dior Sandals Premium “Leopard Black”",
@@ -322158,7 +322158,7 @@
   },
   "753145108181": {
    "prom_id": 2744502920,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Slippers “Premium Blue”",
    "source_name_ru": "Dior Slippers “Premium Blue” 36",
@@ -322172,7 +322172,7 @@
   },
   "753147108181": {
    "prom_id": 2744502922,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Slippers “Premium Blue”",
    "source_name_ru": "Dior Slippers “Premium Blue”",
@@ -423167,8 +423167,8 @@
    ]
   },
   "1770460251628": {
-   "prom_id": 3205571684,
-   "date": "2026-12-03",
+   "prom_id": 3319929496,
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Lowmel Sneaker Green  (хутро)",
    "source_name_ru": "Lowmel Sneaker Green  (хутро) 40",
@@ -463488,7 +463488,7 @@
   },
   "1595519228390": {
    "prom_id": 3031548734,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Gray",
    "source_name_ru": "Balenciaga 3XL Sandals Gray 41 39",
@@ -463502,7 +463502,7 @@
   },
   "1595523228390": {
    "prom_id": 3031548738,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Gray",
    "source_name_ru": "Balenciaga 3XL Sandals Gray",
@@ -463516,7 +463516,7 @@
   },
   "1595524228390": {
    "prom_id": 3031548739,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Gray",
    "source_name_ru": "Balenciaga 3XL Sandals Gray",
@@ -466064,7 +466064,7 @@
   },
   "56444177369": {
    "prom_id": 2771840576,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "CELINE loafers   Premium ⭐️",
    "source_name_ru": "CELINE loafers   Premium ⭐️",
@@ -466330,7 +466330,7 @@
   },
   "17361117464": {
    "prom_id": 2744478331,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Chanel Dad Sandal White Premium",
    "source_name_ru": "Chanel Dad Sandal White Premium",
@@ -469466,7 +469466,7 @@
   },
   "794517113978": {
    "prom_id": 2744504973,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Dway Slippers Brown",
    "source_name_ru": "Dior Dway Slippers Brown",
@@ -469564,7 +469564,7 @@
   },
   "1213303177566": {
    "prom_id": 3184765900,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Loro Piana Summer Charms Walk Sandals Light Beige",
    "source_name_ru": "Loro Piana Summer Charms Walk Sandals Light Beige",
@@ -469578,7 +469578,7 @@
   },
   "1213304177566": {
    "prom_id": 2744504965,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Loro Piana Summer Charms Walk Sandals Light Beige",
    "source_name_ru": "Loro Piana Summer Charms Walk Sandals Light Beige 37",
@@ -469592,7 +469592,7 @@
   },
   "1213305177566": {
    "prom_id": 3184765901,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Loro Piana Summer Charms Walk Sandals Light Beige",
    "source_name_ru": "Loro Piana Summer Charms Walk Sandals Light Beige",
@@ -469606,7 +469606,7 @@
   },
   "1213306177566": {
    "prom_id": 3184765902,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Loro Piana Summer Charms Walk Sandals Light Beige",
    "source_name_ru": "Loro Piana Summer Charms Walk Sandals Light Beige",
@@ -469718,7 +469718,7 @@
   },
   "1137950166460": {
    "prom_id": 3148479913,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Beige Jeans",
    "source_name_ru": "Dior Sandals Beige Jeans 36",
@@ -469732,7 +469732,7 @@
   },
   "1137951166460": {
    "prom_id": 3160043313,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Beige Jeans",
    "source_name_ru": "Dior Sandals Beige Jeans",
@@ -469746,7 +469746,7 @@
   },
   "1137952166460": {
    "prom_id": 3160043314,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Beige Jeans",
    "source_name_ru": "Dior Sandals Beige Jeans",
@@ -469760,7 +469760,7 @@
   },
   "1137953166460": {
    "prom_id": 3160043315,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Beige Jeans",
    "source_name_ru": "Dior Sandals Beige Jeans",
@@ -469774,7 +469774,7 @@
   },
   "1137954166460": {
    "prom_id": 3160043316,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Beige Jeans",
    "source_name_ru": "Dior Sandals Beige Jeans",
@@ -591504,7 +591504,7 @@
   },
   "1746853248667": {
    "prom_id": 3181574698,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "NIKE AIR JORDAN 1 x TRAVIS SCOTT | BUTTER CREAM / PINK (1)",
    "source_name_ru": "NIKE AIR JORDAN 1 x TRAVIS SCOTT | BUTTER CREAM / PINK (1)",
@@ -591518,7 +591518,7 @@
   },
   "1746854248667": {
    "prom_id": 3181574699,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "NIKE AIR JORDAN 1 x TRAVIS SCOTT | BUTTER CREAM / PINK (1)",
    "source_name_ru": "NIKE AIR JORDAN 1 x TRAVIS SCOTT | BUTTER CREAM / PINK (1)",
@@ -591532,7 +591532,7 @@
   },
   "1746855248667": {
    "prom_id": 3181574700,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "NIKE AIR JORDAN 1 x TRAVIS SCOTT | BUTTER CREAM / PINK (1)",
    "source_name_ru": "NIKE AIR JORDAN 1 x TRAVIS SCOTT | BUTTER CREAM / PINK (1)",
@@ -591546,7 +591546,7 @@
   },
   "1746856248667": {
    "prom_id": 3181574701,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "NIKE AIR JORDAN 1 x TRAVIS SCOTT | BUTTER CREAM / PINK (1)",
    "source_name_ru": "NIKE AIR JORDAN 1 x TRAVIS SCOTT | BUTTER CREAM / PINK (1)",
@@ -593254,7 +593254,7 @@
   },
   "1316005192336": {
    "prom_id": 2798787252,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "AIR JORDAN RETRO 1 | x A MA MANIÈRE « CRACKED SKIN » premium (3)",
    "source_name_ru": "AIR JORDAN RETRO 1 | x A MA MANIÈRE « CRACKED SKIN » premium (3)",
@@ -593268,7 +593268,7 @@
   },
   "1316006192336": {
    "prom_id": 2798787253,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "AIR JORDAN RETRO 1 | x A MA MANIÈRE « CRACKED SKIN » premium (3)",
    "source_name_ru": "AIR JORDAN RETRO 1 | x A MA MANIÈRE « CRACKED SKIN » premium (3)",
@@ -593282,7 +593282,7 @@
   },
   "1316007192336": {
    "prom_id": 2798787254,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "AIR JORDAN RETRO 1 | x A MA MANIÈRE « CRACKED SKIN » premium (3)",
    "source_name_ru": "AIR JORDAN RETRO 1 | x A MA MANIÈRE « CRACKED SKIN » premium (3)",
@@ -593310,7 +593310,7 @@
   },
   "1316009192336": {
    "prom_id": 2798787256,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "AIR JORDAN RETRO 1 | x A MA MANIÈRE « CRACKED SKIN » premium (3)",
    "source_name_ru": "AIR JORDAN RETRO 1 | x A MA MANIÈRE « CRACKED SKIN » premium (3)",
@@ -593324,7 +593324,7 @@
   },
   "1316011192336": {
    "prom_id": 2798787257,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "AIR JORDAN RETRO 1 | x A MA MANIÈRE « CRACKED SKIN » premium (3)",
    "source_name_ru": "AIR JORDAN RETRO 1 | x A MA MANIÈRE « CRACKED SKIN » premium (3)",
@@ -593338,7 +593338,7 @@
   },
   "1316012192336": {
    "prom_id": 2798787258,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "AIR JORDAN RETRO 1 | x A MA MANIÈRE « CRACKED SKIN » premium (3)",
    "source_name_ru": "AIR JORDAN RETRO 1 | x A MA MANIÈRE « CRACKED SKIN » premium (3)",
@@ -606806,7 +606806,7 @@
   },
   "832652119127": {
    "prom_id": 2744678872,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020",
    "source_name_ru": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020 41",
@@ -606820,7 +606820,7 @@
   },
   "832653119127": {
    "prom_id": 2744678873,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020",
    "source_name_ru": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020",
@@ -606834,7 +606834,7 @@
   },
   "832654119127": {
    "prom_id": 2744678874,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020",
    "source_name_ru": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020",
@@ -606848,7 +606848,7 @@
   },
   "832655119127": {
    "prom_id": 2744678875,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020",
    "source_name_ru": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020",
@@ -609956,7 +609956,7 @@
   },
   "1137964166461": {
    "prom_id": 2744577856,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Grey",
    "source_name_ru": "Balenciaga 3XL Sandals Grey",
@@ -612686,7 +612686,7 @@
   },
   "17349917451": {
    "prom_id": 2744478317,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Chanel Dad Sandals Grey Premium",
    "source_name_ru": "Chanel Dad Sandals Grey Premium 36",
@@ -612756,7 +612756,7 @@
   },
   "16421816399": {
    "prom_id": 2744478312,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Chanel Sandals Beige",
    "source_name_ru": "Chanel Sandals Beige 36",
@@ -612770,7 +612770,7 @@
   },
   "16421916399": {
    "prom_id": 2744478313,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Chanel Sandals Beige",
    "source_name_ru": "Chanel Sandals Beige",
@@ -612784,7 +612784,7 @@
   },
   "16422016399": {
    "prom_id": 2744478314,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Chanel Sandals Beige",
    "source_name_ru": "Chanel Sandals Beige",
@@ -615612,7 +615612,7 @@
   },
   "1217290178167": {
    "prom_id": 3143325253,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "GC Canvas Sandals",
    "source_name_ru": "GC Canvas Sandals 36",
@@ -615626,7 +615626,7 @@
   },
   "1217291178167": {
    "prom_id": 3143325254,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "GC Canvas Sandals",
    "source_name_ru": "GC Canvas Sandals",
@@ -615640,7 +615640,7 @@
   },
   "1217292178167": {
    "prom_id": 3143325255,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "GC Canvas Sandals",
    "source_name_ru": "GC Canvas Sandals",
@@ -615654,7 +615654,7 @@
   },
   "1217293178167": {
    "prom_id": 3143325256,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "GC Canvas Sandals",
    "source_name_ru": "GC Canvas Sandals",
@@ -615668,7 +615668,7 @@
   },
   "1217294178167": {
    "prom_id": 3143325257,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "GC Canvas Sandals",
    "source_name_ru": "GC Canvas Sandals",
@@ -615920,7 +615920,7 @@
   },
   "1204352176254": {
    "prom_id": 3184765891,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Black Jeans",
    "source_name_ru": "Dior Sandals Black Jeans 36",
@@ -615934,7 +615934,7 @@
   },
   "1204353176254": {
    "prom_id": 3184765892,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Black Jeans",
    "source_name_ru": "Dior Sandals Black Jeans",
@@ -615948,7 +615948,7 @@
   },
   "1204354176254": {
    "prom_id": 3184765893,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Black Jeans",
    "source_name_ru": "Dior Sandals Black Jeans",
@@ -615962,7 +615962,7 @@
   },
   "1204355176254": {
    "prom_id": 3184765894,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Black Jeans",
    "source_name_ru": "Dior Sandals Black Jeans",
@@ -615976,7 +615976,7 @@
   },
   "1204356176254": {
    "prom_id": 3184765895,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Black Jeans",
    "source_name_ru": "Dior Sandals Black Jeans",
@@ -620974,7 +620974,7 @@
   },
   "699123100315": {
    "prom_id": 2799997490,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "💎 Louis Vuitton CarryAll PM Bicolor Monogram Empreinte Leather Beige/Gold",
    "source_name_ru": "💎 Louis Vuitton CarryAll PM Bicolor Monogram Empreinte Leather Beige 34 х 25 х 15 см",
@@ -622682,7 +622682,7 @@
   },
   "838878119929": {
    "prom_id": 2744504987,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Miu Miu Slippers Black",
    "source_name_ru": "Miu Miu Slippers Black",
@@ -649898,7 +649898,7 @@
   },
   "1075191156886": {
    "prom_id": 2744736484,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "2139 New Balance CRV Mule v2",
    "source_name_ru": "2139 New Balance CRV Mule v2",
@@ -758902,7 +758902,7 @@
   },
   "1644070234790": {
    "prom_id": 3085860901,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Футболка Salomon Expand — Жовта",
    "source_name_ru": "Платье Salomon Expand",
@@ -765860,7 +765860,7 @@
   },
   "1045780152628": {
    "prom_id": 3044035444,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Bape (Оверсайз)",
    "source_name_ru": "Bape (Оверсайз)",
@@ -765874,7 +765874,7 @@
   },
   "1045781152628": {
    "prom_id": 3044035445,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Bape (Оверсайз)",
    "source_name_ru": "Bape (Оверсайз)",
@@ -765888,7 +765888,7 @@
   },
   "1045782152628": {
    "prom_id": 3044035446,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Bape (Оверсайз)",
    "source_name_ru": "Bape (Оверсайз)",
@@ -765916,7 +765916,7 @@
   },
   "1045785152629": {
    "prom_id": 3044035440,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Bape(Оверсайз)",
    "source_name_ru": "Bape(Оверсайз)",
@@ -765930,7 +765930,7 @@
   },
   "1045786152629": {
    "prom_id": 3044035441,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Bape(Оверсайз)",
    "source_name_ru": "Bape(Оверсайз)",
@@ -765944,7 +765944,7 @@
   },
   "1045787152629": {
    "prom_id": 3044035442,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Bape(Оверсайз)",
    "source_name_ru": "Bape(Оверсайз)",
@@ -780938,7 +780938,7 @@
   },
   "1045750152624": {
    "prom_id": 3044035449,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Mastermind(Оверсайз)",
    "source_name_ru": "Mastermind (Оверсайз) M XXL",
@@ -780966,7 +780966,7 @@
   },
   "1045708152616": {
    "prom_id": 3044035456,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Mastermind(Оверсайз)",
    "source_name_ru": "Mastermind (Оверсайз) XXL",
@@ -780994,7 +780994,7 @@
   },
   "1045739152622": {
    "prom_id": 3044035454,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Mastermind(Оверсайз)",
    "source_name_ru": "Mastermind(Оверсайз) L XL",
@@ -842090,7 +842090,7 @@
   },
   "1705243243856": {
    "prom_id": 3155586157,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Чохол iPhone Camo Blue",
    "source_name_ru": "Чехол iPhone Camo Blue",
@@ -842104,7 +842104,7 @@
   },
   "1705245243856": {
    "prom_id": 3155586158,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Чохол iPhone Camo Blue",
    "source_name_ru": "Чехол iPhone Camo Blue",
@@ -842118,7 +842118,7 @@
   },
   "1705246243856": {
    "prom_id": 3155586159,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Чохол iPhone Camo Blue",
    "source_name_ru": "Чехол iPhone Camo Blue",
@@ -842132,7 +842132,7 @@
   },
   "1705247243856": {
    "prom_id": 3155586160,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Чохол iPhone Camo Blue",
    "source_name_ru": "Чехол iPhone Camo Blue",
@@ -842146,7 +842146,7 @@
   },
   "1705248243856": {
    "prom_id": 3155586161,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Чохол iPhone Camo Blue",
    "source_name_ru": "Чехол iPhone Camo Blue",
@@ -842160,7 +842160,7 @@
   },
   "1705249243856": {
    "prom_id": 3155586162,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Чохол iPhone Camo Blue",
    "source_name_ru": "Чехол iPhone Camo Blue",
@@ -842174,7 +842174,7 @@
   },
   "1705250243856": {
    "prom_id": 3155586163,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "Чохол iPhone Camo Blue",
    "source_name_ru": "Чехол iPhone Camo Blue",
@@ -852198,7 +852198,7 @@
   },
   "1369607199465": {
    "prom_id": 3306340657,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT PLATFORM MULES CHESTNUT premium",
    "source_name_ru": "BALENCIAGA ALASKA SOFT PLATFORM MULES CHESTNUT premium 41",
@@ -865722,7 +865722,7 @@
   },
   "995426144499": {
    "prom_id": 2746116800,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "rules_version": "names-v6",
    "model": "Nike Air Jordan 5 Retro Dj Khaled Peach",
    "source_name_ru": "Nike Air Jordan 5 Retro Dj Khaled Peach 39",
@@ -870475,6 +870475,356 @@
    "source_name_uk": null,
    "name_ru": "Nike Air Max 95 Sneakerboot Black — мужские ботинки черные",
    "name_uk": "Nike Air Max 95 Sneakerboot Black — чоловічі черевики чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1434809207931": {
+   "prom_id": 3278673081,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Air Jordan Retro 13 Triple Black",
+   "source_name_ru": "Air Jordan Retro 13 Triple Black 45 42",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan Retro 13 Triple Black — мужские кроссовки черные",
+   "name_uk": "Air Jordan Retro 13 Triple Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1574196225430": {
+   "prom_id": 3011403340,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 chocolate brown v2",
+   "source_name_ru": "New Balance 9060 chocolate brown v2 38",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Chocolate Brown v2 — женские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Chocolate Brown v2 — жіночі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1788001253876": {
+   "prom_id": 3306386250,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Fur",
+   "source_name_ru": "New Balance 9060 | Fur",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Fur — зимние мужские кроссовки с мехом",
+   "name_uk": "New Balance 9060 Fur — зимові чоловічі кросівки з хутром",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1759982250279": {
+   "prom_id": 3195782513,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Freehiker SL GTX All Black",
+   "source_name_ru": "Adidas Terrex Freehiker SL GTX All Black 41",
+   "source_name_uk": null,
+   "name_ru": "Adidas Terrex Freehiker SL GTX All Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Adidas Terrex Freehiker SL GTX All Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1406862204422": {
+   "prom_id": 2860393935,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 13 Retro-- Flint \"Blue\"",
+   "source_name_ru": "Nike Air Jordan 13 Retro-- Flint \"Blue\"",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 13 Retro-- Flint Blue — мужские кроссовки синие",
+   "name_uk": "Air Jordan 13 Retro-- Flint Blue — чоловічі кросівки сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1406864204422": {
+   "prom_id": 2860393937,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 13 Retro-- Flint \"Blue\"",
+   "source_name_ru": "Nike Air Jordan 13 Retro-- Flint \"Blue\" 44",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 13 Retro-- Flint Blue — мужские кроссовки синие",
+   "name_uk": "Air Jordan 13 Retro-- Flint Blue — чоловічі кросівки сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1406863204422": {
+   "prom_id": 2860393936,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 13 Retro-- Flint \"Blue\"",
+   "source_name_ru": "Nike Air Jordan 13 Retro-- Flint \"Blue\"",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 13 Retro-- Flint Blue — мужские кроссовки синие",
+   "name_uk": "Air Jordan 13 Retro-- Flint Blue — чоловічі кросівки сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1447555209542": {
+   "prom_id": 3284035375,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax White Black",
+   "source_name_ru": "Asics Gel-Pickax White Black 40",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax White Black — мужские кроссовки бело-черные",
+   "name_uk": "Asics Gel-Pickax White Black — чоловічі кросівки біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1001903145893": {
+   "prom_id": 2798930055,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Columbia Boot ❄️ Fur ❄️ • Black •",
+   "source_name_ru": "Columbia Boot ❄️ Fur ❄️ • Black • 41",
+   "source_name_uk": null,
+   "name_ru": "Columbia Boot Fur Black — зимние мужские ботинки с мехом черные",
+   "name_uk": "Columbia Boot Fur Black — зимові чоловічі черевики з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1839610260597": {
+   "prom_id": 3287297018,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Cordura Termo",
+   "source_name_ru": "New Balance 530 Cordura Termo 41 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 530 Cordura — зимние мужские кроссовки термо",
+   "name_uk": "New Balance 530 Cordura — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1839613260597": {
+   "prom_id": 3287297021,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Cordura Termo",
+   "source_name_ru": "New Balance 530 Cordura Termo 41 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 530 Cordura — зимние мужские кроссовки термо",
+   "name_uk": "New Balance 530 Cordura — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1839608260597": {
+   "prom_id": 3287297016,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "New Balance 530 Cordura Termo",
+   "source_name_ru": "New Balance 530 Cordura Termo 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 530 Cordura — зимние мужские кроссовки термо",
+   "name_uk": "New Balance 530 Cordura — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "995553144510": {
+   "prom_id": 2798929891,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "New Balance 740 ❄️ Fur ❄️ • Black •",
+   "source_name_ru": "New Balance 740 ❄️ Fur ❄️ • Black • 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 740 Fur Black — зимние мужские кроссовки с мехом черные",
+   "name_uk": "New Balance 740 Fur Black — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "995558144510": {
+   "prom_id": 2798929894,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "New Balance 740 ❄️ Fur ❄️ • Black •",
+   "source_name_ru": "New Balance 740 ❄️ Fur ❄️ • Black • 41 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 740 Fur Black — зимние мужские кроссовки с мехом черные",
+   "name_uk": "New Balance 740 Fur Black — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1761767250510": {
+   "prom_id": 3198718303,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "New Balance 740 Graphite Black Termo",
+   "source_name_ru": "New Balance 740 Graphite Black Termo 41 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 740 Graphite Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 740 Graphite Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1820503258054": {
+   "prom_id": 3263259342,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Gore-Tex",
+   "source_name_ru": "New Balance 9060 | Gore-Tex 39",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Gore-Tex — зимние женские кроссовки водонепроницаемые термо",
+   "name_uk": "New Balance 9060 Gore-Tex — зимові жіночі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084371158384": {
+   "prom_id": 3319913430,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "9060 Pink Overdye",
+   "source_name_ru": "9060 Pink Overdye",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pink Overdye — женские кроссовки розовые",
+   "name_uk": "New Balance 9060 Pink Overdye — жіночі кросівки рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084372158384": {
+   "prom_id": 3319913431,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "9060 Pink Overdye",
+   "source_name_ru": "9060 Pink Overdye",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pink Overdye — женские кроссовки розовые",
+   "name_uk": "New Balance 9060 Pink Overdye — жіночі кросівки рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084373158384": {
+   "prom_id": 3319913432,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "9060 Pink Overdye",
+   "source_name_ru": "9060 Pink Overdye",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pink Overdye — женские кроссовки розовые",
+   "name_uk": "New Balance 9060 Pink Overdye — жіночі кросівки рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084374158384": {
+   "prom_id": 3319913433,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "9060 Pink Overdye",
+   "source_name_ru": "9060 Pink Overdye",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pink Overdye — женские кроссовки розовые",
+   "name_uk": "New Balance 9060 Pink Overdye — жіночі кросівки рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "718214103152": {
+   "prom_id": 3319913434,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "9060 “Total Black”",
+   "source_name_ru": "9060 “Total Black”",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "718218103152": {
+   "prom_id": 3319913435,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "9060 “Total Black”",
+   "source_name_ru": "9060 “Total Black”",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "718219103152": {
+   "prom_id": 3319913436,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "9060 “Total Black”",
+   "source_name_ru": "9060 “Total Black”",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1405284204224": {
+   "prom_id": 2860433009,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "Nike Jordan 5 Retro Off-White Muslin",
+   "source_name_ru": "Nike Jordan 5 Retro Off-White Muslin 43 41",
+   "source_name_uk": null,
+   "name_ru": "Nike Jordan 5 Retro Off-White Muslin — мужские кроссовки белые",
+   "name_uk": "Nike Jordan 5 Retro Off-White Muslin — чоловічі кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1001874145889": {
+   "prom_id": 2744609655,
+   "date": "2026-12-17",
+   "rules_version": "names-v6",
+   "model": "UGG lowmel chestnut",
+   "source_name_ru": "UGG lowmel chestnut 37",
+   "source_name_uk": null,
+   "name_ru": "UGG Lowmel Chestnut — женские угги рыжие",
+   "name_uk": "UGG Lowmel Chestnut — жіночі уггі руді",
    "fields": [
     "name_ru",
     "name_uk"
