@@ -26,6 +26,7 @@
 Запуск:  python filter_feeds.py            (потрібен лише Python 3.8+, без бібліотек)
          python filter_feeds.py --local f.xml   (перевірка на локальному файлі)
 """
+import content_gen
 import argparse
 import csv
 import datetime
@@ -323,6 +324,15 @@ def process(name: str, xml: str) -> bool:
     if share > MAX_REMOVED_SHARE:
         print(f"[{name}] ПОМИЛКА: вирізано понад {MAX_REMOVED_SHARE:.0%} — перевірте правила, старий файл залишено")
         return False
+
+    store = Path(name).parent.name
+    if base.startswith("easydrop"):
+        try:
+            out, n = content_gen.enrich(out, store)
+            if n:
+                print(f"[{name}] характеристики додано для {n} моделей")
+        except Exception as e:  # noqa: BLE001 — без характеристик фід усе одно публікується
+            print(f"::warning::[{name}] характеристики не додано: {e}")
 
     folder.mkdir(parents=True, exist_ok=True)
     tmp = folder / f"{base}.xml.tmp"

@@ -169,3 +169,61 @@ def build(name_uk, name_ru, supplier_desc, sizes):
               +
               "✔ Отправка Новой почтой по всей Украине.</p>")
     return {"params": params, "description_ua": "".join(ua), "description_ru": "".join(ru)}
+
+
+# ---------- Вбудовування у фід (filter_feeds.process) ----------
+ENRICH_STORES = {"vibewear"}       # магазини, у фід яких додаються характеристики
+DESC_IN_FEED = set()               # магазини, у фід яких додається ще й опис (якщо імпорт оновлює «Опис»)
+_ITEM = re.compile(r"<(item|offer)\b[^>]*>.*?</\1>", re.S)
+
+
+def _journal(store):
+    import json
+    from pathlib import Path
+    p = Path(f"optimized_{store}.json")
+    return json.loads(p.read_text(encoding="utf-8"))["items"] if p.exists() else {}
+
+
+def enrich(xml, store):
+    """Додає <param> (і за потреби опис) у товари фіду магазину. Повертає (xml, скільки моделей доповнено)."""
+    if store not in ENRICH_STORES:
+        return xml, 0
+    journal = _journal(store)
+    groups = {}
+    for m in _ITEM.finditer(xml):
+        it = m.group(0)
+        iid = re.search(r'\bid="([^"]+)"', it)
+        g = re.search(r'group_id="([^"]+)"', it)
+        key = g.group(1) if g else (iid.group(1) if iid else "")
+        d = groups.setdefault(key, {"ids": [], "sizes": [], "desc": ""})
+        if iid:
+            d["ids"].append(iid.group(1))
+        d["sizes"] += re.findall(r'<param name="Розмір"[^>]*>([^<]*)<', it)
+        if not d["desc"]:
+            dm = re.search(r"<description>(.*?)</description>", it, re.S)
+            d["desc"] = html.unescape(dm.group(1)) if dm else ""
+    built = {}
+    for key, d in groups.items():
+        j = next((journal[i] for i in d["ids"] if i in journal), None)
+        if j and j.get("name_uk") and j.get("name_ru"):
+            r = build(j["name_uk"], j["name_ru"], d["desc"], d["sizes"])
+            if r:
+                built[key] = r
+
+    def repl(m):
+        it = m.group(0)
+        iid = re.search(r'\bid="([^"]+)"', it)
+        g = re.search(r'group_id="([^"]+)"', it)
+        r = built.get(g.group(1) if g else (iid.group(1) if iid else ""))
+        if not r:
+            return it
+        have = set(re.findall(r'<param name="([^"]+)"', it))
+        add = "".join(f'<param name="{html.escape(k)}">{html.escape(v)}</param>\n' for k, v in r["params"] if k not in have)
+        if store in DESC_IN_FEED:
+            it = re.sub(r"<description>.*?</description>", "", it, flags=re.S)
+            add += (f"<description>{html.escape(r['description_ru'])}</description>\n"
+                    f"<description_ua>{html.escape(r['description_ua'])}</description_ua>\n")
+        tag = m.group(1)
+        return it[: -len(f"</{tag}>")] + add + f"</{tag}>"
+
+    return _ITEM.sub(repl, xml), len(built)
