@@ -172568,7 +172568,7 @@
   },
   "740970106311": {
    "prom_id": 3184765897,
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black”",
@@ -172582,7 +172582,7 @@
   },
   "740971106311": {
    "prom_id": 3135680502,
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black” 38",
@@ -172596,7 +172596,7 @@
   },
   "740972106311": {
    "prom_id": 3184765898,
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black”",
@@ -172610,7 +172610,7 @@
   },
   "740973106311": {
    "prom_id": 3184765899,
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black”",
@@ -316054,7 +316054,7 @@
   },
   "1595530228391": {
    "prom_id": 3031548743,
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Black",
    "source_name_ru": "Balenciaga 3XL Sandals Black 39",
@@ -322158,7 +322158,7 @@
   },
   "753145108181": {
    "prom_id": 2744502920,
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "rules_version": "ai-v1",
    "model": "Dior Slippers “Premium Blue”",
    "source_name_ru": "Dior Slippers “Premium Blue” 36",
@@ -839555,8 +839555,8 @@
    ]
   },
   "1803456255934": {
-   "prom_id": 3240673367,
-   "date": "2026-12-06",
+   "prom_id": 3322687831,
+   "date": "2026-12-18",
    "rules_version": "ai-v1",
    "model": "Чорні кросівки з водовідштовхувальною поверхнею",
    "source_name_ru": "Черные кроссовки с водоотталкивающей поверхностью 41 42",
@@ -873961,6 +873961,776 @@
    "source_name_uk": null,
    "name_ru": "UGG Tasman Platform Beige — женские угги бежевые",
    "name_uk": "UGG Tasman Platform Beige — жіночі уггі бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867716264437": {
+   "prom_id": 3322827612,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Pink",
+   "source_name_ru": "Adidas Superstar White Pink",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar White Pink — унисекс кроссовки бело-розовые",
+   "name_uk": "Adidas Superstar White Pink — унісекс кросівки біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867717264437": {
+   "prom_id": 3322827613,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Pink",
+   "source_name_ru": "Adidas Superstar White Pink 39",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar White Pink — унисекс кроссовки бело-розовые",
+   "name_uk": "Adidas Superstar White Pink — унісекс кросівки біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867718264437": {
+   "prom_id": 3322827614,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Pink",
+   "source_name_ru": "Adidas Superstar White Pink 40",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar White Pink — унисекс кроссовки бело-розовые",
+   "name_uk": "Adidas Superstar White Pink — унісекс кросівки біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867719264437": {
+   "prom_id": 3322827615,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Pink",
+   "source_name_ru": "Adidas Superstar White Pink 41",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar White Pink — унисекс кроссовки бело-розовые",
+   "name_uk": "Adidas Superstar White Pink — унісекс кросівки біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867950264463": {
+   "prom_id": 3322499520,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro Off Noir Gore-Tex",
+   "source_name_ru": "Nike Air Jordan 5 Retro Off Noir Gore-Tex",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro Off Noir Gore-Tex — мужские кроссовки водонепроницаемые",
+   "name_uk": "Air Jordan 5 Retro Off Noir Gore-Tex — чоловічі кросівки водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867951264463": {
+   "prom_id": 3322499521,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro Off Noir Gore-Tex",
+   "source_name_ru": "Nike Air Jordan 5 Retro Off Noir Gore-Tex 42",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro Off Noir Gore-Tex — мужские кроссовки водонепроницаемые",
+   "name_uk": "Air Jordan 5 Retro Off Noir Gore-Tex — чоловічі кросівки водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867952264463": {
+   "prom_id": 3322499522,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro Off Noir Gore-Tex",
+   "source_name_ru": "Nike Air Jordan 5 Retro Off Noir Gore-Tex 43",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro Off Noir Gore-Tex — мужские кроссовки водонепроницаемые",
+   "name_uk": "Air Jordan 5 Retro Off Noir Gore-Tex — чоловічі кросівки водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867953264463": {
+   "prom_id": 3322499523,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro Off Noir Gore-Tex",
+   "source_name_ru": "Nike Air Jordan 5 Retro Off Noir Gore-Tex 44",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro Off Noir Gore-Tex — мужские кроссовки водонепроницаемые",
+   "name_uk": "Air Jordan 5 Retro Off Noir Gore-Tex — чоловічі кросівки водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867954264463": {
+   "prom_id": 3322499524,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro Off Noir Gore-Tex",
+   "source_name_ru": "Nike Air Jordan 5 Retro Off Noir Gore-Tex 45",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro Off Noir Gore-Tex — мужские кроссовки водонепроницаемые",
+   "name_uk": "Air Jordan 5 Retro Off Noir Gore-Tex — чоловічі кросівки водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867928264461": {
+   "prom_id": 3322499515,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro X Off-White \"Muslin\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro X Off-White \"Muslin\"",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro X Off-White Muslin — мужские кроссовки белые",
+   "name_uk": "Air Jordan 5 Retro X Off-White Muslin — чоловічі кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867929264461": {
+   "prom_id": 3322499516,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro X Off-White \"Muslin\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro X Off-White \"Muslin\" 42",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro X Off-White Muslin — мужские кроссовки белые",
+   "name_uk": "Air Jordan 5 Retro X Off-White Muslin — чоловічі кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867930264461": {
+   "prom_id": 3322499517,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro X Off-White \"Muslin\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro X Off-White \"Muslin\" 43",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro X Off-White Muslin — мужские кроссовки белые",
+   "name_uk": "Air Jordan 5 Retro X Off-White Muslin — чоловічі кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867931264461": {
+   "prom_id": 3322499518,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro X Off-White \"Muslin\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro X Off-White \"Muslin\" 44",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro X Off-White Muslin — мужские кроссовки белые",
+   "name_uk": "Air Jordan 5 Retro X Off-White Muslin — чоловічі кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867932264461": {
+   "prom_id": 3322499519,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro X Off-White \"Muslin\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro X Off-White \"Muslin\" 45",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro X Off-White Muslin — мужские кроссовки белые",
+   "name_uk": "Air Jordan 5 Retro X Off-White Muslin — чоловічі кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1697562242830": {
+   "prom_id": 3322697105,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel 22 Handbag Black Quilted Calfskin with Silver Hardware",
+   "source_name_ru": "💎 Chanel 22 Handbag Black Quilted Calfskin with Silver Hardware",
+   "source_name_uk": null,
+   "name_ru": "Chanel 22 Handbag Black Quilted Calfskin With Silver Hardware — сумка",
+   "name_uk": "Chanel 22 Handbag Black Quilted Calfskin With Silver Hardware — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1697561242829": {
+   "prom_id": 3322697104,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel 22 Handbag Red Quilted Calfskin with Gold Hardware",
+   "source_name_ru": "💎 Chanel 22 Handbag Red Quilted Calfskin with Gold Hardware",
+   "source_name_uk": null,
+   "name_ru": "Chanel 22 Handbag Red Quilted Calfskin With Gold Hardware — сумка",
+   "name_uk": "Chanel 22 Handbag Red Quilted Calfskin With Gold Hardware — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1214086177657": {
+   "prom_id": 3322697091,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel 25C Lambskin Shoulder Bag Black/Gold",
+   "source_name_ru": "💎 Chanel 25C Lambskin Shoulder Bag Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Chanel 25C Lambskin Shoulder Bag Black Gold — сумка",
+   "name_uk": "Chanel 25C Lambskin Shoulder Bag Black Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1697559242827": {
+   "prom_id": 3322697103,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel 25S Maxi Tote Bag in Black/Gold",
+   "source_name_ru": "💎 Chanel 25S Maxi Tote Bag in Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Chanel 25S Maxi Tote Bag in Black Gold — сумка",
+   "name_uk": "Chanel 25S Maxi Tote Bag in Black Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1697558242826": {
+   "prom_id": 3322697102,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel 25S Maxi Tote Bag in Burgundy/Gold",
+   "source_name_ru": "💎 Chanel 25S Maxi Tote Bag in Burgundy/Gold",
+   "source_name_uk": null,
+   "name_ru": "Chanel 25S Maxi Tote Bag in Burgundy Gold — сумка",
+   "name_uk": "Chanel 25S Maxi Tote Bag in Burgundy Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1697556242824": {
+   "prom_id": 3322697101,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Caviar Quilted Wallet on Chain WOC Burgundy/Gold",
+   "source_name_ru": "💎 Chanel Caviar Quilted Wallet on Chain WOC Burgundy/Gold",
+   "source_name_uk": null,
+   "name_ru": "Chanel Caviar Quilted Wallet On Chain WOC Burgundy Gold — кошелек",
+   "name_uk": "Chanel Caviar Quilted Wallet On Chain WOC Burgundy Gold — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1014008147849": {
+   "prom_id": 3322697089,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Caviar Quilted Wallet on Chain WOC Burgundy/Silver",
+   "source_name_ru": "💎 Chanel Caviar Quilted Wallet on Chain WOC Burgundy/Silver",
+   "source_name_uk": null,
+   "name_ru": "Chanel Caviar Quilted Wallet On Chain WOC Burgundy Silver — кошелек",
+   "name_uk": "Chanel Caviar Quilted Wallet On Chain WOC Burgundy Silver — гаманець",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "738857105987": {
+   "prom_id": 3322697087,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Classic Burgundy Lambskin Pearl Crush Vanity Bag Gold",
+   "source_name_ru": "💎 Chanel Classic Burgundy Lambskin Pearl Crush Vanity Bag Gold",
+   "source_name_uk": null,
+   "name_ru": "Chanel Classic Burgundy Lambskin Pearl Crush Vanity Bag Gold — сумка",
+   "name_uk": "Chanel Classic Burgundy Lambskin Pearl Crush Vanity Bag Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "896164127868": {
+   "prom_id": 3322697088,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Classic Grey Lambskin Pearl Crush Vanity Bag Gold",
+   "source_name_ru": "💎 Chanel Classic Grey Lambskin Pearl Crush Vanity Bag Gold",
+   "source_name_uk": null,
+   "name_ru": "Chanel Classic Grey Lambskin Pearl Crush Vanity Bag Gold — сумка",
+   "name_uk": "Chanel Classic Grey Lambskin Pearl Crush Vanity Bag Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1693084241956": {
+   "prom_id": 3322697100,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Mini Flap Bag With Top Handle Grained Calfskin Black/Gold",
+   "source_name_ru": "💎 Chanel Mini Flap Bag With Top Handle Grained Calfskin Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Chanel Mini Flap Bag With Top Handle Grained Calfskin Black Gold — сумка",
+   "name_uk": "Chanel Mini Flap Bag With Top Handle Grained Calfskin Black Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1693072241954": {
+   "prom_id": 3322697099,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Mini Flap Bag With Top Handle Grained Calfskin Burgundy/Gold",
+   "source_name_ru": "💎 Chanel Mini Flap Bag With Top Handle Grained Calfskin Burgundy/Gold",
+   "source_name_uk": null,
+   "name_ru": "Chanel Mini Flap Bag With Top Handle Grained Calfskin Burgundy Gold — сумка",
+   "name_uk": "Chanel Mini Flap Bag With Top Handle Grained Calfskin Burgundy Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "896224127887": {
+   "prom_id": 3322697110,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach 1941 Swing Zip Bag Signature Canvas Ginger/Gold",
+   "source_name_ru": "💎 Coach 1941 Swing Zip Bag Signature Canvas Ginger/Gold",
+   "source_name_uk": null,
+   "name_ru": "Coach 1941 Swing Zip Bag Signature Canvas Ginger Gold — сумка",
+   "name_uk": "Coach 1941 Swing Zip Bag Signature Canvas Ginger Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1156267169716": {
+   "prom_id": 3322697112,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Juliet Shoulder Bag Blue Suede/Gold",
+   "source_name_ru": "💎 Coach Juliet Shoulder Bag Blue Suede/Gold",
+   "source_name_uk": null,
+   "name_ru": "Coach Juliet Shoulder Bag Blue Suede Gold — сумка",
+   "name_uk": "Coach Juliet Shoulder Bag Blue Suede Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1132869165673": {
+   "prom_id": 3322697111,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Juliet Shoulder Bag Brown/Gold (інша версія арт 99654)",
+   "source_name_ru": "💎 Coach Juliet Shoulder Bag Brown/Gold (другая версия арт 99654)",
+   "source_name_uk": null,
+   "name_ru": "Coach Juliet Shoulder Bag Brown Gold — сумка",
+   "name_uk": "Coach Juliet Shoulder Bag Brown Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "50949468519": {
+   "prom_id": 3322697108,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Leather Covered C Closure Puffy Tabby Shoulder Bag Black/Gold",
+   "source_name_ru": "💎 Coach Leather Covered C Closure Puffy Tabby Shoulder Bag Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Coach Leather Covered C Closure Puffy Tabby Shoulder Bag Black Gold — сумка",
+   "name_uk": "Coach Leather Covered C Closure Puffy Tabby Shoulder Bag Black Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "54731374388": {
+   "prom_id": 3322697109,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Reversible Signature City Tote Beige/Gold",
+   "source_name_ru": "💎 Coach Reversible Signature City Tote Beige/Gold",
+   "source_name_uk": null,
+   "name_ru": "Coach Reversible Signature City Tote Beige Gold — сумка",
+   "name_uk": "Coach Reversible Signature City Tote Beige Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1310295191497": {
+   "prom_id": 3322697114,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Tabby Shoulder Bag 20 Dark Brown/Silver",
+   "source_name_ru": "💎 Coach Tabby Shoulder Bag 20 Dark Brown/Silver",
+   "source_name_uk": null,
+   "name_ru": "Coach Tabby Shoulder Bag 20 Dark Brown Silver — сумка",
+   "name_uk": "Coach Tabby Shoulder Bag 20 Dark Brown Silver — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1310294191496": {
+   "prom_id": 3322697113,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Tabby Shoulder Bag 20 Gold/Black",
+   "source_name_ru": "💎 Coach Tabby Shoulder Bag 20 Gold/Black",
+   "source_name_uk": null,
+   "name_ru": "Coach Tabby Shoulder Bag 20 Gold Black — сумка",
+   "name_uk": "Coach Tabby Shoulder Bag 20 Gold Black — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867861264452": {
+   "prom_id": 3322717254,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867862264452": {
+   "prom_id": 3322717255,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867863264452": {
+   "prom_id": 3322717256,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867864264452": {
+   "prom_id": 3322717257,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867865264452": {
+   "prom_id": 3322717258,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867866264452": {
+   "prom_id": 3322717259,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867868264453": {
+   "prom_id": 3322717260,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867869264453": {
+   "prom_id": 3322717261,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867870264453": {
+   "prom_id": 3322717262,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867871264453": {
+   "prom_id": 3322717263,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867872264453": {
+   "prom_id": 3322717264,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867873264453": {
+   "prom_id": 3322717265,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867875264454": {
+   "prom_id": 3322717266,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867876264454": {
+   "prom_id": 3322717267,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867877264454": {
+   "prom_id": 3322717268,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867878264454": {
+   "prom_id": 3322717270,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867879264454": {
+   "prom_id": 3322717271,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867880264454": {
+   "prom_id": 3322717272,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — зимние мужские кроссовки термо",
+   "name_uk": "Lacoste Elite Active — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1808787256588": {
+   "prom_id": 3322539372,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo \"Low Grey Black\"",
+   "source_name_ru": "Nike Air More Uptempo \"Low Grey Black\"",
+   "source_name_uk": null,
+   "name_ru": "Nike Air More Uptempo Low Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "Nike Air More Uptempo Low Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1808788256588": {
+   "prom_id": 3322539373,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo \"Low Grey Black\"",
+   "source_name_ru": "Nike Air More Uptempo \"Low Grey Black\" 42",
+   "source_name_uk": null,
+   "name_ru": "Nike Air More Uptempo Low Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "Nike Air More Uptempo Low Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1808789256588": {
+   "prom_id": 3322539374,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo \"Low Grey Black\"",
+   "source_name_ru": "Nike Air More Uptempo \"Low Grey Black\" 43",
+   "source_name_uk": null,
+   "name_ru": "Nike Air More Uptempo Low Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "Nike Air More Uptempo Low Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1808790256588": {
+   "prom_id": 3322539375,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo \"Low Grey Black\"",
+   "source_name_ru": "Nike Air More Uptempo \"Low Grey Black\" 44",
+   "source_name_uk": null,
+   "name_ru": "Nike Air More Uptempo Low Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "Nike Air More Uptempo Low Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1808791256588": {
+   "prom_id": 3322539376,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo \"Low Grey Black\"",
+   "source_name_ru": "Nike Air More Uptempo \"Low Grey Black\" 45",
+   "source_name_uk": null,
+   "name_ru": "Nike Air More Uptempo Low Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "Nike Air More Uptempo Low Grey Black — чоловічі кросівки сіро-чорні",
    "fields": [
     "name_ru",
     "name_uk"
