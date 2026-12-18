@@ -136518,8 +136518,8 @@
   },
   "1839913260633": {
    "prom_id": 3287340187,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
    "model": "Moon Boot Icon Low Shearling",
    "source_name_ru": "Moon Boot Icon Low Shearling 35/38 39/41",
    "source_name_uk": null,
@@ -280941,9 +280941,9 @@
    ]
   },
   "1386560201924": {
-   "prom_id": 3219067938,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "prom_id": 3322628397,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
    "model": "UGG Lowmel Sneaker Chestnut",
    "source_name_ru": "UGG Lowmel Sneaker Chestnut 42 41",
    "source_name_uk": null,
@@ -426920,13 +426920,13 @@
   },
   "1348422196695": {
    "prom_id": 3147967352,
-   "date": "2026-12-07",
+   "date": "2026-12-18",
    "rules_version": "names-v6",
    "model": "2580 UGG Funkette",
    "source_name_ru": "2580 UGG Funkette 37",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Funkette",
-   "name_uk": "Уггі унісекс UGG Funkette",
+   "name_ru": "Угги женские UGG Funkette",
+   "name_uk": "Уггі жіночі UGG Funkette",
    "fields": [
     "name_ru",
     "name_uk"
@@ -525017,9 +525017,9 @@
    ]
   },
   "1458085210826": {
-   "prom_id": 3158652650,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "prom_id": 3322603228,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
    "model": "2866 Asics Gel-Pickax",
    "source_name_ru": "2866 Asics Gel-Pickax 42",
    "source_name_uk": null,
@@ -719645,9 +719645,9 @@
    ]
   },
   "1770460251628": {
-   "prom_id": 3205584393,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "prom_id": 3322525824,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
    "model": "Lowmel Sneaker Green  (хутро)",
    "source_name_ru": "Lowmel Sneaker Green  (хутро) 40",
    "source_name_uk": null,
@@ -828831,8 +828831,8 @@
    ]
   },
   "1803456255934": {
-   "prom_id": 3240675819,
-   "date": "2026-12-06",
+   "prom_id": 3322692958,
+   "date": "2026-12-18",
    "rules_version": "ai-v1",
    "model": "Чорні кросівки з водовідштовхувальною поверхнею",
    "source_name_ru": "Черные кроссовки с водоотталкивающей поверхностью 41 42",
@@ -880835,6 +880835,4150 @@
    "source_name_uk": null,
    "name_ru": "Угги мужские UGG Tasman Weather Hybrid",
    "name_uk": "Уггі чоловічі UGG Tasman Weather Hybrid",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458083210826": {
+   "prom_id": 3322603226,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2866 Asics Gel-Pickax",
+   "source_name_ru": "2866 Asics Gel-Pickax",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458084210826": {
+   "prom_id": 3322603227,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2866 Asics Gel-Pickax",
+   "source_name_ru": "2866 Asics Gel-Pickax 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458087210826": {
+   "prom_id": 3322603229,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2866 Asics Gel-Pickax",
+   "source_name_ru": "2866 Asics Gel-Pickax 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458088210826": {
+   "prom_id": 3322603230,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2866 Asics Gel-Pickax",
+   "source_name_ru": "2866 Asics Gel-Pickax 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1697556242824": {
+   "prom_id": 3322705892,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Caviar Quilted Wallet on Chain WOC Burgundy/Gold",
+   "source_name_ru": "💎 Chanel Caviar Quilted Wallet on Chain WOC Burgundy/Gold",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Chanel Caviar Quilted Wallet On Chain WOC Burgundy Gold",
+   "name_uk": "Гаманець Chanel Caviar Quilted Wallet On Chain WOC Burgundy Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1014008147849": {
+   "prom_id": 3322705880,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Caviar Quilted Wallet on Chain WOC Burgundy/Silver",
+   "source_name_ru": "💎 Chanel Caviar Quilted Wallet on Chain WOC Burgundy/Silver",
+   "source_name_uk": null,
+   "name_ru": "Кошелек Chanel Caviar Quilted Wallet On Chain WOC Burgundy Silver",
+   "name_uk": "Гаманець Chanel Caviar Quilted Wallet On Chain WOC Burgundy Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084371158384": {
+   "prom_id": 3322525172,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "9060 Pink Overdye",
+   "source_name_ru": "9060 Pink Overdye",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Pink Overdye розовые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Pink Overdye рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084372158384": {
+   "prom_id": 3322525173,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "9060 Pink Overdye",
+   "source_name_ru": "9060 Pink Overdye 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Pink Overdye розовые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Pink Overdye рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084373158384": {
+   "prom_id": 3322525174,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "9060 Pink Overdye",
+   "source_name_ru": "9060 Pink Overdye 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Pink Overdye розовые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Pink Overdye рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084374158384": {
+   "prom_id": 3322525175,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "9060 Pink Overdye",
+   "source_name_ru": "9060 Pink Overdye 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские New Balance 9060 Pink Overdye розовые",
+   "name_uk": "Кросівки жіночі New Balance 9060 Pink Overdye рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867716264437": {
+   "prom_id": 3322825471,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Pink",
+   "source_name_ru": "Adidas Superstar White Pink",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar White Pink бело-розовые",
+   "name_uk": "Кросівки унісекс Adidas Superstar White Pink біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867717264437": {
+   "prom_id": 3322825472,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Pink",
+   "source_name_ru": "Adidas Superstar White Pink 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar White Pink бело-розовые",
+   "name_uk": "Кросівки унісекс Adidas Superstar White Pink біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867718264437": {
+   "prom_id": 3322825473,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Pink",
+   "source_name_ru": "Adidas Superstar White Pink 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar White Pink бело-розовые",
+   "name_uk": "Кросівки унісекс Adidas Superstar White Pink біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867719264437": {
+   "prom_id": 3322825474,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar White Pink",
+   "source_name_ru": "Adidas Superstar White Pink 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Superstar White Pink бело-розовые",
+   "name_uk": "Кросівки унісекс Adidas Superstar White Pink біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865473264133": {
+   "prom_id": 3322568359,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3275 Adidas Vento XLG",
+   "source_name_ru": "3275 Adidas Vento XLG",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865474264133": {
+   "prom_id": 3322568360,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3275 Adidas Vento XLG",
+   "source_name_ru": "3275 Adidas Vento XLG 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865475264133": {
+   "prom_id": 3322568361,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3275 Adidas Vento XLG",
+   "source_name_ru": "3275 Adidas Vento XLG 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865476264133": {
+   "prom_id": 3322568362,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3275 Adidas Vento XLG",
+   "source_name_ru": "3275 Adidas Vento XLG 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865477264133": {
+   "prom_id": 3322568363,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3275 Adidas Vento XLG",
+   "source_name_ru": "3275 Adidas Vento XLG 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865478264133": {
+   "prom_id": 3322568364,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3275 Adidas Vento XLG",
+   "source_name_ru": "3275 Adidas Vento XLG 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865479264133": {
+   "prom_id": 3322568365,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3275 Adidas Vento XLG",
+   "source_name_ru": "3275 Adidas Vento XLG 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865480264133": {
+   "prom_id": 3322568366,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3275 Adidas Vento XLG",
+   "source_name_ru": "3275 Adidas Vento XLG 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865481264133": {
+   "prom_id": 3322568367,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3275 Adidas Vento XLG",
+   "source_name_ru": "3275 Adidas Vento XLG 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865482264133": {
+   "prom_id": 3322568368,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3275 Adidas Vento XLG",
+   "source_name_ru": "3275 Adidas Vento XLG 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865483264133": {
+   "prom_id": 3322568369,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3275 Adidas Vento XLG",
+   "source_name_ru": "3275 Adidas Vento XLG 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1368945199357": {
+   "prom_id": 3322568378,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2683 Adidas Vento XLG",
+   "source_name_ru": "2683 Adidas Vento XLG",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1368946199357": {
+   "prom_id": 3322568379,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2683 Adidas Vento XLG",
+   "source_name_ru": "2683 Adidas Vento XLG 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1368947199357": {
+   "prom_id": 3322568380,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2683 Adidas Vento XLG",
+   "source_name_ru": "2683 Adidas Vento XLG 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1368948199357": {
+   "prom_id": 3322568381,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2683 Adidas Vento XLG",
+   "source_name_ru": "2683 Adidas Vento XLG 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1368949199357": {
+   "prom_id": 3322568382,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2683 Adidas Vento XLG",
+   "source_name_ru": "2683 Adidas Vento XLG 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1368950199357": {
+   "prom_id": 3322568384,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2683 Adidas Vento XLG",
+   "source_name_ru": "2683 Adidas Vento XLG 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1368951199357": {
+   "prom_id": 3322568385,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2683 Adidas Vento XLG",
+   "source_name_ru": "2683 Adidas Vento XLG 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1368952199357": {
+   "prom_id": 3322568386,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2683 Adidas Vento XLG",
+   "source_name_ru": "2683 Adidas Vento XLG 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1368953199357": {
+   "prom_id": 3322568387,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2683 Adidas Vento XLG",
+   "source_name_ru": "2683 Adidas Vento XLG 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1368954199357": {
+   "prom_id": 3322568388,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2683 Adidas Vento XLG",
+   "source_name_ru": "2683 Adidas Vento XLG 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1651883235939": {
+   "prom_id": 3322568419,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3047 Adidas Vento XLG",
+   "source_name_ru": "3047 Adidas Vento XLG",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1651884235939": {
+   "prom_id": 3322568420,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3047 Adidas Vento XLG",
+   "source_name_ru": "3047 Adidas Vento XLG 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1651885235939": {
+   "prom_id": 3322568421,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3047 Adidas Vento XLG",
+   "source_name_ru": "3047 Adidas Vento XLG 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1651886235939": {
+   "prom_id": 3322568422,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3047 Adidas Vento XLG",
+   "source_name_ru": "3047 Adidas Vento XLG 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1651887235939": {
+   "prom_id": 3322568423,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3047 Adidas Vento XLG",
+   "source_name_ru": "3047 Adidas Vento XLG 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1651888235939": {
+   "prom_id": 3322568424,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3047 Adidas Vento XLG",
+   "source_name_ru": "3047 Adidas Vento XLG 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865440264130": {
+   "prom_id": 3322568425,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3272 Adidas Vento XLG",
+   "source_name_ru": "3272 Adidas Vento XLG",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865441264130": {
+   "prom_id": 3322568426,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3272 Adidas Vento XLG",
+   "source_name_ru": "3272 Adidas Vento XLG 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865442264130": {
+   "prom_id": 3322568427,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3272 Adidas Vento XLG",
+   "source_name_ru": "3272 Adidas Vento XLG 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865443264130": {
+   "prom_id": 3322568428,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3272 Adidas Vento XLG",
+   "source_name_ru": "3272 Adidas Vento XLG 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865444264130": {
+   "prom_id": 3322568429,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3272 Adidas Vento XLG",
+   "source_name_ru": "3272 Adidas Vento XLG 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865445264130": {
+   "prom_id": 3322568430,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3272 Adidas Vento XLG",
+   "source_name_ru": "3272 Adidas Vento XLG 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865451264131": {
+   "prom_id": 3322568431,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3273 Adidas Vento XLG",
+   "source_name_ru": "3273 Adidas Vento XLG",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865452264131": {
+   "prom_id": 3322568432,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3273 Adidas Vento XLG",
+   "source_name_ru": "3273 Adidas Vento XLG 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865453264131": {
+   "prom_id": 3322568433,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3273 Adidas Vento XLG",
+   "source_name_ru": "3273 Adidas Vento XLG 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865454264131": {
+   "prom_id": 3322568434,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3273 Adidas Vento XLG",
+   "source_name_ru": "3273 Adidas Vento XLG 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865455264131": {
+   "prom_id": 3322568435,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3273 Adidas Vento XLG",
+   "source_name_ru": "3273 Adidas Vento XLG 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865456264131": {
+   "prom_id": 3322568436,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3273 Adidas Vento XLG",
+   "source_name_ru": "3273 Adidas Vento XLG 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865462264132": {
+   "prom_id": 3322568437,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3274 Adidas Vento XLG",
+   "source_name_ru": "3274 Adidas Vento XLG",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865463264132": {
+   "prom_id": 3322568438,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3274 Adidas Vento XLG",
+   "source_name_ru": "3274 Adidas Vento XLG 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865464264132": {
+   "prom_id": 3322568439,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3274 Adidas Vento XLG",
+   "source_name_ru": "3274 Adidas Vento XLG 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865465264132": {
+   "prom_id": 3322568440,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3274 Adidas Vento XLG",
+   "source_name_ru": "3274 Adidas Vento XLG 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865466264132": {
+   "prom_id": 3322568441,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3274 Adidas Vento XLG",
+   "source_name_ru": "3274 Adidas Vento XLG 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865467264132": {
+   "prom_id": 3322568442,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3274 Adidas Vento XLG",
+   "source_name_ru": "3274 Adidas Vento XLG 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865484264134": {
+   "prom_id": 3322568443,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3276 Adidas Vento XLG",
+   "source_name_ru": "3276 Adidas Vento XLG",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865485264134": {
+   "prom_id": 3322568444,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3276 Adidas Vento XLG",
+   "source_name_ru": "3276 Adidas Vento XLG 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865486264134": {
+   "prom_id": 3322568445,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3276 Adidas Vento XLG",
+   "source_name_ru": "3276 Adidas Vento XLG 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865487264134": {
+   "prom_id": 3322568446,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3276 Adidas Vento XLG",
+   "source_name_ru": "3276 Adidas Vento XLG 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865488264134": {
+   "prom_id": 3322568447,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3276 Adidas Vento XLG",
+   "source_name_ru": "3276 Adidas Vento XLG 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865489264134": {
+   "prom_id": 3322568448,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3276 Adidas Vento XLG",
+   "source_name_ru": "3276 Adidas Vento XLG 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865506264136": {
+   "prom_id": 3322568455,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3278 Adidas Vento XLG",
+   "source_name_ru": "3278 Adidas Vento XLG",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865507264136": {
+   "prom_id": 3322568456,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3278 Adidas Vento XLG",
+   "source_name_ru": "3278 Adidas Vento XLG 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865508264136": {
+   "prom_id": 3322568457,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3278 Adidas Vento XLG",
+   "source_name_ru": "3278 Adidas Vento XLG 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865509264136": {
+   "prom_id": 3322568458,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3278 Adidas Vento XLG",
+   "source_name_ru": "3278 Adidas Vento XLG 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865510264136": {
+   "prom_id": 3322568459,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3278 Adidas Vento XLG",
+   "source_name_ru": "3278 Adidas Vento XLG 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865511264136": {
+   "prom_id": 3322568460,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3278 Adidas Vento XLG",
+   "source_name_ru": "3278 Adidas Vento XLG 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Vento XLG",
+   "name_uk": "Кросівки унісекс Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861374263548": {
+   "prom_id": 3322586168,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3264 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3264 Asics Gel-Nimbus 10.1",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки унісекс Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861375263548": {
+   "prom_id": 3322586169,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3264 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3264 Asics Gel-Nimbus 10.1 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки унісекс Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861376263548": {
+   "prom_id": 3322586170,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3264 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3264 Asics Gel-Nimbus 10.1 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки унісекс Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861377263548": {
+   "prom_id": 3322586171,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3264 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3264 Asics Gel-Nimbus 10.1 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки унісекс Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861378263548": {
+   "prom_id": 3322586172,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3264 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3264 Asics Gel-Nimbus 10.1 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки унісекс Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861379263548": {
+   "prom_id": 3322586173,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3264 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3264 Asics Gel-Nimbus 10.1 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки унісекс Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861380263548": {
+   "prom_id": 3322586174,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3264 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3264 Asics Gel-Nimbus 10.1 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки унісекс Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861381263548": {
+   "prom_id": 3322586176,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3264 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3264 Asics Gel-Nimbus 10.1 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки унісекс Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861382263548": {
+   "prom_id": 3322586177,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3264 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3264 Asics Gel-Nimbus 10.1 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки унісекс Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861383263548": {
+   "prom_id": 3322586178,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3264 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3264 Asics Gel-Nimbus 10.1 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки унісекс Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "718214103152": {
+   "prom_id": 3322525177,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "9060 “Total Black”",
+   "source_name_ru": "9060 “Total Black”",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Total Black черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Total Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "718218103152": {
+   "prom_id": 3322525178,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "9060 “Total Black”",
+   "source_name_ru": "9060 “Total Black” 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Total Black черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Total Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "718219103152": {
+   "prom_id": 3322525179,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "9060 “Total Black”",
+   "source_name_ru": "9060 “Total Black” 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060 Total Black черные",
+   "name_uk": "Кросівки унісекс New Balance 9060 Total Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "963561139534": {
+   "prom_id": 3322550094,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "1844 Nike Air Max Dn  White Safari",
+   "source_name_ru": "1844 Nike Air Max Dn  White Safari",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Air Max Dn White Safari белые",
+   "name_uk": "Кросівки унісекс Nike Air Max Dn White Safari білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "963562139534": {
+   "prom_id": 3322550095,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "1844 Nike Air Max Dn  White Safari",
+   "source_name_ru": "1844 Nike Air Max Dn  White Safari 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Air Max Dn White Safari белые",
+   "name_uk": "Кросівки унісекс Nike Air Max Dn White Safari білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "963563139534": {
+   "prom_id": 3322550096,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "1844 Nike Air Max Dn  White Safari",
+   "source_name_ru": "1844 Nike Air Max Dn  White Safari 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Air Max Dn White Safari белые",
+   "name_uk": "Кросівки унісекс Nike Air Max Dn White Safari білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "963564139534": {
+   "prom_id": 3322550097,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "1844 Nike Air Max Dn  White Safari",
+   "source_name_ru": "1844 Nike Air Max Dn  White Safari 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Air Max Dn White Safari белые",
+   "name_uk": "Кросівки унісекс Nike Air Max Dn White Safari білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "963565139534": {
+   "prom_id": 3322550098,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "1844 Nike Air Max Dn  White Safari",
+   "source_name_ru": "1844 Nike Air Max Dn  White Safari 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Air Max Dn White Safari белые",
+   "name_uk": "Кросівки унісекс Nike Air Max Dn White Safari білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "963566139534": {
+   "prom_id": 3322550099,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "1844 Nike Air Max Dn  White Safari",
+   "source_name_ru": "1844 Nike Air Max Dn  White Safari 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Air Max Dn White Safari белые",
+   "name_uk": "Кросівки унісекс Nike Air Max Dn White Safari білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1345840196365": {
+   "prom_id": 3322526474,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2570 Off-White \"Be Right Back\"",
+   "source_name_ru": "2570 Off-White \"Be Right Back\"",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back белые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1345841196365": {
+   "prom_id": 3322526475,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2570 Off-White \"Be Right Back\"",
+   "source_name_ru": "2570 Off-White \"Be Right Back\" 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back белые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1345842196365": {
+   "prom_id": 3322526476,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2570 Off-White \"Be Right Back\"",
+   "source_name_ru": "2570 Off-White \"Be Right Back\" 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back белые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1345843196365": {
+   "prom_id": 3322526477,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2570 Off-White \"Be Right Back\"",
+   "source_name_ru": "2570 Off-White \"Be Right Back\" 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back белые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1345844196365": {
+   "prom_id": 3322526478,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2570 Off-White \"Be Right Back\"",
+   "source_name_ru": "2570 Off-White \"Be Right Back\" 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back белые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1345845196365": {
+   "prom_id": 3322526479,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2570 Off-White \"Be Right Back\"",
+   "source_name_ru": "2570 Off-White \"Be Right Back\" 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back белые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1345846196365": {
+   "prom_id": 3322526480,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2570 Off-White \"Be Right Back\"",
+   "source_name_ru": "2570 Off-White \"Be Right Back\" 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back белые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1345847196365": {
+   "prom_id": 3322526481,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2570 Off-White \"Be Right Back\"",
+   "source_name_ru": "2570 Off-White \"Be Right Back\" 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back белые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1345848196365": {
+   "prom_id": 3322526482,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2570 Off-White \"Be Right Back\"",
+   "source_name_ru": "2570 Off-White \"Be Right Back\" 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back белые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1345849196365": {
+   "prom_id": 3322526483,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2570 Off-White \"Be Right Back\"",
+   "source_name_ru": "2570 Off-White \"Be Right Back\" 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back белые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865499264135": {
+   "prom_id": 3322568449,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3277 Adidas Vento XLG",
+   "source_name_ru": "3277 Adidas Vento XLG",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Vento XLG",
+   "name_uk": "Кросівки чоловічі Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865500264135": {
+   "prom_id": 3322568450,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3277 Adidas Vento XLG",
+   "source_name_ru": "3277 Adidas Vento XLG 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Vento XLG",
+   "name_uk": "Кросівки чоловічі Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865501264135": {
+   "prom_id": 3322568451,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3277 Adidas Vento XLG",
+   "source_name_ru": "3277 Adidas Vento XLG 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Vento XLG",
+   "name_uk": "Кросівки чоловічі Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865502264135": {
+   "prom_id": 3322568452,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3277 Adidas Vento XLG",
+   "source_name_ru": "3277 Adidas Vento XLG 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Vento XLG",
+   "name_uk": "Кросівки чоловічі Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865503264135": {
+   "prom_id": 3322568453,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3277 Adidas Vento XLG",
+   "source_name_ru": "3277 Adidas Vento XLG 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Vento XLG",
+   "name_uk": "Кросівки чоловічі Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1865504264135": {
+   "prom_id": 3322568454,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3277 Adidas Vento XLG",
+   "source_name_ru": "3277 Adidas Vento XLG 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas Vento XLG",
+   "name_uk": "Кросівки чоловічі Adidas Vento XLG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1089792159208": {
+   "prom_id": 3322577585,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro OG \"Black Metallic Reimagined\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro OG \"Black Metallic Reimagined\"",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro OG Black Metallic Reimagined черные",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro OG Black Metallic Reimagined чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1089793159208": {
+   "prom_id": 3147962057,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro OG \"Black Metallic Reimagined\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro OG \"Black Metallic Reimagined\" 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro OG Black Metallic Reimagined черные",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro OG Black Metallic Reimagined чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1089794159208": {
+   "prom_id": 3281571471,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro OG \"Black Metallic Reimagined\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro OG \"Black Metallic Reimagined\" 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro OG Black Metallic Reimagined черные",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro OG Black Metallic Reimagined чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1089795159208": {
+   "prom_id": 3281571472,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro OG \"Black Metallic Reimagined\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro OG \"Black Metallic Reimagined\" 43 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro OG Black Metallic Reimagined черные",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro OG Black Metallic Reimagined чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867950264463": {
+   "prom_id": 3322577580,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro Off Noir Gore-Tex",
+   "source_name_ru": "Nike Air Jordan 5 Retro Off Noir Gore-Tex",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro Off Noir Gore-Tex водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro Off Noir Gore-Tex водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867951264463": {
+   "prom_id": 3322577581,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro Off Noir Gore-Tex",
+   "source_name_ru": "Nike Air Jordan 5 Retro Off Noir Gore-Tex 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro Off Noir Gore-Tex водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro Off Noir Gore-Tex водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867952264463": {
+   "prom_id": 3322577582,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro Off Noir Gore-Tex",
+   "source_name_ru": "Nike Air Jordan 5 Retro Off Noir Gore-Tex 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro Off Noir Gore-Tex водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro Off Noir Gore-Tex водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867953264463": {
+   "prom_id": 3322577583,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro Off Noir Gore-Tex",
+   "source_name_ru": "Nike Air Jordan 5 Retro Off Noir Gore-Tex 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro Off Noir Gore-Tex водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro Off Noir Gore-Tex водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867954264463": {
+   "prom_id": 3322577584,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro Off Noir Gore-Tex",
+   "source_name_ru": "Nike Air Jordan 5 Retro Off Noir Gore-Tex 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro Off Noir Gore-Tex водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro Off Noir Gore-Tex водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867928264461": {
+   "prom_id": 3322577575,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro X Off-White \"Muslin\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro X Off-White \"Muslin\"",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro X Off-White Muslin белые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro X Off-White Muslin білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867929264461": {
+   "prom_id": 3322577576,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro X Off-White \"Muslin\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro X Off-White \"Muslin\" 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro X Off-White Muslin белые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro X Off-White Muslin білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867930264461": {
+   "prom_id": 3322577577,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro X Off-White \"Muslin\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro X Off-White \"Muslin\" 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro X Off-White Muslin белые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro X Off-White Muslin білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867931264461": {
+   "prom_id": 3322577578,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro X Off-White \"Muslin\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro X Off-White \"Muslin\" 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro X Off-White Muslin белые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro X Off-White Muslin білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867932264461": {
+   "prom_id": 3322577579,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro X Off-White \"Muslin\"",
+   "source_name_ru": "Nike Air Jordan 5 Retro X Off-White \"Muslin\" 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro X Off-White Muslin белые",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro X Off-White Muslin білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "998922145039": {
+   "prom_id": 3322525171,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "1939 Asics Gel-NYC",
+   "source_name_ru": "1939 Asics Gel-NYC",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-NYC",
+   "name_uk": "Кросівки чоловічі Asics Gel-NYC",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1365682198882": {
+   "prom_id": 3322586179,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2650 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2650 Asics Gel-Nimbus 10.1",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1365683198882": {
+   "prom_id": 3322586180,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2650 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2650 Asics Gel-Nimbus 10.1 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1365684198882": {
+   "prom_id": 3322586181,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2650 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2650 Asics Gel-Nimbus 10.1 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1365685198882": {
+   "prom_id": 3322586182,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2650 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2650 Asics Gel-Nimbus 10.1 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1365686198882": {
+   "prom_id": 3322586183,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2650 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2650 Asics Gel-Nimbus 10.1 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1365687198882": {
+   "prom_id": 3322586184,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2650 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2650 Asics Gel-Nimbus 10.1 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1365688198882": {
+   "prom_id": 3322586185,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2650 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2650 Asics Gel-Nimbus 10.1 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1372963199979": {
+   "prom_id": 3322586186,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2695 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2695 Asics Gel-Nimbus 10.1",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1372964199979": {
+   "prom_id": 3322586187,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2695 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2695 Asics Gel-Nimbus 10.1 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1372965199979": {
+   "prom_id": 3322586188,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2695 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2695 Asics Gel-Nimbus 10.1 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1372966199979": {
+   "prom_id": 3322586189,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2695 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2695 Asics Gel-Nimbus 10.1 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1372967199979": {
+   "prom_id": 3322586190,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2695 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2695 Asics Gel-Nimbus 10.1 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1372968199979": {
+   "prom_id": 3322586191,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2695 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2695 Asics Gel-Nimbus 10.1 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1372969199979": {
+   "prom_id": 3322586192,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2695 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2695 Asics Gel-Nimbus 10.1 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1373007199983": {
+   "prom_id": 3322586193,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2699 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2699 Asics Gel-Nimbus 10.1",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1373008199983": {
+   "prom_id": 3322586194,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2699 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2699 Asics Gel-Nimbus 10.1 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1373009199983": {
+   "prom_id": 3322586195,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2699 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2699 Asics Gel-Nimbus 10.1 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1373010199983": {
+   "prom_id": 3322586196,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2699 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2699 Asics Gel-Nimbus 10.1 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1373011199983": {
+   "prom_id": 3322586197,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2699 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2699 Asics Gel-Nimbus 10.1 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1373012199983": {
+   "prom_id": 3322586198,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2699 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2699 Asics Gel-Nimbus 10.1 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1373013199983": {
+   "prom_id": 3322586199,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2699 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "2699 Asics Gel-Nimbus 10.1 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861356263546": {
+   "prom_id": 3322586206,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3262 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3262 Asics Gel-Nimbus 10.1",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861357263546": {
+   "prom_id": 3322586207,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3262 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3262 Asics Gel-Nimbus 10.1 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861358263546": {
+   "prom_id": 3322586208,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3262 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3262 Asics Gel-Nimbus 10.1 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861359263546": {
+   "prom_id": 3322586209,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3262 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3262 Asics Gel-Nimbus 10.1 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861360263546": {
+   "prom_id": 3322586210,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3262 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3262 Asics Gel-Nimbus 10.1 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861361263546": {
+   "prom_id": 3322586211,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3262 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3262 Asics Gel-Nimbus 10.1 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861362263546": {
+   "prom_id": 3322586212,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3262 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3262 Asics Gel-Nimbus 10.1 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861367263547": {
+   "prom_id": 3322586213,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3263 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3263 Asics Gel-Nimbus 10.1",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861368263547": {
+   "prom_id": 3322586214,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3263 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3263 Asics Gel-Nimbus 10.1 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861369263547": {
+   "prom_id": 3322586215,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3263 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3263 Asics Gel-Nimbus 10.1 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861370263547": {
+   "prom_id": 3322586216,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3263 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3263 Asics Gel-Nimbus 10.1 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861371263547": {
+   "prom_id": 3322586217,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3263 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3263 Asics Gel-Nimbus 10.1 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861372263547": {
+   "prom_id": 3322586218,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3263 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3263 Asics Gel-Nimbus 10.1 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861373263547": {
+   "prom_id": 3322586219,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3263 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3263 Asics Gel-Nimbus 10.1 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861345263545": {
+   "prom_id": 3322586234,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3261 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3261 Asics Gel-Nimbus 10.1",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861346263545": {
+   "prom_id": 3322586235,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3261 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3261 Asics Gel-Nimbus 10.1 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861347263545": {
+   "prom_id": 3322586236,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3261 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3261 Asics Gel-Nimbus 10.1 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861348263545": {
+   "prom_id": 3322586237,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3261 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3261 Asics Gel-Nimbus 10.1 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861349263545": {
+   "prom_id": 3322586238,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3261 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3261 Asics Gel-Nimbus 10.1 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861350263545": {
+   "prom_id": 3322586239,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3261 Asics Gel-Nimbus 10.1",
+   "source_name_ru": "3261 Asics Gel-Nimbus 10.1 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Nimbus 10.1",
+   "name_uk": "Кросівки чоловічі Asics Gel-Nimbus 10.1",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458094210827": {
+   "prom_id": 3322603191,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2867 Asics Gel-Pickax",
+   "source_name_ru": "2867 Asics Gel-Pickax",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458095210827": {
+   "prom_id": 3322603192,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2867 Asics Gel-Pickax",
+   "source_name_ru": "2867 Asics Gel-Pickax 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458096210827": {
+   "prom_id": 3322603193,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2867 Asics Gel-Pickax",
+   "source_name_ru": "2867 Asics Gel-Pickax 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458097210827": {
+   "prom_id": 3322603194,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2867 Asics Gel-Pickax",
+   "source_name_ru": "2867 Asics Gel-Pickax 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458098210827": {
+   "prom_id": 3322603195,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2867 Asics Gel-Pickax",
+   "source_name_ru": "2867 Asics Gel-Pickax 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458099210827": {
+   "prom_id": 3322603196,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2867 Asics Gel-Pickax",
+   "source_name_ru": "2867 Asics Gel-Pickax 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1561628223717": {
+   "prom_id": 3322603197,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2965 Asics Gel-Pickax",
+   "source_name_ru": "2965 Asics Gel-Pickax",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1561629223717": {
+   "prom_id": 3322603198,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2965 Asics Gel-Pickax",
+   "source_name_ru": "2965 Asics Gel-Pickax 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1561630223717": {
+   "prom_id": 3322603199,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2965 Asics Gel-Pickax",
+   "source_name_ru": "2965 Asics Gel-Pickax 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1561631223717": {
+   "prom_id": 3322603200,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2965 Asics Gel-Pickax",
+   "source_name_ru": "2965 Asics Gel-Pickax 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1561632223717": {
+   "prom_id": 3322603201,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2965 Asics Gel-Pickax",
+   "source_name_ru": "2965 Asics Gel-Pickax 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1561633223717": {
+   "prom_id": 3322603202,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2965 Asics Gel-Pickax",
+   "source_name_ru": "2965 Asics Gel-Pickax 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861389263549": {
+   "prom_id": 3322603203,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3265 Asics Gel-Pickax",
+   "source_name_ru": "3265 Asics Gel-Pickax",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861390263549": {
+   "prom_id": 3322603204,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3265 Asics Gel-Pickax",
+   "source_name_ru": "3265 Asics Gel-Pickax 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861391263549": {
+   "prom_id": 3322603205,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3265 Asics Gel-Pickax",
+   "source_name_ru": "3265 Asics Gel-Pickax 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861392263549": {
+   "prom_id": 3322603206,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3265 Asics Gel-Pickax",
+   "source_name_ru": "3265 Asics Gel-Pickax 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861393263549": {
+   "prom_id": 3322603207,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3265 Asics Gel-Pickax",
+   "source_name_ru": "3265 Asics Gel-Pickax 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861394263549": {
+   "prom_id": 3322603208,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3265 Asics Gel-Pickax",
+   "source_name_ru": "3265 Asics Gel-Pickax 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861400263550": {
+   "prom_id": 3322603209,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3266 Asics Gel-Pickax",
+   "source_name_ru": "3266 Asics Gel-Pickax",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861401263550": {
+   "prom_id": 3322603210,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3266 Asics Gel-Pickax",
+   "source_name_ru": "3266 Asics Gel-Pickax 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861402263550": {
+   "prom_id": 3322603211,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3266 Asics Gel-Pickax",
+   "source_name_ru": "3266 Asics Gel-Pickax 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861403263550": {
+   "prom_id": 3322603212,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3266 Asics Gel-Pickax",
+   "source_name_ru": "3266 Asics Gel-Pickax 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861404263550": {
+   "prom_id": 3322603213,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3266 Asics Gel-Pickax",
+   "source_name_ru": "3266 Asics Gel-Pickax 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861405263550": {
+   "prom_id": 3322603214,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3266 Asics Gel-Pickax",
+   "source_name_ru": "3266 Asics Gel-Pickax 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861411263551": {
+   "prom_id": 3322603215,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3267 Asics Gel-Pickax",
+   "source_name_ru": "3267 Asics Gel-Pickax",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861412263551": {
+   "prom_id": 3322603216,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3267 Asics Gel-Pickax",
+   "source_name_ru": "3267 Asics Gel-Pickax 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861413263551": {
+   "prom_id": 3322603217,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3267 Asics Gel-Pickax",
+   "source_name_ru": "3267 Asics Gel-Pickax 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861414263551": {
+   "prom_id": 3322603218,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3267 Asics Gel-Pickax",
+   "source_name_ru": "3267 Asics Gel-Pickax 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861415263551": {
+   "prom_id": 3322603219,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3267 Asics Gel-Pickax",
+   "source_name_ru": "3267 Asics Gel-Pickax 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861416263551": {
+   "prom_id": 3322603220,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3267 Asics Gel-Pickax",
+   "source_name_ru": "3267 Asics Gel-Pickax 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458072210825": {
+   "prom_id": 3322603221,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2865 Asics Gel-Pickax",
+   "source_name_ru": "2865 Asics Gel-Pickax",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458073210825": {
+   "prom_id": 3322603222,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2865 Asics Gel-Pickax",
+   "source_name_ru": "2865 Asics Gel-Pickax 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458074210825": {
+   "prom_id": 3322603223,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2865 Asics Gel-Pickax",
+   "source_name_ru": "2865 Asics Gel-Pickax 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458076210825": {
+   "prom_id": 3322603224,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2865 Asics Gel-Pickax",
+   "source_name_ru": "2865 Asics Gel-Pickax 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1458077210825": {
+   "prom_id": 3322603225,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2865 Asics Gel-Pickax",
+   "source_name_ru": "2865 Asics Gel-Pickax 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1760428250340": {
+   "prom_id": 3322560393,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Hoka Kaha 2 Frost Moc GTX",
+   "source_name_ru": "Hoka Kaha 2 Frost Moc GTX",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Hoka Kaha 2 Frost Moc GTX водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Hoka Kaha 2 Frost Moc GTX водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867861264452": {
+   "prom_id": 3322747209,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867862264452": {
+   "prom_id": 3322747210,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867863264452": {
+   "prom_id": 3322747211,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867864264452": {
+   "prom_id": 3322747212,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867865264452": {
+   "prom_id": 3322747213,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867866264452": {
+   "prom_id": 3322747214,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867868264453": {
+   "prom_id": 3322747215,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867869264453": {
+   "prom_id": 3322747216,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867870264453": {
+   "prom_id": 3322747217,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867871264453": {
+   "prom_id": 3322747218,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867872264453": {
+   "prom_id": 3322747219,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867873264453": {
+   "prom_id": 3322747220,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867875264454": {
+   "prom_id": 3322747221,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867876264454": {
+   "prom_id": 3322747222,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867877264454": {
+   "prom_id": 3322747223,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867878264454": {
+   "prom_id": 3322747224,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867879264454": {
+   "prom_id": 3322747225,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867880264454": {
+   "prom_id": 3322747226,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active Термо",
+   "source_name_ru": "Lacoste Elite Active Термо 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Elite Active термо зимние",
+   "name_uk": "Кросівки чоловічі Lacoste Elite Active термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832479259714": {
+   "prom_id": 3322550100,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3259 Nike Air Max Dn",
+   "source_name_ru": "3259 Nike Air Max Dn",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832480259714": {
+   "prom_id": 3322550101,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3259 Nike Air Max Dn",
+   "source_name_ru": "3259 Nike Air Max Dn 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832481259714": {
+   "prom_id": 3322550102,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3259 Nike Air Max Dn",
+   "source_name_ru": "3259 Nike Air Max Dn 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832482259714": {
+   "prom_id": 3322550103,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3259 Nike Air Max Dn",
+   "source_name_ru": "3259 Nike Air Max Dn 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832483259714": {
+   "prom_id": 3322550104,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3259 Nike Air Max Dn",
+   "source_name_ru": "3259 Nike Air Max Dn 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832484259714": {
+   "prom_id": 3322550106,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3259 Nike Air Max Dn",
+   "source_name_ru": "3259 Nike Air Max Dn 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861455263555": {
+   "prom_id": 3322550693,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3271 Nike Air Max Dn",
+   "source_name_ru": "3271 Nike Air Max Dn",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861456263555": {
+   "prom_id": 3322550694,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3271 Nike Air Max Dn",
+   "source_name_ru": "3271 Nike Air Max Dn 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861457263555": {
+   "prom_id": 3322550695,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3271 Nike Air Max Dn",
+   "source_name_ru": "3271 Nike Air Max Dn 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861458263555": {
+   "prom_id": 3322550696,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3271 Nike Air Max Dn",
+   "source_name_ru": "3271 Nike Air Max Dn 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861459263555": {
+   "prom_id": 3322550697,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3271 Nike Air Max Dn",
+   "source_name_ru": "3271 Nike Air Max Dn 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861460263555": {
+   "prom_id": 3322550698,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3271 Nike Air Max Dn",
+   "source_name_ru": "3271 Nike Air Max Dn 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861422263552": {
+   "prom_id": 3322550107,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3268 Nike Air Max Dn Roam",
+   "source_name_ru": "3268 Nike Air Max Dn Roam",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861423263552": {
+   "prom_id": 3322550108,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3268 Nike Air Max Dn Roam",
+   "source_name_ru": "3268 Nike Air Max Dn Roam 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861424263552": {
+   "prom_id": 3322550109,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3268 Nike Air Max Dn Roam",
+   "source_name_ru": "3268 Nike Air Max Dn Roam 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861425263552": {
+   "prom_id": 3322550110,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3268 Nike Air Max Dn Roam",
+   "source_name_ru": "3268 Nike Air Max Dn Roam 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861426263552": {
+   "prom_id": 3322550679,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3268 Nike Air Max Dn Roam",
+   "source_name_ru": "3268 Nike Air Max Dn Roam 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861427263552": {
+   "prom_id": 3322550680,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3268 Nike Air Max Dn Roam",
+   "source_name_ru": "3268 Nike Air Max Dn Roam 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861433263553": {
+   "prom_id": 3322550681,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3269 Nike Air Max Dn Roam",
+   "source_name_ru": "3269 Nike Air Max Dn Roam",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861434263553": {
+   "prom_id": 3322550682,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3269 Nike Air Max Dn Roam",
+   "source_name_ru": "3269 Nike Air Max Dn Roam 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861435263553": {
+   "prom_id": 3322550683,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3269 Nike Air Max Dn Roam",
+   "source_name_ru": "3269 Nike Air Max Dn Roam 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861436263553": {
+   "prom_id": 3322550684,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3269 Nike Air Max Dn Roam",
+   "source_name_ru": "3269 Nike Air Max Dn Roam 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861437263553": {
+   "prom_id": 3322550685,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3269 Nike Air Max Dn Roam",
+   "source_name_ru": "3269 Nike Air Max Dn Roam 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861438263553": {
+   "prom_id": 3322550686,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3269 Nike Air Max Dn Roam",
+   "source_name_ru": "3269 Nike Air Max Dn Roam 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861444263554": {
+   "prom_id": 3322550687,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3270 Nike Air Max Dn Roam",
+   "source_name_ru": "3270 Nike Air Max Dn Roam",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861445263554": {
+   "prom_id": 3322550688,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3270 Nike Air Max Dn Roam",
+   "source_name_ru": "3270 Nike Air Max Dn Roam 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861446263554": {
+   "prom_id": 3322550689,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3270 Nike Air Max Dn Roam",
+   "source_name_ru": "3270 Nike Air Max Dn Roam 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861447263554": {
+   "prom_id": 3322550690,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3270 Nike Air Max Dn Roam",
+   "source_name_ru": "3270 Nike Air Max Dn Roam 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861448263554": {
+   "prom_id": 3322550691,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3270 Nike Air Max Dn Roam",
+   "source_name_ru": "3270 Nike Air Max Dn Roam 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1861449263554": {
+   "prom_id": 3322550692,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3270 Nike Air Max Dn Roam",
+   "source_name_ru": "3270 Nike Air Max Dn Roam 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max Dn Roam",
+   "name_uk": "Кросівки чоловічі Nike Air Max Dn Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1808787256588": {
+   "prom_id": 3322620635,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo \"Low Grey Black\"",
+   "source_name_ru": "Nike Air More Uptempo \"Low Grey Black\"",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air More Uptempo Low Grey Black серо-черные",
+   "name_uk": "Кросівки чоловічі Nike Air More Uptempo Low Grey Black сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1808788256588": {
+   "prom_id": 3322620636,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo \"Low Grey Black\"",
+   "source_name_ru": "Nike Air More Uptempo \"Low Grey Black\" 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air More Uptempo Low Grey Black серо-черные",
+   "name_uk": "Кросівки чоловічі Nike Air More Uptempo Low Grey Black сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1808789256588": {
+   "prom_id": 3322627758,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo \"Low Grey Black\"",
+   "source_name_ru": "Nike Air More Uptempo \"Low Grey Black\" 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air More Uptempo Low Grey Black серо-черные",
+   "name_uk": "Кросівки чоловічі Nike Air More Uptempo Low Grey Black сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1808790256588": {
+   "prom_id": 3322627759,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo \"Low Grey Black\"",
+   "source_name_ru": "Nike Air More Uptempo \"Low Grey Black\" 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air More Uptempo Low Grey Black серо-черные",
+   "name_uk": "Кросівки чоловічі Nike Air More Uptempo Low Grey Black сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1808791256588": {
+   "prom_id": 3322627760,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike Air More Uptempo \"Low Grey Black\"",
+   "source_name_ru": "Nike Air More Uptempo \"Low Grey Black\" 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air More Uptempo Low Grey Black серо-черные",
+   "name_uk": "Кросівки чоловічі Nike Air More Uptempo Low Grey Black сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832501259716": {
+   "prom_id": 3322559903,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3260 Salomon XT-4 Gore-Tex",
+   "source_name_ru": "3260 Salomon XT-4 Gore-Tex",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-4 Gore-Tex водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Salomon XT-4 Gore-Tex водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832502259716": {
+   "prom_id": 3322559904,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3260 Salomon XT-4 Gore-Tex",
+   "source_name_ru": "3260 Salomon XT-4 Gore-Tex 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-4 Gore-Tex водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Salomon XT-4 Gore-Tex водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832503259716": {
+   "prom_id": 3322559905,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3260 Salomon XT-4 Gore-Tex",
+   "source_name_ru": "3260 Salomon XT-4 Gore-Tex 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-4 Gore-Tex водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Salomon XT-4 Gore-Tex водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832504259716": {
+   "prom_id": 3322559906,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3260 Salomon XT-4 Gore-Tex",
+   "source_name_ru": "3260 Salomon XT-4 Gore-Tex 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-4 Gore-Tex водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Salomon XT-4 Gore-Tex водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832505259716": {
+   "prom_id": 3322559907,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3260 Salomon XT-4 Gore-Tex",
+   "source_name_ru": "3260 Salomon XT-4 Gore-Tex 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-4 Gore-Tex водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Salomon XT-4 Gore-Tex водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832506259716": {
+   "prom_id": 3322559908,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "3260 Salomon XT-4 Gore-Tex",
+   "source_name_ru": "3260 Salomon XT-4 Gore-Tex 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-4 Gore-Tex водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Salomon XT-4 Gore-Tex водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084707158420": {
+   "prom_id": 3322577192,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2154 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2154 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084708158420": {
+   "prom_id": 3322577193,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2154 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2154 Salomon XT-6 Soft Ground | Gore-Tex | Термо 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084709158420": {
+   "prom_id": 3322577194,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2154 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2154 Salomon XT-6 Soft Ground | Gore-Tex | Термо 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084710158420": {
+   "prom_id": 3322577195,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2154 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2154 Salomon XT-6 Soft Ground | Gore-Tex | Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084711158420": {
+   "prom_id": 3322577196,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2154 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2154 Salomon XT-6 Soft Ground | Gore-Tex | Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1084712158420": {
+   "prom_id": 3322577197,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2154 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2154 Salomon XT-6 Soft Ground | Gore-Tex | Термо 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1231310180113": {
+   "prom_id": 3322577198,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2410 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2410 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1231311180113": {
+   "prom_id": 3322577199,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2410 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2410 Salomon XT-6 Soft Ground | Gore-Tex | Термо 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1231312180113": {
+   "prom_id": 3322577200,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2410 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2410 Salomon XT-6 Soft Ground | Gore-Tex | Термо 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1231313180113": {
+   "prom_id": 3322577201,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2410 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2410 Salomon XT-6 Soft Ground | Gore-Tex | Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1231314180113": {
+   "prom_id": 3322577202,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2410 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2410 Salomon XT-6 Soft Ground | Gore-Tex | Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1231315180113": {
+   "prom_id": 3322577203,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2410 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2410 Salomon XT-6 Soft Ground | Gore-Tex | Термо 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1087580158821": {
+   "prom_id": 3322577204,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2176 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2176 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1087581158821": {
+   "prom_id": 3322577205,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2176 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2176 Salomon XT-6 Soft Ground | Gore-Tex | Термо 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1087582158821": {
+   "prom_id": 3322577206,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2176 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2176 Salomon XT-6 Soft Ground | Gore-Tex | Термо 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1087583158821": {
+   "prom_id": 3322577207,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "2176 Salomon XT-6 Soft Ground | Gore-Tex | Термо",
+   "source_name_ru": "2176 Salomon XT-6 Soft Ground | Gore-Tex | Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Soft Ground Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Soft Ground Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1697562242830": {
+   "prom_id": 3322705896,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel 22 Handbag Black Quilted Calfskin with Silver Hardware",
+   "source_name_ru": "💎 Chanel 22 Handbag Black Quilted Calfskin with Silver Hardware",
+   "source_name_uk": null,
+   "name_ru": "Сумка Chanel 22 Handbag Black Quilted Calfskin With Silver Hardware",
+   "name_uk": "Сумка Chanel 22 Handbag Black Quilted Calfskin With Silver Hardware",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1697561242829": {
+   "prom_id": 3322705895,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel 22 Handbag Red Quilted Calfskin with Gold Hardware",
+   "source_name_ru": "💎 Chanel 22 Handbag Red Quilted Calfskin with Gold Hardware",
+   "source_name_uk": null,
+   "name_ru": "Сумка Chanel 22 Handbag Red Quilted Calfskin With Gold Hardware",
+   "name_uk": "Сумка Chanel 22 Handbag Red Quilted Calfskin With Gold Hardware",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1214086177657": {
+   "prom_id": 3322705882,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel 25C Lambskin Shoulder Bag Black/Gold",
+   "source_name_ru": "💎 Chanel 25C Lambskin Shoulder Bag Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Chanel 25C Lambskin Shoulder Bag Black Gold",
+   "name_uk": "Сумка Chanel 25C Lambskin Shoulder Bag Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1697559242827": {
+   "prom_id": 3322705894,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel 25S Maxi Tote Bag in Black/Gold",
+   "source_name_ru": "💎 Chanel 25S Maxi Tote Bag in Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Chanel 25S Maxi Tote Bag in Black Gold",
+   "name_uk": "Сумка Chanel 25S Maxi Tote Bag in Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1697558242826": {
+   "prom_id": 3322705893,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel 25S Maxi Tote Bag in Burgundy/Gold",
+   "source_name_ru": "💎 Chanel 25S Maxi Tote Bag in Burgundy/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Chanel 25S Maxi Tote Bag in Burgundy Gold",
+   "name_uk": "Сумка Chanel 25S Maxi Tote Bag in Burgundy Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "738857105987": {
+   "prom_id": 3322705878,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Classic Burgundy Lambskin Pearl Crush Vanity Bag Gold",
+   "source_name_ru": "💎 Chanel Classic Burgundy Lambskin Pearl Crush Vanity Bag Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Chanel Classic Burgundy Lambskin Pearl Crush Vanity Bag Gold",
+   "name_uk": "Сумка Chanel Classic Burgundy Lambskin Pearl Crush Vanity Bag Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "896164127868": {
+   "prom_id": 3322705879,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Classic Grey Lambskin Pearl Crush Vanity Bag Gold",
+   "source_name_ru": "💎 Chanel Classic Grey Lambskin Pearl Crush Vanity Bag Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Chanel Classic Grey Lambskin Pearl Crush Vanity Bag Gold",
+   "name_uk": "Сумка Chanel Classic Grey Lambskin Pearl Crush Vanity Bag Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1693084241956": {
+   "prom_id": 3322705891,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Mini Flap Bag With Top Handle Grained Calfskin Black/Gold",
+   "source_name_ru": "💎 Chanel Mini Flap Bag With Top Handle Grained Calfskin Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Chanel Mini Flap Bag With Top Handle Grained Calfskin Black Gold",
+   "name_uk": "Сумка Chanel Mini Flap Bag With Top Handle Grained Calfskin Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1693072241954": {
+   "prom_id": 3322705890,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Chanel Mini Flap Bag With Top Handle Grained Calfskin Burgundy/Gold",
+   "source_name_ru": "💎 Chanel Mini Flap Bag With Top Handle Grained Calfskin Burgundy/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Chanel Mini Flap Bag With Top Handle Grained Calfskin Burgundy Gold",
+   "name_uk": "Сумка Chanel Mini Flap Bag With Top Handle Grained Calfskin Burgundy Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "896224127887": {
+   "prom_id": 3322705901,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach 1941 Swing Zip Bag Signature Canvas Ginger/Gold",
+   "source_name_ru": "💎 Coach 1941 Swing Zip Bag Signature Canvas Ginger/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Coach 1941 Swing Zip Bag Signature Canvas Ginger Gold",
+   "name_uk": "Сумка Coach 1941 Swing Zip Bag Signature Canvas Ginger Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1156267169716": {
+   "prom_id": 3322705903,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Juliet Shoulder Bag Blue Suede/Gold",
+   "source_name_ru": "💎 Coach Juliet Shoulder Bag Blue Suede/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Coach Juliet Shoulder Bag Blue Suede Gold",
+   "name_uk": "Сумка Coach Juliet Shoulder Bag Blue Suede Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1132869165673": {
+   "prom_id": 3322705902,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Juliet Shoulder Bag Brown/Gold (інша версія арт 99654)",
+   "source_name_ru": "💎 Coach Juliet Shoulder Bag Brown/Gold (другая версия арт 99654)",
+   "source_name_uk": null,
+   "name_ru": "Сумка Coach Juliet Shoulder Bag Brown Gold",
+   "name_uk": "Сумка Coach Juliet Shoulder Bag Brown Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "50949468519": {
+   "prom_id": 3322705899,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Leather Covered C Closure Puffy Tabby Shoulder Bag Black/Gold",
+   "source_name_ru": "💎 Coach Leather Covered C Closure Puffy Tabby Shoulder Bag Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Coach Leather Covered C Closure Puffy Tabby Shoulder Bag Black Gold",
+   "name_uk": "Сумка Coach Leather Covered C Closure Puffy Tabby Shoulder Bag Black Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "54731374388": {
+   "prom_id": 3322705900,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Reversible Signature City Tote Beige/Gold",
+   "source_name_ru": "💎 Coach Reversible Signature City Tote Beige/Gold",
+   "source_name_uk": null,
+   "name_ru": "Сумка Coach Reversible Signature City Tote Beige Gold",
+   "name_uk": "Сумка Coach Reversible Signature City Tote Beige Gold",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1310295191497": {
+   "prom_id": 3322705905,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Tabby Shoulder Bag 20 Dark Brown/Silver",
+   "source_name_ru": "💎 Coach Tabby Shoulder Bag 20 Dark Brown/Silver",
+   "source_name_uk": null,
+   "name_ru": "Сумка Coach Tabby Shoulder Bag 20 Dark Brown Silver",
+   "name_uk": "Сумка Coach Tabby Shoulder Bag 20 Dark Brown Silver",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1310294191496": {
+   "prom_id": 3322705904,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Tabby Shoulder Bag 20 Gold/Black",
+   "source_name_ru": "💎 Coach Tabby Shoulder Bag 20 Gold/Black",
+   "source_name_uk": null,
+   "name_ru": "Сумка Coach Tabby Shoulder Bag 20 Gold Black",
+   "name_uk": "Сумка Coach Tabby Shoulder Bag 20 Gold Black",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "943961137143": {
+   "prom_id": 3322567223,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Ugg Tasman Platform Beige",
+   "source_name_ru": "Ugg Tasman Platform Beige",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Tasman Platform Beige бежевые",
+   "name_uk": "Уггі жіночі UGG Tasman Platform Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866866264332": {
+   "prom_id": 3322596362,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Mb FUR Black📦",
+   "source_name_ru": "Mb FUR Black📦",
+   "source_name_uk": null,
+   "name_ru": "Ботинки женские Moon Boot Mb FUR Black черные с мехом зимние",
+   "name_uk": "Черевики жіночі Moon Boot Mb FUR Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866867264332": {
+   "prom_id": 3322596363,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Mb FUR Black📦",
+   "source_name_ru": "Mb FUR Black📦 39",
+   "source_name_uk": null,
+   "name_ru": "Ботинки женские Moon Boot Mb FUR Black черные с мехом зимние",
+   "name_uk": "Черевики жіночі Moon Boot Mb FUR Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866885264334": {
+   "prom_id": 3322596358,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Mb FUR White📦",
+   "source_name_ru": "Mb FUR White📦",
+   "source_name_uk": null,
+   "name_ru": "Ботинки женские Moon Boot Mb FUR White белые с мехом зимние",
+   "name_uk": "Черевики жіночі Moon Boot Mb FUR White білі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866886264334": {
+   "prom_id": 3322596359,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Mb FUR White📦",
+   "source_name_ru": "Mb FUR White📦 38",
+   "source_name_uk": null,
+   "name_ru": "Ботинки женские Moon Boot Mb FUR White белые с мехом зимние",
+   "name_uk": "Черевики жіночі Moon Boot Mb FUR White білі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866887264334": {
+   "prom_id": 3322596360,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Mb FUR White📦",
+   "source_name_ru": "Mb FUR White📦 39",
+   "source_name_uk": null,
+   "name_ru": "Ботинки женские Moon Boot Mb FUR White белые с мехом зимние",
+   "name_uk": "Черевики жіночі Moon Boot Mb FUR White білі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866888264334": {
+   "prom_id": 3322596361,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Mb FUR White📦",
+   "source_name_ru": "Mb FUR White📦 40",
+   "source_name_uk": null,
+   "name_ru": "Ботинки женские Moon Boot Mb FUR White белые с мехом зимние",
+   "name_uk": "Черевики жіночі Moon Boot Mb FUR White білі з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
