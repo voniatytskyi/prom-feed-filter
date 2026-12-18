@@ -160,7 +160,10 @@ def tr_color_word(w):
                 return ru
             table = END_SOFT if stem == "син" and end in END_SOFT else END
             if end in table:
-                return ru + table[end]
+                out = ru + table[end]
+                if out == "голубый":   # блакитний → голубой (наголошене закінчення)
+                    return "голубой"
+                return re.sub(r"([гкх])ый$", r"\1ий", out)
     return None
 
 
