@@ -124548,8 +124548,8 @@
   },
   "1417638205713": {
    "prom_id": 3276887340,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
    "model": "Salomon Odyssey | Gore-Tex  • Black Orange •",
    "source_name_ru": "Salomon Odyssey | Gore-Tex  • Black Orange • 42",
    "source_name_uk": null,
@@ -884979,6 +884979,20 @@
    "source_name_uk": null,
    "name_ru": "Ботинки женские Moon Boot Mb FUR White белые с мехом зимние",
    "name_uk": "Черевики жіночі Moon Boot Mb FUR White білі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1417637205713": {
+   "prom_id": 3148638112,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Salomon Odyssey | Gore-Tex  • Black Orange •",
+   "source_name_ru": "Salomon Odyssey | Gore-Tex  • Black Orange • 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon Odyssey Gore-Tex Black Orange черно-оранжевые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Salomon Odyssey Gore-Tex Black Orange чорно-помаранчеві водонепроникні термо зимові",
    "fields": [
     "name_ru",
     "name_uk"
