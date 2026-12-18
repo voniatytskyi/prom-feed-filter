@@ -128,7 +128,7 @@ def build(name_uk, name_ru, supplier_desc, sizes):
     head_ru = " ".join(x for x in [season_ru, p["type_ru"].lower(), who_ru] if x)
     if not shoes:
         head_ua, head_ru = (who_ua and f"{p['type'].lower()} {who_ua}"), (who_ru and f"{p['type_ru'].lower()} {who_ru}")
-    ua = [f"<p><b>{html.escape(title_ua)}</b>{' — ' + head_ua if head_ua else ''}.{' Колір: ' + col.lower() + '.' if col else ''}</p>"]
+    ua = [f"<p><b>{html.escape(title_ua)}</b>{' — ' + head_ua if head_ua else ''}.{' Колір: ' + p["color"] + '.' if col and p["color"] else ''}</p>"]
     ru = [f"<p><b>{html.escape(title_ru)}</b>{' — ' + head_ru if head_ru else ''}.{' Цвет: ' + p['color_ru'] + '.' if col and p['color_ru'] else ''}</p>"]
 
     b_ua, b_ru = [], []
