@@ -874749,6 +874749,104 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1785883253629": {
+   "prom_id": 3222256036,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike Air Jordan 13 Retro Black Cat",
+   "source_name_ru": "Кроссовки Nike Air Jordan 13 Retro Black Cat 41 45",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 13 Retro Black Cat — мужские кроссовки черные",
+   "name_uk": "Air Jordan 13 Retro Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1785869253628": {
+   "prom_id": 3222274913,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike Air Jordan 5 Retro PSG",
+   "source_name_ru": "Кроссовки Nike Air Jordan 5 Retro PSG 41 42",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro PSG — мужские кроссовки",
+   "name_uk": "Air Jordan 5 Retro PSG — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1785870253628": {
+   "prom_id": 3222274914,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike Air Jordan 5 Retro PSG",
+   "source_name_ru": "Кроссовки Nike Air Jordan 5 Retro PSG 41 43",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro PSG — мужские кроссовки",
+   "name_uk": "Air Jordan 5 Retro PSG — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1785871253628": {
+   "prom_id": 3222274915,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike Air Jordan 5 Retro PSG",
+   "source_name_ru": "Кроссовки Nike Air Jordan 5 Retro PSG 41 44",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5 Retro PSG — мужские кроссовки",
+   "name_uk": "Air Jordan 5 Retro PSG — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1702652243494": {
+   "prom_id": 3151934023,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "New Balance 740 Gore-tex Black Grey",
+   "source_name_ru": "New Balance 740 Gore-tex Black Grey 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 740 Gore-Tex Black Grey — мужские кроссовки водонепроницаемые черно-серые",
+   "name_uk": "New Balance 740 Gore-Tex Black Grey — чоловічі кросівки водонепроникні чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "44429558233": {
+   "prom_id": 2930338658,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike М2K Tekno White Black (чорно/білі)",
+   "source_name_ru": "Кроссовки Nike М2K Tekno White Black (черно/белые) 41 44",
+   "source_name_uk": null,
+   "name_ru": "Nike M2K Tekno White Black — мужские кроссовки бело-черные",
+   "name_uk": "Nike M2K Tekno White Black — чоловічі кросівки біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1825905258754": {
+   "prom_id": 3269710394,
+   "date": "2026-12-18",
+   "rules_version": "ai-v1",
+   "model": "9060 ТЕРМО",
+   "source_name_ru": "9060 ТЕРМО 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 — мужские кроссовки термо",
+   "name_uk": "New Balance 9060 — чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
