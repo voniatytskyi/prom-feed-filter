@@ -874847,6 +874847,34 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1813512257236": {
+   "prom_id": 3253868731,
+   "date": "2026-12-18",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Zegama HIKE Grey Termo",
+   "source_name_ru": "Nike ACG Zegama HIKE Grey Termo 44",
+   "source_name_uk": null,
+   "name_ru": "Nike ACG Zegama HIKE Grey — зимние мужские кроссовки термо серые",
+   "name_uk": "Nike ACG Zegama HIKE Grey — зимові чоловічі кросівки термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1272726185938": {
+   "prom_id": 3261503623,
+   "date": "2026-12-18",
+   "rules_version": "ai-v1",
+   "model": "Nike(хутро) ❄️",
+   "source_name_ru": "Nike(хутро) ❄️ 43",
+   "source_name_uk": null,
+   "name_ru": "Nike — зимние мужские кроссовки с мехом",
+   "name_uk": "Nike — зимові чоловічі кросівки з хутром",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
