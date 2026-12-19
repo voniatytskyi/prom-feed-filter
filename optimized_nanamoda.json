@@ -149538,7 +149538,7 @@
   },
   "16766916773": {
    "prom_id": 2930179702,
-   "date": "2026-12-16",
+   "date": "2026-12-19",
    "rules_version": "names-v6",
    "model": "Air Jordan Retro 1 Hihg x Fragment x Trawis Scott",
    "source_name_ru": "Air Jordan Retro 1 Hihg x Fragment x Trawis Scott",
@@ -149552,7 +149552,7 @@
   },
   "16767016773": {
    "prom_id": 2930179703,
-   "date": "2026-12-16",
+   "date": "2026-12-19",
    "rules_version": "names-v6",
    "model": "Air Jordan Retro 1 Hihg x Fragment x Trawis Scott",
    "source_name_ru": "Air Jordan Retro 1 Hihg x Fragment x Trawis Scott",
@@ -149566,7 +149566,7 @@
   },
   "16767216773": {
    "prom_id": 2930179704,
-   "date": "2026-12-16",
+   "date": "2026-12-19",
    "rules_version": "names-v6",
    "model": "Air Jordan Retro 1 Hihg x Fragment x Trawis Scott",
    "source_name_ru": "Air Jordan Retro 1 Hihg x Fragment x Trawis Scott",
@@ -149580,7 +149580,7 @@
   },
   "16767416773": {
    "prom_id": 2930179705,
-   "date": "2026-12-08",
+   "date": "2026-12-19",
    "rules_version": "names-v6",
    "model": "Air Jordan Retro 1 Hihg x Fragment x Trawis Scott",
    "source_name_ru": "Air Jordan Retro 1 Hihg x Fragment x Trawis Scott",
@@ -149594,7 +149594,7 @@
   },
   "16767616773": {
    "prom_id": 2930179706,
-   "date": "2026-12-16",
+   "date": "2026-12-19",
    "rules_version": "names-v6",
    "model": "Air Jordan Retro 1 Hihg x Fragment x Trawis Scott",
    "source_name_ru": "Air Jordan Retro 1 Hihg x Fragment x Trawis Scott",
@@ -316404,7 +316404,7 @@
   },
   "1369580199463": {
    "prom_id": 2823188011,
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9) 36",
@@ -725959,8 +725959,8 @@
    ]
   },
   "943899137137": {
-   "prom_id": 2744710876,
-   "date": "2026-12-05",
+   "prom_id": 3325305595,
+   "date": "2026-12-19",
    "rules_version": "names-v6",
    "model": "UGG Classic Ultra Mini Platform Boot Black",
    "source_name_ru": "UGG Classic Ultra Mini Platform Boot Black 39",
@@ -875207,6 +875207,874 @@
    "source_name_uk": null,
    "name_ru": "UGG CI Ultra Mini Weather Hybrid Full Black — женские угги черные",
    "name_uk": "UGG CI Ultra Mini Weather Hybrid Full Black — жіночі уггі чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1760427250340": {
+   "prom_id": 3325216696,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Hoka Kaha 2 Frost Moc GTX",
+   "source_name_ru": "Hoka Kaha 2 Frost Moc GTX",
+   "source_name_uk": null,
+   "name_ru": "Hoka Kaha 2 Frost Moc GTX — мужские кроссовки водонепроницаемые",
+   "name_uk": "Hoka Kaha 2 Frost Moc GTX — чоловічі кросівки водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1382084201263": {
+   "prom_id": 3325456462,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Adidas Terrex Fur All Black",
+   "source_name_ru": "Adidas Terrex Fur All Black",
+   "source_name_uk": null,
+   "name_ru": "Adidas Terrex Fur All Black — зимние мужские кроссовки водонепроницаемые с мехом черные",
+   "name_uk": "Adidas Terrex Fur All Black — зимові чоловічі кросівки водонепроникні з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1603055229444": {
+   "prom_id": 3325158144,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "AIR JORDAN LUKA 2",
+   "source_name_ru": "AIR JORDAN LUKA 2",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan LUKA 2 — мужские кроссовки",
+   "name_uk": "Air Jordan LUKA 2 — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1868872264583": {
+   "prom_id": 3325462353,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Кросівки Asics Gel-Pickax Black (чорні)",
+   "source_name_ru": "Кроссовки Asics Gel-Pickax Black (черные)",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax Black — мужские кроссовки черные",
+   "name_uk": "Asics Gel-Pickax Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1868873264583": {
+   "prom_id": 3325462354,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Кросівки Asics Gel-Pickax Black (чорні)",
+   "source_name_ru": "Кроссовки Asics Gel-Pickax Black (черные)",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax Black — мужские кроссовки черные",
+   "name_uk": "Asics Gel-Pickax Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1868874264583": {
+   "prom_id": 3325462355,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Кросівки Asics Gel-Pickax Black (чорні)",
+   "source_name_ru": "Кроссовки Asics Gel-Pickax Black (черные)",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax Black — мужские кроссовки черные",
+   "name_uk": "Asics Gel-Pickax Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1868875264583": {
+   "prom_id": 3325462356,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Кросівки Asics Gel-Pickax Black (чорні)",
+   "source_name_ru": "Кроссовки Asics Gel-Pickax Black (черные)",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax Black — мужские кроссовки черные",
+   "name_uk": "Asics Gel-Pickax Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1868876264583": {
+   "prom_id": 3325462357,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Кросівки Asics Gel-Pickax Black (чорні)",
+   "source_name_ru": "Кроссовки Asics Gel-Pickax Black (черные)",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax Black — мужские кроссовки черные",
+   "name_uk": "Asics Gel-Pickax Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869182264625": {
+   "prom_id": 3325361253,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "💎 Balenciaga Le Cagole Xs Shoulder Bag in Suede Brown/Silver",
+   "source_name_ru": "💎 Balenciaga Le Cagole Xs Shoulder Bag in Suede Brown/Silver",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Le Cagole Xs Shoulder Bag in Suede Brown Silver — сумка",
+   "name_uk": "Balenciaga Le Cagole Xs Shoulder Bag in Suede Brown Silver — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869137264612": {
+   "prom_id": 3325198295,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Moon Boot Icon Low Rose Pearly",
+   "source_name_ru": "Moon Boot Icon Low Rose Pearly",
+   "source_name_uk": null,
+   "name_ru": "Moon Boot Icon Low Rose Pearly — унисекс ботинки",
+   "name_uk": "Moon Boot Icon Low Rose Pearly — унісекс черевики",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869138264612": {
+   "prom_id": 3325198296,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Moon Boot Icon Low Rose Pearly",
+   "source_name_ru": "Moon Boot Icon Low Rose Pearly 39-41",
+   "source_name_uk": null,
+   "name_ru": "Moon Boot Icon Low Rose Pearly — унисекс ботинки",
+   "name_uk": "Moon Boot Icon Low Rose Pearly — унісекс черевики",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869354264648": {
+   "prom_id": 3325369836,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Brown •",
+   "source_name_ru": "New Balance 574 • Brown •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Brown — унисекс кроссовки коричневые",
+   "name_uk": "New Balance 574 Brown — унісекс кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869355264648": {
+   "prom_id": 3325369837,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Brown •",
+   "source_name_ru": "New Balance 574 • Brown • 38",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Brown — унисекс кроссовки коричневые",
+   "name_uk": "New Balance 574 Brown — унісекс кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869356264648": {
+   "prom_id": 3325369838,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Brown •",
+   "source_name_ru": "New Balance 574 • Brown • 39",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Brown — унисекс кроссовки коричневые",
+   "name_uk": "New Balance 574 Brown — унісекс кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869357264648": {
+   "prom_id": 3325369839,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Brown •",
+   "source_name_ru": "New Balance 574 • Brown • 40",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Brown — унисекс кроссовки коричневые",
+   "name_uk": "New Balance 574 Brown — унісекс кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869358264648": {
+   "prom_id": 3325369840,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Brown •",
+   "source_name_ru": "New Balance 574 • Brown • 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Brown — унисекс кроссовки коричневые",
+   "name_uk": "New Balance 574 Brown — унісекс кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869359264648": {
+   "prom_id": 3325369841,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Brown •",
+   "source_name_ru": "New Balance 574 • Brown • 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Brown — унисекс кроссовки коричневые",
+   "name_uk": "New Balance 574 Brown — унісекс кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869360264648": {
+   "prom_id": 3325369842,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Brown •",
+   "source_name_ru": "New Balance 574 • Brown • 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Brown — унисекс кроссовки коричневые",
+   "name_uk": "New Balance 574 Brown — унісекс кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869361264648": {
+   "prom_id": 3325369843,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Brown •",
+   "source_name_ru": "New Balance 574 • Brown • 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Brown — унисекс кроссовки коричневые",
+   "name_uk": "New Balance 574 Brown — унісекс кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869362264648": {
+   "prom_id": 3325369844,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Brown •",
+   "source_name_ru": "New Balance 574 • Brown • 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Brown — унисекс кроссовки коричневые",
+   "name_uk": "New Balance 574 Brown — унісекс кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869363264648": {
+   "prom_id": 3325369845,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Brown •",
+   "source_name_ru": "New Balance 574 • Brown • 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Brown — унисекс кроссовки коричневые",
+   "name_uk": "New Balance 574 Brown — унісекс кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869391264651": {
+   "prom_id": 3325369846,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Dark Blue •",
+   "source_name_ru": "New Balance 574 • Dark Blue •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Dark Blue — мужские кроссовки синие",
+   "name_uk": "New Balance 574 Dark Blue — чоловічі кросівки сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869392264651": {
+   "prom_id": 3325369847,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Dark Blue •",
+   "source_name_ru": "New Balance 574 • Dark Blue • 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Dark Blue — мужские кроссовки синие",
+   "name_uk": "New Balance 574 Dark Blue — чоловічі кросівки сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869393264651": {
+   "prom_id": 3325369848,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Dark Blue •",
+   "source_name_ru": "New Balance 574 • Dark Blue • 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Dark Blue — мужские кроссовки синие",
+   "name_uk": "New Balance 574 Dark Blue — чоловічі кросівки сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869394264651": {
+   "prom_id": 3325369849,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Dark Blue •",
+   "source_name_ru": "New Balance 574 • Dark Blue • 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Dark Blue — мужские кроссовки синие",
+   "name_uk": "New Balance 574 Dark Blue — чоловічі кросівки сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869395264651": {
+   "prom_id": 3325369850,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Dark Blue •",
+   "source_name_ru": "New Balance 574 • Dark Blue • 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Dark Blue — мужские кроссовки синие",
+   "name_uk": "New Balance 574 Dark Blue — чоловічі кросівки сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869396264651": {
+   "prom_id": 3325369851,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Dark Blue •",
+   "source_name_ru": "New Balance 574 • Dark Blue • 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Dark Blue — мужские кроссовки синие",
+   "name_uk": "New Balance 574 Dark Blue — чоловічі кросівки сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869365264649": {
+   "prom_id": 3325369852,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Grey / Pink •",
+   "source_name_ru": "New Balance 574 • Grey / Pink •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Grey Pink — унисекс кроссовки серо-розовые",
+   "name_uk": "New Balance 574 Grey Pink — унісекс кросівки сіро-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869366264649": {
+   "prom_id": 3325369853,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Grey / Pink •",
+   "source_name_ru": "New Balance 574 • Grey / Pink • 38",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Grey Pink — унисекс кроссовки серо-розовые",
+   "name_uk": "New Balance 574 Grey Pink — унісекс кросівки сіро-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869367264649": {
+   "prom_id": 3325369854,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Grey / Pink •",
+   "source_name_ru": "New Balance 574 • Grey / Pink • 39",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Grey Pink — унисекс кроссовки серо-розовые",
+   "name_uk": "New Balance 574 Grey Pink — унісекс кросівки сіро-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869368264649": {
+   "prom_id": 3325369855,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Grey / Pink •",
+   "source_name_ru": "New Balance 574 • Grey / Pink • 40",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Grey Pink — унисекс кроссовки серо-розовые",
+   "name_uk": "New Balance 574 Grey Pink — унісекс кросівки сіро-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869369264649": {
+   "prom_id": 3325369856,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Grey / Pink •",
+   "source_name_ru": "New Balance 574 • Grey / Pink • 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Grey Pink — унисекс кроссовки серо-розовые",
+   "name_uk": "New Balance 574 Grey Pink — унісекс кросівки сіро-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1324959193656": {
+   "prom_id": 3325383884,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Nike 95 Sneakerboot",
+   "source_name_ru": "Nike 95 Sneakerboot",
+   "source_name_uk": null,
+   "name_ru": "Nike 95 Sneakerboot — зимние мужские ботинки термо",
+   "name_uk": "Nike 95 Sneakerboot — зимові чоловічі черевики термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "52808971269": {
+   "prom_id": 3325449325,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Кросівки Travis Scott x Nike Air Max 270 React Yellow (жовті)",
+   "source_name_ru": "Кроссовки Travis Scott x Nike Air Max 270 React Yellow (желтые)",
+   "source_name_uk": null,
+   "name_ru": "Nike Travis Scott Air Max 270 React Yellow — мужские кроссовки желтые",
+   "name_uk": "Nike Travis Scott Air Max 270 React Yellow — чоловічі кросівки жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "52809071269": {
+   "prom_id": 3325449326,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Кросівки Travis Scott x Nike Air Max 270 React Yellow (жовті)",
+   "source_name_ru": "Кроссовки Travis Scott x Nike Air Max 270 React Yellow (желтые) 43",
+   "source_name_uk": null,
+   "name_ru": "Nike Travis Scott Air Max 270 React Yellow — мужские кроссовки желтые",
+   "name_uk": "Nike Travis Scott Air Max 270 React Yellow — чоловічі кросівки жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "52809171269": {
+   "prom_id": 3325449327,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Кросівки Travis Scott x Nike Air Max 270 React Yellow (жовті)",
+   "source_name_ru": "Кроссовки Travis Scott x Nike Air Max 270 React Yellow (желтые) 44",
+   "source_name_uk": null,
+   "name_ru": "Nike Travis Scott Air Max 270 React Yellow — мужские кроссовки желтые",
+   "name_uk": "Nike Travis Scott Air Max 270 React Yellow — чоловічі кросівки жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "52809271269": {
+   "prom_id": 3325449328,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Кросівки Travis Scott x Nike Air Max 270 React Yellow (жовті)",
+   "source_name_ru": "Кроссовки Travis Scott x Nike Air Max 270 React Yellow (желтые) 45",
+   "source_name_uk": null,
+   "name_ru": "Nike Travis Scott Air Max 270 React Yellow — мужские кроссовки желтые",
+   "name_uk": "Nike Travis Scott Air Max 270 React Yellow — чоловічі кросівки жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869461264661": {
+   "prom_id": 3325396569,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Black •",
+   "source_name_ru": "Premiata Steven • Black •",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Black — унисекс кроссовки черные",
+   "name_uk": "Premiata Steven Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869462264661": {
+   "prom_id": 3325396570,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Black •",
+   "source_name_ru": "Premiata Steven • Black • 38",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Black — унисекс кроссовки черные",
+   "name_uk": "Premiata Steven Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869463264661": {
+   "prom_id": 3325396571,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Black •",
+   "source_name_ru": "Premiata Steven • Black • 39",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Black — унисекс кроссовки черные",
+   "name_uk": "Premiata Steven Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869464264661": {
+   "prom_id": 3325396572,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Black •",
+   "source_name_ru": "Premiata Steven • Black • 40",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Black — унисекс кроссовки черные",
+   "name_uk": "Premiata Steven Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869465264661": {
+   "prom_id": 3325396573,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Black •",
+   "source_name_ru": "Premiata Steven • Black • 41",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Black — унисекс кроссовки черные",
+   "name_uk": "Premiata Steven Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869466264661": {
+   "prom_id": 3325396574,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Black •",
+   "source_name_ru": "Premiata Steven • Black • 42",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Black — унисекс кроссовки черные",
+   "name_uk": "Premiata Steven Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869467264661": {
+   "prom_id": 3325396575,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Black •",
+   "source_name_ru": "Premiata Steven • Black • 43",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Black — унисекс кроссовки черные",
+   "name_uk": "Premiata Steven Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869468264661": {
+   "prom_id": 3325396576,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Black •",
+   "source_name_ru": "Premiata Steven • Black • 44",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Black — унисекс кроссовки черные",
+   "name_uk": "Premiata Steven Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869469264661": {
+   "prom_id": 3325396577,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Black •",
+   "source_name_ru": "Premiata Steven • Black • 45",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Black — унисекс кроссовки черные",
+   "name_uk": "Premiata Steven Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869470264661": {
+   "prom_id": 3325396578,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Black •",
+   "source_name_ru": "Premiata Steven • Black • 46",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Black — унисекс кроссовки черные",
+   "name_uk": "Premiata Steven Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869431264657": {
+   "prom_id": 3325396579,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Pink Black •",
+   "source_name_ru": "Premiata Steven • Pink Black •",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Pink Black — унисекс кроссовки розово-черные",
+   "name_uk": "Premiata Steven Pink Black — унісекс кросівки рожево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869432264657": {
+   "prom_id": 3325396580,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Pink Black •",
+   "source_name_ru": "Premiata Steven • Pink Black • 38",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Pink Black — унисекс кроссовки розово-черные",
+   "name_uk": "Premiata Steven Pink Black — унісекс кросівки рожево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869433264657": {
+   "prom_id": 3325396581,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Pink Black •",
+   "source_name_ru": "Premiata Steven • Pink Black • 39",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Pink Black — унисекс кроссовки розово-черные",
+   "name_uk": "Premiata Steven Pink Black — унісекс кросівки рожево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869434264657": {
+   "prom_id": 3325396582,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Pink Black •",
+   "source_name_ru": "Premiata Steven • Pink Black • 40",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Pink Black — унисекс кроссовки розово-черные",
+   "name_uk": "Premiata Steven Pink Black — унісекс кросівки рожево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869435264657": {
+   "prom_id": 3325396583,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • Pink Black •",
+   "source_name_ru": "Premiata Steven • Pink Black • 41",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven Pink Black — унисекс кроссовки розово-черные",
+   "name_uk": "Premiata Steven Pink Black — унісекс кросівки рожево-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869443264659": {
+   "prom_id": 3325396559,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • White Beige •",
+   "source_name_ru": "Premiata Steven • White Beige •",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven White Beige — унисекс кроссовки бело-бежевые",
+   "name_uk": "Premiata Steven White Beige — унісекс кросівки біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869444264659": {
+   "prom_id": 3325396560,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • White Beige •",
+   "source_name_ru": "Premiata Steven • White Beige • 38",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven White Beige — унисекс кроссовки бело-бежевые",
+   "name_uk": "Premiata Steven White Beige — унісекс кросівки біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869445264659": {
+   "prom_id": 3325396561,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • White Beige •",
+   "source_name_ru": "Premiata Steven • White Beige • 39",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven White Beige — унисекс кроссовки бело-бежевые",
+   "name_uk": "Premiata Steven White Beige — унісекс кросівки біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869446264659": {
+   "prom_id": 3325396562,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • White Beige •",
+   "source_name_ru": "Premiata Steven • White Beige • 40",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven White Beige — унисекс кроссовки бело-бежевые",
+   "name_uk": "Premiata Steven White Beige — унісекс кросівки біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869447264659": {
+   "prom_id": 3325396563,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • White Beige •",
+   "source_name_ru": "Premiata Steven • White Beige • 41",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven White Beige — унисекс кроссовки бело-бежевые",
+   "name_uk": "Premiata Steven White Beige — унісекс кросівки біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869448264659": {
+   "prom_id": 3325396564,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • White Beige •",
+   "source_name_ru": "Premiata Steven • White Beige • 42",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven White Beige — унисекс кроссовки бело-бежевые",
+   "name_uk": "Premiata Steven White Beige — унісекс кросівки біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869449264659": {
+   "prom_id": 3325396565,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • White Beige •",
+   "source_name_ru": "Premiata Steven • White Beige • 43",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven White Beige — унисекс кроссовки бело-бежевые",
+   "name_uk": "Premiata Steven White Beige — унісекс кросівки біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869450264659": {
+   "prom_id": 3325396566,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • White Beige •",
+   "source_name_ru": "Premiata Steven • White Beige • 44",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven White Beige — унисекс кроссовки бело-бежевые",
+   "name_uk": "Premiata Steven White Beige — унісекс кросівки біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869451264659": {
+   "prom_id": 3325396567,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • White Beige •",
+   "source_name_ru": "Premiata Steven • White Beige • 45",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven White Beige — унисекс кроссовки бело-бежевые",
+   "name_uk": "Premiata Steven White Beige — унісекс кросівки біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869452264659": {
+   "prom_id": 3325396568,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "Premiata Steven • White Beige •",
+   "source_name_ru": "Premiata Steven • White Beige • 46",
+   "source_name_uk": null,
+   "name_ru": "Premiata Steven White Beige — унисекс кроссовки бело-бежевые",
+   "name_uk": "Premiata Steven White Beige — унісекс кросівки біло-бежеві",
    "fields": [
     "name_ru",
     "name_uk"
