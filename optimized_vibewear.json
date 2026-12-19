@@ -928929,6 +928929,132 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1757387249920": {
+   "prom_id": 3209293902,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "3160 Nike Air Zoom Vomero Roam",
+   "source_name_ru": "3160 Nike Air Zoom Vomero Roam 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Nike Air Zoom Vomero Roam",
+   "name_uk": "Кросівки жіночі Nike Air Zoom Vomero Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1757388249920": {
+   "prom_id": 3209293903,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "3160 Nike Air Zoom Vomero Roam",
+   "source_name_ru": "3160 Nike Air Zoom Vomero Roam 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Nike Air Zoom Vomero Roam",
+   "name_uk": "Кросівки жіночі Nike Air Zoom Vomero Roam",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1775532252313": {
+   "prom_id": 3212415700,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "UGG LOWMEL SNEAKERS | CERAMIC premium",
+   "source_name_ru": "UGG LOWMEL SNEAKERS | CERAMIC premium 36",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Sneakers Ceramic зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Sneakers Ceramic зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1775534252313": {
+   "prom_id": 3212415702,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "UGG LOWMEL SNEAKERS | CERAMIC premium",
+   "source_name_ru": "UGG LOWMEL SNEAKERS | CERAMIC premium 38",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Sneakers Ceramic зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Sneakers Ceramic зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1775535252313": {
+   "prom_id": 3212415703,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "UGG LOWMEL SNEAKERS | CERAMIC premium",
+   "source_name_ru": "UGG LOWMEL SNEAKERS | CERAMIC premium 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Sneakers Ceramic зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Sneakers Ceramic зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1775536252313": {
+   "prom_id": 3212415704,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "UGG LOWMEL SNEAKERS | CERAMIC premium",
+   "source_name_ru": "UGG LOWMEL SNEAKERS | CERAMIC premium 40",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Sneakers Ceramic зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Sneakers Ceramic зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1800842255634": {
+   "prom_id": 3239483312,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "UGG TASMAN WEATHER HYBRID | CHOCOLATE BROWN premium",
+   "source_name_ru": "UGG TASMAN WEATHER HYBRID | CHOCOLATE BROWN premium 36",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Tasman Weather Hybrid Chocolate Brown коричневые зимние",
+   "name_uk": "Уггі унісекс UGG Tasman Weather Hybrid Chocolate Brown коричневі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1800846255634": {
+   "prom_id": 3239483316,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "UGG TASMAN WEATHER HYBRID | CHOCOLATE BROWN premium",
+   "source_name_ru": "UGG TASMAN WEATHER HYBRID | CHOCOLATE BROWN premium 36 40",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Tasman Weather Hybrid Chocolate Brown коричневые зимние",
+   "name_uk": "Уггі унісекс UGG Tasman Weather Hybrid Chocolate Brown коричневі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1800847255634": {
+   "prom_id": 3239483317,
+   "date": "2026-12-19",
+   "rules_version": "names-v6",
+   "model": "UGG TASMAN WEATHER HYBRID | CHOCOLATE BROWN premium",
+   "source_name_ru": "UGG TASMAN WEATHER HYBRID | CHOCOLATE BROWN premium 41",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Tasman Weather Hybrid Chocolate Brown коричневые зимние",
+   "name_uk": "Уггі унісекс UGG Tasman Weather Hybrid Chocolate Brown коричневі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
