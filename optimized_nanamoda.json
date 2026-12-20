@@ -877339,6 +877339,62 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1799592255383": {
+   "prom_id": 3237309880,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R Black Gray ЗИМА (чорно/сірі)",
+   "source_name_ru": "Кроссовки New Balance 1906R Black Gray ЗимА (черно/серые) 41 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black Gray — зимние мужские кроссовки термо черно-серые",
+   "name_uk": "New Balance 1906R Black Gray — зимові чоловічі кросівки термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1800992255658": {
+   "prom_id": 3239512379,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 9060 Cordura Black Gray ЗИМА",
+   "source_name_ru": "Кроссовки New Balance 9060 Cordura Black Gray Зимняя 41 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Cordura Black Gray — зимние мужские кроссовки термо черно-серые",
+   "name_uk": "New Balance 9060 Cordura Black Gray — зимові чоловічі кросівки термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1800993255658": {
+   "prom_id": 3239512380,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 9060 Cordura Black Gray ЗИМА",
+   "source_name_ru": "Кроссовки New Balance 9060 Cordura Black Gray Зимняя 41 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Cordura Black Gray — зимние мужские кроссовки термо черно-серые",
+   "name_uk": "New Balance 9060 Cordura Black Gray — зимові чоловічі кросівки термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1800994255658": {
+   "prom_id": 3239512381,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 9060 Cordura Black Gray ЗИМА",
+   "source_name_ru": "Кроссовки New Balance 9060 Cordura Black Gray Зимняя 41 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Cordura Black Gray — зимние мужские кроссовки термо черно-серые",
+   "name_uk": "New Balance 9060 Cordura Black Gray — зимові чоловічі кросівки термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
