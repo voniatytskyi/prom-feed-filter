@@ -930105,6 +930105,20 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "911234129930": {
+   "prom_id": 3148632321,
+   "date": "2026-12-20",
+   "rules_version": "ai-v1",
+   "model": "New Balance 725❄️",
+   "source_name_ru": "New Balance 725❄️ 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 725",
+   "name_uk": "Кросівки чоловічі New Balance 725",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
