@@ -469718,7 +469718,7 @@
   },
   "1137950166460": {
    "prom_id": 3148479913,
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Beige Jeans",
    "source_name_ru": "Dior Sandals Beige Jeans 36",
@@ -876565,6 +876565,762 @@
    "source_name_uk": null,
    "name_ru": "UGG TAZZ BURNT CEDAR Prmium — зимние женские угги",
    "name_uk": "UGG TAZZ BURNT CEDAR Prmium — зимові жіночі уггі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869531264672": {
+   "prom_id": 3326435191,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo All Black",
+   "source_name_ru": "Lacoste Elite Active M Termo All Black",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active All Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Lacoste Elite Active All Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869532264672": {
+   "prom_id": 3326435192,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo All Black",
+   "source_name_ru": "Lacoste Elite Active M Termo All Black 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active All Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Lacoste Elite Active All Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869533264672": {
+   "prom_id": 3326435193,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo All Black",
+   "source_name_ru": "Lacoste Elite Active M Termo All Black 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active All Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Lacoste Elite Active All Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869534264672": {
+   "prom_id": 3326435194,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo All Black",
+   "source_name_ru": "Lacoste Elite Active M Termo All Black 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active All Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Lacoste Elite Active All Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869535264672": {
+   "prom_id": 3326435195,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo All Black",
+   "source_name_ru": "Lacoste Elite Active M Termo All Black 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active All Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Lacoste Elite Active All Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869536264672": {
+   "prom_id": 3326435196,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo All Black",
+   "source_name_ru": "Lacoste Elite Active M Termo All Black 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active All Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Lacoste Elite Active All Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869620264681": {
+   "prom_id": 3326435235,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Black White",
+   "source_name_ru": "Lacoste Elite Active M Termo Black White",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Black White — зимние мужские кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Lacoste Elite Active Black White — зимові чоловічі кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869621264681": {
+   "prom_id": 3326435236,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Black White",
+   "source_name_ru": "Lacoste Elite Active M Termo Black White 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Black White — зимние мужские кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Lacoste Elite Active Black White — зимові чоловічі кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869622264681": {
+   "prom_id": 3326435237,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Black White",
+   "source_name_ru": "Lacoste Elite Active M Termo Black White 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Black White — зимние мужские кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Lacoste Elite Active Black White — зимові чоловічі кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869623264681": {
+   "prom_id": 3326435238,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Black White",
+   "source_name_ru": "Lacoste Elite Active M Termo Black White 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Black White — зимние мужские кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Lacoste Elite Active Black White — зимові чоловічі кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869624264681": {
+   "prom_id": 3326435239,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Black White",
+   "source_name_ru": "Lacoste Elite Active M Termo Black White 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Black White — зимние мужские кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Lacoste Elite Active Black White — зимові чоловічі кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869625264681": {
+   "prom_id": 3326435240,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Black White",
+   "source_name_ru": "Lacoste Elite Active M Termo Black White 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Black White — зимние мужские кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Lacoste Elite Active Black White — зимові чоловічі кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869565264676": {
+   "prom_id": 3326435203,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Grey Black Brown",
+   "source_name_ru": "Lacoste Elite Active M Termo Grey Black Brown",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Grey Black Brown — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Lacoste Elite Active Grey Black Brown — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869566264676": {
+   "prom_id": 3326435204,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Grey Black Brown",
+   "source_name_ru": "Lacoste Elite Active M Termo Grey Black Brown 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Grey Black Brown — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Lacoste Elite Active Grey Black Brown — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869567264676": {
+   "prom_id": 3326435205,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Grey Black Brown",
+   "source_name_ru": "Lacoste Elite Active M Termo Grey Black Brown 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Grey Black Brown — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Lacoste Elite Active Grey Black Brown — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869568264676": {
+   "prom_id": 3326435206,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Grey Black Brown",
+   "source_name_ru": "Lacoste Elite Active M Termo Grey Black Brown 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Grey Black Brown — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Lacoste Elite Active Grey Black Brown — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869569264676": {
+   "prom_id": 3326435207,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Grey Black Brown",
+   "source_name_ru": "Lacoste Elite Active M Termo Grey Black Brown 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Grey Black Brown — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Lacoste Elite Active Grey Black Brown — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869570264676": {
+   "prom_id": 3326435208,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Grey Black Brown",
+   "source_name_ru": "Lacoste Elite Active M Termo Grey Black Brown 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Grey Black Brown — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Lacoste Elite Active Grey Black Brown — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869576264677": {
+   "prom_id": 3326435209,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Grey Black",
+   "source_name_ru": "Lacoste Elite Active M Termo Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Grey Black — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Lacoste Elite Active Grey Black — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869577264677": {
+   "prom_id": 3326435210,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Grey Black",
+   "source_name_ru": "Lacoste Elite Active M Termo Grey Black 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Grey Black — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Lacoste Elite Active Grey Black — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869578264677": {
+   "prom_id": 3326435211,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Grey Black",
+   "source_name_ru": "Lacoste Elite Active M Termo Grey Black 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Grey Black — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Lacoste Elite Active Grey Black — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869579264677": {
+   "prom_id": 3326435212,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Grey Black",
+   "source_name_ru": "Lacoste Elite Active M Termo Grey Black 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Grey Black — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Lacoste Elite Active Grey Black — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869580264677": {
+   "prom_id": 3326435213,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Grey Black",
+   "source_name_ru": "Lacoste Elite Active M Termo Grey Black 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Grey Black — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Lacoste Elite Active Grey Black — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869581264677": {
+   "prom_id": 3326435214,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Grey Black",
+   "source_name_ru": "Lacoste Elite Active M Termo Grey Black 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Grey Black — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Lacoste Elite Active Grey Black — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869609264680": {
+   "prom_id": 3326435229,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Khaki Black Beige",
+   "source_name_ru": "Lacoste Elite Active M Termo Khaki Black Beige",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Khaki Black Beige — зимние мужские кроссовки водонепроницаемые термо хаки",
+   "name_uk": "Lacoste Elite Active Khaki Black Beige — зимові чоловічі кросівки водонепроникні термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869610264680": {
+   "prom_id": 3326435230,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Khaki Black Beige",
+   "source_name_ru": "Lacoste Elite Active M Termo Khaki Black Beige 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Khaki Black Beige — зимние мужские кроссовки водонепроницаемые термо хаки",
+   "name_uk": "Lacoste Elite Active Khaki Black Beige — зимові чоловічі кросівки водонепроникні термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869611264680": {
+   "prom_id": 3326435231,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Khaki Black Beige",
+   "source_name_ru": "Lacoste Elite Active M Termo Khaki Black Beige 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Khaki Black Beige — зимние мужские кроссовки водонепроницаемые термо хаки",
+   "name_uk": "Lacoste Elite Active Khaki Black Beige — зимові чоловічі кросівки водонепроникні термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869612264680": {
+   "prom_id": 3326435232,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Khaki Black Beige",
+   "source_name_ru": "Lacoste Elite Active M Termo Khaki Black Beige 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Khaki Black Beige — зимние мужские кроссовки водонепроницаемые термо хаки",
+   "name_uk": "Lacoste Elite Active Khaki Black Beige — зимові чоловічі кросівки водонепроникні термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869613264680": {
+   "prom_id": 3326435233,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Khaki Black Beige",
+   "source_name_ru": "Lacoste Elite Active M Termo Khaki Black Beige 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Khaki Black Beige — зимние мужские кроссовки водонепроницаемые термо хаки",
+   "name_uk": "Lacoste Elite Active Khaki Black Beige — зимові чоловічі кросівки водонепроникні термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869614264680": {
+   "prom_id": 3326435234,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Khaki Black Beige",
+   "source_name_ru": "Lacoste Elite Active M Termo Khaki Black Beige 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Khaki Black Beige — зимние мужские кроссовки водонепроницаемые термо хаки",
+   "name_uk": "Lacoste Elite Active Khaki Black Beige — зимові чоловічі кросівки водонепроникні термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869598264679": {
+   "prom_id": 3326435221,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Navy Khaki Grey",
+   "source_name_ru": "Lacoste Elite Active M Termo Navy Khaki Grey",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Navy Khaki Grey — зимние мужские кроссовки водонепроницаемые термо темно-синие",
+   "name_uk": "Lacoste Elite Active Navy Khaki Grey — зимові чоловічі кросівки водонепроникні термо темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869599264679": {
+   "prom_id": 3326435222,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Navy Khaki Grey",
+   "source_name_ru": "Lacoste Elite Active M Termo Navy Khaki Grey 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Navy Khaki Grey — зимние мужские кроссовки водонепроницаемые термо темно-синие",
+   "name_uk": "Lacoste Elite Active Navy Khaki Grey — зимові чоловічі кросівки водонепроникні термо темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869600264679": {
+   "prom_id": 3326435223,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Navy Khaki Grey",
+   "source_name_ru": "Lacoste Elite Active M Termo Navy Khaki Grey 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Navy Khaki Grey — зимние мужские кроссовки водонепроницаемые термо темно-синие",
+   "name_uk": "Lacoste Elite Active Navy Khaki Grey — зимові чоловічі кросівки водонепроникні термо темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869601264679": {
+   "prom_id": 3326435224,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Navy Khaki Grey",
+   "source_name_ru": "Lacoste Elite Active M Termo Navy Khaki Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Navy Khaki Grey — зимние мужские кроссовки водонепроницаемые термо темно-синие",
+   "name_uk": "Lacoste Elite Active Navy Khaki Grey — зимові чоловічі кросівки водонепроникні термо темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869602264679": {
+   "prom_id": 3326435225,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Navy Khaki Grey",
+   "source_name_ru": "Lacoste Elite Active M Termo Navy Khaki Grey 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Navy Khaki Grey — зимние мужские кроссовки водонепроницаемые термо темно-синие",
+   "name_uk": "Lacoste Elite Active Navy Khaki Grey — зимові чоловічі кросівки водонепроникні термо темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869603264679": {
+   "prom_id": 3326435227,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Navy Khaki Grey",
+   "source_name_ru": "Lacoste Elite Active M Termo Navy Khaki Grey 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Navy Khaki Grey — зимние мужские кроссовки водонепроницаемые термо темно-синие",
+   "name_uk": "Lacoste Elite Active Navy Khaki Grey — зимові чоловічі кросівки водонепроникні термо темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869587264678": {
+   "prom_id": 3326435215,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Olive Black",
+   "source_name_ru": "Lacoste Elite Active M Termo Olive Black",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Olive Black — зимние мужские кроссовки водонепроницаемые термо оливковые",
+   "name_uk": "Lacoste Elite Active Olive Black — зимові чоловічі кросівки водонепроникні термо оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869588264678": {
+   "prom_id": 3326435216,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Olive Black",
+   "source_name_ru": "Lacoste Elite Active M Termo Olive Black 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Olive Black — зимние мужские кроссовки водонепроницаемые термо оливковые",
+   "name_uk": "Lacoste Elite Active Olive Black — зимові чоловічі кросівки водонепроникні термо оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869589264678": {
+   "prom_id": 3326435217,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Olive Black",
+   "source_name_ru": "Lacoste Elite Active M Termo Olive Black 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Olive Black — зимние мужские кроссовки водонепроницаемые термо оливковые",
+   "name_uk": "Lacoste Elite Active Olive Black — зимові чоловічі кросівки водонепроникні термо оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869590264678": {
+   "prom_id": 3326435218,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Olive Black",
+   "source_name_ru": "Lacoste Elite Active M Termo Olive Black 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Olive Black — зимние мужские кроссовки водонепроницаемые термо оливковые",
+   "name_uk": "Lacoste Elite Active Olive Black — зимові чоловічі кросівки водонепроникні термо оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869591264678": {
+   "prom_id": 3326435219,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Olive Black",
+   "source_name_ru": "Lacoste Elite Active M Termo Olive Black 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Olive Black — зимние мужские кроссовки водонепроницаемые термо оливковые",
+   "name_uk": "Lacoste Elite Active Olive Black — зимові чоловічі кросівки водонепроникні термо оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869592264678": {
+   "prom_id": 3326435220,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Olive Black",
+   "source_name_ru": "Lacoste Elite Active M Termo Olive Black 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Olive Black — зимние мужские кроссовки водонепроницаемые термо оливковые",
+   "name_uk": "Lacoste Elite Active Olive Black — зимові чоловічі кросівки водонепроникні термо оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869554264675": {
+   "prom_id": 3326435197,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Teal Grey",
+   "source_name_ru": "Lacoste Elite Active M Termo Teal Grey",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Teal Grey — зимние мужские кроссовки водонепроницаемые термо серые",
+   "name_uk": "Lacoste Elite Active Teal Grey — зимові чоловічі кросівки водонепроникні термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869555264675": {
+   "prom_id": 3326435198,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Teal Grey",
+   "source_name_ru": "Lacoste Elite Active M Termo Teal Grey 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Teal Grey — зимние мужские кроссовки водонепроницаемые термо серые",
+   "name_uk": "Lacoste Elite Active Teal Grey — зимові чоловічі кросівки водонепроникні термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869556264675": {
+   "prom_id": 3326435199,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Teal Grey",
+   "source_name_ru": "Lacoste Elite Active M Termo Teal Grey 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Teal Grey — зимние мужские кроссовки водонепроницаемые термо серые",
+   "name_uk": "Lacoste Elite Active Teal Grey — зимові чоловічі кросівки водонепроникні термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869557264675": {
+   "prom_id": 3326435200,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Teal Grey",
+   "source_name_ru": "Lacoste Elite Active M Termo Teal Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Teal Grey — зимние мужские кроссовки водонепроницаемые термо серые",
+   "name_uk": "Lacoste Elite Active Teal Grey — зимові чоловічі кросівки водонепроникні термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869558264675": {
+   "prom_id": 3326435201,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Teal Grey",
+   "source_name_ru": "Lacoste Elite Active M Termo Teal Grey 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Teal Grey — зимние мужские кроссовки водонепроницаемые термо серые",
+   "name_uk": "Lacoste Elite Active Teal Grey — зимові чоловічі кросівки водонепроникні термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869559264675": {
+   "prom_id": 3326435202,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active M Termo Teal Grey",
+   "source_name_ru": "Lacoste Elite Active M Termo Teal Grey 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Teal Grey — зимние мужские кроссовки водонепроницаемые термо серые",
+   "name_uk": "Lacoste Elite Active Teal Grey — зимові чоловічі кросівки водонепроникні термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869661264685": {
+   "prom_id": 3326436054,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike P-6000 Gore-Tex ТЕРМО Black",
+   "source_name_ru": "Кроссовки Nike P-6000 Gore-Tex ТЕРМО Black",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Gore-Tex Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Nike P-6000 Gore-Tex Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869662264685": {
+   "prom_id": 3326436055,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike P-6000 Gore-Tex ТЕРМО Black",
+   "source_name_ru": "Кроссовки Nike P-6000 Gore-Tex ТЕРМО Black 42",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Gore-Tex Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Nike P-6000 Gore-Tex Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869663264685": {
+   "prom_id": 3326436056,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike P-6000 Gore-Tex ТЕРМО Black",
+   "source_name_ru": "Кроссовки Nike P-6000 Gore-Tex ТЕРМО Black 43",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Gore-Tex Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Nike P-6000 Gore-Tex Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869664264685": {
+   "prom_id": 3326436057,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike P-6000 Gore-Tex ТЕРМО Black",
+   "source_name_ru": "Кроссовки Nike P-6000 Gore-Tex ТЕРМО Black 44",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Gore-Tex Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Nike P-6000 Gore-Tex Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869665264685": {
+   "prom_id": 3326436058,
+   "date": "2026-12-20",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike P-6000 Gore-Tex ТЕРМО Black",
+   "source_name_ru": "Кроссовки Nike P-6000 Gore-Tex ТЕРМО Black 45",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Gore-Tex Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Nike P-6000 Gore-Tex Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1840073260655": {
+   "prom_id": 3326398464,
+   "date": "2026-12-20",
+   "rules_version": "ai-v1",
+   "model": "Зимові білі кросівки з чорними та сірими вставками",
+   "source_name_ru": "Зимние белые кроссовки с черными и серыми вставками",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки — зимние мужские с черными и серыми вставками белые",
+   "name_uk": "Кросівки — зимові чоловічі з чорними та сірими вставками білі",
    "fields": [
     "name_ru",
     "name_uk"
