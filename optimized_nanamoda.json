@@ -208058,7 +208058,7 @@
   },
   "1084804158429": {
    "prom_id": 2744737017,
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "rules_version": "ai-v1",
    "model": "2161 New Balance Terrace Mule",
    "source_name_ru": "2161 New Balance Terrace Mule 38",
@@ -316404,7 +316404,7 @@
   },
   "1369580199463": {
    "prom_id": 2823188011,
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9) 36",
@@ -877573,6 +877573,720 @@
    "source_name_uk": null,
    "name_ru": "UGG Tasman Platform Chestnut — унисекс угги рыжие",
    "name_uk": "UGG Tasman Platform Chestnut — унісекс уггі руді",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1854347262461": {
+   "prom_id": 3327570141,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax Grey  Black",
+   "source_name_ru": "Asics Gel-Pickax Grey  Black",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax Grey Black — унисекс кроссовки серо-черные",
+   "name_uk": "Asics Gel-Pickax Grey Black — унісекс кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1854348262461": {
+   "prom_id": 3327570142,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax Grey  Black",
+   "source_name_ru": "Asics Gel-Pickax Grey  Black",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax Grey Black — унисекс кроссовки серо-черные",
+   "name_uk": "Asics Gel-Pickax Grey Black — унісекс кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1854349262461": {
+   "prom_id": 3327570143,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax Grey  Black",
+   "source_name_ru": "Asics Gel-Pickax Grey  Black",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax Grey Black — унисекс кроссовки серо-черные",
+   "name_uk": "Asics Gel-Pickax Grey Black — унісекс кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1854350262461": {
+   "prom_id": 3327570144,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax Grey  Black",
+   "source_name_ru": "Asics Gel-Pickax Grey  Black",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax Grey Black — унисекс кроссовки серо-черные",
+   "name_uk": "Asics Gel-Pickax Grey Black — унісекс кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "993307144059": {
+   "prom_id": 3327569537,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "BALENCIAGA Track Black",
+   "source_name_ru": "BALENCIAGA Track Black",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track Black — унисекс кроссовки черные",
+   "name_uk": "Balenciaga Track Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "993308144059": {
+   "prom_id": 3327569538,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "BALENCIAGA Track Black",
+   "source_name_ru": "BALENCIAGA Track Black 39",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track Black — унисекс кроссовки черные",
+   "name_uk": "Balenciaga Track Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "993309144059": {
+   "prom_id": 3327569539,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "BALENCIAGA Track Black",
+   "source_name_ru": "BALENCIAGA Track Black 40",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track Black — унисекс кроссовки черные",
+   "name_uk": "Balenciaga Track Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "993310144059": {
+   "prom_id": 3327569540,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "BALENCIAGA Track Black",
+   "source_name_ru": "BALENCIAGA Track Black 41",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track Black — унисекс кроссовки черные",
+   "name_uk": "Balenciaga Track Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "993311144059": {
+   "prom_id": 3327569541,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "BALENCIAGA Track Black",
+   "source_name_ru": "BALENCIAGA Track Black 42",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track Black — унисекс кроссовки черные",
+   "name_uk": "Balenciaga Track Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "993312144059": {
+   "prom_id": 3327569542,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "BALENCIAGA Track Black",
+   "source_name_ru": "BALENCIAGA Track Black 43",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track Black — унисекс кроссовки черные",
+   "name_uk": "Balenciaga Track Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "993313144059": {
+   "prom_id": 3327569543,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "BALENCIAGA Track Black",
+   "source_name_ru": "BALENCIAGA Track Black 44",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track Black — унисекс кроссовки черные",
+   "name_uk": "Balenciaga Track Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "993314144059": {
+   "prom_id": 3327569544,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "BALENCIAGA Track Black",
+   "source_name_ru": "BALENCIAGA Track Black 45",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track Black — унисекс кроссовки черные",
+   "name_uk": "Balenciaga Track Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1274363186142": {
+   "prom_id": 3327569545,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Balenciaga Track white",
+   "source_name_ru": "Balenciaga Track white",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track White — унисекс кроссовки белые",
+   "name_uk": "Balenciaga Track White — унісекс кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1274364186142": {
+   "prom_id": 3327569546,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Balenciaga Track white",
+   "source_name_ru": "Balenciaga Track white 39",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track White — унисекс кроссовки белые",
+   "name_uk": "Balenciaga Track White — унісекс кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1274365186142": {
+   "prom_id": 3327569547,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Balenciaga Track white",
+   "source_name_ru": "Balenciaga Track white 40",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track White — унисекс кроссовки белые",
+   "name_uk": "Balenciaga Track White — унісекс кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1274366186142": {
+   "prom_id": 3327569548,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Balenciaga Track white",
+   "source_name_ru": "Balenciaga Track white 41",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track White — унисекс кроссовки белые",
+   "name_uk": "Balenciaga Track White — унісекс кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1274367186142": {
+   "prom_id": 3327569549,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Balenciaga Track white",
+   "source_name_ru": "Balenciaga Track white 42",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track White — унисекс кроссовки белые",
+   "name_uk": "Balenciaga Track White — унісекс кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1274368186142": {
+   "prom_id": 3327569550,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Balenciaga Track white",
+   "source_name_ru": "Balenciaga Track white 43",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track White — унисекс кроссовки белые",
+   "name_uk": "Balenciaga Track White — унісекс кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1274369186142": {
+   "prom_id": 3327569551,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Balenciaga Track white",
+   "source_name_ru": "Balenciaga Track white 44",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track White — унисекс кроссовки белые",
+   "name_uk": "Balenciaga Track White — унісекс кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1274370186142": {
+   "prom_id": 3327569552,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Balenciaga Track white",
+   "source_name_ru": "Balenciaga Track white 45",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Track White — унисекс кроссовки белые",
+   "name_uk": "Balenciaga Track White — унісекс кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867214264374": {
+   "prom_id": 3327533338,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "💫 Celine Vivienne Belt 25 Ginger/Gold",
+   "source_name_ru": "💫 Celine Vivienne Belt 25 Ginger/Gold",
+   "source_name_uk": null,
+   "name_ru": "Celine Vivienne Belt 25 Ginger Gold — ремень",
+   "name_uk": "Celine Vivienne Belt 25 Ginger Gold — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1867215264374": {
+   "prom_id": 3327533339,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "💫 Celine Vivienne Belt 25 Ginger/Gold",
+   "source_name_ru": "💫 Celine Vivienne Belt 25 Ginger/Gold 100 см",
+   "source_name_uk": null,
+   "name_ru": "Celine Vivienne Belt 25 Ginger Gold — ремень",
+   "name_uk": "Celine Vivienne Belt 25 Ginger Gold — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866036264200": {
+   "prom_id": 3327533336,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "💫 Louis Vuitton Reversible Leather Belt 30mm Embossing Black/Silver",
+   "source_name_ru": "💫 Louis Vuitton Reversible Leather Belt 30mm Embossing Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Louis Vuitton Reversible Leather Belt 30mm Embossing Black Silver — ремень",
+   "name_uk": "Louis Vuitton Reversible Leather Belt 30mm Embossing Black Silver — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1866037264200": {
+   "prom_id": 3327533337,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "💫 Louis Vuitton Reversible Leather Belt 30mm Embossing Black/Silver",
+   "source_name_ru": "💫 Louis Vuitton Reversible Leather Belt 30mm Embossing Black/Silver 115 cm",
+   "source_name_uk": null,
+   "name_ru": "Louis Vuitton Reversible Leather Belt 30mm Embossing Black Silver — ремень",
+   "name_uk": "Louis Vuitton Reversible Leather Belt 30mm Embossing Black Silver — ремінь",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870144264741": {
+   "prom_id": 3327569972,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові унісекс кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870145264741": {
+   "prom_id": 3327569973,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 37",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові унісекс кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870146264741": {
+   "prom_id": 3327569974,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 38",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові унісекс кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870147264741": {
+   "prom_id": 3327569975,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 39",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові унісекс кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870148264741": {
+   "prom_id": 3327569976,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 40",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові унісекс кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870149264741": {
+   "prom_id": 3327569977,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові унісекс кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870150264741": {
+   "prom_id": 3327569978,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові унісекс кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870151264741": {
+   "prom_id": 3327569979,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові унісекс кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870152264741": {
+   "prom_id": 3327569980,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові унісекс кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870153264741": {
+   "prom_id": 3327569981,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Gore Tex термо 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо черные",
+   "name_uk": "New Balance 9060 Black Gore-Tex — зимові унісекс кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870160264742": {
+   "prom_id": 3327569982,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Grey  Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Grey  Gore Tex термо",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Grey Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черно-серые",
+   "name_uk": "New Balance 9060 Black Grey Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870161264742": {
+   "prom_id": 3327569983,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Grey  Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Grey  Gore Tex термо 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Grey Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черно-серые",
+   "name_uk": "New Balance 9060 Black Grey Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870162264742": {
+   "prom_id": 3327569984,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Grey  Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Grey  Gore Tex термо 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Grey Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черно-серые",
+   "name_uk": "New Balance 9060 Black Grey Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870163264742": {
+   "prom_id": 3327569985,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Grey  Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Grey  Gore Tex термо 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Grey Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черно-серые",
+   "name_uk": "New Balance 9060 Black Grey Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870164264742": {
+   "prom_id": 3327569986,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Black Grey  Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Black Grey  Gore Tex термо 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Grey Gore-Tex — зимние мужские кроссовки водонепроницаемые термо черно-серые",
+   "name_uk": "New Balance 9060 Black Grey Gore-Tex — зимові чоловічі кросівки водонепроникні термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870314264759": {
+   "prom_id": 3327569992,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Dark Brown Gore Tex Термо",
+   "source_name_ru": "New Balance 9060 Dark Brown Gore Tex Термо",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Brown Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо коричневые",
+   "name_uk": "New Balance 9060 Dark Brown Gore-Tex — зимові унісекс кросівки водонепроникні термо коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870315264759": {
+   "prom_id": 3327569993,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Dark Brown Gore Tex Термо",
+   "source_name_ru": "New Balance 9060 Dark Brown Gore Tex Термо 38",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Brown Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо коричневые",
+   "name_uk": "New Balance 9060 Dark Brown Gore-Tex — зимові унісекс кросівки водонепроникні термо коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870316264759": {
+   "prom_id": 3327569994,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Dark Brown Gore Tex Термо",
+   "source_name_ru": "New Balance 9060 Dark Brown Gore Tex Термо 39",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Brown Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо коричневые",
+   "name_uk": "New Balance 9060 Dark Brown Gore-Tex — зимові унісекс кросівки водонепроникні термо коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870317264759": {
+   "prom_id": 3327569995,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Dark Brown Gore Tex Термо",
+   "source_name_ru": "New Balance 9060 Dark Brown Gore Tex Термо 40",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Brown Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо коричневые",
+   "name_uk": "New Balance 9060 Dark Brown Gore-Tex — зимові унісекс кросівки водонепроникні термо коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870318264759": {
+   "prom_id": 3327569996,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Dark Brown Gore Tex Термо",
+   "source_name_ru": "New Balance 9060 Dark Brown Gore Tex Термо 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Brown Gore-Tex — зимние унисекс кроссовки водонепроницаемые термо коричневые",
+   "name_uk": "New Balance 9060 Dark Brown Gore-Tex — зимові унісекс кросівки водонепроникні термо коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870182264744": {
+   "prom_id": 3327569987,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Grey Gore Tex термо",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey Gore-Tex — зимние мужские кроссовки водонепроницаемые термо серые",
+   "name_uk": "New Balance 9060 Grey Gore-Tex — зимові чоловічі кросівки водонепроникні термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870183264744": {
+   "prom_id": 3327569988,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Grey Gore Tex термо 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey Gore-Tex — зимние мужские кроссовки водонепроницаемые термо серые",
+   "name_uk": "New Balance 9060 Grey Gore-Tex — зимові чоловічі кросівки водонепроникні термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870184264744": {
+   "prom_id": 3327569989,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Grey Gore Tex термо 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey Gore-Tex — зимние мужские кроссовки водонепроницаемые термо серые",
+   "name_uk": "New Balance 9060 Grey Gore-Tex — зимові чоловічі кросівки водонепроникні термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870185264744": {
+   "prom_id": 3327569990,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Grey Gore Tex термо 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey Gore-Tex — зимние мужские кроссовки водонепроницаемые термо серые",
+   "name_uk": "New Balance 9060 Grey Gore-Tex — зимові чоловічі кросівки водонепроникні термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1870186264744": {
+   "prom_id": 3327569991,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey Gore Tex термо",
+   "source_name_ru": "New Balance 9060 Grey Gore Tex термо 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey Gore-Tex — зимние мужские кроссовки водонепроницаемые термо серые",
+   "name_uk": "New Balance 9060 Grey Gore-Tex — зимові чоловічі кросівки водонепроникні термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1126573164707": {
+   "prom_id": 3327525341,
+   "date": "2026-12-21",
+   "rules_version": "ai-v1",
+   "model": "9060",
+   "source_name_ru": "9060",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 — унисекс кроссовки",
+   "name_uk": "New Balance 9060 — унісекс кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1191867174587": {
+   "prom_id": 3327571110,
+   "date": "2026-12-21",
+   "rules_version": "ai-v1",
+   "model": "New Balance 530 White Silver Pink. Підошва рожева",
+   "source_name_ru": "New Balance 530 White Silver Pink. Подошва розовая",
+   "source_name_uk": null,
+   "name_ru": "New Balance 530 White Silver Pink — женские кроссовки с розовой подошвой белые",
+   "name_uk": "New Balance 530 White Silver Pink — жіночі кросівки з рожевою підошвою білі",
    "fields": [
     "name_ru",
     "name_uk"
