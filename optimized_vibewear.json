@@ -97318,8 +97318,8 @@
   },
   "1340211195636": {
    "prom_id": 3243589042,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "New Balance Winter",
    "source_name_ru": "New Balance Winter 40 43",
    "source_name_uk": null,
@@ -97332,8 +97332,8 @@
   },
   "1340212195636": {
    "prom_id": 3243589043,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "New Balance Winter",
    "source_name_ru": "New Balance Winter 40 44",
    "source_name_uk": null,
@@ -266088,13 +266088,13 @@
   },
   "1498789215669": {
    "prom_id": 3217211091,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
-   "model": "Nike SB Dunk Low White Black ND 45",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Black ND",
    "source_name_ru": "Кроссовки мужские Nike SB Dunk Low White Black бело-черные",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike SB Dunk Low White Black бело-черные",
-   "name_uk": "Кросівки чоловічі Nike SB Dunk Low White Black біло-чорні",
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Black бело-черные",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Black біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -266102,13 +266102,13 @@
   },
   "1498790215669": {
    "prom_id": 3217211092,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
-   "model": "Nike SB Dunk Low White Black ND 45",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Black ND",
    "source_name_ru": "Кроссовки мужские Nike SB Dunk Low White Black бело-черные 41",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike SB Dunk Low White Black бело-черные",
-   "name_uk": "Кросівки чоловічі Nike SB Dunk Low White Black біло-чорні",
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Black бело-черные",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Black біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -266116,13 +266116,13 @@
   },
   "1498792215669": {
    "prom_id": 3217211094,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
-   "model": "Nike SB Dunk Low White Black ND 45",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Black ND",
    "source_name_ru": "Кроссовки мужские Nike SB Dunk Low White Black бело-черные 43",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike SB Dunk Low White Black бело-черные",
-   "name_uk": "Кросівки чоловічі Nike SB Dunk Low White Black біло-чорні",
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Black бело-черные",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Black біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -266130,13 +266130,13 @@
   },
   "1498793215669": {
    "prom_id": 3217211095,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
-   "model": "Nike SB Dunk Low White Black ND 45",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Black ND",
    "source_name_ru": "Кроссовки мужские Nike SB Dunk Low White Black бело-черные 44",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike SB Dunk Low White Black бело-черные",
-   "name_uk": "Кросівки чоловічі Nike SB Dunk Low White Black біло-чорні",
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Black бело-черные",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Black біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -280270,13 +280270,13 @@
   },
   "1381179201137": {
    "prom_id": 3147946957,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
-   "model": "UGG CI Ultra Mini Weather Hybrid Full Black 39",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "UGG CI Ultra Mini Weather Hybrid Full Black",
    "source_name_ru": "Угги унисекс UGG CI Ultra Mini Weather Hybrid Full Black черные",
    "source_name_uk": null,
-   "name_ru": "Угги женские UGG CI Ultra Mini Weather Hybrid Full Black черные",
-   "name_uk": "Уггі жіночі UGG CI Ultra Mini Weather Hybrid Full Black чорні",
+   "name_ru": "Угги унисекс UGG CI Ultra Mini Weather Hybrid Full Black черные",
+   "name_uk": "Уггі унісекс UGG CI Ultra Mini Weather Hybrid Full Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -325140,8 +325140,8 @@
   },
   "1332206194537": {
    "prom_id": 3147955273,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "Balenciaga Track Signature Black 📦",
    "source_name_ru": "Balenciaga Track Signature Black 📦 41",
    "source_name_uk": null,
@@ -343130,8 +343130,8 @@
   },
   "64298688672": {
    "prom_id": 3147928755,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "Nike Air Max 270 Black\\White",
    "source_name_ru": "Nike Air Max 270 Black\\White 41",
    "source_name_uk": null,
@@ -427032,7 +427032,7 @@
   },
   "854554121890": {
    "prom_id": 3199922178,
-   "date": "2026-12-07",
+   "date": "2026-12-21",
    "rules_version": "names-v6",
    "model": "UGG Funkette Slipper Platform Black",
    "source_name_ru": "UGG Funkette Slipper Platform Black 41",
@@ -575250,8 +575250,8 @@
   },
   "1266883185202": {
    "prom_id": 3219067965,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "UGG Lowmel Sneaker Love",
    "source_name_ru": "UGG Lowmel Sneaker Love 41",
    "source_name_uk": null,
@@ -683106,8 +683106,8 @@
   },
   "1783411253340": {
    "prom_id": 3221473176,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "New Balance 9060 | Fur",
    "source_name_ru": "New Balance 9060 | Fur 46",
    "source_name_uk": null,
@@ -723412,8 +723412,8 @@
   },
   "1300874190161": {
    "prom_id": 3147966998,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "MIU MIU Winter Boot Chestnut 📦",
    "source_name_ru": "MIU MIU Winter Boot Chestnut 📦 41",
    "source_name_uk": null,
@@ -850364,13 +850364,13 @@
   },
   "1296259189522": {
    "prom_id": 3202766674,
-   "date": "2026-12-07",
+   "date": "2026-12-21",
    "rules_version": "names-v6",
    "model": "UGG Lo Lowmel Sneaker Grey FUR",
    "source_name_ru": "UGG Lo Lowmel Sneaker Grey FUR 39",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Lo Lowmel Sneaker Grey FUR серые с мехом зимние",
-   "name_uk": "Уггі унісекс UGG Lo Lowmel Sneaker Grey FUR сірі з хутром зимові",
+   "name_ru": "Угги женские UGG Lo Lowmel Sneaker Grey FUR серые с мехом зимние",
+   "name_uk": "Уггі жіночі UGG Lo Lowmel Sneaker Grey FUR сірі з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -862334,13 +862334,13 @@
   },
   "808491116057": {
    "prom_id": 3169287922,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "Nike Air Force  Winter Grey Red",
    "source_name_ru": "Кроссовки унисекс Nike Air Force Winter Grey Red серо-красные зимние",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Air Force Winter Grey Red серо-красные зимние",
-   "name_uk": "Кросівки чоловічі Nike Air Force Winter Grey Red сіро-червоні зимові",
+   "name_ru": "Кроссовки женские Nike Air Force Winter Grey Red серо-красные зимние",
+   "name_uk": "Кросівки жіночі Nike Air Force Winter Grey Red сіро-червоні зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -900596,13 +900596,13 @@
   },
   "1498794215669": {
    "prom_id": 3217211096,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
-   "model": "Nike SB Dunk Low White Black ND 45",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Nike SB Dunk Low White Black ND",
    "source_name_ru": "Nike SB Dunk Low White Black ND 45",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike SB Dunk Low White Black бело-черные",
-   "name_uk": "Кросівки чоловічі Nike SB Dunk Low White Black біло-чорні",
+   "name_ru": "Кроссовки унисекс Nike SB Dunk Low White Black бело-черные",
+   "name_uk": "Кросівки унісекс Nike SB Dunk Low White Black біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -901226,13 +901226,13 @@
   },
   "1381177201137": {
    "prom_id": 3212388145,
-   "date": "2026-12-19",
-   "rules_version": "ai-manual-1",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "UGG CI Ultra Mini Weather Hybrid Full Black",
    "source_name_ru": "UGG CI Ultra Mini Weather Hybrid Full Black 39",
    "source_name_uk": null,
-   "name_ru": "Угги женские UGG CI Ultra Mini Weather Hybrid Full Black черные",
-   "name_uk": "Уггі жіночі UGG CI Ultra Mini Weather Hybrid Full Black чорні",
+   "name_ru": "Угги унисекс UGG CI Ultra Mini Weather Hybrid Full Black черные",
+   "name_uk": "Уггі унісекс UGG CI Ultra Mini Weather Hybrid Full Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -901240,13 +901240,13 @@
   },
   "1381175201137": {
    "prom_id": 3147946955,
-   "date": "2026-12-19",
-   "rules_version": "ai-manual-1",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "UGG CI Ultra Mini Weather Hybrid Full Black",
    "source_name_ru": "UGG CI Ultra Mini Weather Hybrid Full Black 37",
    "source_name_uk": null,
-   "name_ru": "Угги женские UGG CI Ultra Mini Weather Hybrid Full Black черные",
-   "name_uk": "Уггі жіночі UGG CI Ultra Mini Weather Hybrid Full Black чорні",
+   "name_ru": "Угги унисекс UGG CI Ultra Mini Weather Hybrid Full Black черные",
+   "name_uk": "Уггі унісекс UGG CI Ultra Mini Weather Hybrid Full Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -901254,13 +901254,13 @@
   },
   "1381174201137": {
    "prom_id": 3147946954,
-   "date": "2026-12-19",
-   "rules_version": "ai-manual-1",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "UGG CI Ultra Mini Weather Hybrid Full Black",
    "source_name_ru": "UGG CI Ultra Mini Weather Hybrid Full Black 36",
    "source_name_uk": null,
-   "name_ru": "Угги женские UGG CI Ultra Mini Weather Hybrid Full Black черные",
-   "name_uk": "Уггі жіночі UGG CI Ultra Mini Weather Hybrid Full Black чорні",
+   "name_ru": "Угги унисекс UGG CI Ultra Mini Weather Hybrid Full Black черные",
+   "name_uk": "Уггі унісекс UGG CI Ultra Mini Weather Hybrid Full Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -901730,13 +901730,13 @@
   },
   "1363719198580": {
    "prom_id": 3308412195,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "UGG Classic Micro Rocky Oak",
    "source_name_ru": "UGG Classic Micro Rocky Oak",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Classic Micro Rocky Oak",
-   "name_uk": "Уггі чоловічі UGG Classic Micro Rocky Oak",
+   "name_ru": "Угги унисекс UGG Classic Micro Rocky Oak",
+   "name_uk": "Уггі унісекс UGG Classic Micro Rocky Oak",
    "fields": [
     "name_ru",
     "name_uk"
@@ -931361,6 +931361,90 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские Asics Gel-Pickax Grey Black серо-черные",
    "name_uk": "Кросівки чоловічі Asics Gel-Pickax Grey Black сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1783408253340": {
+   "prom_id": 3221473173,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Fur",
+   "source_name_ru": "New Balance 9060 | Fur 41 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Fur с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Fur з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1783406253340": {
+   "prom_id": 3221473171,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Fur",
+   "source_name_ru": "New Balance 9060 | Fur 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Fur с мехом зимние",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Fur з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1324381193571": {
+   "prom_id": 3309839536,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 2010 Cordura Black Grey Termo",
+   "source_name_ru": "New Balance 2010 Cordura Black Grey Termo",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 2010 Cordura Black Grey черно-серые термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 2010 Cordura Black Grey чорно-сірі термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1320849192876": {
+   "prom_id": 3148661710,
+   "date": "2026-12-21",
+   "rules_version": "ai-v1",
+   "model": "The North Face Sherpa Nuptse  Black And Beige",
+   "source_name_ru": "The North Face Sherpa Nuptse  Black And Beige S",
+   "source_name_uk": null,
+   "name_ru": "Куртка The North Face Sherpa Nuptse Black Beige черно-бежевая",
+   "name_uk": "Куртка The North Face Sherpa Nuptse Black Beige чорно-бежева",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1260544184353": {
+   "prom_id": 3220645963,
+   "date": "2026-12-21",
+   "rules_version": "ai-v1",
+   "model": "Salomon xt-6 Black чорні, термо",
+   "source_name_ru": "Salomon xt-6 Black черные, термо 41 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon Xt-6 Black черные термо",
+   "name_uk": "Кросівки чоловічі Salomon Xt-6 Black чорні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1260546184353": {
+   "prom_id": 3220645965,
+   "date": "2026-12-21",
+   "rules_version": "ai-v1",
+   "model": "Salomon xt-6 Black чорні, термо",
+   "source_name_ru": "Salomon xt-6 Black черные, термо 41 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon Xt-6 Black черные термо",
+   "name_uk": "Кросівки чоловічі Salomon Xt-6 Black чорні термо",
    "fields": [
     "name_ru",
     "name_uk"
