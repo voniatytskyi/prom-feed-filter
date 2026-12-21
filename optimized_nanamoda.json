@@ -878291,6 +878291,20 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1830076259298": {
+   "prom_id": 3275691993,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "⭐️ Asics Gel-Pickax Grey/Black",
+   "source_name_ru": "⭐️ Asics Gel-Pickax Grey/Black 41",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "Asics Gel-Pickax Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
