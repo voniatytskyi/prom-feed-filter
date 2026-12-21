@@ -643164,7 +643164,7 @@
   },
   "1783411253340": {
    "prom_id": 3220627268,
-   "date": "2026-12-03",
+   "date": "2026-12-21",
    "rules_version": "names-v6",
    "model": "New Balance 9060 | Fur",
    "source_name_ru": "New Balance 9060 | Fur 41 46",
@@ -878301,6 +878301,76 @@
    "source_name_uk": null,
    "name_ru": "Asics Gel-Pickax Grey Black — мужские кроссовки серо-черные",
    "name_uk": "Asics Gel-Pickax Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1783408253340": {
+   "prom_id": 3220627215,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Fur",
+   "source_name_ru": "New Balance 9060 | Fur 41 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Fur — зимние мужские кроссовки с мехом",
+   "name_uk": "New Balance 9060 Fur — зимові чоловічі кросівки з хутром",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1783406253340": {
+   "prom_id": 3220627213,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 | Fur",
+   "source_name_ru": "New Balance 9060 | Fur 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Fur — зимние мужские кроссовки с мехом",
+   "name_uk": "New Balance 9060 Fur — зимові чоловічі кросівки з хутром",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1324381193571": {
+   "prom_id": 3309839510,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "New Balance 2010 Cordura Black Grey Termo",
+   "source_name_ru": "New Balance 2010 Cordura Black Grey Termo",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2010 Cordura Black Grey — зимние мужские кроссовки термо черно-серые",
+   "name_uk": "New Balance 2010 Cordura Black Grey — зимові чоловічі кросівки термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1821772258215": {
+   "prom_id": 3264587154,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Nike Initiator Cordura",
+   "source_name_ru": "Nike Initiator Cordura 45",
+   "source_name_uk": null,
+   "name_ru": "Nike Initiator Cordura — зимние мужские кроссовки",
+   "name_uk": "Nike Initiator Cordura — зимові чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1320849192876": {
+   "prom_id": 2861308115,
+   "date": "2026-12-21",
+   "rules_version": "ai-v1",
+   "model": "The North Face Sherpa Nuptse  Black And Beige",
+   "source_name_ru": "The North Face Sherpa Nuptse  Black And Beige S",
+   "source_name_uk": null,
+   "name_ru": "The North Face Sherpa Nuptse Black Beige — куртка черно-бежевая",
+   "name_uk": "The North Face Sherpa Nuptse Black Beige — куртка чорно-бежева",
    "fields": [
     "name_ru",
     "name_uk"
