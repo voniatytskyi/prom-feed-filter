@@ -68828,8 +68828,8 @@
   },
   "1304014190627": {
    "prom_id": 3240677336,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "Salomon Speedcross 4 Black ND",
    "source_name_ru": "Salomon Speedcross 4 Black ND 37",
    "source_name_uk": null,
@@ -68842,8 +68842,8 @@
   },
   "1304015190627": {
    "prom_id": 3240677337,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "Salomon Speedcross 4 Black ND",
    "source_name_ru": "Salomon Speedcross 4 Black ND 38",
    "source_name_uk": null,
@@ -68856,8 +68856,8 @@
   },
   "1304016190627": {
    "prom_id": 3240677338,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "Salomon Speedcross 4 Black ND",
    "source_name_ru": "Salomon Speedcross 4 Black ND 39",
    "source_name_uk": null,
@@ -68870,8 +68870,8 @@
   },
   "1304017190627": {
    "prom_id": 3240677339,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "Salomon Speedcross 4 Black ND",
    "source_name_ru": "Salomon Speedcross 4 Black ND 40",
    "source_name_uk": null,
@@ -131128,13 +131128,13 @@
   },
   "25472228637": {
    "prom_id": 3287152730,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "UGG Mini Black",
    "source_name_ru": "UGG Mini Black 37",
    "source_name_uk": null,
-   "name_ru": "Угги женские UGG Mini Black черные",
-   "name_uk": "Уггі жіночі UGG Mini Black чорні",
+   "name_ru": "Угги унисекс UGG Mini Black черные",
+   "name_uk": "Уггі унісекс UGG Mini Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -131142,13 +131142,13 @@
   },
   "25472428637": {
    "prom_id": 3287152731,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
    "model": "UGG Mini Black",
    "source_name_ru": "UGG Mini Black 37 39",
    "source_name_uk": null,
-   "name_ru": "Угги женские UGG Mini Black черные",
-   "name_uk": "Уггі жіночі UGG Mini Black чорні",
+   "name_ru": "Угги унисекс UGG Mini Black черные",
+   "name_uk": "Уггі унісекс UGG Mini Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -931291,6 +931291,76 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки женские New Balance 530 White Silver Pink белые с розовой подошвой",
    "name_uk": "Кросівки жіночі New Balance 530 White Silver Pink білі з рожевою підошвою",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1304021190627": {
+   "prom_id": 3148650104,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Salomon Speedcross 4 Black ND",
+   "source_name_ru": "Salomon Speedcross 4 Black ND 41 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Salomon Speedcross 4 Black черные",
+   "name_uk": "Кросівки унісекс Salomon Speedcross 4 Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1304020190627": {
+   "prom_id": 3148650103,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Salomon Speedcross 4 Black ND",
+   "source_name_ru": "Salomon Speedcross 4 Black ND 41 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Salomon Speedcross 4 Black черные",
+   "name_uk": "Кросівки унісекс Salomon Speedcross 4 Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1304018190627": {
+   "prom_id": 3148650101,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "Salomon Speedcross 4 Black ND",
+   "source_name_ru": "Salomon Speedcross 4 Black ND 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Salomon Speedcross 4 Black черные",
+   "name_uk": "Кросівки унісекс Salomon Speedcross 4 Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "25472628637": {
+   "prom_id": 3287152732,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "UGG Mini Black",
+   "source_name_ru": "Угги женские UGG Mini Black черные 41",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Mini Black черные",
+   "name_uk": "Уггі унісекс UGG Mini Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1830076259298": {
+   "prom_id": 3275703161,
+   "date": "2026-12-21",
+   "rules_version": "names-v6",
+   "model": "⭐️ Asics Gel-Pickax Grey/Black",
+   "source_name_ru": "⭐️ Asics Gel-Pickax Grey/Black 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax Grey Black серо-черные",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax Grey Black сіро-чорні",
    "fields": [
     "name_ru",
     "name_uk"
