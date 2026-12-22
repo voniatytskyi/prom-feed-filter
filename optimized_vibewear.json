@@ -10266,13 +10266,13 @@
   },
   "1492057214888": {
    "prom_id": 3296703207,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "13 Grey",
    "source_name_ru": "13 Grey 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Jordan 13 Grey серые",
-   "name_uk": "Кросівки жіночі Jordan 13 Grey сірі",
+   "name_ru": "Кроссовки унисекс Jordan 13 Grey серые",
+   "name_uk": "Кросівки унісекс Jordan 13 Grey сірі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -10280,13 +10280,13 @@
   },
   "1492058214888": {
    "prom_id": 3296703208,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "13 Grey",
    "source_name_ru": "13 Grey 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Jordan 13 Grey серые",
-   "name_uk": "Кросівки жіночі Jordan 13 Grey сірі",
+   "name_ru": "Кроссовки унисекс Jordan 13 Grey серые",
+   "name_uk": "Кросівки унісекс Jordan 13 Grey сірі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -124912,13 +124912,13 @@
   },
   "1795657254800": {
    "prom_id": 3295898928,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Salomon XT-6 Brown Gore-Tex",
    "source_name_ru": "Salomon XT-6 Brown Gore-Tex",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Salomon XT-6 Brown Gore-Tex коричневые водонепроницаемые",
-   "name_uk": "Кросівки чоловічі Salomon XT-6 Brown Gore-Tex коричневі водонепроникні",
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Brown Gore-Tex коричневые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Brown Gore-Tex коричневі водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -124926,13 +124926,13 @@
   },
   "1795658254800": {
    "prom_id": 3295898929,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Salomon XT-6 Brown Gore-Tex",
    "source_name_ru": "Salomon XT-6 Brown Gore-Tex",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Salomon XT-6 Brown Gore-Tex коричневые водонепроницаемые",
-   "name_uk": "Кросівки чоловічі Salomon XT-6 Brown Gore-Tex коричневі водонепроникні",
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Brown Gore-Tex коричневые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Brown Gore-Tex коричневі водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -124940,13 +124940,13 @@
   },
   "1795659254800": {
    "prom_id": 3295898930,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Salomon XT-6 Brown Gore-Tex",
    "source_name_ru": "Salomon XT-6 Brown Gore-Tex",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Salomon XT-6 Brown Gore-Tex коричневые водонепроницаемые",
-   "name_uk": "Кросівки чоловічі Salomon XT-6 Brown Gore-Tex коричневі водонепроникні",
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Brown Gore-Tex коричневые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Brown Gore-Tex коричневі водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -124954,13 +124954,13 @@
   },
   "1795660254800": {
    "prom_id": 3295898931,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Salomon XT-6 Brown Gore-Tex",
    "source_name_ru": "Salomon XT-6 Brown Gore-Tex",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Salomon XT-6 Brown Gore-Tex коричневые водонепроницаемые",
-   "name_uk": "Кросівки чоловічі Salomon XT-6 Brown Gore-Tex коричневі водонепроникні",
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Brown Gore-Tex коричневые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Brown Gore-Tex коричневі водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -193554,8 +193554,8 @@
   },
   "904069128941": {
    "prom_id": 3147949613,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Nike ACG Zoom Gaiadome GORE-TEX 'Khaki' DD2858-202 📦",
    "source_name_ru": "Nike ACG Zoom Gaiadome GORE-TEX 'Khaki' DD2858-202 📦 37 42",
    "source_name_uk": null,
@@ -893792,13 +893792,13 @@
   },
   "1380096201019": {
    "prom_id": 3312980206,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Beige Gor-Tex + термо",
    "source_name_ru": "Asics Gel-Kahana 8 Beige Gor-Tex + термо",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Asics Gel-Kahana 8 Beige Gore-Tex бежевые водонепроницаемые термо зимние",
-   "name_uk": "Кросівки жіночі Asics Gel-Kahana 8 Beige Gore-Tex бежеві водонепроникні термо зимові",
+   "name_ru": "Кроссовки унисекс Asics Gel-Kahana 8 Beige Gore-Tex бежевые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс Asics Gel-Kahana 8 Beige Gore-Tex бежеві водонепроникні термо зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -893806,13 +893806,13 @@
   },
   "1380095201019": {
    "prom_id": 3312980205,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 Beige Gor-Tex + термо",
    "source_name_ru": "Asics Gel-Kahana 8 Beige Gor-Tex + термо",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Asics Gel-Kahana 8 Beige Gore-Tex бежевые водонепроницаемые термо зимние",
-   "name_uk": "Кросівки жіночі Asics Gel-Kahana 8 Beige Gore-Tex бежеві водонепроникні термо зимові",
+   "name_ru": "Кроссовки унисекс Asics Gel-Kahana 8 Beige Gore-Tex бежевые водонепроницаемые термо зимние",
+   "name_uk": "Кросівки унісекс Asics Gel-Kahana 8 Beige Gore-Tex бежеві водонепроникні термо зимові",
    "fields": [
     "name_ru",
     "name_uk"
