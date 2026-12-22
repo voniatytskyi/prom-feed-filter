@@ -17448,13 +17448,13 @@
   },
   "1626119232380": {
    "prom_id": 3278802052,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Nike SB Dunk Low Sail Red Sepia ND",
    "source_name_ru": "Nike SB Dunk Low Sail Red Sepia ND 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike SB Dunk Low Sail Red Sepia красные",
-   "name_uk": "Кросівки жіночі Nike SB Dunk Low Sail Red Sepia червоні",
+   "name_ru": "Кроссовки мужские Nike SB Dunk Low Sail Red Sepia красные",
+   "name_uk": "Кросівки чоловічі Nike SB Dunk Low Sail Red Sepia червоні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -141600,13 +141600,13 @@
   },
   "1521795218983": {
    "prom_id": 3148757670,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Adidas Spezial Grey",
    "source_name_ru": "Adidas Spezial Grey 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas Spezial Grey серые",
-   "name_uk": "Кросівки жіночі Adidas Spezial Grey сірі",
+   "name_ru": "Кроссовки унисекс Adidas Spezial Grey серые",
+   "name_uk": "Кросівки унісекс Adidas Spezial Grey сірі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -287284,13 +287284,13 @@
   },
   "1713641244968": {
    "prom_id": 3161417120,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Adidas Samba Red",
    "source_name_ru": "Adidas Samba Red 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas Samba Red красные",
-   "name_uk": "Кросівки жіночі Adidas Samba Red червоні",
+   "name_ru": "Кроссовки унисекс Adidas Samba Red красные",
+   "name_uk": "Кросівки унісекс Adidas Samba Red червоні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -287298,13 +287298,13 @@
   },
   "1713644244968": {
    "prom_id": 3161417123,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Adidas Samba Red",
    "source_name_ru": "Adidas Samba Red 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas Samba Red красные",
-   "name_uk": "Кросівки жіночі Adidas Samba Red червоні",
+   "name_ru": "Кроссовки унисекс Adidas Samba Red красные",
+   "name_uk": "Кросівки унісекс Adidas Samba Red червоні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -329200,8 +329200,8 @@
   },
   "1753740249443": {
    "prom_id": 3187647590,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "NEW BALANCE 1906R | BLACK METALLIC / PRIMALOFT (3)",
    "source_name_ru": "NEW BALANCE 1906R | BLACK METALLIC / PRIMALOFT (3) 43",
    "source_name_uk": null,
@@ -433752,13 +433752,13 @@
   },
   "1713730244976": {
    "prom_id": 3161417126,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Adidas Samba Beige Rad",
    "source_name_ru": "Adidas Samba Beige Rad 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas Samba Beige Rad бежевые",
-   "name_uk": "Кросівки жіночі Adidas Samba Beige Rad бежеві",
+   "name_ru": "Кроссовки унисекс Adidas Samba Beige Rad бежевые",
+   "name_uk": "Кросівки унісекс Adidas Samba Beige Rad бежеві",
    "fields": [
     "name_ru",
     "name_uk"
@@ -433766,13 +433766,13 @@
   },
   "1713731244976": {
    "prom_id": 3161417127,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Adidas Samba Beige Rad",
    "source_name_ru": "Adidas Samba Beige Rad 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas Samba Beige Rad бежевые",
-   "name_uk": "Кросівки жіночі Adidas Samba Beige Rad бежеві",
+   "name_ru": "Кроссовки унисекс Adidas Samba Beige Rad бежевые",
+   "name_uk": "Кросівки унісекс Adidas Samba Beige Rad бежеві",
    "fields": [
     "name_ru",
     "name_uk"
@@ -433780,13 +433780,13 @@
   },
   "1713732244976": {
    "prom_id": 3161417128,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Adidas Samba Beige Rad",
    "source_name_ru": "Adidas Samba Beige Rad 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Adidas Samba Beige Rad бежевые",
-   "name_uk": "Кросівки жіночі Adidas Samba Beige Rad бежеві",
+   "name_ru": "Кроссовки унисекс Adidas Samba Beige Rad бежевые",
+   "name_uk": "Кросівки унісекс Adidas Samba Beige Rad бежеві",
    "fields": [
     "name_ru",
     "name_uk"
@@ -437252,13 +437252,13 @@
   },
   "1253164183321": {
    "prom_id": 3148752828,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Asics Gel Nyc White Pink",
    "source_name_ru": "Asics Gel Nyc White Pink 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Asics Gel Nyc White Pink бело-розовые",
-   "name_uk": "Кросівки жіночі Asics Gel Nyc White Pink біло-рожеві",
+   "name_ru": "Кроссовки унисекс Asics Gel Nyc White Pink бело-розовые",
+   "name_uk": "Кросівки унісекс Asics Gel Nyc White Pink біло-рожеві",
    "fields": [
     "name_ru",
     "name_uk"
@@ -437266,13 +437266,13 @@
   },
   "1253165183321": {
    "prom_id": 3148752829,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Asics Gel Nyc White Pink",
    "source_name_ru": "Asics Gel Nyc White Pink 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Asics Gel Nyc White Pink бело-розовые",
-   "name_uk": "Кросівки жіночі Asics Gel Nyc White Pink біло-рожеві",
+   "name_ru": "Кроссовки унисекс Asics Gel Nyc White Pink бело-розовые",
+   "name_uk": "Кросівки унісекс Asics Gel Nyc White Pink біло-рожеві",
    "fields": [
     "name_ru",
     "name_uk"
@@ -437280,13 +437280,13 @@
   },
   "1253166183321": {
    "prom_id": 3148752830,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Asics Gel Nyc White Pink",
    "source_name_ru": "Asics Gel Nyc White Pink 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Asics Gel Nyc White Pink бело-розовые",
-   "name_uk": "Кросівки жіночі Asics Gel Nyc White Pink біло-рожеві",
+   "name_ru": "Кроссовки унисекс Asics Gel Nyc White Pink бело-розовые",
+   "name_uk": "Кросівки унісекс Asics Gel Nyc White Pink біло-рожеві",
    "fields": [
     "name_ru",
     "name_uk"
@@ -440948,13 +440948,13 @@
   },
   "1650751235788": {
    "prom_id": 3148632231,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Lacoste Elite Active",
    "source_name_ru": "Lacoste Elite Active 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Lacoste Elite Active",
-   "name_uk": "Кросівки жіночі Lacoste Elite Active",
+   "name_ru": "Кроссовки унисекс Lacoste Elite Active",
+   "name_uk": "Кросівки унісекс Lacoste Elite Active",
    "fields": [
     "name_ru",
     "name_uk"
@@ -440962,13 +440962,13 @@
   },
   "1650753235788": {
    "prom_id": 3148632232,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Lacoste Elite Active",
    "source_name_ru": "Lacoste Elite Active 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Lacoste Elite Active",
-   "name_uk": "Кросівки жіночі Lacoste Elite Active",
+   "name_ru": "Кроссовки унисекс Lacoste Elite Active",
+   "name_uk": "Кросівки унісекс Lacoste Elite Active",
    "fields": [
     "name_ru",
     "name_uk"
@@ -588606,13 +588606,13 @@
   },
   "1650763235790": {
    "prom_id": 3148632223,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Lacoste Elite Active",
    "source_name_ru": "Lacoste Elite Active 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Lacoste Elite Active",
-   "name_uk": "Кросівки жіночі Lacoste Elite Active",
+   "name_ru": "Кроссовки унисекс Lacoste Elite Active",
+   "name_uk": "Кросівки унісекс Lacoste Elite Active",
    "fields": [
     "name_ru",
     "name_uk"
@@ -588620,13 +588620,13 @@
   },
   "1650766235790": {
    "prom_id": 3148632225,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Lacoste Elite Active",
    "source_name_ru": "Lacoste Elite Active 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Lacoste Elite Active",
-   "name_uk": "Кросівки жіночі Lacoste Elite Active",
+   "name_ru": "Кроссовки унисекс Lacoste Elite Active",
+   "name_uk": "Кросівки унісекс Lacoste Elite Active",
    "fields": [
     "name_ru",
     "name_uk"
@@ -619952,8 +619952,8 @@
   },
   "1767347251197": {
    "prom_id": 3201572931,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Dior B9S Skate",
    "source_name_ru": "Dior B9S Skate 41",
    "source_name_uk": null,
@@ -666096,13 +666096,13 @@
   },
   "837738119789": {
    "prom_id": 3148752843,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Asics Gel NYC Grey White",
    "source_name_ru": "Asics Gel NYC Grey White 41",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Asics Gel NYC Grey White серо-белые",
-   "name_uk": "Кросівки чоловічі Asics Gel NYC Grey White сіро-білі",
+   "name_ru": "Кроссовки унисекс Asics Gel NYC Grey White серо-белые",
+   "name_uk": "Кросівки унісекс Asics Gel NYC Grey White сіро-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -666110,13 +666110,13 @@
   },
   "837739119789": {
    "prom_id": 3161418236,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Asics Gel NYC Grey White",
    "source_name_ru": "Asics Gel NYC Grey White 42",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Asics Gel NYC Grey White серо-белые",
-   "name_uk": "Кросівки чоловічі Asics Gel NYC Grey White сіро-білі",
+   "name_ru": "Кроссовки унисекс Asics Gel NYC Grey White серо-белые",
+   "name_uk": "Кросівки унісекс Asics Gel NYC Grey White сіро-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -721522,8 +721522,8 @@
   },
   "1783916253412": {
    "prom_id": 3220618650,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "UGG LOWMEL SNEAKERS | LEOPARD premium",
    "source_name_ru": "UGG LOWMEL SNEAKERS | LEOPARD premium 41",
    "source_name_uk": null,
@@ -934861,6 +934861,20 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские Air Jordan Retro 4 Black Canvas черные",
    "name_uk": "Кросівки чоловічі Air Jordan Retro 4 Black Canvas чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1521797218983": {
+   "prom_id": 3148757671,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Spezial Grey",
+   "source_name_ru": "Adidas Spezial Grey 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Spezial Grey серые",
+   "name_uk": "Кросівки унісекс Adidas Spezial Grey сірі",
    "fields": [
     "name_ru",
     "name_uk"
