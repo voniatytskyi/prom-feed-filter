@@ -82142,8 +82142,8 @@
   },
   "1042641152134": {
    "prom_id": 3253926290,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Pickax Clay Grey/Mink",
    "source_name_ru": "Asics Gel-Pickax Clay Grey/Mink 44",
    "source_name_uk": null,
@@ -267432,13 +267432,13 @@
   },
   "1207921176718": {
    "prom_id": 3148752456,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Nike Shox Ride 2 SP x Supreme White Red",
    "source_name_ru": "Nike Shox Ride 2 SP x Supreme White Red 41",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Shox Ride 2 SP x Supreme White Red бело-красные",
-   "name_uk": "Кросівки чоловічі Nike Shox Ride 2 SP x Supreme White Red біло-червоні",
+   "name_ru": "Кроссовки унисекс Nike Shox Ride 2 SP x Supreme White Red бело-красные",
+   "name_uk": "Кросівки унісекс Nike Shox Ride 2 SP x Supreme White Red біло-червоні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -267446,13 +267446,13 @@
   },
   "1216521178090": {
    "prom_id": 3189226027,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Nike Shox Ride 2xSupreme Black White",
    "source_name_ru": "Nike Shox Ride 2xSupreme Black White 43",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Shox Ride 2xSupreme Black White черно-белые",
-   "name_uk": "Кросівки чоловічі Nike Shox Ride 2xSupreme Black White чорно-білі",
+   "name_ru": "Кроссовки унисекс Nike Shox Ride 2xSupreme Black White черно-белые",
+   "name_uk": "Кросівки унісекс Nike Shox Ride 2xSupreme Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -267460,13 +267460,13 @@
   },
   "1216522178090": {
    "prom_id": 3148752453,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Nike Shox Ride 2xSupreme Black White",
    "source_name_ru": "Nike Shox Ride 2xSupreme Black White 44",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Shox Ride 2xSupreme Black White черно-белые",
-   "name_uk": "Кросівки чоловічі Nike Shox Ride 2xSupreme Black White чорно-білі",
+   "name_ru": "Кроссовки унисекс Nike Shox Ride 2xSupreme Black White черно-белые",
+   "name_uk": "Кросівки унісекс Nike Shox Ride 2xSupreme Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -267474,13 +267474,13 @@
   },
   "1216523178090": {
    "prom_id": 3189226028,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Nike Shox Ride 2xSupreme Black White",
    "source_name_ru": "Nike Shox Ride 2xSupreme Black White 45",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Shox Ride 2xSupreme Black White черно-белые",
-   "name_uk": "Кросівки чоловічі Nike Shox Ride 2xSupreme Black White чорно-білі",
+   "name_ru": "Кроссовки унисекс Nike Shox Ride 2xSupreme Black White черно-белые",
+   "name_uk": "Кросівки унісекс Nike Shox Ride 2xSupreme Black White чорно-білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -279122,13 +279122,13 @@
   },
   "1370913199671": {
    "prom_id": 3179493507,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Ugg Lowmel Sneaker Black",
    "source_name_ru": "Ugg Lowmel Sneaker Black 36",
    "source_name_uk": null,
-   "name_ru": "Угги женские UGG Lowmel Sneaker Black черные",
-   "name_uk": "Уггі жіночі UGG Lowmel Sneaker Black чорні",
+   "name_ru": "Угги унисекс UGG Lowmel Sneaker Black черные",
+   "name_uk": "Уггі унісекс UGG Lowmel Sneaker Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -374406,13 +374406,13 @@
   },
   "1134701165871": {
    "prom_id": 3161418232,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "ASICS Gel Nyc Beige Grey",
    "source_name_ru": "ASICS Gel Nyc Beige Grey 42",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Asics Gel Nyc Beige Grey бежево-серые",
-   "name_uk": "Кросівки чоловічі Asics Gel Nyc Beige Grey бежево-сірі",
+   "name_ru": "Кроссовки унисекс Asics Gel Nyc Beige Grey бежево-серые",
+   "name_uk": "Кросівки унісекс Asics Gel Nyc Beige Grey бежево-сірі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -374420,13 +374420,13 @@
   },
   "1134700165871": {
    "prom_id": 3161418231,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "ASICS Gel Nyc Beige Grey",
    "source_name_ru": "ASICS Gel Nyc Beige Grey 41",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Asics Gel Nyc Beige Grey бежево-серые",
-   "name_uk": "Кросівки чоловічі Asics Gel Nyc Beige Grey бежево-сірі",
+   "name_ru": "Кроссовки унисекс Asics Gel Nyc Beige Grey бежево-серые",
+   "name_uk": "Кросівки унісекс Asics Gel Nyc Beige Grey бежево-сірі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -449796,13 +449796,13 @@
   },
   "730186104839": {
    "prom_id": 3148736251,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Nike Air Max Plus TN All Black",
    "source_name_ru": "Nike Air Max Plus TN All Black 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Air Max Plus TN All Black черные",
-   "name_uk": "Кросівки жіночі Nike Air Max Plus TN All Black чорні",
+   "name_ru": "Кроссовки унисекс Nike Air Max Plus TN All Black черные",
+   "name_uk": "Кросівки унісекс Nike Air Max Plus TN All Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -449810,13 +449810,13 @@
   },
   "730187104839": {
    "prom_id": 3148736252,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Nike Air Max Plus TN All Black",
    "source_name_ru": "Nike Air Max Plus TN All Black 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Air Max Plus TN All Black черные",
-   "name_uk": "Кросівки жіночі Nike Air Max Plus TN All Black чорні",
+   "name_ru": "Кроссовки унисекс Nike Air Max Plus TN All Black черные",
+   "name_uk": "Кросівки унісекс Nike Air Max Plus TN All Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -449824,13 +449824,13 @@
   },
   "730188104839": {
    "prom_id": 3148736253,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Nike Air Max Plus TN All Black",
    "source_name_ru": "Nike Air Max Plus TN All Black 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Air Max Plus TN All Black черные",
-   "name_uk": "Кросівки жіночі Nike Air Max Plus TN All Black чорні",
+   "name_ru": "Кроссовки унисекс Nike Air Max Plus TN All Black черные",
+   "name_uk": "Кросівки унісекс Nike Air Max Plus TN All Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -862348,13 +862348,13 @@
   },
   "808494116057": {
    "prom_id": 3170306022,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Nike Air Force  Winter Grey Red",
    "source_name_ru": "Кроссовки унисекс Nike Air Force Winter Grey Red серо-красные зимние 43",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Air Force Winter Grey Red серо-красные зимние",
-   "name_uk": "Кросівки чоловічі Nike Air Force Winter Grey Red сіро-червоні зимові",
+   "name_ru": "Кроссовки унисекс Nike Air Force Winter Grey Red серо-красные зимние",
+   "name_uk": "Кросівки унісекс Nike Air Force Winter Grey Red сіро-червоні зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -900008,13 +900008,13 @@
   },
   "808490116057": {
    "prom_id": 3309769635,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Nike Air Force  Winter Grey Red",
    "source_name_ru": "Nike Air Force  Winter Grey Red",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Air Force Winter Grey Red серо-красные зимние",
-   "name_uk": "Кросівки чоловічі Nike Air Force Winter Grey Red сіро-червоні зимові",
+   "name_ru": "Кроссовки унисекс Nike Air Force Winter Grey Red серо-красные зимние",
+   "name_uk": "Кросівки унісекс Nike Air Force Winter Grey Red сіро-червоні зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -934749,6 +934749,118 @@
    "source_name_uk": null,
    "name_ru": "Лоферы мужские голубые классические замшевые",
    "name_uk": "Лофери чоловічі блакитні класичні замшеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1134703165871": {
+   "prom_id": 3161418234,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "ASICS Gel Nyc Beige Grey",
+   "source_name_ru": "ASICS Gel Nyc Beige Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Asics Gel Nyc Beige Grey бежево-серые",
+   "name_uk": "Кросівки унісекс Asics Gel Nyc Beige Grey бежево-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1042640152134": {
+   "prom_id": 3253926289,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax Clay Grey/Mink",
+   "source_name_ru": "Asics Gel-Pickax Clay Grey/Mink 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel-Pickax Clay Grey Mink серые",
+   "name_uk": "Кросівки чоловічі Asics Gel-Pickax Clay Grey Mink сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1370916199671": {
+   "prom_id": 3179493510,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Ugg Lowmel Sneaker Black",
+   "source_name_ru": "Ugg Lowmel Sneaker Black 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Sneaker Black черные",
+   "name_uk": "Уггі унісекс UGG Lowmel Sneaker Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1370917199671": {
+   "prom_id": 3179493512,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Ugg Lowmel Sneaker Black",
+   "source_name_ru": "Ugg Lowmel Sneaker Black 40",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Sneaker Black черные",
+   "name_uk": "Уггі унісекс UGG Lowmel Sneaker Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "808485116056": {
+   "prom_id": 3270669317,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Force Winter Grey",
+   "source_name_ru": "Nike Air Force Winter Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Air Force Winter Grey серые зимние",
+   "name_uk": "Кросівки унісекс Nike Air Force Winter Grey сірі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "808486116056": {
+   "prom_id": 3276840514,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Force Winter Grey",
+   "source_name_ru": "Nike Air Force Winter Grey 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Air Force Winter Grey серые зимние",
+   "name_uk": "Кросівки унісекс Nike Air Force Winter Grey сірі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1207910176717": {
+   "prom_id": 3148752446,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Shox Ride 2 SP х Supreme",
+   "source_name_ru": "Nike Shox Ride 2 SP х Supreme",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Shox Ride 2 SP x Supreme",
+   "name_uk": "Кросівки унісекс Nike Shox Ride 2 SP x Supreme",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1391652202630": {
+   "prom_id": 3329291547,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Air Jordan Retro 4 Black Canvas",
+   "source_name_ru": "Кроссовки женские Air Jordan Retro 4 Black Canvas черные",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan Retro 4 Black Canvas черные",
+   "name_uk": "Кросівки чоловічі Air Jordan Retro 4 Black Canvas чорні",
    "fields": [
     "name_ru",
     "name_uk"
