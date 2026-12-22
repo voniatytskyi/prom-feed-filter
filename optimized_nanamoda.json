@@ -47813,9 +47813,9 @@
    ]
   },
   "1808634256565": {
-   "prom_id": 3249358862,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "prom_id": 3329471355,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "New Balance 1906R | Gore-Tex",
    "source_name_ru": "New Balance 1906R | Gore-Tex 48",
    "source_name_uk": null,
@@ -47827,9 +47827,9 @@
    ]
   },
   "1808635256565": {
-   "prom_id": 3249358863,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "prom_id": 3329471356,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "New Balance 1906R | Gore-Tex",
    "source_name_ru": "New Balance 1906R | Gore-Tex 49",
    "source_name_uk": null,
@@ -134417,8 +134417,8 @@
    ]
   },
   "26948631363": {
-   "prom_id": 2798922619,
-   "date": "2026-12-03",
+   "prom_id": 3329435636,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Adidas Forum × Bad Bunny •Black•",
    "source_name_ru": "Adidas Forum × Bad Bunny •Black• 44",
@@ -173309,28 +173309,28 @@
    ]
   },
   "1770368251619": {
-   "prom_id": 3205600918,
-   "date": "2026-12-03",
+   "prom_id": 3329252987,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
-   "model": "Golden Goose Ball-Star Black",
+   "model": "GG Ball-Star Black",
    "source_name_ru": "Golden Goose Ball-Star Black 38",
    "source_name_uk": null,
-   "name_ru": "Golden Goose Ball-Star Black — женские кроссовки черные",
-   "name_uk": "Golden Goose Ball-Star Black — жіночі кросівки чорні",
+   "name_ru": "Golden Goose GG Ball-Star Black — женские кроссовки черные",
+   "name_uk": "Golden Goose GG Ball-Star Black — жіночі кросівки чорні",
    "fields": [
     "name_ru",
     "name_uk"
    ]
   },
   "1770369251619": {
-   "prom_id": 3205600919,
-   "date": "2026-12-03",
+   "prom_id": 3329252988,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
-   "model": "Golden Goose Ball-Star Black",
+   "model": "GG Ball-Star Black",
    "source_name_ru": "Golden Goose Ball-Star Black 39",
    "source_name_uk": null,
-   "name_ru": "Golden Goose Ball-Star Black — женские кроссовки черные",
-   "name_uk": "Golden Goose Ball-Star Black — жіночі кросівки чорні",
+   "name_ru": "Golden Goose GG Ball-Star Black — женские кроссовки черные",
+   "name_uk": "Golden Goose GG Ball-Star Black — жіночі кросівки чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -202597,8 +202597,8 @@
    ]
   },
   "1708565244395": {
-   "prom_id": 3158682049,
-   "date": "2026-12-03",
+   "prom_id": 3329472489,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ New Balance 9060 Mushroom Light Brown",
    "source_name_ru": "⭐️ New Balance 9060 Mushroom Light Brown 37",
@@ -202611,8 +202611,8 @@
    ]
   },
   "1708567244395": {
-   "prom_id": 3158682051,
-   "date": "2026-12-03",
+   "prom_id": 3329472490,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ New Balance 9060 Mushroom Light Brown",
    "source_name_ru": "⭐️ New Balance 9060 Mushroom Light Brown 39",
@@ -202639,8 +202639,8 @@
    ]
   },
   "1708569244395": {
-   "prom_id": 3158682053,
-   "date": "2026-12-03",
+   "prom_id": 3329472491,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ New Balance 9060 Mushroom Light Brown",
    "source_name_ru": "⭐️ New Balance 9060 Mushroom Light Brown 41",
@@ -253039,8 +253039,8 @@
    ]
   },
   "1744215248372": {
-   "prom_id": 3226537422,
-   "date": "2026-12-03",
+   "prom_id": 3329426962,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Nike SB Dunk",
    "source_name_ru": "Nike SB Dunk 41",
@@ -253879,8 +253879,8 @@
    ]
   },
   "1516896218399": {
-   "prom_id": 3099828993,
-   "date": "2026-12-03",
+   "prom_id": 3329479613,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Nike Shox  • Black •",
    "source_name_ru": "Nike Shox  • Black • 40",
@@ -253893,8 +253893,8 @@
    ]
   },
   "1516897218399": {
-   "prom_id": 3099828994,
-   "date": "2026-12-03",
+   "prom_id": 3329479614,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Nike Shox  • Black •",
    "source_name_ru": "Nike Shox  • Black • 41",
@@ -253907,8 +253907,8 @@
    ]
   },
   "1516898218399": {
-   "prom_id": 3099828995,
-   "date": "2026-12-03",
+   "prom_id": 3329479615,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Nike Shox  • Black •",
    "source_name_ru": "Nike Shox  • Black • 42",
@@ -253921,8 +253921,8 @@
    ]
   },
   "1516900218399": {
-   "prom_id": 3099828997,
-   "date": "2026-12-03",
+   "prom_id": 3329479616,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Nike Shox  • Black •",
    "source_name_ru": "Nike Shox  • Black • 44",
@@ -253935,8 +253935,8 @@
    ]
   },
   "1516901218399": {
-   "prom_id": 3099828998,
-   "date": "2026-12-03",
+   "prom_id": 3329479617,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Nike Shox  • Black •",
    "source_name_ru": "Nike Shox  • Black • 45",
@@ -296061,8 +296061,8 @@
    ]
   },
   "53625572672": {
-   "prom_id": 2798929991,
-   "date": "2026-12-03",
+   "prom_id": 3329450361,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Nike Air Jordan 1 High  ❄Fur❄️ •Black White•",
    "source_name_ru": "Nike Air Jordan 1 High  ❄Fur❄️ •Black White• 37",
@@ -311503,8 +311503,8 @@
    ]
   },
   "1648940235576": {
-   "prom_id": 3090867524,
-   "date": "2026-12-03",
+   "prom_id": 3329463209,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Asics Gel-NYC  • Taupe Grey •",
    "source_name_ru": "Asics Gel-NYC  • Taupe Grey • 43",
@@ -390561,8 +390561,8 @@
    ]
   },
   "1147813168472": {
-   "prom_id": 2930435340,
-   "date": "2026-12-03",
+   "prom_id": 3329471740,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ Nike P-6000 Grey/Violet",
    "source_name_ru": "⭐️ Nike P-6000 Grey/Violet 41",
@@ -404673,8 +404673,8 @@
    ]
   },
   "1752736249327": {
-   "prom_id": 3187719801,
-   "date": "2026-12-03",
+   "prom_id": 3329435205,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ Nike V5 RNR Blue Tint",
    "source_name_ru": "⭐️ Nike V5 RNR Blue Tint 37",
@@ -404687,8 +404687,8 @@
    ]
   },
   "1752737249327": {
-   "prom_id": 3187719802,
-   "date": "2026-12-03",
+   "prom_id": 3329435206,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ Nike V5 RNR Blue Tint",
    "source_name_ru": "⭐️ Nike V5 RNR Blue Tint 38",
@@ -404701,8 +404701,8 @@
    ]
   },
   "1752738249327": {
-   "prom_id": 3187719803,
-   "date": "2026-12-03",
+   "prom_id": 3329435207,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ Nike V5 RNR Blue Tint",
    "source_name_ru": "⭐️ Nike V5 RNR Blue Tint 39",
@@ -404715,8 +404715,8 @@
    ]
   },
   "1752739249327": {
-   "prom_id": 3187719804,
-   "date": "2026-12-03",
+   "prom_id": 3329435208,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ Nike V5 RNR Blue Tint",
    "source_name_ru": "⭐️ Nike V5 RNR Blue Tint 40",
@@ -404729,8 +404729,8 @@
    ]
   },
   "1752740249327": {
-   "prom_id": 3187719805,
-   "date": "2026-12-03",
+   "prom_id": 3329435209,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ Nike V5 RNR Blue Tint",
    "source_name_ru": "⭐️ Nike V5 RNR Blue Tint 41",
@@ -416965,8 +416965,8 @@
    ]
   },
   "989866143571": {
-   "prom_id": 2798915647,
-   "date": "2026-12-03",
+   "prom_id": 3329427414,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Reebok Classic  ❄️ Fur ❄️ • Black •",
    "source_name_ru": "Reebok Classic  ❄️ Fur ❄️ • Black • 42",
@@ -416979,8 +416979,8 @@
    ]
   },
   "989869143571": {
-   "prom_id": 2798915649,
-   "date": "2026-12-03",
+   "prom_id": 3329427415,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Reebok Classic  ❄️ Fur ❄️ • Black •",
    "source_name_ru": "Reebok Classic  ❄️ Fur ❄️ • Black • 45",
@@ -428851,8 +428851,8 @@
    ]
   },
   "789570113224": {
-   "prom_id": 2798925413,
-   "date": "2026-12-03",
+   "prom_id": 3329449690,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Adidas Campus 00s Premium  • Beige Green •",
    "source_name_ru": "Adidas Campus 00s Premium  • Beige Green • 38",
@@ -429509,8 +429509,8 @@
    ]
   },
   "45495359769": {
-   "prom_id": 2744525022,
-   "date": "2026-12-03",
+   "prom_id": 3329426610,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Campus",
    "source_name_ru": "Campus 42",
@@ -429523,8 +429523,8 @@
    ]
   },
   "45495459769": {
-   "prom_id": 2744525023,
-   "date": "2026-12-03",
+   "prom_id": 3329426611,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Campus",
    "source_name_ru": "Campus 43",
@@ -429537,8 +429537,8 @@
    ]
   },
   "45495559769": {
-   "prom_id": 2744525024,
-   "date": "2026-12-03",
+   "prom_id": 3329426612,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Campus",
    "source_name_ru": "Campus 44",
@@ -429551,8 +429551,8 @@
    ]
   },
   "45495659769": {
-   "prom_id": 2744525025,
-   "date": "2026-12-03",
+   "prom_id": 3329426613,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Campus",
    "source_name_ru": "Campus 45",
@@ -436089,8 +436089,8 @@
    ]
   },
   "1339989195612": {
-   "prom_id": 2930437412,
-   "date": "2026-12-03",
+   "prom_id": 3329472102,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ Adidas Samba Inter Miami CF Black/Pink",
    "source_name_ru": "⭐️ Adidas Samba Inter Miami CF Black/Pink 38",
@@ -460001,8 +460001,8 @@
    ]
   },
   "1710596244638": {
-   "prom_id": 3160148621,
-   "date": "2026-12-03",
+   "prom_id": 3329472494,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ Asics Gel-Nyc White/Black",
    "source_name_ru": "⭐️ Asics Gel-Nyc White/Black 40",
@@ -512683,8 +512683,8 @@
    ]
   },
   "1069856156082": {
-   "prom_id": 2744741028,
-   "date": "2026-12-03",
+   "prom_id": 3329450360,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Nike Air Force",
    "source_name_ru": "Nike Air Force 41",
@@ -522077,8 +522077,8 @@
    ]
   },
   "1742728248226": {
-   "prom_id": 3183254811,
-   "date": "2026-12-03",
+   "prom_id": 3329443096,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Air max 90",
    "source_name_ru": "Air max 90 42",
@@ -522091,8 +522091,8 @@
    ]
   },
   "1742730248226": {
-   "prom_id": 3183254813,
-   "date": "2026-12-03",
+   "prom_id": 3329443098,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Air max 90",
    "source_name_ru": "Air max 90 44",
@@ -522105,8 +522105,8 @@
    ]
   },
   "1742731248226": {
-   "prom_id": 3183254814,
-   "date": "2026-12-03",
+   "prom_id": 3329443099,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Air max 90",
    "source_name_ru": "Air max 90 45",
@@ -532311,8 +532311,8 @@
    ]
   },
   "1769054251423": {
-   "prom_id": 3202770619,
-   "date": "2026-12-03",
+   "prom_id": 3329462354,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Nike Initiator | Gore-Tex",
    "source_name_ru": "Nike Initiator | Gore-Tex 43",
@@ -532325,8 +532325,8 @@
    ]
   },
   "1769055251423": {
-   "prom_id": 3202770620,
-   "date": "2026-12-03",
+   "prom_id": 3329462355,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Nike Initiator | Gore-Tex",
    "source_name_ru": "Nike Initiator | Gore-Tex 44",
@@ -668363,8 +668363,8 @@
    ]
   },
   "1038852151570": {
-   "prom_id": 3229746106,
-   "date": "2026-12-03",
+   "prom_id": 3329435210,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ Nike Air Max x Skepta Black Reflective",
    "source_name_ru": "⭐️ Nike Air Max x Skepta Black Reflective 44",
@@ -668377,8 +668377,8 @@
    ]
   },
   "1038853151570": {
-   "prom_id": 3139538699,
-   "date": "2026-12-03",
+   "prom_id": 3329435211,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ Nike Air Max x Skepta Black Reflective",
    "source_name_ru": "⭐️ Nike Air Max x Skepta Black Reflective 45",
@@ -674621,8 +674621,8 @@
    ]
   },
   "1710442244623": {
-   "prom_id": 3217223860,
-   "date": "2026-12-03",
+   "prom_id": 3329471738,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ Nike Dunk Low Beige Brown Bear",
    "source_name_ru": "⭐️ Nike Dunk Low Beige Brown Bear 41",
@@ -674635,8 +674635,8 @@
    ]
   },
   "1710446244623": {
-   "prom_id": 3217223862,
-   "date": "2026-12-03",
+   "prom_id": 3329471739,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "⭐️ Nike Dunk Low Beige Brown Bear",
    "source_name_ru": "⭐️ Nike Dunk Low Beige Brown Bear 45",
@@ -694823,8 +694823,8 @@
    ]
   },
   "1719706245663": {
-   "prom_id": 3163536111,
-   "date": "2026-12-03",
+   "prom_id": 3329426960,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Nike SB Dunk",
    "source_name_ru": "Nike SB Dunk 40",
@@ -694837,8 +694837,8 @@
    ]
   },
   "1719707245663": {
-   "prom_id": 3163536112,
-   "date": "2026-12-03",
+   "prom_id": 3329426961,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "Nike SB Dunk",
    "source_name_ru": "Nike SB Dunk 41",
@@ -760637,8 +760637,8 @@
    ]
   },
   "1487610214352": {
-   "prom_id": 2923635077,
-   "date": "2026-12-06",
+   "prom_id": 3329427413,
+   "date": "2026-12-22",
    "rules_version": "ai-v1",
    "model": "Сірі з блакитним кросівки Yeezy Boost 700",
    "source_name_ru": "Серые с голубым кроссовками Yeezy Boost 700 41 44",
@@ -796183,8 +796183,8 @@
    ]
   },
   "1812294257086": {
-   "prom_id": 3252220694,
-   "date": "2026-12-06",
+   "prom_id": 3329426959,
+   "date": "2026-12-22",
    "rules_version": "ai-v1",
    "model": "New Balance 574",
    "source_name_ru": "New Balance 574 41 44",
@@ -827277,8 +827277,8 @@
    ]
   },
   "1714647245103": {
-   "prom_id": 3161404070,
-   "date": "2026-12-06",
+   "prom_id": 3329479983,
+   "date": "2026-12-22",
    "rules_version": "ai-v1",
    "model": "Raf Simons Antei",
    "source_name_ru": "Raf Simons Antei 38",
@@ -827291,8 +827291,8 @@
    ]
   },
   "1714648245103": {
-   "prom_id": 3161404071,
-   "date": "2026-12-06",
+   "prom_id": 3329479984,
+   "date": "2026-12-22",
    "rules_version": "ai-v1",
    "model": "Raf Simons Antei",
    "source_name_ru": "Raf Simons Antei 39",
@@ -827305,8 +827305,8 @@
    ]
   },
   "1714649245103": {
-   "prom_id": 3161404072,
-   "date": "2026-12-06",
+   "prom_id": 3329479985,
+   "date": "2026-12-22",
    "rules_version": "ai-v1",
    "model": "Raf Simons Antei",
    "source_name_ru": "Raf Simons Antei 40",
@@ -827319,8 +827319,8 @@
    ]
   },
   "1714650245103": {
-   "prom_id": 3161404073,
-   "date": "2026-12-06",
+   "prom_id": 3329479986,
+   "date": "2026-12-22",
    "rules_version": "ai-v1",
    "model": "Raf Simons Antei",
    "source_name_ru": "Raf Simons Antei 41",
@@ -868143,8 +868143,8 @@
    ]
   },
   "1785736253611": {
-   "prom_id": 3221503884,
-   "date": "2026-12-15",
+   "prom_id": 3329449688,
+   "date": "2026-12-22",
    "rules_version": "names-v6",
    "model": "❄New Balance 9060 Cordura❄",
    "source_name_ru": "❄New Balance 9060 Cordura❄ 44",
@@ -878945,6 +878945,2834 @@
    "source_name_uk": null,
    "name_ru": "New Balance 9060 — унисекс кроссовки",
    "name_uk": "New Balance 9060 — унісекс кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1710593244638": {
+   "prom_id": 3329472492,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "⭐️ Asics Gel-Nyc White/Black",
+   "source_name_ru": "⭐️ Asics Gel-Nyc White/Black",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Nyc White Black — унисекс кроссовки бело-черные",
+   "name_uk": "Asics Gel-Nyc White Black — унісекс кросівки біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1710595244638": {
+   "prom_id": 3329472493,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "⭐️ Asics Gel-Nyc White/Black",
+   "source_name_ru": "⭐️ Asics Gel-Nyc White/Black 39",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Nyc White Black — унисекс кроссовки бело-черные",
+   "name_uk": "Asics Gel-Nyc White Black — унісекс кросівки біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1710597244638": {
+   "prom_id": 3329472495,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "⭐️ Asics Gel-Nyc White/Black",
+   "source_name_ru": "⭐️ Asics Gel-Nyc White/Black 41",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Nyc White Black — унисекс кроссовки бело-черные",
+   "name_uk": "Asics Gel-Nyc White Black — унісекс кросівки біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1742729248226": {
+   "prom_id": 3329443097,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Air max 90",
+   "source_name_ru": "Air max 90 43",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Max — мужские кроссовки",
+   "name_uk": "Nike Air Max — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1742732248226": {
+   "prom_id": 3329443100,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Air max 90",
+   "source_name_ru": "Air max 90 46",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Max — мужские кроссовки",
+   "name_uk": "Nike Air Max — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871647265001": {
+   "prom_id": 3329553461,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Brown Beige",
+   "source_name_ru": "Adidas Run 60 Brown Beige",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Brown Beige — мужские кроссовки коричнево-бежевые",
+   "name_uk": "Adidas Run 60 Brown Beige — чоловічі кросівки коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871648265001": {
+   "prom_id": 3329553462,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Brown Beige",
+   "source_name_ru": "Adidas Run 60 Brown Beige 42",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Brown Beige — мужские кроссовки коричнево-бежевые",
+   "name_uk": "Adidas Run 60 Brown Beige — чоловічі кросівки коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871649265001": {
+   "prom_id": 3329553463,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Brown Beige",
+   "source_name_ru": "Adidas Run 60 Brown Beige 43",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Brown Beige — мужские кроссовки коричнево-бежевые",
+   "name_uk": "Adidas Run 60 Brown Beige — чоловічі кросівки коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871650265001": {
+   "prom_id": 3329553464,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Brown Beige",
+   "source_name_ru": "Adidas Run 60 Brown Beige 44",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Brown Beige — мужские кроссовки коричнево-бежевые",
+   "name_uk": "Adidas Run 60 Brown Beige — чоловічі кросівки коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871651265001": {
+   "prom_id": 3329553465,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Brown Beige",
+   "source_name_ru": "Adidas Run 60 Brown Beige 45",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Brown Beige — мужские кроссовки коричнево-бежевые",
+   "name_uk": "Adidas Run 60 Brown Beige — чоловічі кросівки коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871652265001": {
+   "prom_id": 3329553466,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Brown Beige",
+   "source_name_ru": "Adidas Run 60 Brown Beige 46",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Brown Beige — мужские кроссовки коричнево-бежевые",
+   "name_uk": "Adidas Run 60 Brown Beige — чоловічі кросівки коричнево-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871625264999": {
+   "prom_id": 3329553449,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Dark Grey Beige",
+   "source_name_ru": "Adidas Run 60 Dark Grey Beige",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Dark Grey Beige — мужские кроссовки темно-серо-бежевые",
+   "name_uk": "Adidas Run 60 Dark Grey Beige — чоловічі кросівки темно-сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871626264999": {
+   "prom_id": 3329553450,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Dark Grey Beige",
+   "source_name_ru": "Adidas Run 60 Dark Grey Beige 42",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Dark Grey Beige — мужские кроссовки темно-серо-бежевые",
+   "name_uk": "Adidas Run 60 Dark Grey Beige — чоловічі кросівки темно-сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871627264999": {
+   "prom_id": 3329553451,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Dark Grey Beige",
+   "source_name_ru": "Adidas Run 60 Dark Grey Beige 43",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Dark Grey Beige — мужские кроссовки темно-серо-бежевые",
+   "name_uk": "Adidas Run 60 Dark Grey Beige — чоловічі кросівки темно-сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871628264999": {
+   "prom_id": 3329553452,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Dark Grey Beige",
+   "source_name_ru": "Adidas Run 60 Dark Grey Beige 44",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Dark Grey Beige — мужские кроссовки темно-серо-бежевые",
+   "name_uk": "Adidas Run 60 Dark Grey Beige — чоловічі кросівки темно-сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871629264999": {
+   "prom_id": 3329553453,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Dark Grey Beige",
+   "source_name_ru": "Adidas Run 60 Dark Grey Beige 45",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Dark Grey Beige — мужские кроссовки темно-серо-бежевые",
+   "name_uk": "Adidas Run 60 Dark Grey Beige — чоловічі кросівки темно-сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871630264999": {
+   "prom_id": 3329553454,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Dark Grey Beige",
+   "source_name_ru": "Adidas Run 60 Dark Grey Beige 46",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Dark Grey Beige — мужские кроссовки темно-серо-бежевые",
+   "name_uk": "Adidas Run 60 Dark Grey Beige — чоловічі кросівки темно-сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871636265000": {
+   "prom_id": 3329553455,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Navy Beige Brown",
+   "source_name_ru": "Adidas Run 60 Navy Beige Brown",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Navy Beige Brown — мужские кроссовки темно-синие",
+   "name_uk": "Adidas Run 60 Navy Beige Brown — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871637265000": {
+   "prom_id": 3329553456,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Navy Beige Brown",
+   "source_name_ru": "Adidas Run 60 Navy Beige Brown 42",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Navy Beige Brown — мужские кроссовки темно-синие",
+   "name_uk": "Adidas Run 60 Navy Beige Brown — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871638265000": {
+   "prom_id": 3329553457,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Navy Beige Brown",
+   "source_name_ru": "Adidas Run 60 Navy Beige Brown 43",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Navy Beige Brown — мужские кроссовки темно-синие",
+   "name_uk": "Adidas Run 60 Navy Beige Brown — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871639265000": {
+   "prom_id": 3329553458,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Navy Beige Brown",
+   "source_name_ru": "Adidas Run 60 Navy Beige Brown 44",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Navy Beige Brown — мужские кроссовки темно-синие",
+   "name_uk": "Adidas Run 60 Navy Beige Brown — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871640265000": {
+   "prom_id": 3329553459,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Navy Beige Brown",
+   "source_name_ru": "Adidas Run 60 Navy Beige Brown 45",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Navy Beige Brown — мужские кроссовки темно-синие",
+   "name_uk": "Adidas Run 60 Navy Beige Brown — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871641265000": {
+   "prom_id": 3329553460,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Run 60 Navy Beige Brown",
+   "source_name_ru": "Adidas Run 60 Navy Beige Brown 46",
+   "source_name_uk": null,
+   "name_ru": "Adidas Run 60 Navy Beige Brown — мужские кроссовки темно-синие",
+   "name_uk": "Adidas Run 60 Navy Beige Brown — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1407262204461": {
+   "prom_id": 3313010169,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Special Handball Red White",
+   "source_name_ru": "Adidas Special Handball Red White",
+   "source_name_uk": null,
+   "name_ru": "Adidas Special Handball Red White — унисекс кроссовки красно-белые",
+   "name_uk": "Adidas Special Handball Red White — унісекс кросівки червоно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1407263204461": {
+   "prom_id": 3313010170,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Special Handball Red White",
+   "source_name_ru": "Adidas Special Handball Red White",
+   "source_name_uk": null,
+   "name_ru": "Adidas Special Handball Red White — унисекс кроссовки красно-белые",
+   "name_uk": "Adidas Special Handball Red White — унісекс кросівки червоно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1407264204461": {
+   "prom_id": 3313010171,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Special Handball Red White",
+   "source_name_ru": "Adidas Special Handball Red White",
+   "source_name_uk": null,
+   "name_ru": "Adidas Special Handball Red White — унисекс кроссовки красно-белые",
+   "name_uk": "Adidas Special Handball Red White — унісекс кросівки червоно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1407265204461": {
+   "prom_id": 3313010172,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Special Handball Red White",
+   "source_name_ru": "Adidas Special Handball Red White",
+   "source_name_uk": null,
+   "name_ru": "Adidas Special Handball Red White — унисекс кроссовки красно-белые",
+   "name_uk": "Adidas Special Handball Red White — унісекс кросівки червоно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1407266204461": {
+   "prom_id": 3313010173,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Adidas Special Handball Red White",
+   "source_name_ru": "Adidas Special Handball Red White",
+   "source_name_uk": null,
+   "name_ru": "Adidas Special Handball Red White — унисекс кроссовки красно-белые",
+   "name_uk": "Adidas Special Handball Red White — унісекс кросівки червоно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "33006942211": {
+   "prom_id": 3303844558,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 4 •Military Black•",
+   "source_name_ru": "Nike Air Jordan 4 •Military Black•",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 4 Military Black — унисекс кроссовки черные",
+   "name_uk": "Air Jordan 4 Military Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1385311201769": {
+   "prom_id": 3312834044,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5-- x PSG",
+   "source_name_ru": "Nike Air Jordan 5-- x PSG",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 5-- x PSG — мужские кроссовки",
+   "name_uk": "Air Jordan 5-- x PSG — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1391703202634": {
+   "prom_id": 3169281777,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Air Jordan Retro 3 Low  Black Cat",
+   "source_name_ru": "Air Jordan Retro 3 Low  Black Cat 45",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan Retro 3 Low Black Cat — мужские кроссовки черные",
+   "name_uk": "Air Jordan Retro 3 Low Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1335879194976": {
+   "prom_id": 3329449687,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Asics Gel Nyc",
+   "source_name_ru": "Asics Gel Nyc",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel Nyc — зимние мужские кроссовки",
+   "name_uk": "Asics Gel Nyc — зимові чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "886903126617": {
+   "prom_id": 3315874426,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Gore-Tex  • Black Grey •",
+   "source_name_ru": "Asics Gel-Kahana 8 Gore-Tex  • Black Grey •",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Gore-Tex Black Grey — зимние мужские кроссовки водонепроницаемые термо черно-серые",
+   "name_uk": "Asics Gel-Kahana 8 Gore-Tex Black Grey — зимові чоловічі кросівки водонепроникні термо чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1363621198571": {
+   "prom_id": 3263259372,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-NYC | Gore-Tex  • Ash Grey •",
+   "source_name_ru": "Asics Gel-NYC Gore-Tex Ash Grey — зимние женские кроссовки водонепроницаемые термо серые 40",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-NYC Gore-Tex Ash Grey — зимние унисекс кроссовки водонепроницаемые термо серые",
+   "name_uk": "Asics Gel-NYC Gore-Tex Ash Grey — зимові унісекс кросівки водонепроникні термо сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1326309193865": {
+   "prom_id": 3308469322,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "ASICS Gel-NYC Grey Beige Silver",
+   "source_name_ru": "ASICS Gel-NYC Grey Beige Silver",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-NYC Grey Beige Silver — унисекс кроссовки серо-бежевые",
+   "name_uk": "Asics Gel-NYC Grey Beige Silver — унісекс кросівки сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1326312193865": {
+   "prom_id": 3308469323,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "ASICS Gel-NYC Grey Beige Silver",
+   "source_name_ru": "ASICS Gel-NYC Grey Beige Silver",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-NYC Grey Beige Silver — унисекс кроссовки серо-бежевые",
+   "name_uk": "Asics Gel-NYC Grey Beige Silver — унісекс кросівки сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1326313193865": {
+   "prom_id": 3308469324,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "ASICS Gel-NYC Grey Beige Silver",
+   "source_name_ru": "ASICS Gel-NYC Grey Beige Silver",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-NYC Grey Beige Silver — унисекс кроссовки серо-бежевые",
+   "name_uk": "Asics Gel-NYC Grey Beige Silver — унісекс кросівки сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "894069127554": {
+   "prom_id": 3312797171,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "ASICS Gel-Sonoma 15-50 'Grey'  Gore-Tex 1201A785-020",
+   "source_name_ru": "ASICS Gel-Sonoma 15-50 'Grey'  Gore-Tex 1201A785-020",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Sonoma 15-50 Grey Gore-Tex 1201A785-020 — мужские кроссовки водонепроницаемые серые",
+   "name_uk": "Asics Gel-Sonoma 15-50 Grey Gore-Tex 1201A785-020 — чоловічі кросівки водонепроникні сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871385264943": {
+   "prom_id": 3329436048,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Balenciaga Le Cagole Denim Shoulder Bag",
+   "source_name_ru": "💎 Balenciaga Le Cagole Denim Shoulder Bag",
+   "source_name_uk": null,
+   "name_ru": "Balenciaga Le Cagole Denim Shoulder Bag — сумка",
+   "name_uk": "Balenciaga Le Cagole Denim Shoulder Bag — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871358264916": {
+   "prom_id": 3329436053,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Burberry Bloomsbury Vanity Bag Black/Gold",
+   "source_name_ru": "💎 Burberry Bloomsbury Vanity Bag Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Burberry Bloomsbury Vanity Bag Black Gold — сумка",
+   "name_uk": "Burberry Bloomsbury Vanity Bag Black Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871484264984": {
+   "prom_id": 3329436062,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Backpack Black",
+   "source_name_ru": "💎 Coach Backpack Black",
+   "source_name_uk": null,
+   "name_ru": "Coach Backpack Black — рюкзак",
+   "name_uk": "Coach Backpack Black — рюкзак",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871361264919": {
+   "prom_id": 3329436057,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Charles Leather Campus Backpack Black/Silver",
+   "source_name_ru": "💎 Coach Charles Leather Campus Backpack Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Coach Charles Leather Campus Backpack Black Silver — рюкзак",
+   "name_uk": "Coach Charles Leather Campus Backpack Black Silver — рюкзак",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871360264918": {
+   "prom_id": 3329436056,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Coach City Tote in Signature Canvas Grey/Silver",
+   "source_name_ru": "💎 Coach City Tote in Signature Canvas Grey/Silver",
+   "source_name_uk": null,
+   "name_ru": "Coach City Tote in Signature Canvas Grey Silver — сумка",
+   "name_uk": "Coach City Tote in Signature Canvas Grey Silver — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871356264914": {
+   "prom_id": 3329436055,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Elora Top Handle Crossbody Bag Black/Gold",
+   "source_name_ru": "💎 Coach Elora Top Handle Crossbody Bag Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Coach Elora Top Handle Crossbody Bag Black Gold — сумка",
+   "name_uk": "Coach Elora Top Handle Crossbody Bag Black Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871355264913": {
+   "prom_id": 3329436054,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Elora Top Handle Crossbody Bag Brown/Gold",
+   "source_name_ru": "💎 Coach Elora Top Handle Crossbody Bag Brown/Gold",
+   "source_name_uk": null,
+   "name_ru": "Coach Elora Top Handle Crossbody Bag Brown Gold — сумка",
+   "name_uk": "Coach Elora Top Handle Crossbody Bag Brown Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871380264938": {
+   "prom_id": 3329436060,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Mollie Tote Bag 25 in Signature Canvas Grey/Gold",
+   "source_name_ru": "💎 Coach Mollie Tote Bag 25 in Signature Canvas Grey/Gold",
+   "source_name_uk": null,
+   "name_ru": "Coach Mollie Tote Bag 25 in Signature Canvas Grey Gold — сумка",
+   "name_uk": "Coach Mollie Tote Bag 25 in Signature Canvas Grey Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871365264923": {
+   "prom_id": 3329436058,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Rainer Crossbody Bag 18 With Quilting Black/Gold",
+   "source_name_ru": "💎 Coach Rainer Crossbody Bag 18 With Quilting Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Coach Rainer Crossbody Bag 18 With Quilting Black Gold — сумка",
+   "name_uk": "Coach Rainer Crossbody Bag 18 With Quilting Black Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871367264925": {
+   "prom_id": 3329436059,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Rainer Crossbody Bag 18 With Quilting Milk/Gold",
+   "source_name_ru": "💎 Coach Rainer Crossbody Bag 18 With Quilting Milk/Gold",
+   "source_name_uk": null,
+   "name_ru": "Coach Rainer Crossbody Bag 18 With Quilting Milk Gold — сумка",
+   "name_uk": "Coach Rainer Crossbody Bag 18 With Quilting Milk Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871383264941": {
+   "prom_id": 3329436061,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Coach Tabby Shoulder Bag 20 Denim",
+   "source_name_ru": "💎 Coach Tabby Shoulder Bag 20 Denim",
+   "source_name_uk": null,
+   "name_ru": "Coach Tabby Shoulder Bag 20 Denim — сумка",
+   "name_uk": "Coach Tabby Shoulder Bag 20 Denim — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "52445370636": {
+   "prom_id": 3313939789,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Columbia Fairbanks  ❄ Fur❄️ •Black Orange•",
+   "source_name_ru": "Columbia Fairbanks  ❄ Fur❄️ •Black Orange•",
+   "source_name_uk": null,
+   "name_ru": "Columbia Fairbanks Fur Black Orange — зимние мужские кроссовки с мехом черно-оранжевые",
+   "name_uk": "Columbia Fairbanks Fur Black Orange — зимові чоловічі кросівки з хутром чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "52445470636": {
+   "prom_id": 3313939790,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Columbia Fairbanks  ❄ Fur❄️ •Black Orange•",
+   "source_name_ru": "Columbia Fairbanks  ❄ Fur❄️ •Black Orange•",
+   "source_name_uk": null,
+   "name_ru": "Columbia Fairbanks Fur Black Orange — зимние мужские кроссовки с мехом черно-оранжевые",
+   "name_uk": "Columbia Fairbanks Fur Black Orange — зимові чоловічі кросівки з хутром чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "52445270636": {
+   "prom_id": 3313939788,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Columbia Fairbanks  ❄ Fur❄️ •Black Orange•",
+   "source_name_ru": "Columbia Fairbanks  ❄ Fur❄️ •Black Orange•",
+   "source_name_uk": null,
+   "name_ru": "Columbia Fairbanks Fur Black Orange — зимние мужские кроссовки с мехом черно-оранжевые",
+   "name_uk": "Columbia Fairbanks Fur Black Orange — зимові чоловічі кросівки з хутром чорно-помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871387264945": {
+   "prom_id": 3329436042,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Dior Lady D-Joy Bag Two-Tone Latte and Black/Silver",
+   "source_name_ru": "💎 Dior Lady D-Joy Bag Two-Tone Latte and Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Dior Lady D-Joy Bag Two-Tone Latte and Black Silver — сумка",
+   "name_uk": "Dior Lady D-Joy Bag Two-Tone Latte and Black Silver — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871468264968": {
+   "prom_id": 3329436044,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Dior Medium Soft Caro Bag Black/Gold",
+   "source_name_ru": "💎 Dior Medium Soft Caro Bag Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Dior Medium Soft Caro Bag Black Gold — сумка",
+   "name_uk": "Dior Medium Soft Caro Bag Black Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871366264924": {
+   "prom_id": 3329442763,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Fendi Canvas Backpack Brown/Gold",
+   "source_name_ru": "💎 Fendi Canvas Backpack Brown/Gold",
+   "source_name_uk": null,
+   "name_ru": "Fendi Canvas Backpack Brown Gold — рюкзак",
+   "name_uk": "Fendi Canvas Backpack Brown Gold — рюкзак",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871368264926": {
+   "prom_id": 3329442764,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Fendi Vanity Mini-Bag Black/Gold",
+   "source_name_ru": "💎 Fendi Vanity Mini-Bag Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Fendi Vanity Mini-Bag Black Gold — сумка",
+   "name_uk": "Fendi Vanity Mini-Bag Black Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871108264848": {
+   "prom_id": 3329529278,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Black White",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Black White",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Black White — зимние мужские кроссовки термо черно-белые",
+   "name_uk": "Lacoste Elite Active Black White — зимові чоловічі кросівки термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871109264848": {
+   "prom_id": 3329529280,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Black White",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Black White 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Black White — зимние мужские кроссовки термо черно-белые",
+   "name_uk": "Lacoste Elite Active Black White — зимові чоловічі кросівки термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871110264848": {
+   "prom_id": 3329529281,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Black White",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Black White 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Black White — зимние мужские кроссовки термо черно-белые",
+   "name_uk": "Lacoste Elite Active Black White — зимові чоловічі кросівки термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871111264848": {
+   "prom_id": 3329529282,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Black White",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Black White 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Black White — зимние мужские кроссовки термо черно-белые",
+   "name_uk": "Lacoste Elite Active Black White — зимові чоловічі кросівки термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871112264848": {
+   "prom_id": 3329529283,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Black White",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Black White 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Black White — зимние мужские кроссовки термо черно-белые",
+   "name_uk": "Lacoste Elite Active Black White — зимові чоловічі кросівки термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871113264848": {
+   "prom_id": 3329529284,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Black White",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Black White 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Black White — зимние мужские кроссовки термо черно-белые",
+   "name_uk": "Lacoste Elite Active Black White — зимові чоловічі кросівки термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871096264846": {
+   "prom_id": 3329529272,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Khaki Black Beige",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Khaki Black Beige",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Khaki Black Beige — зимние мужские кроссовки термо хаки",
+   "name_uk": "Lacoste Elite Active Khaki Black Beige — зимові чоловічі кросівки термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871097264846": {
+   "prom_id": 3329529273,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Khaki Black Beige",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Khaki Black Beige 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Khaki Black Beige — зимние мужские кроссовки термо хаки",
+   "name_uk": "Lacoste Elite Active Khaki Black Beige — зимові чоловічі кросівки термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871098264846": {
+   "prom_id": 3329529274,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Khaki Black Beige",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Khaki Black Beige 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Khaki Black Beige — зимние мужские кроссовки термо хаки",
+   "name_uk": "Lacoste Elite Active Khaki Black Beige — зимові чоловічі кросівки термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871099264846": {
+   "prom_id": 3329529275,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Khaki Black Beige",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Khaki Black Beige 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Khaki Black Beige — зимние мужские кроссовки термо хаки",
+   "name_uk": "Lacoste Elite Active Khaki Black Beige — зимові чоловічі кросівки термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871100264846": {
+   "prom_id": 3329529276,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Khaki Black Beige",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Khaki Black Beige 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Khaki Black Beige — зимние мужские кроссовки термо хаки",
+   "name_uk": "Lacoste Elite Active Khaki Black Beige — зимові чоловічі кросівки термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871101264846": {
+   "prom_id": 3329529277,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Khaki Black Beige",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Khaki Black Beige 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Khaki Black Beige — зимние мужские кроссовки термо хаки",
+   "name_uk": "Lacoste Elite Active Khaki Black Beige — зимові чоловічі кросівки термо хакі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871120264849": {
+   "prom_id": 3329529285,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Navy Khaki Grey (сині)",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Navy Khaki Grey (синие)",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Navy Khaki Grey — зимние мужские кроссовки термо темно-синие",
+   "name_uk": "Lacoste Elite Active Navy Khaki Grey — зимові чоловічі кросівки термо темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871121264849": {
+   "prom_id": 3329529286,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Navy Khaki Grey (сині)",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Navy Khaki Grey (синие) 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Navy Khaki Grey — зимние мужские кроссовки термо темно-синие",
+   "name_uk": "Lacoste Elite Active Navy Khaki Grey — зимові чоловічі кросівки термо темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871122264849": {
+   "prom_id": 3329529287,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Navy Khaki Grey (сині)",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Navy Khaki Grey (синие) 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Navy Khaki Grey — зимние мужские кроссовки термо темно-синие",
+   "name_uk": "Lacoste Elite Active Navy Khaki Grey — зимові чоловічі кросівки термо темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871123264849": {
+   "prom_id": 3329529288,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Navy Khaki Grey (сині)",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Navy Khaki Grey (синие) 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Navy Khaki Grey — зимние мужские кроссовки термо темно-синие",
+   "name_uk": "Lacoste Elite Active Navy Khaki Grey — зимові чоловічі кросівки термо темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871124264849": {
+   "prom_id": 3329529289,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Navy Khaki Grey (сині)",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Navy Khaki Grey (синие) 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Navy Khaki Grey — зимние мужские кроссовки термо темно-синие",
+   "name_uk": "Lacoste Elite Active Navy Khaki Grey — зимові чоловічі кросівки термо темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871125264849": {
+   "prom_id": 3329529656,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки Lacoste Elite Active M TERMO Navy Khaki Grey (сині)",
+   "source_name_ru": "Кроссовки Lacoste Elite Active M TERMO Navy Khaki Grey (синие) 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active Navy Khaki Grey — зимние мужские кроссовки термо темно-синие",
+   "name_uk": "Lacoste Elite Active Navy Khaki Grey — зимові чоловічі кросівки термо темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871580264995": {
+   "prom_id": 3329556886,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Black Beige",
+   "source_name_ru": "Lacoste Linetrack Black Beige",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Black Beige — мужские кроссовки черно-бежевые",
+   "name_uk": "Lacoste Linetrack Black Beige — чоловічі кросівки чорно-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871581264995": {
+   "prom_id": 3329556887,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Black Beige",
+   "source_name_ru": "Lacoste Linetrack Black Beige 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Black Beige — мужские кроссовки черно-бежевые",
+   "name_uk": "Lacoste Linetrack Black Beige — чоловічі кросівки чорно-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871582264995": {
+   "prom_id": 3329556888,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Black Beige",
+   "source_name_ru": "Lacoste Linetrack Black Beige 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Black Beige — мужские кроссовки черно-бежевые",
+   "name_uk": "Lacoste Linetrack Black Beige — чоловічі кросівки чорно-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871583264995": {
+   "prom_id": 3329556889,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Black Beige",
+   "source_name_ru": "Lacoste Linetrack Black Beige 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Black Beige — мужские кроссовки черно-бежевые",
+   "name_uk": "Lacoste Linetrack Black Beige — чоловічі кросівки чорно-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871584264995": {
+   "prom_id": 3329556890,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Black Beige",
+   "source_name_ru": "Lacoste Linetrack Black Beige 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Black Beige — мужские кроссовки черно-бежевые",
+   "name_uk": "Lacoste Linetrack Black Beige — чоловічі кросівки чорно-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871585264995": {
+   "prom_id": 3329556891,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Black Beige",
+   "source_name_ru": "Lacoste Linetrack Black Beige 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Black Beige — мужские кроссовки черно-бежевые",
+   "name_uk": "Lacoste Linetrack Black Beige — чоловічі кросівки чорно-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871591264996": {
+   "prom_id": 3329556892,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Black",
+   "source_name_ru": "Lacoste Linetrack Black",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Black — мужские кроссовки черные",
+   "name_uk": "Lacoste Linetrack Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871592264996": {
+   "prom_id": 3329556893,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Black",
+   "source_name_ru": "Lacoste Linetrack Black 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Black — мужские кроссовки черные",
+   "name_uk": "Lacoste Linetrack Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871593264996": {
+   "prom_id": 3329556894,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Black",
+   "source_name_ru": "Lacoste Linetrack Black 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Black — мужские кроссовки черные",
+   "name_uk": "Lacoste Linetrack Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871594264996": {
+   "prom_id": 3329556895,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Black",
+   "source_name_ru": "Lacoste Linetrack Black 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Black — мужские кроссовки черные",
+   "name_uk": "Lacoste Linetrack Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871595264996": {
+   "prom_id": 3329556896,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Black",
+   "source_name_ru": "Lacoste Linetrack Black 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Black — мужские кроссовки черные",
+   "name_uk": "Lacoste Linetrack Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871596264996": {
+   "prom_id": 3329556897,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Black",
+   "source_name_ru": "Lacoste Linetrack Black 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Black — мужские кроссовки черные",
+   "name_uk": "Lacoste Linetrack Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871614264998": {
+   "prom_id": 3329556898,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Navy Beige",
+   "source_name_ru": "Lacoste Linetrack Navy Beige",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Navy Beige — мужские кроссовки темно-синие",
+   "name_uk": "Lacoste Linetrack Navy Beige — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871615264998": {
+   "prom_id": 3329556899,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Navy Beige",
+   "source_name_ru": "Lacoste Linetrack Navy Beige 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Navy Beige — мужские кроссовки темно-синие",
+   "name_uk": "Lacoste Linetrack Navy Beige — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871616264998": {
+   "prom_id": 3329556900,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Navy Beige",
+   "source_name_ru": "Lacoste Linetrack Navy Beige 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Navy Beige — мужские кроссовки темно-синие",
+   "name_uk": "Lacoste Linetrack Navy Beige — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871617264998": {
+   "prom_id": 3329556901,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Navy Beige",
+   "source_name_ru": "Lacoste Linetrack Navy Beige 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Navy Beige — мужские кроссовки темно-синие",
+   "name_uk": "Lacoste Linetrack Navy Beige — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871618264998": {
+   "prom_id": 3329556902,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Navy Beige",
+   "source_name_ru": "Lacoste Linetrack Navy Beige 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Navy Beige — мужские кроссовки темно-синие",
+   "name_uk": "Lacoste Linetrack Navy Beige — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871619264998": {
+   "prom_id": 3329556903,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Lacoste Linetrack Navy Beige",
+   "source_name_ru": "Lacoste Linetrack Navy Beige 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Linetrack Navy Beige — мужские кроссовки темно-синие",
+   "name_uk": "Lacoste Linetrack Navy Beige — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1787338253802": {
+   "prom_id": 3329449689,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "❄New Balance 1906 r High Cordura❄",
+   "source_name_ru": "❄New Balance 1906 r High Cordura❄",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906 r High Cordura — зимние мужские кроссовки",
+   "name_uk": "New Balance 1906 r High Cordura — зимові чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871153264852": {
+   "prom_id": 3329528883,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black Gray (чорно/сірі)",
+   "source_name_ru": "Кроссовки New Balance 574 Black Gray (черно/серые)",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black Gray — мужские кроссовки черно-серые",
+   "name_uk": "New Balance 574 Black Gray — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871154264852": {
+   "prom_id": 3329528884,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black Gray (чорно/сірі)",
+   "source_name_ru": "Кроссовки New Balance 574 Black Gray (черно/серые) 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black Gray — мужские кроссовки черно-серые",
+   "name_uk": "New Balance 574 Black Gray — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871155264852": {
+   "prom_id": 3329528885,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black Gray (чорно/сірі)",
+   "source_name_ru": "Кроссовки New Balance 574 Black Gray (черно/серые) 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black Gray — мужские кроссовки черно-серые",
+   "name_uk": "New Balance 574 Black Gray — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871156264852": {
+   "prom_id": 3329528886,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black Gray (чорно/сірі)",
+   "source_name_ru": "Кроссовки New Balance 574 Black Gray (черно/серые) 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black Gray — мужские кроссовки черно-серые",
+   "name_uk": "New Balance 574 Black Gray — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871157264852": {
+   "prom_id": 3329528887,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black Gray (чорно/сірі)",
+   "source_name_ru": "Кроссовки New Balance 574 Black Gray (черно/серые) 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black Gray — мужские кроссовки черно-серые",
+   "name_uk": "New Balance 574 Black Gray — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871158264852": {
+   "prom_id": 3329528888,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black Gray (чорно/сірі)",
+   "source_name_ru": "Кроссовки New Balance 574 Black Gray (черно/серые) 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black Gray — мужские кроссовки черно-серые",
+   "name_uk": "New Balance 574 Black Gray — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414076205316": {
+   "prom_id": 3325369827,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black / White •",
+   "source_name_ru": "New Balance 574 • Black / White •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — унисекс кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414077205316": {
+   "prom_id": 3325369828,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black / White •",
+   "source_name_ru": "New Balance 574 • Black / White •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — унисекс кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414078205316": {
+   "prom_id": 3325369829,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black / White •",
+   "source_name_ru": "New Balance 574 • Black / White •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — унисекс кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414079205316": {
+   "prom_id": 3325369830,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black / White •",
+   "source_name_ru": "New Balance 574 • Black / White •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — унисекс кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414080205316": {
+   "prom_id": 3325369831,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black / White •",
+   "source_name_ru": "New Balance 574 • Black / White •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — унисекс кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414081205316": {
+   "prom_id": 3325369832,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black / White •",
+   "source_name_ru": "New Balance 574 • Black / White •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — унисекс кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414082205316": {
+   "prom_id": 3325369833,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black / White •",
+   "source_name_ru": "New Balance 574 • Black / White •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — унисекс кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414083205316": {
+   "prom_id": 3325369834,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black / White •",
+   "source_name_ru": "New Balance 574 • Black / White •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — унисекс кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414084205316": {
+   "prom_id": 3325369835,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black / White •",
+   "source_name_ru": "New Balance 574 • Black / White •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — унисекс кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871131264850": {
+   "prom_id": 3329528876,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black White",
+   "source_name_ru": "Кроссовки New Balance 574 Black White",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — мужские кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871132264850": {
+   "prom_id": 3329528877,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black White",
+   "source_name_ru": "Кроссовки New Balance 574 Black White 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — мужские кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871133264850": {
+   "prom_id": 3329528878,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black White",
+   "source_name_ru": "Кроссовки New Balance 574 Black White 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — мужские кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871134264850": {
+   "prom_id": 3329528880,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black White",
+   "source_name_ru": "Кроссовки New Balance 574 Black White 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — мужские кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871135264850": {
+   "prom_id": 3329528881,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black White",
+   "source_name_ru": "Кроссовки New Balance 574 Black White 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — мужские кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871136264850": {
+   "prom_id": 3329528882,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black White",
+   "source_name_ru": "Кроссовки New Balance 574 Black White 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black White — мужские кроссовки черно-белые",
+   "name_uk": "New Balance 574 Black White — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414066205315": {
+   "prom_id": 3325369821,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black •",
+   "source_name_ru": "New Balance 574 • Black •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 574 Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414067205315": {
+   "prom_id": 3325369822,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black •",
+   "source_name_ru": "New Balance 574 • Black •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 574 Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414069205315": {
+   "prom_id": 3325369823,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black •",
+   "source_name_ru": "New Balance 574 • Black •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 574 Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414070205315": {
+   "prom_id": 3325369824,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black •",
+   "source_name_ru": "New Balance 574 • Black •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 574 Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414072205315": {
+   "prom_id": 3325369825,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black •",
+   "source_name_ru": "New Balance 574 • Black •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 574 Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1414073205315": {
+   "prom_id": 3325369826,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 574 • Black •",
+   "source_name_ru": "New Balance 574 • Black •",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 574 Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871164264853": {
+   "prom_id": 3329528889,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 574 Black (черные)",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black — мужские кроссовки черные",
+   "name_uk": "New Balance 574 Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871165264853": {
+   "prom_id": 3329528890,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 574 Black (черные) 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black — мужские кроссовки черные",
+   "name_uk": "New Balance 574 Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871166264853": {
+   "prom_id": 3329528891,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 574 Black (черные) 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black — мужские кроссовки черные",
+   "name_uk": "New Balance 574 Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871167264853": {
+   "prom_id": 3329528892,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 574 Black (черные) 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black — мужские кроссовки черные",
+   "name_uk": "New Balance 574 Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871168264853": {
+   "prom_id": 3329528893,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 574 Black (черные) 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black — мужские кроссовки черные",
+   "name_uk": "New Balance 574 Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871169264853": {
+   "prom_id": 3329528894,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 574 Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 574 Black (черные) 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 Black — мужские кроссовки черные",
+   "name_uk": "New Balance 574 Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1324274193561": {
+   "prom_id": 3325093692,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 740 Gore-tex Grey",
+   "source_name_ru": "New Balance 740 Gore-tex Grey",
+   "source_name_uk": null,
+   "name_ru": "New Balance 740 Gore-Tex Grey — мужские кроссовки водонепроницаемые серые",
+   "name_uk": "New Balance 740 Gore-Tex Grey — чоловічі кросівки водонепроникні сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1222735178870": {
+   "prom_id": 3315878797,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "❄️ New Balance 9060 CORDURA",
+   "source_name_ru": "❄️ New Balance 9060 CORDURA",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Cordura — зимние мужские кроссовки термо",
+   "name_uk": "New Balance 9060 Cordura — зимові чоловічі кросівки термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "61810985493": {
+   "prom_id": 3329163461,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 \"Grey/Brown\"",
+   "source_name_ru": "New Balance 9060 \"Grey/Brown\"",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey Brown — мужские кроссовки серо-коричневые",
+   "name_uk": "New Balance 9060 Grey Brown — чоловічі кросівки сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "61811185493": {
+   "prom_id": 3329163462,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 \"Grey/Brown\"",
+   "source_name_ru": "New Balance 9060 \"Grey/Brown\"",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey Brown — мужские кроссовки серо-коричневые",
+   "name_uk": "New Balance 9060 Grey Brown — чоловічі кросівки сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1066765155713": {
+   "prom_id": 3322440372,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New balance 9060 \"Mushroom\"",
+   "source_name_ru": "New balance 9060 \"Mushroom\"",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Mushroom — унисекс кроссовки",
+   "name_uk": "New Balance 9060 Mushroom — унісекс кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1066766155713": {
+   "prom_id": 3322440373,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New balance 9060 \"Mushroom\"",
+   "source_name_ru": "New balance 9060 \"Mushroom\"",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Mushroom — унисекс кроссовки",
+   "name_uk": "New Balance 9060 Mushroom — унісекс кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "48139364504": {
+   "prom_id": 3312767382,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 \"Truffle\"",
+   "source_name_ru": "New Balance 9060 \"Truffle\"",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Truffle — унисекс кроссовки",
+   "name_uk": "New Balance 9060 Truffle — унісекс кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "48139464504": {
+   "prom_id": 3312767383,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 \"Truffle\"",
+   "source_name_ru": "New Balance 9060 \"Truffle\"",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Truffle — унисекс кроссовки",
+   "name_uk": "New Balance 9060 Truffle — унісекс кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "48139664504": {
+   "prom_id": 3312767384,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 \"Truffle\"",
+   "source_name_ru": "New Balance 9060 \"Truffle\"",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Truffle — унисекс кроссовки",
+   "name_uk": "New Balance 9060 Truffle — унісекс кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "48139764504": {
+   "prom_id": 3312767385,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 \"Truffle\"",
+   "source_name_ru": "New Balance 9060 \"Truffle\"",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Truffle — унисекс кроссовки",
+   "name_uk": "New Balance 9060 Truffle — унісекс кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "48139864504": {
+   "prom_id": 3312767386,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 \"Truffle\"",
+   "source_name_ru": "New Balance 9060 \"Truffle\"",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Truffle — унисекс кроссовки",
+   "name_uk": "New Balance 9060 Truffle — унісекс кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "945355137291": {
+   "prom_id": 3301965206,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Mountain Fly Black White Gore-Tex",
+   "source_name_ru": "Nike ACG Mountain Fly Black White Gore-Tex",
+   "source_name_uk": null,
+   "name_ru": "Nike ACG Mountain Fly Black White Gore-Tex — мужские кроссовки водонепроницаемые черно-белые",
+   "name_uk": "Nike ACG Mountain Fly Black White Gore-Tex — чоловічі кросівки водонепроникні чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59514282206": {
+   "prom_id": 3322441010,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Terra Antarktik GORE-TEX\"White\"",
+   "source_name_ru": "Nike ACG Terra Antarktik GORE-TEX\"White\"",
+   "source_name_uk": null,
+   "name_ru": "Nike ACG Terra Antarktik Gore-Tex White — мужские кроссовки водонепроницаемые белые",
+   "name_uk": "Nike ACG Terra Antarktik Gore-Tex White — чоловічі кросівки водонепроникні білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59514382206": {
+   "prom_id": 3322441011,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Terra Antarktik GORE-TEX\"White\"",
+   "source_name_ru": "Nike ACG Terra Antarktik GORE-TEX\"White\"",
+   "source_name_uk": null,
+   "name_ru": "Nike ACG Terra Antarktik Gore-Tex White — мужские кроссовки водонепроницаемые белые",
+   "name_uk": "Nike ACG Terra Antarktik Gore-Tex White — чоловічі кросівки водонепроникні білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59514482206": {
+   "prom_id": 3322441012,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike ACG Terra Antarktik GORE-TEX\"White\"",
+   "source_name_ru": "Nike ACG Terra Antarktik GORE-TEX\"White\"",
+   "source_name_uk": null,
+   "name_ru": "Nike ACG Terra Antarktik Gore-Tex White — мужские кроссовки водонепроницаемые белые",
+   "name_uk": "Nike ACG Terra Antarktik Gore-Tex White — чоловічі кросівки водонепроникні білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59356081956": {
+   "prom_id": 3325120842,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Acg Gore-Tex \"Mountain Fly\" Black",
+   "source_name_ru": "Nike Acg Gore-Tex \"Mountain Fly\" Black",
+   "source_name_uk": null,
+   "name_ru": "Nike Acg Gore-Tex Mountain Fly Black — мужские кроссовки водонепроницаемые черные",
+   "name_uk": "Nike Acg Gore-Tex Mountain Fly Black — чоловічі кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "59356181956": {
+   "prom_id": 3325120844,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Acg Gore-Tex \"Mountain Fly\" Black",
+   "source_name_ru": "Nike Acg Gore-Tex \"Mountain Fly\" Black",
+   "source_name_uk": null,
+   "name_ru": "Nike Acg Gore-Tex Mountain Fly Black — мужские кроссовки водонепроницаемые черные",
+   "name_uk": "Nike Acg Gore-Tex Mountain Fly Black — чоловічі кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "31460939294": {
+   "prom_id": 3315671901,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Force 1’07 White Premium",
+   "source_name_ru": "Nike Air Force 1’07 White Premium",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Force 107 White — унисекс кроссовки белые",
+   "name_uk": "Nike Air Force 107 White — унісекс кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "31461139294": {
+   "prom_id": 3315671902,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Force 1’07 White Premium",
+   "source_name_ru": "Nike Air Force 1’07 White Premium",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Force 107 White — унисекс кроссовки белые",
+   "name_uk": "Nike Air Force 107 White — унісекс кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "62925486743": {
+   "prom_id": 3326256515,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 270  x Travis Scott",
+   "source_name_ru": "Nike Air Max 270  x Travis Scott",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Max 270 x Travis Scott — мужские кроссовки",
+   "name_uk": "Nike Air Max 270 x Travis Scott — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "61953085676": {
+   "prom_id": 3329486255,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 270",
+   "source_name_ru": "Nike Air Max 270",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Max 270 — мужские кроссовки",
+   "name_uk": "Nike Air Max 270 — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "978629141756": {
+   "prom_id": 3303089026,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 95 SP Corteiz Black Yellow",
+   "source_name_ru": "Nike Air Max 95 SP Corteiz Black Yellow",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Max 95 SP Corteiz Black Yellow — мужские кроссовки черно-желтые",
+   "name_uk": "Nike Air Max 95 SP Corteiz Black Yellow — чоловічі кросівки чорно-жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "978632141756": {
+   "prom_id": 3301667465,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 95 SP Corteiz Black Yellow",
+   "source_name_ru": "Nike Air Max 95 SP Corteiz Black Yellow — мужские кроссовки черно-желтые 43",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Max 95 SP Corteiz Black Yellow — мужские кроссовки черно-желтые",
+   "name_uk": "Nike Air Max 95 SP Corteiz Black Yellow — чоловічі кросівки чорно-жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "978634141756": {
+   "prom_id": 3301667466,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 95 SP Corteiz Black Yellow",
+   "source_name_ru": "Nike Air Max 95 SP Corteiz Black Yellow — мужские кроссовки черно-желтые 45",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Max 95 SP Corteiz Black Yellow — мужские кроссовки черно-желтые",
+   "name_uk": "Nike Air Max 95 SP Corteiz Black Yellow — чоловічі кросівки чорно-жовті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "62060285777": {
+   "prom_id": 3326256446,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max TN Plus  All Black",
+   "source_name_ru": "Nike Air Max TN Plus  All Black",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Max TN Plus All Black — унисекс кроссовки черные",
+   "name_uk": "Nike Air Max TN Plus All Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1064500155432": {
+   "prom_id": 3329226983,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Zoom Pegasus",
+   "source_name_ru": "Nike Air Zoom Pegasus",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Zoom Pegasus — мужские кроссовки",
+   "name_uk": "Nike Air Zoom Pegasus — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "14691914275": {
+   "prom_id": 3329162781,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Huarache Acronym\"Black\"",
+   "source_name_ru": "Nike Huarache Acronym\"Black\"",
+   "source_name_uk": null,
+   "name_ru": "Nike Huarache Acronym Black — зимние мужские кроссовки черные",
+   "name_uk": "Nike Huarache Acronym Black — зимові чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "14692214275": {
+   "prom_id": 3329162782,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Huarache Acronym\"Black\"",
+   "source_name_ru": "Nike Huarache Acronym\"Black\"",
+   "source_name_uk": null,
+   "name_ru": "Nike Huarache Acronym Black — зимние мужские кроссовки черные",
+   "name_uk": "Nike Huarache Acronym Black — зимові чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "14692314275": {
+   "prom_id": 3329162783,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Huarache Acronym\"Black\"",
+   "source_name_ru": "Nike Huarache Acronym\"Black\"",
+   "source_name_uk": null,
+   "name_ru": "Nike Huarache Acronym Black — зимние мужские кроссовки черные",
+   "name_uk": "Nike Huarache Acronym Black — зимові чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871499264988": {
+   "prom_id": 3329559506,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Black White",
+   "source_name_ru": "Nike P-6000 M Termo Black White",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Black White — зимние мужские кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Nike P-6000 Black White — зимові чоловічі кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871500264988": {
+   "prom_id": 3329559507,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Black White",
+   "source_name_ru": "Nike P-6000 M Termo Black White 42",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Black White — зимние мужские кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Nike P-6000 Black White — зимові чоловічі кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871501264988": {
+   "prom_id": 3329559508,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Black White",
+   "source_name_ru": "Nike P-6000 M Termo Black White 43",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Black White — зимние мужские кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Nike P-6000 Black White — зимові чоловічі кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871502264988": {
+   "prom_id": 3329559509,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Black White",
+   "source_name_ru": "Nike P-6000 M Termo Black White 44",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Black White — зимние мужские кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Nike P-6000 Black White — зимові чоловічі кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871503264988": {
+   "prom_id": 3329559510,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Black White",
+   "source_name_ru": "Nike P-6000 M Termo Black White 45",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Black White — зимние мужские кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Nike P-6000 Black White — зимові чоловічі кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871504264988": {
+   "prom_id": 3329559511,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Black White",
+   "source_name_ru": "Nike P-6000 M Termo Black White 46",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Black White — зимние мужские кроссовки водонепроницаемые термо черно-белые",
+   "name_uk": "Nike P-6000 Black White — зимові чоловічі кросівки водонепроникні термо чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871522264990": {
+   "prom_id": 3329559518,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Grey Black White",
+   "source_name_ru": "Nike P-6000 M Termo Grey Black White",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Grey Black White — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Nike P-6000 Grey Black White — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871523264990": {
+   "prom_id": 3329559519,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Grey Black White",
+   "source_name_ru": "Nike P-6000 M Termo Grey Black White 42",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Grey Black White — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Nike P-6000 Grey Black White — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871524264990": {
+   "prom_id": 3329559520,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Grey Black White",
+   "source_name_ru": "Nike P-6000 M Termo Grey Black White 43",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Grey Black White — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Nike P-6000 Grey Black White — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871525264990": {
+   "prom_id": 3329559521,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Grey Black White",
+   "source_name_ru": "Nike P-6000 M Termo Grey Black White 44",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Grey Black White — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Nike P-6000 Grey Black White — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871526264990": {
+   "prom_id": 3329559522,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Grey Black White",
+   "source_name_ru": "Nike P-6000 M Termo Grey Black White 45",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Grey Black White — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Nike P-6000 Grey Black White — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871527264990": {
+   "prom_id": 3329559523,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Grey Black White",
+   "source_name_ru": "Nike P-6000 M Termo Grey Black White 46",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Grey Black White — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Nike P-6000 Grey Black White — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871511264989": {
+   "prom_id": 3329559512,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Grey Silver Olive",
+   "source_name_ru": "Nike P-6000 M Termo Grey Silver Olive",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Grey Silver Olive — зимние мужские кроссовки водонепроницаемые термо серо-серебристые",
+   "name_uk": "Nike P-6000 Grey Silver Olive — зимові чоловічі кросівки водонепроникні термо сіро-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871512264989": {
+   "prom_id": 3329559513,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Grey Silver Olive",
+   "source_name_ru": "Nike P-6000 M Termo Grey Silver Olive 42",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Grey Silver Olive — зимние мужские кроссовки водонепроницаемые термо серо-серебристые",
+   "name_uk": "Nike P-6000 Grey Silver Olive — зимові чоловічі кросівки водонепроникні термо сіро-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871513264989": {
+   "prom_id": 3329559514,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Grey Silver Olive",
+   "source_name_ru": "Nike P-6000 M Termo Grey Silver Olive 43",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Grey Silver Olive — зимние мужские кроссовки водонепроницаемые термо серо-серебристые",
+   "name_uk": "Nike P-6000 Grey Silver Olive — зимові чоловічі кросівки водонепроникні термо сіро-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871514264989": {
+   "prom_id": 3329559515,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Grey Silver Olive",
+   "source_name_ru": "Nike P-6000 M Termo Grey Silver Olive 44",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Grey Silver Olive — зимние мужские кроссовки водонепроницаемые термо серо-серебристые",
+   "name_uk": "Nike P-6000 Grey Silver Olive — зимові чоловічі кросівки водонепроникні термо сіро-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871515264989": {
+   "prom_id": 3329559516,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Grey Silver Olive",
+   "source_name_ru": "Nike P-6000 M Termo Grey Silver Olive 45",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Grey Silver Olive — зимние мужские кроссовки водонепроницаемые термо серо-серебристые",
+   "name_uk": "Nike P-6000 Grey Silver Olive — зимові чоловічі кросівки водонепроникні термо сіро-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871516264989": {
+   "prom_id": 3329559517,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Grey Silver Olive",
+   "source_name_ru": "Nike P-6000 M Termo Grey Silver Olive 46",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Grey Silver Olive — зимние мужские кроссовки водонепроницаемые термо серо-серебристые",
+   "name_uk": "Nike P-6000 Grey Silver Olive — зимові чоловічі кросівки водонепроникні термо сіро-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871545264992": {
+   "prom_id": 3329559524,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Smoke Grey Black",
+   "source_name_ru": "Nike P-6000 M Termo Smoke Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Smoke Grey Black — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Nike P-6000 Smoke Grey Black — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871546264992": {
+   "prom_id": 3329559525,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Smoke Grey Black",
+   "source_name_ru": "Nike P-6000 M Termo Smoke Grey Black 42",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Smoke Grey Black — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Nike P-6000 Smoke Grey Black — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871547264992": {
+   "prom_id": 3329559526,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Smoke Grey Black",
+   "source_name_ru": "Nike P-6000 M Termo Smoke Grey Black 43",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Smoke Grey Black — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Nike P-6000 Smoke Grey Black — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871548264992": {
+   "prom_id": 3329559527,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Smoke Grey Black",
+   "source_name_ru": "Nike P-6000 M Termo Smoke Grey Black 44",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Smoke Grey Black — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Nike P-6000 Smoke Grey Black — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871549264992": {
+   "prom_id": 3329559528,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Smoke Grey Black",
+   "source_name_ru": "Nike P-6000 M Termo Smoke Grey Black 45",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Smoke Grey Black — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Nike P-6000 Smoke Grey Black — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871550264992": {
+   "prom_id": 3329559529,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 M Termo Smoke Grey Black",
+   "source_name_ru": "Nike P-6000 M Termo Smoke Grey Black 46",
+   "source_name_uk": null,
+   "name_ru": "Nike P-6000 Smoke Grey Black — зимние мужские кроссовки водонепроницаемые термо серо-черные",
+   "name_uk": "Nike P-6000 Smoke Grey Black — зимові чоловічі кросівки водонепроникні термо сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1089890159223": {
+   "prom_id": 3306321481,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike V2K Run-- 'Black'",
+   "source_name_ru": "Nike V2K Run-- 'Black'",
+   "source_name_uk": null,
+   "name_ru": "Nike V2K Run-- Black — мужские кроссовки черные",
+   "name_uk": "Nike V2K Run-- Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871476264976": {
+   "prom_id": 3329436036,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Prada Bonnie Small Corduroy Handbag Black/Silver",
+   "source_name_ru": "💎 Prada Bonnie Small Corduroy Handbag Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Prada Bonnie Small Corduroy Handbag Black Silver — сумка",
+   "name_uk": "Prada Bonnie Small Corduroy Handbag Black Silver — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871474264974": {
+   "prom_id": 3329436034,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Prada Bonnie Small Corduroy Handbag Brown/Silver",
+   "source_name_ru": "💎 Prada Bonnie Small Corduroy Handbag Brown/Silver",
+   "source_name_uk": null,
+   "name_ru": "Prada Bonnie Small Corduroy Handbag Brown Silver — сумка",
+   "name_uk": "Prada Bonnie Small Corduroy Handbag Brown Silver — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871475264975": {
+   "prom_id": 3329436035,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Prada Bonnie Small Corduroy Handbag Burgundy/Silver",
+   "source_name_ru": "💎 Prada Bonnie Small Corduroy Handbag Burgundy/Silver",
+   "source_name_uk": null,
+   "name_ru": "Prada Bonnie Small Corduroy Handbag Burgundy Silver — сумка",
+   "name_uk": "Prada Bonnie Small Corduroy Handbag Burgundy Silver — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871382264940": {
+   "prom_id": 3329436033,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Prada Karin Medium Antiqued Tote Bag Black/Silver",
+   "source_name_ru": "💎 Prada Karin Medium Antiqued Tote Bag Black/Silver",
+   "source_name_uk": null,
+   "name_ru": "Prada Karin Medium Antiqued Tote Bag Black Silver — сумка",
+   "name_uk": "Prada Karin Medium Antiqued Tote Bag Black Silver — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871357264915": {
+   "prom_id": 3329436029,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Prada Medium Leather Handbag Beige/Gold",
+   "source_name_ru": "💎 Prada Medium Leather Handbag Beige/Gold",
+   "source_name_uk": null,
+   "name_ru": "Prada Medium Leather Handbag Beige Gold — сумка",
+   "name_uk": "Prada Medium Leather Handbag Beige Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871374264932": {
+   "prom_id": 3329436032,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Prada Printed Calf Mini Bag White/Black/Gold",
+   "source_name_ru": "💎 Prada Printed Calf Mini Bag White/Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Prada Printed Calf Mini Bag White Black Gold — сумка",
+   "name_uk": "Prada Printed Calf Mini Bag White Black Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1391602202625": {
+   "prom_id": 3303830777,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Premiata Ked Mens  Black",
+   "source_name_ru": "Premiata Ked Mens  Black",
+   "source_name_uk": null,
+   "name_ru": "Premiata Ked Black — мужские кроссовки черные",
+   "name_uk": "Premiata Ked Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1221510178725": {
+   "prom_id": 3320216885,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica 2.5 Edge x Spyder Grey",
+   "source_name_ru": "Reebok Zig Kinetica 2.5 Edge x Spyder Grey",
+   "source_name_uk": null,
+   "name_ru": "Reebok Zig Kinetica 2.5 Edge x Spyder Grey — мужские кроссовки серые",
+   "name_uk": "Reebok Zig Kinetica 2.5 Edge x Spyder Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "895262127740": {
+   "prom_id": 3141205719,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Salomon Odyssey Gore-Tex Black",
+   "source_name_ru": "Salomon Odyssey Gore-Tex Black 43",
+   "source_name_uk": null,
+   "name_ru": "Salomon Odyssey Gore-Tex Black — мужские кроссовки водонепроницаемые черные",
+   "name_uk": "Salomon Odyssey Gore-Tex Black — чоловічі кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1274731186199": {
+   "prom_id": 3320232303,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Adv Dover Triple Black Gore-Tex",
+   "source_name_ru": "Salomon XT-6 Adv Dover Triple Black Gore-Tex",
+   "source_name_uk": null,
+   "name_ru": "Salomon XT-6 Adv Dover Triple Black Gore-Tex — унисекс кроссовки водонепроницаемые черные",
+   "name_uk": "Salomon XT-6 Adv Dover Triple Black Gore-Tex — унісекс кросівки водонепроникні чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1467643212025": {
+   "prom_id": 3311249974,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Advanced \"Blue/Beige\"",
+   "source_name_ru": "Salomon XT-6 Advanced \"Blue/Beige\"",
+   "source_name_uk": null,
+   "name_ru": "Salomon XT-6 Advanced Blue Beige — мужские кроссовки сине-бежевые",
+   "name_uk": "Salomon XT-6 Advanced Blue Beige — чоловічі кросівки синьо-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871463264963": {
+   "prom_id": 3329478817,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Ferragamo Gancini Suede Shoulder Bag Black/Gold",
+   "source_name_ru": "💎 Ferragamo Gancini Suede Shoulder Bag Black/Gold",
+   "source_name_uk": null,
+   "name_ru": "Salvatore Ferragamo Gancini Suede Shoulder Bag Black Gold — сумка",
+   "name_uk": "Salvatore Ferragamo Gancini Suede Shoulder Bag Black Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871464264964": {
+   "prom_id": 3329478818,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Ferragamo Gancini Suede Shoulder Bag Brown/Gold",
+   "source_name_ru": "💎 Ferragamo Gancini Suede Shoulder Bag Brown/Gold",
+   "source_name_uk": null,
+   "name_ru": "Salvatore Ferragamo Gancini Suede Shoulder Bag Brown Gold — сумка",
+   "name_uk": "Salvatore Ferragamo Gancini Suede Shoulder Bag Brown Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1871465264965": {
+   "prom_id": 3329478819,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "💎 Ferragamo Gancini Suede Shoulder Bag Caramel/Gold",
+   "source_name_ru": "💎 Ferragamo Gancini Suede Shoulder Bag Caramel/Gold",
+   "source_name_uk": null,
+   "name_ru": "Salvatore Ferragamo Gancini Suede Shoulder Bag Caramel Gold — сумка",
+   "name_uk": "Salvatore Ferragamo Gancini Suede Shoulder Bag Caramel Gold — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "54775374518": {
+   "prom_id": 3306306320,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Clear Mini White",
+   "source_name_ru": "UGG Classic Clear Mini White",
+   "source_name_uk": null,
+   "name_ru": "UGG Classic Clear Mini White — унисекс угги белые",
+   "name_uk": "UGG Classic Clear Mini White — унісекс уггі білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "54775274518": {
+   "prom_id": 3306306319,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "UGG Classic Clear Mini White",
+   "source_name_ru": "UGG Classic Clear Mini White",
+   "source_name_uk": null,
+   "name_ru": "UGG Classic Clear Mini White — унисекс угги белые",
+   "name_uk": "UGG Classic Clear Mini White — унісекс уггі білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "964583139696": {
+   "prom_id": 3322539760,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Ugg tazz Plat Sand",
+   "source_name_ru": "Ugg tazz Plat Sand",
+   "source_name_uk": null,
+   "name_ru": "UGG Tazz Plat Sand — женские угги",
+   "name_uk": "UGG Tazz Plat Sand — жіночі уггі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "964561139694": {
+   "prom_id": 3314693142,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Ugg tazz Plat  Sweet Grey",
+   "source_name_ru": "Ugg tazz Plat  Sweet Grey",
+   "source_name_uk": null,
+   "name_ru": "UGG Tazz Plat Sweet Grey — женские угги серые",
+   "name_uk": "UGG Tazz Plat Sweet Grey — жіночі уггі сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "890798127052": {
+   "prom_id": 3304367330,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "UGG Ultra Mini  Mid Platform Grey Suede",
+   "source_name_ru": "UGG Ultra Mini  Mid Platform Grey Suede",
+   "source_name_uk": null,
+   "name_ru": "UGG Ultra Mini Mid Platform Grey Suede — мужские угги серые",
+   "name_uk": "UGG Ultra Mini Mid Platform Grey Suede — чоловічі уггі сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "15107514808": {
+   "prom_id": 3311217341,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "YEEZY SLIDE ORANGE",
+   "source_name_ru": "YEEZY SLIDE ORANGE",
+   "source_name_uk": null,
+   "name_ru": "Yeezy Slide Orange — женские шлепанцы оранжевые",
+   "name_uk": "Yeezy Slide Orange — жіночі шльопанці помаранчеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1651786235928": {
+   "prom_id": 3329479612,
+   "date": "2026-12-22",
+   "rules_version": "ai-v1",
+   "model": "Класичні блакитні замшеві лофери",
+   "source_name_ru": "Классические голубые замшевые лоферы",
+   "source_name_uk": null,
+   "name_ru": "Лоферы — мужские классические замшевые голубые",
+   "name_uk": "Лофери — чоловічі класичні замшеві блакитні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1411449204962": {
+   "prom_id": 3329436022,
+   "date": "2026-12-22",
+   "rules_version": "ai-v1",
+   "model": "Зимові чорні кеди з карамельною підошвою",
+   "source_name_ru": "Зимние черные кеды с карамельной подошвой",
+   "source_name_uk": null,
+   "name_ru": "Кеды — зимние мужские с карамельной подошвой черные",
+   "name_uk": "Кеди — зимові чоловічі з карамельною підошвою чорні",
    "fields": [
     "name_ru",
     "name_uk"
