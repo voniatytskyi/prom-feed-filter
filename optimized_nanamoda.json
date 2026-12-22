@@ -21760,8 +21760,8 @@
   },
   "997418144780": {
    "prom_id": 3276884410,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Gel NYC Graphite Grey Black Gore Tex",
    "source_name_ru": "Gel NYC Graphite Grey Black Gore Tex",
    "source_name_uk": null,
@@ -21774,8 +21774,8 @@
   },
   "997419144780": {
    "prom_id": 3276884411,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Gel NYC Graphite Grey Black Gore Tex",
    "source_name_ru": "Gel NYC Graphite Grey Black Gore Tex",
    "source_name_uk": null,
@@ -21788,8 +21788,8 @@
   },
   "997421144780": {
    "prom_id": 3276884412,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Gel NYC Graphite Grey Black Gore Tex",
    "source_name_ru": "Gel NYC Graphite Grey Black Gore Tex",
    "source_name_uk": null,
@@ -25848,8 +25848,8 @@
   },
   "1042641152134": {
    "prom_id": 3253867305,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Pickax Clay Grey/Mink",
    "source_name_ru": "Asics Gel-Pickax Clay Grey/Mink",
    "source_name_uk": null,
@@ -26212,8 +26212,8 @@
   },
   "1447556209542": {
    "prom_id": 3284035376,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Pickax White Black",
    "source_name_ru": "Asics Gel-Pickax White Black 41",
    "source_name_uk": null,
@@ -881773,6 +881773,160 @@
    "source_name_uk": null,
    "name_ru": "Кеды — зимние мужские с карамельной подошвой черные",
    "name_uk": "Кеди — зимові чоловічі з карамельною підошвою чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "997420144780": {
+   "prom_id": 2852831217,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Gel NYC Graphite Grey Black Gore Tex",
+   "source_name_ru": "Gel NYC Graphite Grey Black Gore Tex 44",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel NYC Graphite Grey Black Gore-Tex — зимние мужские кроссовки водонепроницаемые серо-черные",
+   "name_uk": "Asics Gel NYC Graphite Grey Black Gore-Tex — зимові чоловічі кросівки водонепроникні сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1042640152134": {
+   "prom_id": 3253867304,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax Clay Grey/Mink",
+   "source_name_ru": "Asics Gel-Pickax Clay Grey/Mink 43",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax Clay Grey Mink — мужские кроссовки серые",
+   "name_uk": "Asics Gel-Pickax Clay Grey Mink — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1447557209542": {
+   "prom_id": 3284035377,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax White Black",
+   "source_name_ru": "Asics Gel-Pickax White Black — мужские кроссовки бело-черные 42",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax White Black — мужские кроссовки бело-черные",
+   "name_uk": "Asics Gel-Pickax White Black — чоловічі кросівки біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1447558209542": {
+   "prom_id": 3284035378,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax White Black",
+   "source_name_ru": "Asics Gel-Pickax White Black 43",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax White Black — мужские кроссовки бело-черные",
+   "name_uk": "Asics Gel-Pickax White Black — чоловічі кросівки біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1447559209542": {
+   "prom_id": 3284035379,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax White Black",
+   "source_name_ru": "Asics Gel-Pickax White Black 44",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Pickax White Black — мужские кроссовки бело-черные",
+   "name_uk": "Asics Gel-Pickax White Black — чоловічі кросівки біло-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1391652202630": {
+   "prom_id": 3329200877,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Air Jordan Retro 4 Black Canvas",
+   "source_name_ru": "Air Jordan Retro 4 Black Canvas — женские кроссовки черные",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan Retro 4 Black Canvas — мужские кроссовки черные",
+   "name_uk": "Air Jordan Retro 4 Black Canvas — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1791017254202": {
+   "prom_id": 3226603739,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Fur Dark Grey",
+   "source_name_ru": "New Balance 9060 Fur Dark Grey 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Fur Dark Grey — зимние мужские кроссовки с мехом темно-серые",
+   "name_uk": "New Balance 9060 Fur Dark Grey — зимові чоловічі кросівки з хутром темно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "808485116056": {
+   "prom_id": 2843926719,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Force Winter Grey",
+   "source_name_ru": "Nike Air Force Winter Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Force Winter Grey — зимние унисекс кроссовки серые",
+   "name_uk": "Nike Air Force Winter Grey — зимові унісекс кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "808486116056": {
+   "prom_id": 2843926720,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Air Force Winter Grey",
+   "source_name_ru": "Nike Air Force Winter Grey 45",
+   "source_name_uk": null,
+   "name_ru": "Nike Air Force Winter Grey — зимние унисекс кроссовки серые",
+   "name_uk": "Nike Air Force Winter Grey — зимові унісекс кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1207910176717": {
+   "prom_id": 2862003171,
+   "date": "2026-12-22",
+   "rules_version": "names-v6",
+   "model": "Nike Shox Ride 2 SP х Supreme",
+   "source_name_ru": "Nike Shox Ride 2 SP х Supreme",
+   "source_name_uk": null,
+   "name_ru": "Nike Shox Ride 2 SP x Supreme — унисекс кроссовки",
+   "name_uk": "Nike Shox Ride 2 SP x Supreme — унісекс кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1446398209395": {
+   "prom_id": 2888721570,
+   "date": "2026-12-22",
+   "rules_version": "ai-v1",
+   "model": "New Balance 530",
+   "source_name_ru": "New Balance 530 — унисекс кроссовки 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 530 — унисекс кроссовки",
+   "name_uk": "New Balance 530 — унісекс кросівки",
    "fields": [
     "name_ru",
     "name_uk"
