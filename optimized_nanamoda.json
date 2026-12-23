@@ -884493,6 +884493,34 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1752303249283": {
+   "prom_id": 3278673082,
+   "date": "2026-12-23",
+   "rules_version": "names-v6",
+   "model": "Air Jordan 13 Retro 'Altitude' Black Green",
+   "source_name_ru": "Air Jordan 13 Retro 'Altitude' Black Green 41",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 13 Retro Altitude Black Green — мужские кроссовки черно-зеленые",
+   "name_uk": "Air Jordan 13 Retro Altitude Black Green — чоловічі кросівки чорно-зелені",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1260546184353": {
+   "prom_id": 2744637584,
+   "date": "2026-12-23",
+   "rules_version": "ai-v1",
+   "model": "Salomon xt-6 Black чорні, термо",
+   "source_name_ru": "Salomon xt-6 Black черные, термо 46 45",
+   "source_name_uk": null,
+   "name_ru": "Salomon Xt-6 Black — мужские кроссовки термо черные",
+   "name_uk": "Salomon Xt-6 Black — чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
