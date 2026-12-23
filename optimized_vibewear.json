@@ -144596,13 +144596,13 @@
   },
   "787816113020": {
    "prom_id": 3148731958,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-23",
+   "rules_version": "names-v6",
    "model": "Asics Gel NYC Gray",
    "source_name_ru": "Asics Gel NYC Gray",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Asics Gel NYC Gray серые",
-   "name_uk": "Кросівки жіночі Asics Gel NYC Gray сірі",
+   "name_ru": "Кроссовки унисекс Asics Gel NYC Gray серые",
+   "name_uk": "Кросівки унісекс Asics Gel NYC Gray сірі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -179764,9 +179764,9 @@
   },
   "1715601245193": {
    "prom_id": 3166118223,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
-   "model": "Dior B9S Skater Blue",
+   "date": "2026-12-23",
+   "rules_version": "names-v6",
+   "model": "Dior B9S Skater Blue 📦",
    "source_name_ru": "Dior B9S Skater Blue 41",
    "source_name_uk": null,
    "name_ru": "Кроссовки унисекс Dior B9S Skater Blue синие",
@@ -293472,13 +293472,13 @@
   },
   "1704925243825": {
    "prom_id": 3160849173,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
-   "model": "Dior B9S Skater ERL",
+   "date": "2026-12-23",
+   "rules_version": "names-v6",
+   "model": "Dior B9S Skater ERL 📦",
    "source_name_ru": "Dior B9S Skater ERL 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Dior B9S Skater ERL",
-   "name_uk": "Кросівки жіночі Dior B9S Skater ERL",
+   "name_ru": "Кроссовки унисекс Dior B9S Skater ERL",
+   "name_uk": "Кросівки унісекс Dior B9S Skater ERL",
    "fields": [
     "name_ru",
     "name_uk"
@@ -293486,13 +293486,13 @@
   },
   "1704928243825": {
    "prom_id": 3160849176,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
-   "model": "Dior B9S Skater ERL",
+   "date": "2026-12-23",
+   "rules_version": "names-v6",
+   "model": "Dior B9S Skater ERL 📦",
    "source_name_ru": "Dior B9S Skater ERL 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Dior B9S Skater ERL",
-   "name_uk": "Кросівки жіночі Dior B9S Skater ERL",
+   "name_ru": "Кроссовки унисекс Dior B9S Skater ERL",
+   "name_uk": "Кросівки унісекс Dior B9S Skater ERL",
    "fields": [
     "name_ru",
     "name_uk"
@@ -429048,13 +429048,13 @@
   },
   "1782968253289": {
    "prom_id": 3219068901,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-23",
+   "rules_version": "names-v6",
    "model": "Moon Boot  Fur Black",
    "source_name_ru": "Moon Boot  Fur Black 36-38",
    "source_name_uk": null,
-   "name_ru": "Ботинки женские Moon Boot Fur Black черные с мехом зимние",
-   "name_uk": "Черевики жіночі Moon Boot Fur Black чорні з хутром зимові",
+   "name_ru": "Ботинки унисекс Moon Boot Fur Black черные с мехом зимние",
+   "name_uk": "Черевики унісекс Moon Boot Fur Black чорні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -938781,6 +938781,20 @@
    "source_name_uk": null,
    "name_ru": "Угги женские UGG Lowmell Sneaker Beige бежевые",
    "name_uk": "Уггі жіночі UGG Lowmell Sneaker Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1782969253289": {
+   "prom_id": 3219068902,
+   "date": "2026-12-23",
+   "rules_version": "names-v6",
+   "model": "Moon Boot  Fur Black",
+   "source_name_ru": "Moon Boot  Fur Black 39-41",
+   "source_name_uk": null,
+   "name_ru": "Ботинки унисекс Moon Boot Fur Black черные с мехом зимние",
+   "name_uk": "Черевики унісекс Moon Boot Fur Black чорні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
