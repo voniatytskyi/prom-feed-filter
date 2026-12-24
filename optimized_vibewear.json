@@ -8754,7 +8754,7 @@
   },
   "1369573199462": {
    "prom_id": 3287201155,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES BLACK premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES BLACK premium (9)",
@@ -27234,13 +27234,13 @@
   },
   "1569193224619": {
    "prom_id": 3283136436,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Adidas XLG vento beige",
    "source_name_ru": "Adidas XLG vento beige 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Adidas XLG Vento Beige бежевые",
-   "name_uk": "Кросівки унісекс Adidas XLG Vento Beige бежеві",
+   "name_ru": "Кроссовки женские Adidas XLG Vento Beige бежевые",
+   "name_uk": "Кросівки жіночі Adidas XLG Vento Beige бежеві",
    "fields": [
     "name_ru",
     "name_uk"
@@ -27248,13 +27248,13 @@
   },
   "1569194224619": {
    "prom_id": 3283136437,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Adidas XLG vento beige",
    "source_name_ru": "Adidas XLG vento beige 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Adidas XLG Vento Beige бежевые",
-   "name_uk": "Кросівки унісекс Adidas XLG Vento Beige бежеві",
+   "name_ru": "Кроссовки женские Adidas XLG Vento Beige бежевые",
+   "name_uk": "Кросівки жіночі Adidas XLG Vento Beige бежеві",
    "fields": [
     "name_ru",
     "name_uk"
@@ -27262,13 +27262,13 @@
   },
   "1569195224619": {
    "prom_id": 3283136438,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Adidas XLG vento beige",
    "source_name_ru": "Adidas XLG vento beige 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Adidas XLG Vento Beige бежевые",
-   "name_uk": "Кросівки унісекс Adidas XLG Vento Beige бежеві",
+   "name_ru": "Кроссовки женские Adidas XLG Vento Beige бежевые",
+   "name_uk": "Кросівки жіночі Adidas XLG Vento Beige бежеві",
    "fields": [
     "name_ru",
     "name_uk"
@@ -27276,13 +27276,13 @@
   },
   "1569196224619": {
    "prom_id": 3283136439,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Adidas XLG vento beige",
    "source_name_ru": "Adidas XLG vento beige 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Adidas XLG Vento Beige бежевые",
-   "name_uk": "Кросівки унісекс Adidas XLG Vento Beige бежеві",
+   "name_ru": "Кроссовки женские Adidas XLG Vento Beige бежевые",
+   "name_uk": "Кросівки жіночі Adidas XLG Vento Beige бежеві",
    "fields": [
     "name_ru",
     "name_uk"
@@ -68996,13 +68996,13 @@
   },
   "1798017255137": {
    "prom_id": 3234135846,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Salomon XT-6  \"Dark Sapphire\" L47136600",
    "source_name_ru": "Salomon XT-6  \"Dark Sapphire\" L47136600 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Salomon XT-6 Dark Sapphire L47136600",
-   "name_uk": "Кросівки унісекс Salomon XT-6 Dark Sapphire L47136600",
+   "name_ru": "Кроссовки женские Salomon XT-6 Dark Sapphire L47136600",
+   "name_uk": "Кросівки жіночі Salomon XT-6 Dark Sapphire L47136600",
    "fields": [
     "name_ru",
     "name_uk"
@@ -69010,13 +69010,13 @@
   },
   "1798018255137": {
    "prom_id": 3234135847,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Salomon XT-6  \"Dark Sapphire\" L47136600",
    "source_name_ru": "Salomon XT-6  \"Dark Sapphire\" L47136600 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Salomon XT-6 Dark Sapphire L47136600",
-   "name_uk": "Кросівки унісекс Salomon XT-6 Dark Sapphire L47136600",
+   "name_ru": "Кроссовки женские Salomon XT-6 Dark Sapphire L47136600",
+   "name_uk": "Кросівки жіночі Salomon XT-6 Dark Sapphire L47136600",
    "fields": [
     "name_ru",
     "name_uk"
@@ -69024,13 +69024,13 @@
   },
   "1798019255137": {
    "prom_id": 3234135848,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Salomon XT-6  \"Dark Sapphire\" L47136600",
    "source_name_ru": "Salomon XT-6  \"Dark Sapphire\" L47136600 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Salomon XT-6 Dark Sapphire L47136600",
-   "name_uk": "Кросівки унісекс Salomon XT-6 Dark Sapphire L47136600",
+   "name_ru": "Кроссовки женские Salomon XT-6 Dark Sapphire L47136600",
+   "name_uk": "Кросівки жіночі Salomon XT-6 Dark Sapphire L47136600",
    "fields": [
     "name_ru",
     "name_uk"
@@ -69038,13 +69038,13 @@
   },
   "1798020255137": {
    "prom_id": 3234135849,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Salomon XT-6  \"Dark Sapphire\" L47136600",
    "source_name_ru": "Salomon XT-6  \"Dark Sapphire\" L47136600 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Salomon XT-6 Dark Sapphire L47136600",
-   "name_uk": "Кросівки унісекс Salomon XT-6 Dark Sapphire L47136600",
+   "name_ru": "Кроссовки женские Salomon XT-6 Dark Sapphire L47136600",
+   "name_uk": "Кросівки жіночі Salomon XT-6 Dark Sapphire L47136600",
    "fields": [
     "name_ru",
     "name_uk"
@@ -69052,13 +69052,13 @@
   },
   "1798021255137": {
    "prom_id": 3234135850,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Salomon XT-6  \"Dark Sapphire\" L47136600",
    "source_name_ru": "Salomon XT-6  \"Dark Sapphire\" L47136600 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Salomon XT-6 Dark Sapphire L47136600",
-   "name_uk": "Кросівки унісекс Salomon XT-6 Dark Sapphire L47136600",
+   "name_ru": "Кроссовки женские Salomon XT-6 Dark Sapphire L47136600",
+   "name_uk": "Кросівки жіночі Salomon XT-6 Dark Sapphire L47136600",
    "fields": [
     "name_ru",
     "name_uk"
@@ -90206,13 +90206,13 @@
   },
   "1686012240987": {
    "prom_id": 3278802525,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "New Balance 1906A Dragon Berry 2025 ND",
    "source_name_ru": "New Balance 1906A Dragon Berry 2025 ND 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 1906A Dragon Berry 2025",
-   "name_uk": "Кросівки чоловічі New Balance 1906A Dragon Berry 2025",
+   "name_ru": "Кроссовки женские New Balance 1906A Dragon Berry 2025",
+   "name_uk": "Кросівки жіночі New Balance 1906A Dragon Berry 2025",
    "fields": [
     "name_ru",
     "name_uk"
@@ -101937,9 +101937,9 @@
    ]
   },
   "1813502257235": {
-   "prom_id": 3253833596,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "prom_id": 3331798513,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Nike Air Max 90 Black Purple",
    "source_name_ru": "Nike Air Max 90 Black Purple 44",
    "source_name_uk": null,
@@ -147116,7 +147116,7 @@
   },
   "56444177369": {
    "prom_id": 3147923817,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "CELINE loafers   Premium ⭐️",
    "source_name_ru": "CELINE loafers   Premium ⭐️",
@@ -147130,7 +147130,7 @@
   },
   "16667116673": {
    "prom_id": 3147922674,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Chanel Dad Sandal Beige",
    "source_name_ru": "Chanel Dad Sandal Beige 39",
@@ -147144,7 +147144,7 @@
   },
   "16421816399": {
    "prom_id": 3147922654,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Chanel Sandals Beige",
    "source_name_ru": "Chanel Sandals Beige 36",
@@ -147158,7 +147158,7 @@
   },
   "16421916399": {
    "prom_id": 3147922655,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Chanel Sandals Beige",
    "source_name_ru": "Chanel Sandals Beige 37",
@@ -147172,7 +147172,7 @@
   },
   "16422016399": {
    "prom_id": 3147922656,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Chanel Sandals Beige",
    "source_name_ru": "Chanel Sandals Beige 38",
@@ -147354,7 +147354,7 @@
   },
   "10784210335": {
    "prom_id": 3147924751,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Christian Dior Explorer Loafers Black",
    "source_name_ru": "Christian Dior Explorer Loafers Black",
@@ -147368,7 +147368,7 @@
   },
   "794529113979": {
    "prom_id": 3147933689,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Dway Slippers Blue",
    "source_name_ru": "Dior Dway Slippers Blue 37",
@@ -147382,7 +147382,7 @@
   },
   "794530113979": {
    "prom_id": 3147933690,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Dway Slippers Blue",
    "source_name_ru": "Dior Dway Slippers Blue 38",
@@ -147438,7 +147438,7 @@
   },
   "1204352176254": {
    "prom_id": 3186041221,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Black Jeans",
    "source_name_ru": "Dior Sandals Black Jeans 36",
@@ -147452,7 +147452,7 @@
   },
   "1204353176254": {
    "prom_id": 3186041222,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Black Jeans",
    "source_name_ru": "Dior Sandals Black Jeans 37",
@@ -147466,7 +147466,7 @@
   },
   "1204354176254": {
    "prom_id": 3186041223,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Black Jeans",
    "source_name_ru": "Dior Sandals Black Jeans 38",
@@ -147480,7 +147480,7 @@
   },
   "1204355176254": {
    "prom_id": 3186041224,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Black Jeans",
    "source_name_ru": "Dior Sandals Black Jeans 39",
@@ -147494,7 +147494,7 @@
   },
   "1204356176254": {
    "prom_id": 3186041225,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Black Jeans",
    "source_name_ru": "Dior Sandals Black Jeans 40",
@@ -147620,7 +147620,7 @@
   },
   "2597237": {
    "prom_id": 3147955403,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Slippers green",
    "source_name_ru": "Slippers green 36",
@@ -147634,7 +147634,7 @@
   },
   "2598237": {
    "prom_id": 3147955404,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Slippers green",
    "source_name_ru": "Slippers green 37",
@@ -147648,7 +147648,7 @@
   },
   "2599237": {
    "prom_id": 3147955405,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Slippers green",
    "source_name_ru": "Slippers green 38",
@@ -148460,7 +148460,7 @@
   },
   "699123100315": {
    "prom_id": 3197032412,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "💎 Louis Vuitton CarryAll PM Bicolor Monogram Empreinte Leather Beige/Gold",
    "source_name_ru": "💎 Louis Vuitton CarryAll PM Bicolor Monogram Empreinte Leather Beige/Gold 34 х 25 х 15 см",
@@ -154816,7 +154816,7 @@
   },
   "1075191156886": {
    "prom_id": 3147962919,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "2139 New Balance CRV Mule v2",
    "source_name_ru": "2139 New Balance CRV Mule v2",
@@ -165862,7 +165862,7 @@
   },
   "1574144": {
    "prom_id": 3147922666,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Versace Chain React Sandal Black",
    "source_name_ru": "Versace Chain React Sandal Black 36",
@@ -172652,13 +172652,13 @@
   },
   "39436050987": {
    "prom_id": 3148679250,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Nike Air Jordan Retro 4 White Cement",
    "source_name_ru": "Nike Air Jordan Retro 4 White Cement 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Air Jordan Retro 4 White Cement белые",
-   "name_uk": "Кросівки унісекс Air Jordan Retro 4 White Cement білі",
+   "name_ru": "Кроссовки женские Air Jordan Retro 4 White Cement белые",
+   "name_uk": "Кросівки жіночі Air Jordan Retro 4 White Cement білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -177972,7 +177972,7 @@
   },
   "1369580199463": {
    "prom_id": 3147967745,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9) 36",
@@ -177986,7 +177986,7 @@
   },
   "1369581199463": {
    "prom_id": 3147967746,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9) 37",
@@ -178000,7 +178000,7 @@
   },
   "1369582199463": {
    "prom_id": 3147967747,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9) 38",
@@ -178014,7 +178014,7 @@
   },
   "1369583199463": {
    "prom_id": 3147967748,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9) 39",
@@ -178028,7 +178028,7 @@
   },
   "1369584199463": {
    "prom_id": 3147967749,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9) 40",
@@ -178042,7 +178042,7 @@
   },
   "1369585199463": {
    "prom_id": 3147967750,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9)",
    "source_name_ru": "BALENCIAGA ALASKA SOFT MULES CHESTNUT premium (9) 41",
@@ -231424,7 +231424,7 @@
   },
   "832652119127": {
    "prom_id": 3147956025,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020",
    "source_name_ru": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020 41",
@@ -231438,7 +231438,7 @@
   },
   "832653119127": {
    "prom_id": 3147956026,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020",
    "source_name_ru": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020 42",
@@ -231452,7 +231452,7 @@
   },
   "832654119127": {
    "prom_id": 3147956027,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020",
    "source_name_ru": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020 43",
@@ -231466,7 +231466,7 @@
   },
   "832655119127": {
    "prom_id": 3147956028,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020",
    "source_name_ru": "ASICS Gel-Sonoma SE Sandals 'Grey' 1203A670-020 44",
@@ -232348,7 +232348,7 @@
   },
   "17361117464": {
    "prom_id": 3147922672,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Chanel Dad Sandal White Premium",
    "source_name_ru": "Chanel Dad Sandal White Premium",
@@ -235498,7 +235498,7 @@
   },
   "1216190178021": {
    "prom_id": 3148652362,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "💎 Louis Vuitton x Murakami Takashi Neverfull MM(інша підкладка) White/Multicolor/Gold",
    "source_name_ru": "💎 Louis Vuitton x Murakami Takashi Neverfull MM(другая подкладка) 43 х 28 х 17 см",
@@ -282482,13 +282482,13 @@
   },
   "1298864189933": {
    "prom_id": 3147947639,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Tazz Platform Sea Foam",
    "source_name_ru": "Tazz Platform Sea Foam 40",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Tazz Platform Sea Foam зимние",
-   "name_uk": "Уггі чоловічі UGG Tazz Platform Sea Foam зимові",
+   "name_ru": "Угги женские UGG Tazz Platform Sea Foam зимние",
+   "name_uk": "Уггі жіночі UGG Tazz Platform Sea Foam зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -293262,7 +293262,7 @@
   },
   "17349917451": {
    "prom_id": 3147922660,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Chanel Dad Sandals Grey Premium",
    "source_name_ru": "Chanel Dad Sandals Grey Premium 36",
@@ -293542,7 +293542,7 @@
   },
   "794517113978": {
    "prom_id": 3147933691,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Dway Slippers Brown",
    "source_name_ru": "Dior Dway Slippers Brown",
@@ -293612,7 +293612,7 @@
   },
   "1213303177566": {
    "prom_id": 3186041312,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Loro Piana Summer Charms Walk Sandals Light Beige",
    "source_name_ru": "Loro Piana Summer Charms Walk Sandals Light Beige 36",
@@ -293626,7 +293626,7 @@
   },
   "1213304177566": {
    "prom_id": 3186041313,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Loro Piana Summer Charms Walk Sandals Light Beige",
    "source_name_ru": "Loro Piana Summer Charms Walk Sandals Light Beige 37",
@@ -293640,7 +293640,7 @@
   },
   "1213305177566": {
    "prom_id": 3186041314,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Loro Piana Summer Charms Walk Sandals Light Beige",
    "source_name_ru": "Loro Piana Summer Charms Walk Sandals Light Beige 38",
@@ -293654,7 +293654,7 @@
   },
   "1213306177566": {
    "prom_id": 3186041315,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Loro Piana Summer Charms Walk Sandals Light Beige",
    "source_name_ru": "Loro Piana Summer Charms Walk Sandals Light Beige 39",
@@ -293668,7 +293668,7 @@
   },
   "740969106311": {
    "prom_id": 3186041226,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black” 36",
@@ -293682,7 +293682,7 @@
   },
   "740970106311": {
    "prom_id": 3186041227,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black” 37",
@@ -293696,7 +293696,7 @@
   },
   "740971106311": {
    "prom_id": 3147933696,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black” 38",
@@ -293710,7 +293710,7 @@
   },
   "740972106311": {
    "prom_id": 3186041228,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black” 39",
@@ -293724,7 +293724,7 @@
   },
   "740973106311": {
    "prom_id": 3186041229,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals “Premium Black”",
    "source_name_ru": "Dior Sandals “Premium Black” 40",
@@ -293738,7 +293738,7 @@
   },
   "753145108181": {
    "prom_id": 3147933687,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Slippers “Premium Blue”",
    "source_name_ru": "Dior Slippers “Premium Blue” 36",
@@ -293752,7 +293752,7 @@
   },
   "753147108181": {
    "prom_id": 3147933688,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Slippers “Premium Blue”",
    "source_name_ru": "Dior Slippers “Premium Blue” 38",
@@ -294900,7 +294900,7 @@
   },
   "838878119929": {
    "prom_id": 3147933694,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Miu Miu Slippers Black",
    "source_name_ru": "Miu Miu Slippers Black",
@@ -301676,7 +301676,7 @@
   },
   "5736522": {
    "prom_id": 3168431160,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "New Balance Slippers Black",
    "source_name_ru": "New Balance Slippers Black",
@@ -317986,13 +317986,13 @@
   },
   "702639100812": {
    "prom_id": 3148638280,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Nike SB × Air Jordan 4 •Military Black•",
    "source_name_ru": "Nike SB × Air Jordan 4 •Military Black• 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Air Jordan Nike SB 4 Military Black черные",
-   "name_uk": "Кросівки унісекс Air Jordan Nike SB 4 Military Black чорні",
+   "name_ru": "Кроссовки женские Air Jordan Nike SB 4 Military Black черные",
+   "name_uk": "Кросівки жіночі Air Jordan Nike SB 4 Military Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -340246,7 +340246,7 @@
   },
   "1594196228192": {
    "prom_id": 3147938397,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Sandals Black",
    "source_name_ru": "Sandals Black 36",
@@ -340260,7 +340260,7 @@
   },
   "1594197228192": {
    "prom_id": 3147938398,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Sandals Black",
    "source_name_ru": "Sandals Black 37",
@@ -340274,7 +340274,7 @@
   },
   "1594198228192": {
    "prom_id": 3147938399,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Sandals Black",
    "source_name_ru": "Sandals Black 38",
@@ -340288,7 +340288,7 @@
   },
   "1594199228192": {
    "prom_id": 3147938400,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Sandals Black",
    "source_name_ru": "Sandals Black 39",
@@ -340302,7 +340302,7 @@
   },
   "1594200228192": {
    "prom_id": 3147938401,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Sandals Black",
    "source_name_ru": "Sandals Black 40",
@@ -340316,7 +340316,7 @@
   },
   "1594201228192": {
    "prom_id": 3147938402,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Sandals Black",
    "source_name_ru": "Sandals Black 41",
@@ -340330,7 +340330,7 @@
   },
   "1594202228192": {
    "prom_id": 3147938403,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Sandals Black",
    "source_name_ru": "Sandals Black 42",
@@ -340344,7 +340344,7 @@
   },
   "1594203228192": {
    "prom_id": 3147938404,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Sandals Black",
    "source_name_ru": "Sandals Black 43",
@@ -427312,13 +427312,13 @@
   },
   "1783951253417": {
    "prom_id": 3220614620,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "UGG Lowmel Sneaker Chocolate",
    "source_name_ru": "UGG Lowmel Sneaker Chocolate 41",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Lowmel Sneaker Chocolate",
-   "name_uk": "Уггі унісекс UGG Lowmel Sneaker Chocolate",
+   "name_ru": "Угги мужские UGG Lowmel Sneaker Chocolate",
+   "name_uk": "Уггі чоловічі UGG Lowmel Sneaker Chocolate",
    "fields": [
     "name_ru",
     "name_uk"
@@ -428586,13 +428586,13 @@
   },
   "901922128623": {
    "prom_id": 3147946172,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "ULTRA MINI PLATFORM GINGER LEOPARD SUEDE 🧡",
    "source_name_ru": "ULTRA MINI PLATFORM GINGER LEOPARD SUEDE 🧡 40",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Ultra Mini Platform Ginger Leopard Suede зимние",
-   "name_uk": "Уггі унісекс UGG Ultra Mini Platform Ginger Leopard Suede зимові",
+   "name_ru": "Угги мужские UGG Ultra Mini Platform Ginger Leopard Suede зимние",
+   "name_uk": "Уггі чоловічі UGG Ultra Mini Platform Ginger Leopard Suede зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -428600,13 +428600,13 @@
   },
   "901923128623": {
    "prom_id": 3147946173,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "ULTRA MINI PLATFORM GINGER LEOPARD SUEDE 🧡",
    "source_name_ru": "ULTRA MINI PLATFORM GINGER LEOPARD SUEDE 🧡 41",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Ultra Mini Platform Ginger Leopard Suede зимние",
-   "name_uk": "Уггі унісекс UGG Ultra Mini Platform Ginger Leopard Suede зимові",
+   "name_ru": "Угги мужские UGG Ultra Mini Platform Ginger Leopard Suede зимние",
+   "name_uk": "Уггі чоловічі UGG Ultra Mini Platform Ginger Leopard Suede зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -439296,7 +439296,7 @@
   },
   "1345603196339": {
    "prom_id": 3147967216,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "2551 Balenciaga 3XL Sandals",
    "source_name_ru": "2551 Balenciaga 3XL Sandals 40",
@@ -439828,7 +439828,7 @@
   },
   "1640150": {
    "prom_id": 3147922662,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Slippers Champion Pink",
    "source_name_ru": "Slippers Champion Pink 36",
@@ -439842,7 +439842,7 @@
   },
   "1641150": {
    "prom_id": 3147922663,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Slippers Champion Pink",
    "source_name_ru": "Slippers Champion Pink 37",
@@ -439870,7 +439870,7 @@
   },
   "16420816398": {
    "prom_id": 3147922670,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Chanel Sandals White",
    "source_name_ru": "Chanel Sandals White 37",
@@ -440122,7 +440122,7 @@
   },
   "1217290178167": {
    "prom_id": 3147933671,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "GC Canvas Sandals",
    "source_name_ru": "GC Canvas Sandals 36",
@@ -440136,7 +440136,7 @@
   },
   "1217291178167": {
    "prom_id": 3147933672,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "GC Canvas Sandals",
    "source_name_ru": "GC Canvas Sandals 37",
@@ -440150,7 +440150,7 @@
   },
   "1217292178167": {
    "prom_id": 3147933673,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "GC Canvas Sandals",
    "source_name_ru": "GC Canvas Sandals 38",
@@ -440164,7 +440164,7 @@
   },
   "1217293178167": {
    "prom_id": 3147933674,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "GC Canvas Sandals",
    "source_name_ru": "GC Canvas Sandals 39",
@@ -440178,7 +440178,7 @@
   },
   "1217294178167": {
    "prom_id": 3147933675,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "GC Canvas Sandals",
    "source_name_ru": "GC Canvas Sandals 40",
@@ -440276,7 +440276,7 @@
   },
   "760715109138": {
    "prom_id": 3147933677,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Premium “Leopard Black”",
    "source_name_ru": "Dior Sandals Premium “Leopard Black” 38",
@@ -440290,7 +440290,7 @@
   },
   "760716109138": {
    "prom_id": 3147933678,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Premium “Leopard Black”",
    "source_name_ru": "Dior Sandals Premium “Leopard Black” 39",
@@ -440304,7 +440304,7 @@
   },
   "760717109138": {
    "prom_id": 3147933679,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Premium “Leopard Black”",
    "source_name_ru": "Dior Sandals Premium “Leopard Black” 40",
@@ -447752,7 +447752,7 @@
   },
   "1084803158429": {
    "prom_id": 3147963195,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "2161 New Balance Terrace Mule",
    "source_name_ru": "2161 New Balance Terrace Mule 37",
@@ -447766,7 +447766,7 @@
   },
   "1084804158429": {
    "prom_id": 3147963196,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "2161 New Balance Terrace Mule",
    "source_name_ru": "2161 New Balance Terrace Mule 38",
@@ -471762,7 +471762,7 @@
   },
   "1595530228391": {
    "prom_id": 3148754112,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Black",
    "source_name_ru": "Balenciaga 3XL Sandals Black 39",
@@ -471776,7 +471776,7 @@
   },
   "1595531228391": {
    "prom_id": 3148754113,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Black",
    "source_name_ru": "Balenciaga 3XL Sandals Black 40",
@@ -471790,7 +471790,7 @@
   },
   "1595534228391": {
    "prom_id": 3148754114,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Black",
    "source_name_ru": "Balenciaga 3XL Sandals Black 43",
@@ -472924,7 +472924,7 @@
   },
   "762900109409": {
    "prom_id": 3147923810,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Celine loafers black",
    "source_name_ru": "Celine loafers black 38",
@@ -472938,7 +472938,7 @@
   },
   "762901109409": {
    "prom_id": 3147923811,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Celine loafers black",
    "source_name_ru": "Celine loafers black 39",
@@ -472952,7 +472952,7 @@
   },
   "762903109409": {
    "prom_id": 3147923812,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Celine loafers black",
    "source_name_ru": "Celine loafers black 41",
@@ -473736,7 +473736,7 @@
   },
   "1213293177565": {
    "prom_id": 3147933685,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Loro Piana Summer Charms Walk Sandals Burgundy",
    "source_name_ru": "Loro Piana Summer Charms Walk Sandals Burgundy 37",
@@ -473750,7 +473750,7 @@
   },
   "1213297177565": {
    "prom_id": 3186857520,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Loro Piana Summer Charms Walk Sandals Burgundy",
    "source_name_ru": "Loro Piana Summer Charms Walk Sandals Burgundy 41",
@@ -476774,13 +476774,13 @@
   },
   "1206408176513": {
    "prom_id": 2896224473,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "⭐️ New Balance 1906R Fantomfit White",
    "source_name_ru": "⭐️ New Balance 1906R Fantomfit White 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс New Balance 1906R Fantomfit White белые",
-   "name_uk": "Кросівки унісекс New Balance 1906R Fantomfit White білі",
+   "name_ru": "Кроссовки женские New Balance 1906R Fantomfit White белые",
+   "name_uk": "Кросівки жіночі New Balance 1906R Fantomfit White білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -476788,13 +476788,13 @@
   },
   "1206409176513": {
    "prom_id": 2896224474,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "⭐️ New Balance 1906R Fantomfit White",
    "source_name_ru": "⭐️ New Balance 1906R Fantomfit White 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс New Balance 1906R Fantomfit White белые",
-   "name_uk": "Кросівки унісекс New Balance 1906R Fantomfit White білі",
+   "name_ru": "Кроссовки женские New Balance 1906R Fantomfit White белые",
+   "name_uk": "Кросівки жіночі New Balance 1906R Fantomfit White білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -476802,13 +476802,13 @@
   },
   "1206410176513": {
    "prom_id": 2896224475,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "⭐️ New Balance 1906R Fantomfit White",
    "source_name_ru": "⭐️ New Balance 1906R Fantomfit White 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс New Balance 1906R Fantomfit White белые",
-   "name_uk": "Кросівки унісекс New Balance 1906R Fantomfit White білі",
+   "name_ru": "Кроссовки женские New Balance 1906R Fantomfit White белые",
+   "name_uk": "Кросівки жіночі New Balance 1906R Fantomfit White білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -476816,13 +476816,13 @@
   },
   "1206411176513": {
    "prom_id": 2896224476,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "⭐️ New Balance 1906R Fantomfit White",
    "source_name_ru": "⭐️ New Balance 1906R Fantomfit White 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс New Balance 1906R Fantomfit White белые",
-   "name_uk": "Кросівки унісекс New Balance 1906R Fantomfit White білі",
+   "name_ru": "Кроссовки женские New Balance 1906R Fantomfit White белые",
+   "name_uk": "Кросівки жіночі New Balance 1906R Fantomfit White білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -476830,13 +476830,13 @@
   },
   "1206412176513": {
    "prom_id": 2896224477,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "⭐️ New Balance 1906R Fantomfit White",
    "source_name_ru": "⭐️ New Balance 1906R Fantomfit White 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс New Balance 1906R Fantomfit White белые",
-   "name_uk": "Кросівки унісекс New Balance 1906R Fantomfit White білі",
+   "name_ru": "Кроссовки женские New Balance 1906R Fantomfit White белые",
+   "name_uk": "Кросівки жіночі New Balance 1906R Fantomfit White білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -563140,13 +563140,13 @@
   },
   "1616641231092": {
    "prom_id": 3147971584,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "3021 Nike Vomero Premium",
    "source_name_ru": "3021 Nike Vomero Premium",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Nike Vomero",
-   "name_uk": "Кросівки чоловічі Nike Vomero",
+   "name_ru": "Кроссовки женские Nike Vomero",
+   "name_uk": "Кросівки жіночі Nike Vomero",
    "fields": [
     "name_ru",
     "name_uk"
@@ -574816,13 +574816,13 @@
   },
   "890833127056": {
    "prom_id": 3147958963,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "UGG Funkette Boot Chestnut Suede",
    "source_name_ru": "UGG Funkette Boot Chestnut Suede 36",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Funkette Boot Chestnut Suede рыжие",
-   "name_uk": "Уггі унісекс UGG Funkette Boot Chestnut Suede руді",
+   "name_ru": "Угги женские UGG Funkette Boot Chestnut Suede рыжие",
+   "name_uk": "Уггі жіночі UGG Funkette Boot Chestnut Suede руді",
    "fields": [
     "name_ru",
     "name_uk"
@@ -574830,13 +574830,13 @@
   },
   "890834127056": {
    "prom_id": 3147958964,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "UGG Funkette Boot Chestnut Suede",
    "source_name_ru": "UGG Funkette Boot Chestnut Suede 37",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Funkette Boot Chestnut Suede рыжие",
-   "name_uk": "Уггі унісекс UGG Funkette Boot Chestnut Suede руді",
+   "name_ru": "Угги женские UGG Funkette Boot Chestnut Suede рыжие",
+   "name_uk": "Уггі жіночі UGG Funkette Boot Chestnut Suede руді",
    "fields": [
     "name_ru",
     "name_uk"
@@ -574844,13 +574844,13 @@
   },
   "890835127056": {
    "prom_id": 3147958965,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "UGG Funkette Boot Chestnut Suede",
    "source_name_ru": "UGG Funkette Boot Chestnut Suede 38",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Funkette Boot Chestnut Suede рыжие",
-   "name_uk": "Уггі унісекс UGG Funkette Boot Chestnut Suede руді",
+   "name_ru": "Угги женские UGG Funkette Boot Chestnut Suede рыжие",
+   "name_uk": "Уггі жіночі UGG Funkette Boot Chestnut Suede руді",
    "fields": [
     "name_ru",
     "name_uk"
@@ -574858,13 +574858,13 @@
   },
   "890836127056": {
    "prom_id": 3147958966,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "UGG Funkette Boot Chestnut Suede",
    "source_name_ru": "UGG Funkette Boot Chestnut Suede 39",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Funkette Boot Chestnut Suede рыжие",
-   "name_uk": "Уггі унісекс UGG Funkette Boot Chestnut Suede руді",
+   "name_ru": "Угги женские UGG Funkette Boot Chestnut Suede рыжие",
+   "name_uk": "Уггі жіночі UGG Funkette Boot Chestnut Suede руді",
    "fields": [
     "name_ru",
     "name_uk"
@@ -574872,13 +574872,13 @@
   },
   "890837127056": {
    "prom_id": 3147958967,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "UGG Funkette Boot Chestnut Suede",
    "source_name_ru": "UGG Funkette Boot Chestnut Suede 40",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Funkette Boot Chestnut Suede рыжие",
-   "name_uk": "Уггі унісекс UGG Funkette Boot Chestnut Suede руді",
+   "name_ru": "Угги женские UGG Funkette Boot Chestnut Suede рыжие",
+   "name_uk": "Уггі жіночі UGG Funkette Boot Chestnut Suede руді",
    "fields": [
     "name_ru",
     "name_uk"
@@ -586912,7 +586912,7 @@
   },
   "1137964166461": {
    "prom_id": 3148646484,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Grey",
    "source_name_ru": "Balenciaga 3XL Sandals Grey",
@@ -587430,7 +587430,7 @@
   },
   "1692756241919": {
    "prom_id": 3191557907,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "CHNL CC Velcro Sandals  White",
    "source_name_ru": "CHNL CC Velcro Sandals  White 37",
@@ -587444,7 +587444,7 @@
   },
   "1692757241919": {
    "prom_id": 3191557908,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "CHNL CC Velcro Sandals  White",
    "source_name_ru": "CHNL CC Velcro Sandals  White 38",
@@ -587458,7 +587458,7 @@
   },
   "1692758241919": {
    "prom_id": 3191557909,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "CHNL CC Velcro Sandals  White",
    "source_name_ru": "CHNL CC Velcro Sandals  White 39",
@@ -587472,7 +587472,7 @@
   },
   "1692759241919": {
    "prom_id": 3191557910,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "CHNL CC Velcro Sandals  White",
    "source_name_ru": "CHNL CC Velcro Sandals  White 40",
@@ -587486,7 +587486,7 @@
   },
   "1696394242346": {
    "prom_id": 3217011649,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "CHNL Chanel Quilted Double Strap Sandals Black",
    "source_name_ru": "CHNL Chanel Quilted Double Strap Sandals Black 36",
@@ -587500,7 +587500,7 @@
   },
   "1696396242346": {
    "prom_id": 3217011650,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "CHNL Chanel Quilted Double Strap Sandals Black",
    "source_name_ru": "CHNL Chanel Quilted Double Strap Sandals Black 38",
@@ -587514,7 +587514,7 @@
   },
   "1696397242346": {
    "prom_id": 3217011651,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "CHNL Chanel Quilted Double Strap Sandals Black",
    "source_name_ru": "CHNL Chanel Quilted Double Strap Sandals Black 39",
@@ -587682,7 +587682,7 @@
   },
   "733114105202": {
    "prom_id": 3147933693,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Cr. Dior Sandal Black",
    "source_name_ru": "Cr. Dior Sandal Black",
@@ -587738,7 +587738,7 @@
   },
   "1137950166460": {
    "prom_id": 3147933699,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Beige Jeans",
    "source_name_ru": "Dior Sandals Beige Jeans 36",
@@ -587752,7 +587752,7 @@
   },
   "1137951166460": {
    "prom_id": 3160071006,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Beige Jeans",
    "source_name_ru": "Dior Sandals Beige Jeans 37",
@@ -587766,7 +587766,7 @@
   },
   "1137952166460": {
    "prom_id": 3160071007,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Beige Jeans",
    "source_name_ru": "Dior Sandals Beige Jeans 38",
@@ -587780,7 +587780,7 @@
   },
   "1137953166460": {
    "prom_id": 3160071008,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Beige Jeans",
    "source_name_ru": "Dior Sandals Beige Jeans 39",
@@ -587794,7 +587794,7 @@
   },
   "1137954166460": {
    "prom_id": 3160071009,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Dior Sandals Beige Jeans",
    "source_name_ru": "Dior Sandals Beige Jeans 40",
@@ -616774,13 +616774,13 @@
   },
   "1785953253637": {
    "prom_id": 3222238896,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Pickax",
    "source_name_ru": "Asics Gel-Pickax 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Asics Gel-Pickax",
-   "name_uk": "Кросівки унісекс Asics Gel-Pickax",
+   "name_ru": "Кроссовки женские Asics Gel-Pickax",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax",
    "fields": [
     "name_ru",
     "name_uk"
@@ -618132,7 +618132,7 @@
   },
   "1595519228390": {
    "prom_id": 3148754100,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Gray",
    "source_name_ru": "Balenciaga 3XL Sandals Gray 39",
@@ -618146,7 +618146,7 @@
   },
   "1595523228390": {
    "prom_id": 3148754102,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Gray",
    "source_name_ru": "Balenciaga 3XL Sandals Gray 43",
@@ -618160,7 +618160,7 @@
   },
   "1595524228390": {
    "prom_id": 3148754103,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "Balenciaga 3XL Sandals Gray",
    "source_name_ru": "Balenciaga 3XL Sandals Gray 44",
@@ -671388,7 +671388,7 @@
   },
   "1369606199465": {
    "prom_id": 3306343183,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT PLATFORM MULES CHESTNUT premium",
    "source_name_ru": "BALENCIAGA ALASKA SOFT PLATFORM MULES CHESTNUT premium 40",
@@ -721200,13 +721200,13 @@
   },
   "854542121889": {
    "prom_id": 3147966508,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "UGG Funkette Slipper Platform Grey",
    "source_name_ru": "UGG Funkette Slipper Platform Grey 40",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Funkette Slipper Platform Grey серые",
-   "name_uk": "Уггі унісекс UGG Funkette Slipper Platform Grey сірі",
+   "name_ru": "Угги мужские UGG Funkette Slipper Platform Grey серые",
+   "name_uk": "Уггі чоловічі UGG Funkette Slipper Platform Grey сірі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -721214,13 +721214,13 @@
   },
   "854543121889": {
    "prom_id": 3176661491,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "UGG Funkette Slipper Platform Grey",
    "source_name_ru": "UGG Funkette Slipper Platform Grey 41",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Funkette Slipper Platform Grey серые",
-   "name_uk": "Уггі унісекс UGG Funkette Slipper Platform Grey сірі",
+   "name_ru": "Угги мужские UGG Funkette Slipper Platform Grey серые",
+   "name_uk": "Уггі чоловічі UGG Funkette Slipper Platform Grey сірі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -858596,7 +858596,7 @@
   },
   "1369607199465": {
    "prom_id": 3306343184,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rules_version": "ai-v1",
    "model": "BALENCIAGA ALASKA SOFT PLATFORM MULES CHESTNUT premium",
    "source_name_ru": "BALENCIAGA ALASKA SOFT PLATFORM MULES CHESTNUT premium 41",
@@ -938795,6 +938795,244 @@
    "source_name_uk": null,
    "name_ru": "Ботинки унисекс Moon Boot Fur Black черные с мехом зимние",
    "name_uk": "Черевики унісекс Moon Boot Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1569197224619": {
+   "prom_id": 3226572427,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas XLG vento beige",
+   "source_name_ru": "Adidas XLG vento beige",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Adidas XLG Vento Beige бежевые",
+   "name_uk": "Кросівки жіночі Adidas XLG Vento Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1785955253637": {
+   "prom_id": 3222238898,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Pickax",
+   "source_name_ru": "Asics Gel-Pickax 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Asics Gel-Pickax",
+   "name_uk": "Кросівки жіночі Asics Gel-Pickax",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "61892985581": {
+   "prom_id": 3331776429,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 90 Black Grey Green",
+   "source_name_ru": "Nike Air Max 90 Black Grey Green",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max 90 Black Grey Green черно-серые",
+   "name_uk": "Кросівки чоловічі Nike Air Max 90 Black Grey Green чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "61893185581": {
+   "prom_id": 3331776430,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 90 Black Grey Green",
+   "source_name_ru": "Nike Air Max 90 Black Grey Green",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max 90 Black Grey Green черно-серые",
+   "name_uk": "Кросівки чоловічі Nike Air Max 90 Black Grey Green чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1813498257235": {
+   "prom_id": 3331798509,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 90 Black Purple",
+   "source_name_ru": "Nike Air Max 90 Black Purple",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max 90 Black Purple черно-фиолетовые",
+   "name_uk": "Кросівки чоловічі Nike Air Max 90 Black Purple чорно-фіолетові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1813499257235": {
+   "prom_id": 3331798510,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 90 Black Purple",
+   "source_name_ru": "Nike Air Max 90 Black Purple",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max 90 Black Purple черно-фиолетовые",
+   "name_uk": "Кросівки чоловічі Nike Air Max 90 Black Purple чорно-фіолетові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1813500257235": {
+   "prom_id": 3331798511,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 90 Black Purple",
+   "source_name_ru": "Nike Air Max 90 Black Purple",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max 90 Black Purple черно-фиолетовые",
+   "name_uk": "Кросівки чоловічі Nike Air Max 90 Black Purple чорно-фіолетові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1813501257235": {
+   "prom_id": 3331798512,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 90 Black Purple",
+   "source_name_ru": "Nike Air Max 90 Black Purple",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max 90 Black Purple черно-фиолетовые",
+   "name_uk": "Кросівки чоловічі Nike Air Max 90 Black Purple чорно-фіолетові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1813503257235": {
+   "prom_id": 3331798514,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 90 Black Purple",
+   "source_name_ru": "Nike Air Max 90 Black Purple",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max 90 Black Purple черно-фиолетовые",
+   "name_uk": "Кросівки чоловічі Nike Air Max 90 Black Purple чорно-фіолетові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1760550250360": {
+   "prom_id": 3195709910,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Asics Gel Nyc Gore-tex Termo",
+   "source_name_ru": "Asics Gel Nyc Gore-tex Termo 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel Nyc Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel Nyc Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1760551250360": {
+   "prom_id": 3195709911,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Asics Gel Nyc Gore-tex Termo",
+   "source_name_ru": "Asics Gel Nyc Gore-tex Termo 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel Nyc Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel Nyc Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1760548250360": {
+   "prom_id": 3195709908,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Asics Gel Nyc Gore-tex Termo",
+   "source_name_ru": "Asics Gel Nyc Gore-tex Termo 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel Nyc Gore-Tex водонепроницаемые термо зимние",
+   "name_uk": "Кросівки чоловічі Asics Gel Nyc Gore-Tex водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "941543136837": {
+   "prom_id": 3168442513,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Asics Gel Nyc \"Graphite Grey/Black\"GORE-TEX",
+   "source_name_ru": "Asics Gel Nyc \"Graphite Grey/Black\"GORE-TEX 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel Nyc Graphite Grey Black Gore-Tex серо-черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Asics Gel Nyc Graphite Grey Black Gore-Tex сіро-чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1467663212027": {
+   "prom_id": 3186859922,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Jordan 4 Retro Kaws\"Grey\"",
+   "source_name_ru": "Jordan 4 Retro Kaws\"Grey\" 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Jordan 4 Retro Kaws Grey серые",
+   "name_uk": "Кросівки чоловічі Jordan 4 Retro Kaws Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1467664212027": {
+   "prom_id": 3186859923,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Jordan 4 Retro Kaws\"Grey\"",
+   "source_name_ru": "Jordan 4 Retro Kaws\"Grey\" 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Jordan 4 Retro Kaws Grey серые",
+   "name_uk": "Кросівки чоловічі Jordan 4 Retro Kaws Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1795997254838": {
+   "prom_id": 3325370742,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lanvin Curb Sneakers Black Grey",
+   "source_name_ru": "Lanvin Curb Sneakers Black Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lanvin Curb Sneakers Black Grey черно-серые",
+   "name_uk": "Кросівки чоловічі Lanvin Curb Sneakers Black Grey чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "964583139696": {
+   "prom_id": 3322628141,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Ugg tazz Plat Sand",
+   "source_name_ru": "Ugg tazz Plat Sand",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Tazz Plat Sand",
+   "name_uk": "Уггі жіночі UGG Tazz Plat Sand",
    "fields": [
     "name_ru",
     "name_uk"
