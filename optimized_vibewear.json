@@ -164602,13 +164602,13 @@
   },
   "1605582229782": {
    "prom_id": 3199919211,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Off White  For Walking White 📦",
    "source_name_ru": "Off White  For Walking White 📦 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Off-White For Walking White белые",
-   "name_uk": "Кросівки жіночі Off-White For Walking White білі",
+   "name_ru": "Кроссовки унисекс Off-White For Walking White белые",
+   "name_uk": "Кросівки унісекс Off-White For Walking White білі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -586674,13 +586674,13 @@
   },
   "746418107046": {
    "prom_id": 3147955308,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Balenciaga 3XL Black",
    "source_name_ru": "Balenciaga 3XL Black 35",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Balenciaga 3XL Black черные",
-   "name_uk": "Кросівки жіночі Balenciaga 3XL Black чорні",
+   "name_ru": "Кроссовки унисекс Balenciaga 3XL Black черные",
+   "name_uk": "Кросівки унісекс Balenciaga 3XL Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -586688,13 +586688,13 @@
   },
   "746422107046": {
    "prom_id": 3147955311,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Balenciaga 3XL Black",
    "source_name_ru": "Balenciaga 3XL Black 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Balenciaga 3XL Black черные",
-   "name_uk": "Кросівки жіночі Balenciaga 3XL Black чорні",
+   "name_ru": "Кроссовки унисекс Balenciaga 3XL Black черные",
+   "name_uk": "Кросівки унісекс Balenciaga 3XL Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -942057,6 +942057,90 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки унисекс Salomon XT-6 White белые",
    "name_uk": "Кросівки унісекс Salomon XT-6 White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1605585229782": {
+   "prom_id": 3191614127,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Off White  For Walking White 📦",
+   "source_name_ru": "Off White  For Walking White 📦 40 нюанс",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White For Walking White белые",
+   "name_uk": "Кросівки унісекс Off-White For Walking White білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1775510252311": {
+   "prom_id": 3210870076,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "UGG LOWMEL SNEAKERS | CHESTNUT premium",
+   "source_name_ru": "UGG LOWMEL SNEAKERS | CHESTNUT premium 36",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Sneakers Chestnut рыжие зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Sneakers Chestnut руді зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1775512252311": {
+   "prom_id": 3210870078,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "UGG LOWMEL SNEAKERS | CHESTNUT premium",
+   "source_name_ru": "UGG LOWMEL SNEAKERS | CHESTNUT premium 38",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Sneakers Chestnut рыжие зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Sneakers Chestnut руді зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1775513252311": {
+   "prom_id": 3210870079,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "UGG LOWMEL SNEAKERS | CHESTNUT premium",
+   "source_name_ru": "UGG LOWMEL SNEAKERS | CHESTNUT premium 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Sneakers Chestnut рыжие зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Sneakers Chestnut руді зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1775514252311": {
+   "prom_id": 3210870080,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "UGG LOWMEL SNEAKERS | CHESTNUT premium",
+   "source_name_ru": "UGG LOWMEL SNEAKERS | CHESTNUT premium 40",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Sneakers Chestnut рыжие зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Sneakers Chestnut руді зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1775515252311": {
+   "prom_id": 3210870081,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "UGG LOWMEL SNEAKERS | CHESTNUT premium",
+   "source_name_ru": "UGG LOWMEL SNEAKERS | CHESTNUT premium 41",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Sneakers Chestnut рыжие зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Sneakers Chestnut руді зимові",
    "fields": [
     "name_ru",
     "name_uk"
