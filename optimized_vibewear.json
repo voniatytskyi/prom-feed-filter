@@ -86678,8 +86678,8 @@
   },
   "1800719255596": {
    "prom_id": 3238568169,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Lacoste Elite Active Cordura❄️",
    "source_name_ru": "Lacoste Elite Active Cordura❄️ 40 41",
    "source_name_uk": null,
@@ -722992,7 +722992,7 @@
   },
   "1336108195005": {
    "prom_id": 3147967193,
-   "date": "2026-12-07",
+   "date": "2026-12-24",
    "rules_version": "names-v6",
    "model": "UGG Highland Hi Heritage Black",
    "source_name_ru": "UGG Highland Hi Heritage Black 41",
@@ -942015,6 +942015,20 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки женские New Balance 574",
    "name_uk": "Кросівки жіночі New Balance 574",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1793053254470": {
+   "prom_id": 3229028588,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 8 Playoffs",
+   "source_name_ru": "Nike Air Jordan 8 Playoffs",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки женские Air Jordan 8 Playoffs",
+   "name_uk": "Кросівки жіночі Air Jordan 8 Playoffs",
    "fields": [
     "name_ru",
     "name_uk"
