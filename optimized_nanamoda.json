@@ -89436,8 +89436,8 @@
   },
   "1819096257880": {
    "prom_id": 3261587307,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
    "model": "Nike P-6000 Black Grey Gore Tex, хутро",
    "source_name_ru": "Nike P-6000 Black Grey Gore Tex, хутро 45",
    "source_name_uk": null,
@@ -885091,6 +885091,734 @@
    "source_name_uk": null,
    "name_ru": "Nike ACG Zegama HIKE Black — зимние мужские кроссовки термо черные",
    "name_uk": "Nike ACG Zegama HIKE Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1732735247155": {
+   "prom_id": 3331912921,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "New Balance 1906 R Termo Cordura Gore-Tex",
+   "source_name_ru": "New Balance 1906 R Termo Cordura Gore-Tex",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906 R Cordura Gore-Tex — зимние мужские кроссовки водонепроницаемые термо",
+   "name_uk": "New Balance 1906 R Cordura Gore-Tex — зимові чоловічі кросівки водонепроникні термо",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873349265201": {
+   "prom_id": 3331908985,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • Black White •",
+   "source_name_ru": "Adidas Superstar  • Black White •",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar Black White — унисекс кроссовки черно-белые",
+   "name_uk": "Adidas Superstar Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873350265201": {
+   "prom_id": 3331908986,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • Black White •",
+   "source_name_ru": "Adidas Superstar  • Black White • 38",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar Black White — унисекс кроссовки черно-белые",
+   "name_uk": "Adidas Superstar Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873351265201": {
+   "prom_id": 3331908987,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • Black White •",
+   "source_name_ru": "Adidas Superstar  • Black White • 39",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar Black White — унисекс кроссовки черно-белые",
+   "name_uk": "Adidas Superstar Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873352265201": {
+   "prom_id": 3331908988,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • Black White •",
+   "source_name_ru": "Adidas Superstar  • Black White • 40",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar Black White — унисекс кроссовки черно-белые",
+   "name_uk": "Adidas Superstar Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873353265201": {
+   "prom_id": 3331908989,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • Black White •",
+   "source_name_ru": "Adidas Superstar  • Black White • 41",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar Black White — унисекс кроссовки черно-белые",
+   "name_uk": "Adidas Superstar Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873380265204": {
+   "prom_id": 3331908990,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • Black White •",
+   "source_name_ru": "Adidas Superstar  • Black White •",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar Black White — унисекс кроссовки черно-белые",
+   "name_uk": "Adidas Superstar Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873381265204": {
+   "prom_id": 3331908991,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • Black White •",
+   "source_name_ru": "Adidas Superstar  • Black White • 38",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar Black White — унисекс кроссовки черно-белые",
+   "name_uk": "Adidas Superstar Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873382265204": {
+   "prom_id": 3331908992,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • Black White •",
+   "source_name_ru": "Adidas Superstar  • Black White • 39",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar Black White — унисекс кроссовки черно-белые",
+   "name_uk": "Adidas Superstar Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873383265204": {
+   "prom_id": 3331908993,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • Black White •",
+   "source_name_ru": "Adidas Superstar  • Black White • 40",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar Black White — унисекс кроссовки черно-белые",
+   "name_uk": "Adidas Superstar Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873384265204": {
+   "prom_id": 3331908994,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • Black White •",
+   "source_name_ru": "Adidas Superstar  • Black White • 41",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar Black White — унисекс кроссовки черно-белые",
+   "name_uk": "Adidas Superstar Black White — унісекс кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873329265199": {
+   "prom_id": 3331908980,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • White Pink •",
+   "source_name_ru": "Adidas Superstar  • White Pink •",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar White Pink — унисекс кроссовки бело-розовые",
+   "name_uk": "Adidas Superstar White Pink — унісекс кросівки біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873330265199": {
+   "prom_id": 3331908981,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • White Pink •",
+   "source_name_ru": "Adidas Superstar  • White Pink • 38",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar White Pink — унисекс кроссовки бело-розовые",
+   "name_uk": "Adidas Superstar White Pink — унісекс кросівки біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873331265199": {
+   "prom_id": 3331908982,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • White Pink •",
+   "source_name_ru": "Adidas Superstar  • White Pink • 39",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar White Pink — унисекс кроссовки бело-розовые",
+   "name_uk": "Adidas Superstar White Pink — унісекс кросівки біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873332265199": {
+   "prom_id": 3331908983,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • White Pink •",
+   "source_name_ru": "Adidas Superstar  • White Pink • 40",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar White Pink — унисекс кроссовки бело-розовые",
+   "name_uk": "Adidas Superstar White Pink — унісекс кросівки біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1873333265199": {
+   "prom_id": 3331908984,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Adidas Superstar  • White Pink •",
+   "source_name_ru": "Adidas Superstar  • White Pink • 41",
+   "source_name_uk": null,
+   "name_ru": "Adidas Superstar White Pink — унисекс кроссовки бело-розовые",
+   "name_uk": "Adidas Superstar White Pink — унісекс кросівки біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1774824252188": {
+   "prom_id": 3331861457,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Asics Gel Pickax \"Grey Black\"",
+   "source_name_ru": "Asics Gel Pickax \"Grey Black\"",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel Pickax Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "Asics Gel Pickax Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1774826252188": {
+   "prom_id": 3329264455,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Asics Gel Pickax \"Grey Black\"",
+   "source_name_ru": "Asics Gel Pickax Grey Black — мужские кроссовки серо-черные 43",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel Pickax Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "Asics Gel Pickax Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1774827252188": {
+   "prom_id": 3329264456,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Asics Gel Pickax \"Grey Black\"",
+   "source_name_ru": "Asics Gel Pickax Grey Black — мужские кроссовки серо-черные 44",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel Pickax Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "Asics Gel Pickax Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1774828252188": {
+   "prom_id": 3331861458,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Asics Gel Pickax \"Grey Black\"",
+   "source_name_ru": "Asics Gel Pickax \"Grey Black\"",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel Pickax Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "Asics Gel Pickax Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872775265138": {
+   "prom_id": 3331886957,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872776265138": {
+   "prom_id": 3331886958,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872777265138": {
+   "prom_id": 3331886959,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872778265138": {
+   "prom_id": 3331886960,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872779265138": {
+   "prom_id": 3331886961,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872780265138": {
+   "prom_id": 3331886962,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872782265139": {
+   "prom_id": 3331886963,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872783265139": {
+   "prom_id": 3331886964,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872784265139": {
+   "prom_id": 3331886965,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872785265139": {
+   "prom_id": 3331886966,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872786265139": {
+   "prom_id": 3331886967,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872787265139": {
+   "prom_id": 3331886968,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872789265140": {
+   "prom_id": 3331886969,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872790265140": {
+   "prom_id": 3331886970,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872791265140": {
+   "prom_id": 3331886971,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872792265140": {
+   "prom_id": 3331886972,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872793265140": {
+   "prom_id": 3331886973,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872794265140": {
+   "prom_id": 3331886974,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872796265141": {
+   "prom_id": 3331886975,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872797265141": {
+   "prom_id": 3331886976,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 42",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872798265141": {
+   "prom_id": 3331886977,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872799265141": {
+   "prom_id": 3331886978,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 44",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872800265141": {
+   "prom_id": 3331886979,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872801265141": {
+   "prom_id": 3331886980,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 46",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872803265142": {
+   "prom_id": 3331886981,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872804265142": {
+   "prom_id": 3331886982,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872805265142": {
+   "prom_id": 3331886983,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 43",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872806265142": {
+   "prom_id": 3331886984,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872807265142": {
+   "prom_id": 3331886985,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active 45",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1872808265142": {
+   "prom_id": 3331886986,
+   "date": "2026-12-24",
+   "rules_version": "names-v6",
+   "model": "Lacoste Elite Active",
+   "source_name_ru": "Lacoste Elite Active",
+   "source_name_uk": null,
+   "name_ru": "Lacoste Elite Active — мужские кроссовки",
+   "name_uk": "Lacoste Elite Active — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1508797217273": {
+   "prom_id": 3331898715,
+   "date": "2026-12-24",
+   "rules_version": "ai-v1",
+   "model": "New Balance 574",
+   "source_name_ru": "New Balance 574",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 — женские кроссовки",
+   "name_uk": "New Balance 574 — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1508798217273": {
+   "prom_id": 3331898716,
+   "date": "2026-12-24",
+   "rules_version": "ai-v1",
+   "model": "New Balance 574",
+   "source_name_ru": "New Balance 574",
+   "source_name_uk": null,
+   "name_ru": "New Balance 574 — женские кроссовки",
+   "name_uk": "New Balance 574 — жіночі кросівки",
    "fields": [
     "name_ru",
     "name_uk"
