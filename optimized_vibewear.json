@@ -947227,6 +947227,20 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "806790115840": {
+   "prom_id": 3147951457,
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
+   "model": "Air Jordan Retro 4  Black Cat",
+   "source_name_ru": "Air Jordan Retro 4  Black Cat 37 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan Retro 4 Black Cat черные",
+   "name_uk": "Кросівки чоловічі Air Jordan Retro 4 Black Cat чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
