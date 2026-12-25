@@ -16398,13 +16398,13 @@
   },
   "41750053694": {
    "prom_id": 3240687366,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
    "model": "Nike M2K Tekno Essential White Black",
    "source_name_ru": "Nike M2K Tekno Essential White Black 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike M2K Tekno Essential White Black бело-черные",
-   "name_uk": "Кросівки жіночі Nike M2K Tekno Essential White Black біло-чорні",
+   "name_ru": "Кроссовки унисекс Nike M2K Tekno Essential White Black бело-черные",
+   "name_uk": "Кросівки унісекс Nike M2K Tekno Essential White Black біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -16412,13 +16412,13 @@
   },
   "41750153694": {
    "prom_id": 3234266457,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
    "model": "Nike M2K Tekno Essential White Black",
    "source_name_ru": "Nike M2K Tekno Essential White Black 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike M2K Tekno Essential White Black бело-черные",
-   "name_uk": "Кросівки жіночі Nike M2K Tekno Essential White Black біло-чорні",
+   "name_ru": "Кроссовки унисекс Nike M2K Tekno Essential White Black бело-черные",
+   "name_uk": "Кросівки унісекс Nike M2K Tekno Essential White Black біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -16426,13 +16426,13 @@
   },
   "41750253694": {
    "prom_id": 3234266458,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
    "model": "Nike M2K Tekno Essential White Black",
    "source_name_ru": "Nike M2K Tekno Essential White Black 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike M2K Tekno Essential White Black бело-черные",
-   "name_uk": "Кросівки жіночі Nike M2K Tekno Essential White Black біло-чорні",
+   "name_ru": "Кроссовки унисекс Nike M2K Tekno Essential White Black бело-черные",
+   "name_uk": "Кросівки унісекс Nike M2K Tekno Essential White Black біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -74134,13 +74134,13 @@
   },
   "1086412158643": {
    "prom_id": 3287254841,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
    "model": "Adidas Spezial Handball Blue",
    "source_name_ru": "Adidas Spezial Handball Blue 42",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Adidas Spezial Handball Blue синие",
-   "name_uk": "Кросівки чоловічі Adidas Spezial Handball Blue сині",
+   "name_ru": "Кроссовки унисекс Adidas Spezial Handball Blue синие",
+   "name_uk": "Кросівки унісекс Adidas Spezial Handball Blue сині",
    "fields": [
     "name_ru",
     "name_uk"
@@ -74148,13 +74148,13 @@
   },
   "1086414158643": {
    "prom_id": 3287254842,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
    "model": "Adidas Spezial Handball Blue",
    "source_name_ru": "Adidas Spezial Handball Blue 42 44",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Adidas Spezial Handball Blue синие",
-   "name_uk": "Кросівки чоловічі Adidas Spezial Handball Blue сині",
+   "name_ru": "Кроссовки унисекс Adidas Spezial Handball Blue синие",
+   "name_uk": "Кросівки унісекс Adidas Spezial Handball Blue сині",
    "fields": [
     "name_ru",
     "name_uk"
@@ -128860,13 +128860,13 @@
   },
   "46408161630": {
    "prom_id": 3269745923,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
    "model": "Vans Knu Skool",
    "source_name_ru": "Vans Knu Skool 44",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Vans Knu Skool",
-   "name_uk": "Кросівки чоловічі Vans Knu Skool",
+   "name_ru": "Кроссовки унисекс Vans Knu Skool",
+   "name_uk": "Кросівки унісекс Vans Knu Skool",
    "fields": [
     "name_ru",
     "name_uk"
@@ -897194,9 +897194,9 @@
   },
   "1308127191191": {
    "prom_id": 3229757886,
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "rules_version": "ai-manual-1",
-   "model": "⭐️ Nike Air More Uptempo White on White 43",
+   "model": "⭐️ Nike Air More Uptempo White on White",
    "source_name_ru": "⭐️ Nike Air More Uptempo White on White 43",
    "source_name_uk": null,
    "name_ru": "Кроссовки унисекс Nike Air More Uptempo White On белые",
@@ -947237,6 +947237,90 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские Air Jordan Retro 4 Black Cat черные",
    "name_uk": "Кросівки чоловічі Air Jordan Retro 4 Black Cat чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1874738265360": {
+   "prom_id": 3333677613,
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
+   "model": "Dc Court  Graffik Black Pink📦",
+   "source_name_ru": "Dc 📦",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс DC Shoes Court Graffik Black Pink черно-розовые",
+   "name_uk": "Кросівки унісекс DC Shoes Court Graffik Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1874739265360": {
+   "prom_id": 3333677614,
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
+   "model": "Dc Court  Graffik Black Pink📦",
+   "source_name_ru": "Dc 📦",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс DC Shoes Court Graffik Black Pink черно-розовые",
+   "name_uk": "Кросівки унісекс DC Shoes Court Graffik Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1874740265360": {
+   "prom_id": 3333677615,
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
+   "model": "Dc Court  Graffik Black Pink📦",
+   "source_name_ru": "Dc 📦",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс DC Shoes Court Graffik Black Pink черно-розовые",
+   "name_uk": "Кросівки унісекс DC Shoes Court Graffik Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1874741265360": {
+   "prom_id": 3333677616,
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
+   "model": "Dc Court  Graffik Black Pink📦",
+   "source_name_ru": "Dc 📦",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс DC Shoes Court Graffik Black Pink черно-розовые",
+   "name_uk": "Кросівки унісекс DC Shoes Court Graffik Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1874742265360": {
+   "prom_id": 3333677617,
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
+   "model": "Dc Court  Graffik Black Pink📦",
+   "source_name_ru": "Dc 📦",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс DC Shoes Court Graffik Black Pink черно-розовые",
+   "name_uk": "Кросівки унісекс DC Shoes Court Graffik Black Pink чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1874743265360": {
+   "prom_id": 3333677618,
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
+   "model": "Dc Court  Graffik Black Pink📦",
+   "source_name_ru": "Dc 📦",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс DC Shoes Court Graffik Black Pink черно-розовые",
+   "name_uk": "Кросівки унісекс DC Shoes Court Graffik Black Pink чорно-рожеві",
    "fields": [
     "name_ru",
     "name_uk"
