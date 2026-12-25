@@ -947213,6 +947213,20 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1834866259979": {
+   "prom_id": 3281654946,
+   "date": "2026-12-25",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 5 Retro PSG",
+   "source_name_ru": "Nike Air Jordan 5 Retro PSG 40 44 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 5 Retro PSG",
+   "name_uk": "Кросівки чоловічі Air Jordan 5 Retro PSG",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
