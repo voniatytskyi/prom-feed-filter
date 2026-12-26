@@ -949705,6 +949705,20 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1716866245318": {
+   "prom_id": 3162418865,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "3128 New Balance 9060 Cordura | Термо",
+   "source_name_ru": "3128 New Balance 9060 Cordura | Термо 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Cordura термо зимние",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Cordura термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
