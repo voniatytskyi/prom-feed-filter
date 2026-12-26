@@ -949635,6 +949635,76 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "963782139557": {
+   "prom_id": 3290330999,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Black Gore Tex",
+   "source_name_ru": "Salomon XT-6 Black Gore Tex 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Black Gore-Tex черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Black Gore-Tex чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "963783139557": {
+   "prom_id": 3288739508,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Black Gore Tex",
+   "source_name_ru": "Salomon XT-6 Black Gore Tex",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Black Gore-Tex черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Black Gore-Tex чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1334577194817": {
+   "prom_id": 3261571874,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "UGG lowmel black",
+   "source_name_ru": "UGG lowmel black 36",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Black черные зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Black чорні зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1334578194817": {
+   "prom_id": 3261571875,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "UGG lowmel black",
+   "source_name_ru": "UGG lowmel black 37",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Black черные зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Black чорні зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1334580194817": {
+   "prom_id": 3261571877,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "UGG lowmel black",
+   "source_name_ru": "UGG lowmel black 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Black черные зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Black чорні зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
