@@ -133396,8 +133396,8 @@
   },
   "1266767185186": {
    "prom_id": 3264531188,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
    "model": "UGG Lowmel Sneaker Platform Chestnut",
    "source_name_ru": "UGG Lowmel Sneaker Platform Chestnut 41",
    "source_name_uk": null,
@@ -134403,9 +134403,9 @@
    ]
   },
   "1798253255162": {
-   "prom_id": 3234204637,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "prom_id": 3334687423,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
    "model": "UGG TAZZ | DENSE SMOKE / WOOD VIOLET premium",
    "source_name_ru": "UGG TAZZ | DENSE SMOKE / WOOD VIOLET premium 37",
    "source_name_uk": null,
@@ -209360,13 +209360,13 @@
   },
   "1211882177313": {
    "prom_id": 3148756342,
-   "date": "2026-12-07",
+   "date": "2026-12-26",
    "rules_version": "names-v6",
    "model": "Nike Shox Ride 2 x Supreme White/Grey/Red",
    "source_name_ru": "Nike Shox Ride 2 x Supreme White/Grey/Red 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Nike Shox Ride 2 x Supreme White Grey Red бело-серые",
-   "name_uk": "Кросівки унісекс Nike Shox Ride 2 x Supreme White Grey Red біло-сірі",
+   "name_ru": "Кроссовки женские Nike Shox Ride 2 x Supreme White Grey Red бело-серые",
+   "name_uk": "Кросівки жіночі Nike Shox Ride 2 x Supreme White Grey Red біло-сірі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -209374,13 +209374,13 @@
   },
   "1211884177313": {
    "prom_id": 3148756343,
-   "date": "2026-12-07",
+   "date": "2026-12-26",
    "rules_version": "names-v6",
    "model": "Nike Shox Ride 2 x Supreme White/Grey/Red",
    "source_name_ru": "Nike Shox Ride 2 x Supreme White/Grey/Red 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Nike Shox Ride 2 x Supreme White Grey Red бело-серые",
-   "name_uk": "Кросівки унісекс Nike Shox Ride 2 x Supreme White Grey Red біло-сірі",
+   "name_ru": "Кроссовки женские Nike Shox Ride 2 x Supreme White Grey Red бело-серые",
+   "name_uk": "Кросівки жіночі Nike Shox Ride 2 x Supreme White Grey Red біло-сірі",
    "fields": [
     "name_ru",
     "name_uk"
@@ -479826,13 +479826,13 @@
   },
   "1439705208588": {
    "prom_id": 3194922305,
-   "date": "2026-12-07",
+   "date": "2026-12-26",
    "rules_version": "names-v6",
    "model": "New Balance 530 Custom Beige Red",
    "source_name_ru": "New Balance 530 Custom Beige Red 36",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс New Balance 530 Custom Beige Red бежево-красные",
-   "name_uk": "Кросівки унісекс New Balance 530 Custom Beige Red бежево-червоні",
+   "name_ru": "Кроссовки женские New Balance 530 Custom Beige Red бежево-красные",
+   "name_uk": "Кросівки жіночі New Balance 530 Custom Beige Red бежево-червоні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -479840,13 +479840,13 @@
   },
   "1439706208588": {
    "prom_id": 3148725822,
-   "date": "2026-12-07",
+   "date": "2026-12-26",
    "rules_version": "names-v6",
    "model": "New Balance 530 Custom Beige Red",
    "source_name_ru": "New Balance 530 Custom Beige Red 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс New Balance 530 Custom Beige Red бежево-красные",
-   "name_uk": "Кросівки унісекс New Balance 530 Custom Beige Red бежево-червоні",
+   "name_ru": "Кроссовки женские New Balance 530 Custom Beige Red бежево-красные",
+   "name_uk": "Кросівки жіночі New Balance 530 Custom Beige Red бежево-червоні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -479868,13 +479868,13 @@
   },
   "1439708208588": {
    "prom_id": 3194922306,
-   "date": "2026-12-07",
+   "date": "2026-12-26",
    "rules_version": "names-v6",
    "model": "New Balance 530 Custom Beige Red",
    "source_name_ru": "New Balance 530 Custom Beige Red 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс New Balance 530 Custom Beige Red бежево-красные",
-   "name_uk": "Кросівки унісекс New Balance 530 Custom Beige Red бежево-червоні",
+   "name_ru": "Кроссовки женские New Balance 530 Custom Beige Red бежево-красные",
+   "name_uk": "Кросівки жіночі New Balance 530 Custom Beige Red бежево-червоні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -479882,13 +479882,13 @@
   },
   "1439709208588": {
    "prom_id": 3194922307,
-   "date": "2026-12-07",
+   "date": "2026-12-26",
    "rules_version": "names-v6",
    "model": "New Balance 530 Custom Beige Red",
    "source_name_ru": "New Balance 530 Custom Beige Red 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс New Balance 530 Custom Beige Red бежево-красные",
-   "name_uk": "Кросівки унісекс New Balance 530 Custom Beige Red бежево-червоні",
+   "name_ru": "Кроссовки женские New Balance 530 Custom Beige Red бежево-красные",
+   "name_uk": "Кросівки жіночі New Balance 530 Custom Beige Red бежево-червоні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -876977,8 +876977,8 @@
    ]
   },
   "1457576210779": {
-   "prom_id": 3147961652,
-   "date": "2026-12-16",
+   "prom_id": 3334672670,
+   "date": "2026-12-26",
    "rules_version": "names-v6",
    "model": "2848 Nike Air Jordan Spizike",
    "source_name_ru": "2848 Nike Air Jordan Spizike 42",
@@ -947559,6 +947559,2036 @@
    "source_name_uk": null,
    "name_ru": "Угги женские UGG Ultra Mini Black Leather черные",
    "name_uk": "Уггі жіночі UGG Ultra Mini Black Leather чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1266765185186": {
+   "prom_id": 3219067973,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "UGG Lowmel Sneaker Platform Chestnut",
+   "source_name_ru": "UGG Lowmel Sneaker Platform Chestnut 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Sneaker Platform Chestnut рыжие",
+   "name_uk": "Уггі унісекс UGG Lowmel Sneaker Platform Chestnut руді",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1798252255162": {
+   "prom_id": 3327524898,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "UGG TAZZ | DENSE SMOKE / WOOD VIOLET premium",
+   "source_name_ru": "UGG TAZZ | DENSE SMOKE / WOOD VIOLET premium",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Tazz Dense Smoke Wood Violet зимние",
+   "name_uk": "Уггі унісекс UGG Tazz Dense Smoke Wood Violet зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1124633164385": {
+   "prom_id": 3334710214,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas Spezial Black White Brown",
+   "source_name_ru": "Adidas Spezial Black White Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Spezial Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Adidas Spezial Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1124634164385": {
+   "prom_id": 3334710215,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas Spezial Black White Brown",
+   "source_name_ru": "Adidas Spezial Black White Brown 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Spezial Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Adidas Spezial Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1124635164385": {
+   "prom_id": 3334710216,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas Spezial Black White Brown",
+   "source_name_ru": "Adidas Spezial Black White Brown 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Spezial Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Adidas Spezial Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1124636164385": {
+   "prom_id": 3334710217,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas Spezial Black White Brown",
+   "source_name_ru": "Adidas Spezial Black White Brown 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Spezial Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Adidas Spezial Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1124637164385": {
+   "prom_id": 3334710218,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas Spezial Black White Brown",
+   "source_name_ru": "Adidas Spezial Black White Brown 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Spezial Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Adidas Spezial Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1124638164385": {
+   "prom_id": 3334710219,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas Spezial Black White Brown",
+   "source_name_ru": "Adidas Spezial Black White Brown 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Spezial Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Adidas Spezial Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1124639164385": {
+   "prom_id": 3334710220,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas Spezial Black White Brown",
+   "source_name_ru": "Adidas Spezial Black White Brown 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Spezial Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Adidas Spezial Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1124640164385": {
+   "prom_id": 3334710221,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas Spezial Black White Brown",
+   "source_name_ru": "Adidas Spezial Black White Brown 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Spezial Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Adidas Spezial Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1124641164385": {
+   "prom_id": 3334710222,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas Spezial Black White Brown",
+   "source_name_ru": "Adidas Spezial Black White Brown 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Spezial Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Adidas Spezial Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1124642164385": {
+   "prom_id": 3334710223,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas Spezial Black White Brown",
+   "source_name_ru": "Adidas Spezial Black White Brown 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Adidas Spezial Black White Brown черно-белые",
+   "name_uk": "Кросівки унісекс Adidas Spezial Black White Brown чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875397265435": {
+   "prom_id": 3334751237,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "source_name_ru": "Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "name_uk": "Кросівки унісекс Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875398265435": {
+   "prom_id": 3334751238,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "source_name_ru": "Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "name_uk": "Кросівки унісекс Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875399265435": {
+   "prom_id": 3334751239,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "source_name_ru": "Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "name_uk": "Кросівки унісекс Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875400265435": {
+   "prom_id": 3334751240,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "source_name_ru": "Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "name_uk": "Кросівки унісекс Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875401265435": {
+   "prom_id": 3334751241,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "source_name_ru": "Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "name_uk": "Кросівки унісекс Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875402265435": {
+   "prom_id": 3334751242,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "source_name_ru": "Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "name_uk": "Кросівки унісекс Nike Jordan 1 Retro Low OG SP Travis Scott Velvet",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875437265439": {
+   "prom_id": 3334713130,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Gore-Tex White",
+   "source_name_ru": "Salomon XT-6 Gore-Tex White",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Gore-Tex White белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Gore-Tex White білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875438265439": {
+   "prom_id": 3334713131,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Gore-Tex White",
+   "source_name_ru": "Salomon XT-6 Gore-Tex White 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Gore-Tex White белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Gore-Tex White білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875439265439": {
+   "prom_id": 3334713132,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Gore-Tex White",
+   "source_name_ru": "Salomon XT-6 Gore-Tex White 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Gore-Tex White белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Gore-Tex White білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875440265439": {
+   "prom_id": 3334713133,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Gore-Tex White",
+   "source_name_ru": "Salomon XT-6 Gore-Tex White 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Gore-Tex White белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Gore-Tex White білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875441265439": {
+   "prom_id": 3334713134,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Gore-Tex White",
+   "source_name_ru": "Salomon XT-6 Gore-Tex White 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Gore-Tex White белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Gore-Tex White білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875442265439": {
+   "prom_id": 3334713135,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Gore-Tex White",
+   "source_name_ru": "Salomon XT-6 Gore-Tex White 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Gore-Tex White белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Gore-Tex White білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875443265439": {
+   "prom_id": 3334713136,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Gore-Tex White",
+   "source_name_ru": "Salomon XT-6 Gore-Tex White 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Gore-Tex White белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Gore-Tex White білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875444265439": {
+   "prom_id": 3334713137,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Gore-Tex White",
+   "source_name_ru": "Salomon XT-6 Gore-Tex White 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Gore-Tex White белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Gore-Tex White білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875445265439": {
+   "prom_id": 3334713138,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Gore-Tex White",
+   "source_name_ru": "Salomon XT-6 Gore-Tex White 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Gore-Tex White белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Gore-Tex White білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875446265439": {
+   "prom_id": 3334713139,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Gore-Tex White",
+   "source_name_ru": "Salomon XT-6 Gore-Tex White 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Salomon XT-6 Gore-Tex White белые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Salomon XT-6 Gore-Tex White білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875171265411": {
+   "prom_id": 3334743858,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur All Black",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur All Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875172265411": {
+   "prom_id": 3334743859,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur All Black",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur All Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875173265411": {
+   "prom_id": 3334743860,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur All Black",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur All Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875174265411": {
+   "prom_id": 3334743861,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur All Black",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur All Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875175265411": {
+   "prom_id": 3334743862,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur All Black",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur All Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875176265411": {
+   "prom_id": 3334743863,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur All Black",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur All Black 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875215265415": {
+   "prom_id": 3334743882,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Gum",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Gum",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Gum черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Gum чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875216265415": {
+   "prom_id": 3334743883,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Gum",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Gum 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Gum черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Gum чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875217265415": {
+   "prom_id": 3334743884,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Gum",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Gum 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Gum черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Gum чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875218265415": {
+   "prom_id": 3334743885,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Gum",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Gum 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Gum черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Gum чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875219265415": {
+   "prom_id": 3334743886,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Gum",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Gum 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Gum черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Gum чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875220265415": {
+   "prom_id": 3334743887,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Gum",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Gum 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Gum черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Gum чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875182265412": {
+   "prom_id": 3334743864,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Khaki Grey",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Khaki Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Khaki Grey черно-хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Khaki Grey чорно-хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875183265412": {
+   "prom_id": 3334743865,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Khaki Grey",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Khaki Grey 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Khaki Grey черно-хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Khaki Grey чорно-хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875184265412": {
+   "prom_id": 3334743866,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Khaki Grey",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Khaki Grey 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Khaki Grey черно-хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Khaki Grey чорно-хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875185265412": {
+   "prom_id": 3334743867,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Khaki Grey",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Khaki Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Khaki Grey черно-хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Khaki Grey чорно-хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875186265412": {
+   "prom_id": 3334743868,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Khaki Grey",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Khaki Grey 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Khaki Grey черно-хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Khaki Grey чорно-хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875187265412": {
+   "prom_id": 3334743869,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Khaki Grey",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Khaki Grey 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Khaki Grey черно-хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Khaki Grey чорно-хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875204265414": {
+   "prom_id": 3334743876,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Mahogany",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Mahogany",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Mahogany черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Mahogany чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875205265414": {
+   "prom_id": 3334743877,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Mahogany",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Mahogany 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Mahogany черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Mahogany чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875206265414": {
+   "prom_id": 3334743878,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Mahogany",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Mahogany 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Mahogany черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Mahogany чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875207265414": {
+   "prom_id": 3334743879,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Mahogany",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Mahogany 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Mahogany черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Mahogany чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875208265414": {
+   "prom_id": 3334743880,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Mahogany",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Mahogany 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Mahogany черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Mahogany чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875209265414": {
+   "prom_id": 3334743881,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black Mahogany",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black Mahogany 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Mahogany черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Mahogany чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875193265413": {
+   "prom_id": 3334743870,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875194265413": {
+   "prom_id": 3334743871,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875195265413": {
+   "prom_id": 3334743872,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875196265413": {
+   "prom_id": 3334743873,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875197265413": {
+   "prom_id": 3334743874,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875198265413": {
+   "prom_id": 3334743875,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Black",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Black 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875226265416": {
+   "prom_id": 3334743888,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Olive Black Gum",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Olive Black Gum",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Olive Black Gum оливковые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Olive Black Gum оливкові водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875227265416": {
+   "prom_id": 3334743889,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Olive Black Gum",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Olive Black Gum 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Olive Black Gum оливковые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Olive Black Gum оливкові водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875228265416": {
+   "prom_id": 3334743890,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Olive Black Gum",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Olive Black Gum 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Olive Black Gum оливковые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Olive Black Gum оливкові водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875229265416": {
+   "prom_id": 3334743891,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Olive Black Gum",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Olive Black Gum 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Olive Black Gum оливковые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Olive Black Gum оливкові водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875230265416": {
+   "prom_id": 3334743892,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Olive Black Gum",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Olive Black Gum 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Olive Black Gum оливковые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Olive Black Gum оливкові водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875231265416": {
+   "prom_id": 3334743893,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY M Fur Olive Black Gum",
+   "source_name_ru": "Adidas ZX 750 RDY M Fur Olive Black Gum 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Olive Black Gum оливковые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Olive Black Gum оливкові водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875237265417": {
+   "prom_id": 3334743894,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur All Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur All Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875238265417": {
+   "prom_id": 3334743895,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur All Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur All Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875239265417": {
+   "prom_id": 3334743896,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur All Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur All Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875240265417": {
+   "prom_id": 3334743897,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur All Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur All Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875241265417": {
+   "prom_id": 3334743898,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur All Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur All Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875242265417": {
+   "prom_id": 3334743899,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur All Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur All Black 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur All Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur All Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875292265422": {
+   "prom_id": 3334743924,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Black Grey",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Black Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Black Grey черно-серые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Black Grey чорно-сірі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875293265422": {
+   "prom_id": 3334743925,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Black Grey",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Black Grey 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Black Grey черно-серые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Black Grey чорно-сірі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875294265422": {
+   "prom_id": 3334743926,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Black Grey",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Black Grey 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Black Grey черно-серые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Black Grey чорно-сірі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875295265422": {
+   "prom_id": 3334743927,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Black Grey",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Black Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Black Grey черно-серые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Black Grey чорно-сірі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875296265422": {
+   "prom_id": 3334743928,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Black Grey",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Black Grey 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Black Grey черно-серые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Black Grey чорно-сірі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875297265422": {
+   "prom_id": 3334743929,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Black Grey",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Black Grey 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Black Grey черно-серые водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Black Grey чорно-сірі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875259265419": {
+   "prom_id": 3334743906,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875260265419": {
+   "prom_id": 3334743907,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875261265419": {
+   "prom_id": 3334743908,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875262265419": {
+   "prom_id": 3334743909,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875263265419": {
+   "prom_id": 3334743910,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875264265419": {
+   "prom_id": 3334743911,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Black 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Black черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Black чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875281265421": {
+   "prom_id": 3334743918,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Brown Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Brown Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Brown Black коричнево-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Brown Black коричнево-чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875282265421": {
+   "prom_id": 3334743919,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Brown Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Brown Black 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Brown Black коричнево-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Brown Black коричнево-чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875283265421": {
+   "prom_id": 3334743920,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Brown Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Brown Black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Brown Black коричнево-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Brown Black коричнево-чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875284265421": {
+   "prom_id": 3334743921,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Brown Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Brown Black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Brown Black коричнево-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Brown Black коричнево-чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875285265421": {
+   "prom_id": 3334743922,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Brown Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Brown Black 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Brown Black коричнево-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Brown Black коричнево-чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875286265421": {
+   "prom_id": 3334743923,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Brown Black",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Brown Black 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Brown Black коричнево-черные водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Brown Black коричнево-чорні водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875270265420": {
+   "prom_id": 3334743912,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Khaki Black Beige",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Khaki Black Beige",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Khaki Black Beige хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Khaki Black Beige хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875271265420": {
+   "prom_id": 3334743913,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Khaki Black Beige",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Khaki Black Beige 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Khaki Black Beige хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Khaki Black Beige хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875272265420": {
+   "prom_id": 3334743914,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Khaki Black Beige",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Khaki Black Beige 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Khaki Black Beige хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Khaki Black Beige хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875273265420": {
+   "prom_id": 3334743915,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Khaki Black Beige",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Khaki Black Beige 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Khaki Black Beige хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Khaki Black Beige хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875274265420": {
+   "prom_id": 3334743916,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Khaki Black Beige",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Khaki Black Beige 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Khaki Black Beige хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Khaki Black Beige хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875275265420": {
+   "prom_id": 3334743917,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Khaki Black Beige",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Khaki Black Beige 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Khaki Black Beige хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Khaki Black Beige хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875248265418": {
+   "prom_id": 3334743900,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Khaki Black Grey",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Khaki Black Grey",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Khaki Black Grey хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Khaki Black Grey хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875249265418": {
+   "prom_id": 3334743901,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Khaki Black Grey",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Khaki Black Grey 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Khaki Black Grey хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Khaki Black Grey хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875250265418": {
+   "prom_id": 3334743902,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Khaki Black Grey",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Khaki Black Grey 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Khaki Black Grey хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Khaki Black Grey хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875251265418": {
+   "prom_id": 3334743903,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Khaki Black Grey",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Khaki Black Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Khaki Black Grey хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Khaki Black Grey хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875252265418": {
+   "prom_id": 3334743904,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Khaki Black Grey",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Khaki Black Grey 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Khaki Black Grey хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Khaki Black Grey хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875253265418": {
+   "prom_id": 3334743905,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Element Low Fur Khaki Black Grey",
+   "source_name_ru": "Nike Air Jordan 1 Element Low Fur Khaki Black Grey 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Element Low Fur Khaki Black Grey хаки водонепроницаемые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Element Low Fur Khaki Black Grey хакі водонепроникні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875424265437": {
+   "prom_id": 3334751258,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Chocolate Brown",
+   "source_name_ru": "New Balance 9060 Chocolate Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Chocolate Brown коричневые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Chocolate Brown коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875425265437": {
+   "prom_id": 3334751259,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Chocolate Brown",
+   "source_name_ru": "New Balance 9060 Chocolate Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Chocolate Brown коричневые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Chocolate Brown коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875426265437": {
+   "prom_id": 3334751260,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Chocolate Brown",
+   "source_name_ru": "New Balance 9060 Chocolate Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Chocolate Brown коричневые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Chocolate Brown коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875427265437": {
+   "prom_id": 3334751261,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Chocolate Brown",
+   "source_name_ru": "New Balance 9060 Chocolate Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Chocolate Brown коричневые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Chocolate Brown коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875428265437": {
+   "prom_id": 3334751262,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Chocolate Brown",
+   "source_name_ru": "New Balance 9060 Chocolate Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Chocolate Brown коричневые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Chocolate Brown коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875429265437": {
+   "prom_id": 3334751263,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Chocolate Brown",
+   "source_name_ru": "New Balance 9060 Chocolate Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Chocolate Brown коричневые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Chocolate Brown коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875413265436": {
+   "prom_id": 3334751252,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey Brown",
+   "source_name_ru": "New Balance 9060 Grey Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Grey Brown серо-коричневые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Grey Brown сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875414265436": {
+   "prom_id": 3334751253,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey Brown",
+   "source_name_ru": "New Balance 9060 Grey Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Grey Brown серо-коричневые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Grey Brown сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875415265436": {
+   "prom_id": 3334751254,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey Brown",
+   "source_name_ru": "New Balance 9060 Grey Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Grey Brown серо-коричневые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Grey Brown сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875416265436": {
+   "prom_id": 3334751255,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey Brown",
+   "source_name_ru": "New Balance 9060 Grey Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Grey Brown серо-коричневые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Grey Brown сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875417265436": {
+   "prom_id": 3334751256,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey Brown",
+   "source_name_ru": "New Balance 9060 Grey Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Grey Brown серо-коричневые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Grey Brown сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875418265436": {
+   "prom_id": 3334751257,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey Brown",
+   "source_name_ru": "New Balance 9060 Grey Brown",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 Grey Brown серо-коричневые",
+   "name_uk": "Кросівки чоловічі New Balance 9060 Grey Brown сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1396222203194": {
+   "prom_id": 3334670737,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "The North Face Glenclyffe Low Black White logo",
+   "source_name_ru": "The North Face Glenclyffe Low Black White logo",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские The North Face Glenclyffe Low Black White Logo черно-белые",
+   "name_uk": "Кросівки чоловічі The North Face Glenclyffe Low Black White Logo чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875023265398": {
+   "prom_id": 3334624980,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "UGG Goldenstar Evelina Clog  Sand",
+   "source_name_ru": "UGG Goldenstar Evelina Clog  Sand",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Goldenstar Evelina Clog Sand зимние",
+   "name_uk": "Уггі унісекс UGG Goldenstar Evelina Clog Sand зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875024265398": {
+   "prom_id": 3334624981,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "UGG Goldenstar Evelina Clog  Sand",
+   "source_name_ru": "UGG Goldenstar Evelina Clog  Sand 37",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Goldenstar Evelina Clog Sand зимние",
+   "name_uk": "Уггі унісекс UGG Goldenstar Evelina Clog Sand зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875025265398": {
+   "prom_id": 3334624982,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "UGG Goldenstar Evelina Clog  Sand",
+   "source_name_ru": "UGG Goldenstar Evelina Clog  Sand 38",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Goldenstar Evelina Clog Sand зимние",
+   "name_uk": "Уггі унісекс UGG Goldenstar Evelina Clog Sand зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875026265398": {
+   "prom_id": 3334624983,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "UGG Goldenstar Evelina Clog  Sand",
+   "source_name_ru": "UGG Goldenstar Evelina Clog  Sand 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Goldenstar Evelina Clog Sand зимние",
+   "name_uk": "Уггі унісекс UGG Goldenstar Evelina Clog Sand зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875027265398": {
+   "prom_id": 3334624984,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "UGG Goldenstar Evelina Clog  Sand",
+   "source_name_ru": "UGG Goldenstar Evelina Clog  Sand 40",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Goldenstar Evelina Clog Sand зимние",
+   "name_uk": "Уггі унісекс UGG Goldenstar Evelina Clog Sand зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875028265398": {
+   "prom_id": 3334624986,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "UGG Goldenstar Evelina Clog  Sand",
+   "source_name_ru": "UGG Goldenstar Evelina Clog  Sand 41",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Goldenstar Evelina Clog Sand зимние",
+   "name_uk": "Уггі унісекс UGG Goldenstar Evelina Clog Sand зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869115264610": {
+   "prom_id": 3334687721,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Moon Boot Icon Total Black Lacquer 📦",
+   "source_name_ru": "Moon Boot Icon Total Black Lacquer 📦",
+   "source_name_uk": null,
+   "name_ru": "Ботинки унисекс Moon Boot Icon Total Black Lacquer черные",
+   "name_uk": "Черевики унісекс Moon Boot Icon Total Black Lacquer чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869116264610": {
+   "prom_id": 3334687722,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Moon Boot Icon Total Black Lacquer 📦",
+   "source_name_ru": "Moon Boot Icon Total Black Lacquer 📦",
+   "source_name_uk": null,
+   "name_ru": "Ботинки унисекс Moon Boot Icon Total Black Lacquer черные",
+   "name_uk": "Черевики унісекс Moon Boot Icon Total Black Lacquer чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1495826215295": {
+   "prom_id": 3334711612,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1495828215295": {
+   "prom_id": 3334711613,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1495829215295": {
+   "prom_id": 3334711614,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1557872223289": {
+   "prom_id": 3334711615,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1557873223289": {
+   "prom_id": 3334711616,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1557874223289": {
+   "prom_id": 3334711617,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1557875223289": {
+   "prom_id": 3334711618,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1560592223583": {
+   "prom_id": 3334711619,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060",
+   "name_uk": "Кросівки чоловічі New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1560593223583": {
+   "prom_id": 3334711620,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060",
+   "name_uk": "Кросівки чоловічі New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1560594223583": {
+   "prom_id": 3334711621,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060",
+   "name_uk": "Кросівки чоловічі New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1560595223583": {
+   "prom_id": 3334711622,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060",
+   "name_uk": "Кросівки чоловічі New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1560596223583": {
+   "prom_id": 3334711623,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060",
+   "name_uk": "Кросівки чоловічі New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1560597223583": {
+   "prom_id": 3334711624,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060",
+   "name_uk": "Кросівки чоловічі New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1560598223583": {
+   "prom_id": 3334711625,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060",
+   "name_uk": "Кросівки чоловічі New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1560599223583": {
+   "prom_id": 3334711626,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060",
+   "name_uk": "Кросівки чоловічі New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1560600223583": {
+   "prom_id": 3334711627,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060",
+   "name_uk": "Кросівки чоловічі New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1481738213705": {
+   "prom_id": 3334711628,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "NEW BALANCE 9060",
+   "source_name_ru": "NEW BALANCE 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1481739213705": {
+   "prom_id": 3334711629,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "NEW BALANCE 9060",
+   "source_name_ru": "NEW BALANCE 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1481740213705": {
+   "prom_id": 3334711630,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "NEW BALANCE 9060",
+   "source_name_ru": "NEW BALANCE 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1481741213705": {
+   "prom_id": 3334711631,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "NEW BALANCE 9060",
+   "source_name_ru": "NEW BALANCE 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1481742213705": {
+   "prom_id": 3334711632,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "NEW BALANCE 9060",
+   "source_name_ru": "NEW BALANCE 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1557839223286": {
+   "prom_id": 3334711633,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1557841223286": {
+   "prom_id": 3334711634,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1557842223286": {
+   "prom_id": 3334711635,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060",
+   "source_name_ru": "New Balance 9060",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 9060",
+   "name_uk": "Кросівки унісекс New Balance 9060",
    "fields": [
     "name_ru",
     "name_uk"
