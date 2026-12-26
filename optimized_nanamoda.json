@@ -891157,6 +891157,48 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1731188247001": {
+   "prom_id": 3172334300,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060 Зима",
+   "source_name_ru": "New Balance 9060 Зима 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 — зимние мужские кроссовки",
+   "name_uk": "New Balance 9060 — зимові чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1731190247001": {
+   "prom_id": 3172334302,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060 Зима",
+   "source_name_ru": "New Balance 9060 Зима 41 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 — зимние мужские кроссовки",
+   "name_uk": "New Balance 9060 — зимові чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1731192247001": {
+   "prom_id": 3172334304,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060 Зима",
+   "source_name_ru": "New Balance 9060 Зима 41 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 — зимние мужские кроссовки",
+   "name_uk": "New Balance 9060 — зимові чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
