@@ -949593,6 +949593,48 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1869138264612": {
+   "prom_id": 3325328232,
+   "date": "2026-12-26",
+   "rules_version": "names-v6",
+   "model": "Moon Boot Icon Low Rose Pearly",
+   "source_name_ru": "Ботинки унисекс Moon Boot Icon Low Rose Pearly 39-41",
+   "source_name_uk": null,
+   "name_ru": "Ботинки унисекс Moon Boot Icon Low Rose Pearly",
+   "name_uk": "Черевики унісекс Moon Boot Icon Low Rose Pearly",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1731188247001": {
+   "prom_id": 3172318526,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060 Зима",
+   "source_name_ru": "New Balance 9060 Зима 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 зимние",
+   "name_uk": "Кросівки чоловічі New Balance 9060 зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1731190247001": {
+   "prom_id": 3172318528,
+   "date": "2026-12-26",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060 Зима",
+   "source_name_ru": "New Balance 9060 Зима 41 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 зимние",
+   "name_uk": "Кросівки чоловічі New Balance 9060 зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
