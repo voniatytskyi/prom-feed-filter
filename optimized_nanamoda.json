@@ -891577,6 +891577,20 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1439903208607": {
+   "prom_id": 2881489463,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Ugg Lowmel Sneaker Chocolate Brown",
+   "source_name_ru": "Ugg Lowmel Sneaker Chocolate Brown 38 39",
+   "source_name_uk": null,
+   "name_ru": "UGG Lowmel Sneaker Chocolate Brown — женские угги коричневые",
+   "name_uk": "UGG Lowmel Sneaker Chocolate Brown — жіночі уггі коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
