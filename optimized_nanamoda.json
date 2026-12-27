@@ -111458,13 +111458,13 @@
   },
   "990361143639": {
    "prom_id": 3295881112,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
    "model": "Premiata \"Mick\" 7108M Leather Blue",
    "source_name_ru": "Premiata \"Mick\" 7108M Leather Blue",
    "source_name_uk": null,
-   "name_ru": "Premiata Mick 7108M Leather Blue — женские кроссовки синие",
-   "name_uk": "Premiata Mick 7108M Leather Blue — жіночі кросівки сині",
+   "name_ru": "Premiata Mick 7108M Leather Blue — зимние женские кроссовки с мехом термо синие",
+   "name_uk": "Premiata Mick 7108M Leather Blue — зимові жіночі кросівки з хутром термо сині",
    "fields": [
     "name_ru",
     "name_uk"
@@ -111472,13 +111472,13 @@
   },
   "990362143639": {
    "prom_id": 3295881113,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
    "model": "Premiata \"Mick\" 7108M Leather Blue",
    "source_name_ru": "Premiata \"Mick\" 7108M Leather Blue",
    "source_name_uk": null,
-   "name_ru": "Premiata Mick 7108M Leather Blue — женские кроссовки синие",
-   "name_uk": "Premiata Mick 7108M Leather Blue — жіночі кросівки сині",
+   "name_ru": "Premiata Mick 7108M Leather Blue — зимние женские кроссовки с мехом термо синие",
+   "name_uk": "Premiata Mick 7108M Leather Blue — зимові жіночі кросівки з хутром термо сині",
    "fields": [
     "name_ru",
     "name_uk"
