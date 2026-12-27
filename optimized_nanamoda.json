@@ -839765,8 +839765,8 @@
    ]
   },
   "1487584214348": {
-   "prom_id": 2923634297,
-   "date": "2026-12-06",
+   "prom_id": 3335443444,
+   "date": "2026-12-27",
    "rules_version": "ai-v1",
    "model": "Чорні кеди з карамельною підошвою",
    "source_name_ru": "Черные кеды с карамельной подошвой 41 44",
@@ -891237,6 +891237,342 @@
    "source_name_uk": null,
    "name_ru": "New Balance 9060 — зимние мужские кроссовки",
    "name_uk": "New Balance 9060 — зимові чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876445265552": {
+   "prom_id": 3335445953,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_uk": null,
+   "name_ru": "Adidas ZX 750 RDY Fur Black Taupe — зимние мужские кроссовки с мехом черно-серо-коричневые",
+   "name_uk": "Adidas ZX 750 RDY Fur Black Taupe — зимові чоловічі кросівки з хутром чорно-сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876446265552": {
+   "prom_id": 3335445954,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black / Taupe • 42",
+   "source_name_uk": null,
+   "name_ru": "Adidas ZX 750 RDY Fur Black Taupe — зимние мужские кроссовки с мехом черно-серо-коричневые",
+   "name_uk": "Adidas ZX 750 RDY Fur Black Taupe — зимові чоловічі кросівки з хутром чорно-сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876447265552": {
+   "prom_id": 3335445955,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black / Taupe • 43",
+   "source_name_uk": null,
+   "name_ru": "Adidas ZX 750 RDY Fur Black Taupe — зимние мужские кроссовки с мехом черно-серо-коричневые",
+   "name_uk": "Adidas ZX 750 RDY Fur Black Taupe — зимові чоловічі кросівки з хутром чорно-сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876448265552": {
+   "prom_id": 3335445956,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black / Taupe • 44",
+   "source_name_uk": null,
+   "name_ru": "Adidas ZX 750 RDY Fur Black Taupe — зимние мужские кроссовки с мехом черно-серо-коричневые",
+   "name_uk": "Adidas ZX 750 RDY Fur Black Taupe — зимові чоловічі кросівки з хутром чорно-сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876449265552": {
+   "prom_id": 3335445957,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black / Taupe • 45",
+   "source_name_uk": null,
+   "name_ru": "Adidas ZX 750 RDY Fur Black Taupe — зимние мужские кроссовки с мехом черно-серо-коричневые",
+   "name_uk": "Adidas ZX 750 RDY Fur Black Taupe — зимові чоловічі кросівки з хутром чорно-сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876450265552": {
+   "prom_id": 3335445958,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black / Taupe • 46",
+   "source_name_uk": null,
+   "name_ru": "Adidas ZX 750 RDY Fur Black Taupe — зимние мужские кроссовки с мехом черно-серо-коричневые",
+   "name_uk": "Adidas ZX 750 RDY Fur Black Taupe — зимові чоловічі кросівки з хутром чорно-сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876434265551": {
+   "prom_id": 3335445947,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_uk": null,
+   "name_ru": "Adidas ZX 750 RDY Fur Black — зимние мужские кроссовки с мехом черные",
+   "name_uk": "Adidas ZX 750 RDY Fur Black — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876435265551": {
+   "prom_id": 3335445948,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black • 42",
+   "source_name_uk": null,
+   "name_ru": "Adidas ZX 750 RDY Fur Black — зимние мужские кроссовки с мехом черные",
+   "name_uk": "Adidas ZX 750 RDY Fur Black — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876436265551": {
+   "prom_id": 3335445949,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black • 43",
+   "source_name_uk": null,
+   "name_ru": "Adidas ZX 750 RDY Fur Black — зимние мужские кроссовки с мехом черные",
+   "name_uk": "Adidas ZX 750 RDY Fur Black — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876437265551": {
+   "prom_id": 3335445950,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black • 44",
+   "source_name_uk": null,
+   "name_ru": "Adidas ZX 750 RDY Fur Black — зимние мужские кроссовки с мехом черные",
+   "name_uk": "Adidas ZX 750 RDY Fur Black — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876438265551": {
+   "prom_id": 3335445951,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black • 45",
+   "source_name_uk": null,
+   "name_ru": "Adidas ZX 750 RDY Fur Black — зимние мужские кроссовки с мехом черные",
+   "name_uk": "Adidas ZX 750 RDY Fur Black — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876439265551": {
+   "prom_id": 3335445952,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black • 46",
+   "source_name_uk": null,
+   "name_ru": "Adidas ZX 750 RDY Fur Black — зимние мужские кроссовки с мехом черные",
+   "name_uk": "Adidas ZX 750 RDY Fur Black — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876478265555": {
+   "prom_id": 3335445965,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 1 Low Element Fur Black Anthracite — зимние мужские кроссовки с мехом черные",
+   "name_uk": "Air Jordan 1 Low Element Fur Black Anthracite — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876479265555": {
+   "prom_id": 3335445966,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite • 42",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 1 Low Element Fur Black Anthracite — зимние мужские кроссовки с мехом черные",
+   "name_uk": "Air Jordan 1 Low Element Fur Black Anthracite — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876480265555": {
+   "prom_id": 3335445967,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite • 43",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 1 Low Element Fur Black Anthracite — зимние мужские кроссовки с мехом черные",
+   "name_uk": "Air Jordan 1 Low Element Fur Black Anthracite — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876481265555": {
+   "prom_id": 3335445968,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite • 44",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 1 Low Element Fur Black Anthracite — зимние мужские кроссовки с мехом черные",
+   "name_uk": "Air Jordan 1 Low Element Fur Black Anthracite — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876482265555": {
+   "prom_id": 3335445969,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite • 45",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 1 Low Element Fur Black Anthracite — зимние мужские кроссовки с мехом черные",
+   "name_uk": "Air Jordan 1 Low Element Fur Black Anthracite — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876483265555": {
+   "prom_id": 3335445970,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite • 46",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 1 Low Element Fur Black Anthracite — зимние мужские кроссовки с мехом черные",
+   "name_uk": "Air Jordan 1 Low Element Fur Black Anthracite — зимові чоловічі кросівки з хутром чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876467265554": {
+   "prom_id": 3335445959,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 1 Low Element Fur Black Olive Beige — зимние мужские кроссовки с мехом черно-оливковые",
+   "name_uk": "Air Jordan 1 Low Element Fur Black Olive Beige — зимові чоловічі кросівки з хутром чорно-оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876468265554": {
+   "prom_id": 3335445960,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige • 42",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 1 Low Element Fur Black Olive Beige — зимние мужские кроссовки с мехом черно-оливковые",
+   "name_uk": "Air Jordan 1 Low Element Fur Black Olive Beige — зимові чоловічі кросівки з хутром чорно-оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876469265554": {
+   "prom_id": 3335445961,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige • 43",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 1 Low Element Fur Black Olive Beige — зимние мужские кроссовки с мехом черно-оливковые",
+   "name_uk": "Air Jordan 1 Low Element Fur Black Olive Beige — зимові чоловічі кросівки з хутром чорно-оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876470265554": {
+   "prom_id": 3335445962,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige • 44",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 1 Low Element Fur Black Olive Beige — зимние мужские кроссовки с мехом черно-оливковые",
+   "name_uk": "Air Jordan 1 Low Element Fur Black Olive Beige — зимові чоловічі кросівки з хутром чорно-оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876471265554": {
+   "prom_id": 3335445963,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige • 45",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 1 Low Element Fur Black Olive Beige — зимние мужские кроссовки с мехом черно-оливковые",
+   "name_uk": "Air Jordan 1 Low Element Fur Black Olive Beige — зимові чоловічі кросівки з хутром чорно-оливкові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876472265554": {
+   "prom_id": 3335445964,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige • 46",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 1 Low Element Fur Black Olive Beige — зимние мужские кроссовки с мехом черно-оливковые",
+   "name_uk": "Air Jordan 1 Low Element Fur Black Olive Beige — зимові чоловічі кросівки з хутром чорно-оливкові",
    "fields": [
     "name_ru",
     "name_uk"
