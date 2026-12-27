@@ -19744,13 +19744,13 @@
   },
   "990361143639": {
    "prom_id": 3287201096,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
    "model": "Premiata \"Mick\" 7108M Leather Blue",
    "source_name_ru": "Premiata \"Mick\" 7108M Leather Blue 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Premiata Mick 7108M Leather Blue синие",
-   "name_uk": "Кросівки жіночі Premiata Mick 7108M Leather Blue сині",
+   "name_ru": "Кроссовки женские Premiata Mick 7108M Leather Blue синие с мехом термо зимние",
+   "name_uk": "Кросівки жіночі Premiata Mick 7108M Leather Blue сині з хутром термо зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -19758,13 +19758,13 @@
   },
   "990362143639": {
    "prom_id": 3287201097,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
    "model": "Premiata \"Mick\" 7108M Leather Blue",
    "source_name_ru": "Premiata \"Mick\" 7108M Leather Blue 37 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Premiata Mick 7108M Leather Blue синие",
-   "name_uk": "Кросівки жіночі Premiata Mick 7108M Leather Blue сині",
+   "name_ru": "Кроссовки женские Premiata Mick 7108M Leather Blue синие с мехом термо зимние",
+   "name_uk": "Кросівки жіночі Premiata Mick 7108M Leather Blue сині з хутром термо зимові",
    "fields": [
     "name_ru",
     "name_uk"
@@ -638082,13 +638082,13 @@
   },
   "1793247254502": {
    "prom_id": 3229028531,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
    "model": "Nike Air Max Portal White Cream Black",
    "source_name_ru": "Nike Air Max Portal White Cream Black 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки унисекс Nike Air Max Portal White Cream Black бело-кремовые",
-   "name_uk": "Кросівки унісекс Nike Air Max Portal White Cream Black біло-кремові",
+   "name_ru": "Кроссовки женские Nike Air Max Portal White Cream Black бело-кремовые",
+   "name_uk": "Кросівки жіночі Nike Air Max Portal White Cream Black біло-кремові",
    "fields": [
     "name_ru",
     "name_uk"
