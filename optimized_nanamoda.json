@@ -105858,13 +105858,13 @@
   },
   "1239815181431": {
    "prom_id": 3240706340,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
    "model": "Off-White be right black Black White",
    "source_name_ru": "Off-White be right black Black White",
    "source_name_uk": null,
-   "name_ru": "Off-White Be Right Black White — женские кроссовки бело-черные",
-   "name_uk": "Off-White Be Right Black White — жіночі кросівки біло-чорні",
+   "name_ru": "Off-White Be Right Black White — мужские кроссовки бело-черные",
+   "name_uk": "Off-White Be Right Black White — чоловічі кросівки біло-чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -633504,7 +633504,7 @@
   },
   "1439705208588": {
    "prom_id": 3194920803,
-   "date": "2026-12-07",
+   "date": "2026-12-27",
    "rules_version": "names-v6",
    "model": "New Balance 530 Custom Beige Red",
    "source_name_ru": "New Balance 530 Custom Beige Red",
@@ -633518,7 +633518,7 @@
   },
   "1439706208588": {
    "prom_id": 2881509163,
-   "date": "2026-12-07",
+   "date": "2026-12-27",
    "rules_version": "names-v6",
    "model": "New Balance 530 Custom Beige Red",
    "source_name_ru": "New Balance 530 Custom Beige Red",
@@ -633546,7 +633546,7 @@
   },
   "1439708208588": {
    "prom_id": 3194920804,
-   "date": "2026-12-07",
+   "date": "2026-12-27",
    "rules_version": "names-v6",
    "model": "New Balance 530 Custom Beige Red",
    "source_name_ru": "New Balance 530 Custom Beige Red",
@@ -633560,7 +633560,7 @@
   },
   "1439709208588": {
    "prom_id": 3194920805,
-   "date": "2026-12-07",
+   "date": "2026-12-27",
    "rules_version": "names-v6",
    "model": "New Balance 530 Custom Beige Red",
    "source_name_ru": "New Balance 530 Custom Beige Red",
