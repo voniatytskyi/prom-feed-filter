@@ -135747,9 +135747,9 @@
    ]
   },
   "1817792257729": {
-   "prom_id": 3260357460,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "prom_id": 3335452598,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
    "model": "Ugg Neumel Hybrid Black",
    "source_name_ru": "Ugg Neumel Hybrid Black 44",
    "source_name_uk": null,
@@ -379977,9 +379977,9 @@
    ]
   },
   "1275539186322": {
-   "prom_id": 3147966575,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "prom_id": 3335446737,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
    "model": "Columbia Facet 30 Black",
    "source_name_ru": "Columbia Facet 30 Black 42",
    "source_name_uk": null,
@@ -768841,8 +768841,8 @@
    ]
   },
   "1487584214348": {
-   "prom_id": 3148633825,
-   "date": "2026-12-06",
+   "prom_id": 3335461141,
+   "date": "2026-12-27",
    "rules_version": "ai-v1",
    "model": "Чорні кеди з карамельною підошвою",
    "source_name_ru": "Черные кеды с карамельной подошвой 42 44",
@@ -949855,6 +949855,650 @@
    "source_name_uk": null,
    "name_ru": "Угги женские UGG Tasman Hybrid Beige бежевые",
    "name_uk": "Уггі жіночі UGG Tasman Hybrid Beige бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1688083241236": {
+   "prom_id": 3335469840,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Lacoste Lineshot",
+   "source_name_ru": "Lacoste Lineshot",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Lacoste Lineshot",
+   "name_uk": "Кросівки чоловічі Lacoste Lineshot",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876445265552": {
+   "prom_id": 3335484329,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Taupe черно-серо-коричневые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Taupe чорно-сіро-коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876446265552": {
+   "prom_id": 3335484330,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black / Taupe • 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Taupe черно-серо-коричневые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Taupe чорно-сіро-коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876447265552": {
+   "prom_id": 3335484331,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black / Taupe • 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Taupe черно-серо-коричневые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Taupe чорно-сіро-коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876448265552": {
+   "prom_id": 3335484332,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black / Taupe • 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Taupe черно-серо-коричневые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Taupe чорно-сіро-коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876449265552": {
+   "prom_id": 3335484333,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black / Taupe • 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Taupe черно-серо-коричневые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Taupe чорно-сіро-коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876450265552": {
+   "prom_id": 3335484334,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black / Taupe •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black / Taupe • 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black Taupe черно-серо-коричневые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black Taupe чорно-сіро-коричневі з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876434265551": {
+   "prom_id": 3335484323,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876435265551": {
+   "prom_id": 3335484324,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black • 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876436265551": {
+   "prom_id": 3335484325,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black • 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876437265551": {
+   "prom_id": 3335484326,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black • 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876438265551": {
+   "prom_id": 3335484327,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black • 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876439265551": {
+   "prom_id": 3335484328,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Adidas ZX 750 RDY | Fur  • Black •",
+   "source_name_ru": "Adidas ZX 750 RDY | Fur  • Black • 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Adidas ZX 750 RDY Fur Black черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Adidas ZX 750 RDY Fur Black чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876478265555": {
+   "prom_id": 3335484341,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Low Element Fur Black Anthracite черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Low Element Fur Black Anthracite чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876479265555": {
+   "prom_id": 3335484342,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite • 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Low Element Fur Black Anthracite черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Low Element Fur Black Anthracite чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876480265555": {
+   "prom_id": 3335484343,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite • 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Low Element Fur Black Anthracite черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Low Element Fur Black Anthracite чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876481265555": {
+   "prom_id": 3335484344,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite • 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Low Element Fur Black Anthracite черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Low Element Fur Black Anthracite чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876482265555": {
+   "prom_id": 3335484345,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite • 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Low Element Fur Black Anthracite черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Low Element Fur Black Anthracite чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876483265555": {
+   "prom_id": 3335484346,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Anthracite • 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Low Element Fur Black Anthracite черные с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Low Element Fur Black Anthracite чорні з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876467265554": {
+   "prom_id": 3335484335,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Low Element Fur Black Olive Beige черно-оливковые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Low Element Fur Black Olive Beige чорно-оливкові з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876468265554": {
+   "prom_id": 3335484336,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige • 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Low Element Fur Black Olive Beige черно-оливковые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Low Element Fur Black Olive Beige чорно-оливкові з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876469265554": {
+   "prom_id": 3335484337,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige • 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Low Element Fur Black Olive Beige черно-оливковые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Low Element Fur Black Olive Beige чорно-оливкові з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876470265554": {
+   "prom_id": 3335484338,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige • 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Low Element Fur Black Olive Beige черно-оливковые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Low Element Fur Black Olive Beige чорно-оливкові з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876471265554": {
+   "prom_id": 3335484339,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige • 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Low Element Fur Black Olive Beige черно-оливковые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Low Element Fur Black Olive Beige чорно-оливкові з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876472265554": {
+   "prom_id": 3335484340,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige •",
+   "source_name_ru": "Nike Air Jordan 1 Low Element | Fur  • Black / Olive / Beige • 46",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 1 Low Element Fur Black Olive Beige черно-оливковые с мехом зимние",
+   "name_uk": "Кросівки чоловічі Air Jordan 1 Low Element Fur Black Olive Beige чорно-оливкові з хутром зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876389265546": {
+   "prom_id": 3335504830,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Cordura, Gore-Tex «Black/White»",
+   "source_name_ru": "Nike P-6000 Cordura, Gore-Tex «Black/White»",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Cordura Gore-Tex Black White черно-белые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Cordura Gore-Tex Black White чорно-білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876390265546": {
+   "prom_id": 3335504831,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Cordura, Gore-Tex «Black/White»",
+   "source_name_ru": "Nike P-6000 Cordura, Gore-Tex «Black/White» 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Cordura Gore-Tex Black White черно-белые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Cordura Gore-Tex Black White чорно-білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876391265546": {
+   "prom_id": 3335504832,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Cordura, Gore-Tex «Black/White»",
+   "source_name_ru": "Nike P-6000 Cordura, Gore-Tex «Black/White» 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Cordura Gore-Tex Black White черно-белые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Cordura Gore-Tex Black White чорно-білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876392265546": {
+   "prom_id": 3335504833,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Cordura, Gore-Tex «Black/White»",
+   "source_name_ru": "Nike P-6000 Cordura, Gore-Tex «Black/White» 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Cordura Gore-Tex Black White черно-белые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Cordura Gore-Tex Black White чорно-білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876393265546": {
+   "prom_id": 3335504834,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Nike P-6000 Cordura, Gore-Tex «Black/White»",
+   "source_name_ru": "Nike P-6000 Cordura, Gore-Tex «Black/White» 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike P-6000 Cordura Gore-Tex Black White черно-белые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Nike P-6000 Cordura Gore-Tex Black White чорно-білі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876345265541": {
+   "prom_id": 3335504827,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica II Edge Gore-Tex «All Black»",
+   "source_name_ru": "Reebok Zig Kinetica II Edge Gore-Tex «All Black»",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Reebok Zig Kinetica II Edge Gore-Tex All Black черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Reebok Zig Kinetica II Edge Gore-Tex All Black чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876346265541": {
+   "prom_id": 3335504828,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica II Edge Gore-Tex «All Black»",
+   "source_name_ru": "Reebok Zig Kinetica II Edge Gore-Tex «All Black» 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Reebok Zig Kinetica II Edge Gore-Tex All Black черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Reebok Zig Kinetica II Edge Gore-Tex All Black чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876348265541": {
+   "prom_id": 3335504829,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica II Edge Gore-Tex «All Black»",
+   "source_name_ru": "Reebok Zig Kinetica II Edge Gore-Tex «All Black» 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Reebok Zig Kinetica II Edge Gore-Tex All Black черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Reebok Zig Kinetica II Edge Gore-Tex All Black чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876356265543": {
+   "prom_id": 3335504822,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica II Edge Gore-Tex «Black/Grey»",
+   "source_name_ru": "Reebok Zig Kinetica II Edge Gore-Tex «Black/Grey»",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Reebok Zig Kinetica II Edge Gore-Tex Black Grey черно-серые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Reebok Zig Kinetica II Edge Gore-Tex Black Grey чорно-сірі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876357265543": {
+   "prom_id": 3335504823,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica II Edge Gore-Tex «Black/Grey»",
+   "source_name_ru": "Reebok Zig Kinetica II Edge Gore-Tex «Black/Grey» 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Reebok Zig Kinetica II Edge Gore-Tex Black Grey черно-серые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Reebok Zig Kinetica II Edge Gore-Tex Black Grey чорно-сірі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876358265543": {
+   "prom_id": 3335504824,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica II Edge Gore-Tex «Black/Grey»",
+   "source_name_ru": "Reebok Zig Kinetica II Edge Gore-Tex «Black/Grey» 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Reebok Zig Kinetica II Edge Gore-Tex Black Grey черно-серые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Reebok Zig Kinetica II Edge Gore-Tex Black Grey чорно-сірі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876359265543": {
+   "prom_id": 3335504825,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica II Edge Gore-Tex «Black/Grey»",
+   "source_name_ru": "Reebok Zig Kinetica II Edge Gore-Tex «Black/Grey» 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Reebok Zig Kinetica II Edge Gore-Tex Black Grey черно-серые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Reebok Zig Kinetica II Edge Gore-Tex Black Grey чорно-сірі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876360265543": {
+   "prom_id": 3335504826,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Reebok Zig Kinetica II Edge Gore-Tex «Black/Grey»",
+   "source_name_ru": "Reebok Zig Kinetica II Edge Gore-Tex «Black/Grey» 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Reebok Zig Kinetica II Edge Gore-Tex Black Grey черно-серые водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Reebok Zig Kinetica II Edge Gore-Tex Black Grey чорно-сірі водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875952265505": {
+   "prom_id": 3335467334,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "UGG lowmel brown",
+   "source_name_ru": "UGG lowmel brown",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Brown коричневые зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Brown коричневі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875953265505": {
+   "prom_id": 3335467335,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "UGG lowmel brown",
+   "source_name_ru": "UGG lowmel brown 37",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Brown коричневые зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Brown коричневі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875954265505": {
+   "prom_id": 3335467336,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "UGG lowmel brown",
+   "source_name_ru": "UGG lowmel brown 38",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Brown коричневые зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Brown коричневі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875955265505": {
+   "prom_id": 3335467337,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "UGG lowmel brown",
+   "source_name_ru": "UGG lowmel brown 39",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Brown коричневые зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Brown коричневі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875956265505": {
+   "prom_id": 3335467338,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "UGG lowmel brown",
+   "source_name_ru": "UGG lowmel brown 40",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Brown коричневые зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Brown коричневі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875957265505": {
+   "prom_id": 3335467339,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "UGG lowmel brown",
+   "source_name_ru": "UGG lowmel brown 41",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Brown коричневые зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Brown коричневі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1875958265505": {
+   "prom_id": 3335467340,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "UGG lowmel brown",
+   "source_name_ru": "UGG lowmel brown 42",
+   "source_name_uk": null,
+   "name_ru": "Угги унисекс UGG Lowmel Brown коричневые зимние",
+   "name_uk": "Уггі унісекс UGG Lowmel Brown коричневі зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1731189247001": {
+   "prom_id": 3335469980,
+   "date": "2026-12-27",
+   "rules_version": "ai-v1",
+   "model": "New Balance 9060 Зима",
+   "source_name_ru": "New Balance 9060 Зима",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские New Balance 9060 зимние",
+   "name_uk": "Кросівки чоловічі New Balance 9060 зимові",
    "fields": [
     "name_ru",
     "name_uk"
