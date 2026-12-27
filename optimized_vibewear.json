@@ -721396,13 +721396,13 @@
   },
   "1777350252501": {
    "prom_id": 3229703954,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
    "model": "Lowmel Sneaker Chestnut",
    "source_name_ru": "Lowmel Sneaker Chestnut 38",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Lowmel Sneaker Chestnut рыжие",
-   "name_uk": "Уггі унісекс UGG Lowmel Sneaker Chestnut руді",
+   "name_ru": "Угги женские UGG Lowmel Sneaker Chestnut рыжие",
+   "name_uk": "Уггі жіночі UGG Lowmel Sneaker Chestnut руді",
    "fields": [
     "name_ru",
     "name_uk"
@@ -895710,7 +895710,7 @@
   },
   "856645122150": {
    "prom_id": 3278833590,
-   "date": "2026-12-19",
+   "date": "2026-12-27",
    "rules_version": "ai-manual-1",
    "model": "Asics Gel-Kahana 8 GORE-TEX Black",
    "source_name_ru": "Asics Gel-Kahana 8 GORE-TEX Black 41",
@@ -950499,6 +950499,20 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские New Balance 9060 зимние",
    "name_uk": "Кросівки чоловічі New Balance 9060 зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1439903208607": {
+   "prom_id": 3147959079,
+   "date": "2026-12-27",
+   "rules_version": "names-v6",
+   "model": "Ugg Lowmel Sneaker Chocolate Brown",
+   "source_name_ru": "Ugg Lowmel Sneaker Chocolate Brown 39",
+   "source_name_uk": null,
+   "name_ru": "Угги женские UGG Lowmel Sneaker Chocolate Brown коричневые",
+   "name_uk": "Уггі жіночі UGG Lowmel Sneaker Chocolate Brown коричневі",
    "fields": [
     "name_ru",
     "name_uk"
