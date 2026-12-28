@@ -1460,13 +1460,13 @@
   },
   "1797486255055": {
    "prom_id": 3232442432,
-   "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
    "model": "Vans Knu-Skool Potato",
    "source_name_ru": "Vans Knu-Skool Potato 37",
    "source_name_uk": null,
-   "name_ru": "Кеды женские Vans Knu-Skool Potato",
-   "name_uk": "Кеди жіночі Vans Knu-Skool Potato",
+   "name_ru": "Кеды унисекс Vans Knu-Skool Potato",
+   "name_uk": "Кеди унісекс Vans Knu-Skool Potato",
    "fields": [
     "name_ru",
     "name_uk"
@@ -1474,13 +1474,13 @@
   },
   "1797487255055": {
    "prom_id": 3232442433,
-   "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
    "model": "Vans Knu-Skool Potato",
    "source_name_ru": "Vans Knu-Skool Potato 38",
    "source_name_uk": null,
-   "name_ru": "Кеды женские Vans Knu-Skool Potato",
-   "name_uk": "Кеди жіночі Vans Knu-Skool Potato",
+   "name_ru": "Кеды унисекс Vans Knu-Skool Potato",
+   "name_uk": "Кеди унісекс Vans Knu-Skool Potato",
    "fields": [
     "name_ru",
     "name_uk"
@@ -1488,13 +1488,13 @@
   },
   "1797488255055": {
    "prom_id": 3232442434,
-   "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
    "model": "Vans Knu-Skool Potato",
    "source_name_ru": "Vans Knu-Skool Potato 39",
    "source_name_uk": null,
-   "name_ru": "Кеды женские Vans Knu-Skool Potato",
-   "name_uk": "Кеди жіночі Vans Knu-Skool Potato",
+   "name_ru": "Кеды унисекс Vans Knu-Skool Potato",
+   "name_uk": "Кеди унісекс Vans Knu-Skool Potato",
    "fields": [
     "name_ru",
     "name_uk"
@@ -1502,13 +1502,13 @@
   },
   "1797489255055": {
    "prom_id": 3232442435,
-   "date": "2026-12-03",
-   "rules_version": "names-v2",
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
    "model": "Vans Knu-Skool Potato",
    "source_name_ru": "Vans Knu-Skool Potato 40",
    "source_name_uk": null,
-   "name_ru": "Кеды женские Vans Knu-Skool Potato",
-   "name_uk": "Кеди жіночі Vans Knu-Skool Potato",
+   "name_ru": "Кеды унисекс Vans Knu-Skool Potato",
+   "name_uk": "Кеди унісекс Vans Knu-Skool Potato",
    "fields": [
     "name_ru",
     "name_uk"
@@ -134250,13 +134250,13 @@
   },
   "1841324260827": {
    "prom_id": 3293237879,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
    "model": "TASMAN WEATHER HYBRID-BBLC",
    "source_name_ru": "Угги унисекс UGG Tasman Weather Hybrid-bblc",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Tasman Weather Hybrid-bblc",
-   "name_uk": "Уггі чоловічі UGG Tasman Weather Hybrid-bblc",
+   "name_ru": "Угги унисекс UGG Tasman Weather Hybrid-bblc",
+   "name_uk": "Уггі унісекс UGG Tasman Weather Hybrid-bblc",
    "fields": [
     "name_ru",
     "name_uk"
@@ -291540,13 +291540,13 @@
   },
   "1785964253638": {
    "prom_id": 3222238901,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Pickax",
    "source_name_ru": "Asics Gel-Pickax 37",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Asics Gel-Pickax",
-   "name_uk": "Кросівки жіночі Asics Gel-Pickax",
+   "name_ru": "Кроссовки унисекс Asics Gel-Pickax",
+   "name_uk": "Кросівки унісекс Asics Gel-Pickax",
    "fields": [
     "name_ru",
     "name_uk"
@@ -291554,13 +291554,13 @@
   },
   "1785965253638": {
    "prom_id": 3222238902,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Pickax",
    "source_name_ru": "Asics Gel-Pickax 38",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Asics Gel-Pickax",
-   "name_uk": "Кросівки жіночі Asics Gel-Pickax",
+   "name_ru": "Кроссовки унисекс Asics Gel-Pickax",
+   "name_uk": "Кросівки унісекс Asics Gel-Pickax",
    "fields": [
     "name_ru",
     "name_uk"
@@ -291582,13 +291582,13 @@
   },
   "1785967253638": {
    "prom_id": 3222238904,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Pickax",
    "source_name_ru": "Asics Gel-Pickax 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Asics Gel-Pickax",
-   "name_uk": "Кросівки жіночі Asics Gel-Pickax",
+   "name_ru": "Кроссовки унисекс Asics Gel-Pickax",
+   "name_uk": "Кросівки унісекс Asics Gel-Pickax",
    "fields": [
     "name_ru",
     "name_uk"
@@ -901786,13 +901786,13 @@
   },
   "1841321260827": {
    "prom_id": 3311342933,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
    "model": "TASMAN WEATHER HYBRID-BBLC",
    "source_name_ru": "TASMAN WEATHER HYBRID-BBLC",
    "source_name_uk": null,
-   "name_ru": "Угги мужские UGG Tasman Weather Hybrid-bblc",
-   "name_uk": "Уггі чоловічі UGG Tasman Weather Hybrid-bblc",
+   "name_ru": "Угги унисекс UGG Tasman Weather Hybrid-bblc",
+   "name_uk": "Уггі унісекс UGG Tasman Weather Hybrid-bblc",
    "fields": [
     "name_ru",
     "name_uk"
@@ -951507,6 +951507,48 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки женские New Balance 9060",
    "name_uk": "Кросівки жіночі New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1374252200194": {
+   "prom_id": 3147967845,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Moon Boot Black/ White",
+   "source_name_ru": "Moon Boot Black 36-38",
+   "source_name_uk": null,
+   "name_ru": "Ботинки унисекс Moon Boot Black White черно-белые",
+   "name_uk": "Черевики унісекс Moon Boot Black White чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1374253200194": {
+   "prom_id": 3147967846,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Moon Boot Black/ White",
+   "source_name_ru": "Moon Boot Black 39-41",
+   "source_name_uk": null,
+   "name_ru": "Ботинки унисекс Moon Boot Black White черно-белые",
+   "name_uk": "Черевики унісекс Moon Boot Black White чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1869105264609": {
+   "prom_id": 3325365472,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Moon Boot Tecnica Icon Low Faux Fur Black📦",
+   "source_name_ru": "Ботинки унисекс Moon Boot Tecnica Icon Low Faux Fur Black черные с мехом зимние 39-41",
+   "source_name_uk": null,
+   "name_ru": "Ботинки унисекс Moon Boot Tecnica Icon Low Faux Fur Black черные с мехом зимние",
+   "name_uk": "Черевики унісекс Moon Boot Tecnica Icon Low Faux Fur Black чорні з хутром зимові",
    "fields": [
     "name_ru",
     "name_uk"
