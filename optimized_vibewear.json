@@ -30664,8 +30664,8 @@
   },
   "856623122148": {
    "prom_id": 3247028972,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 GORE-TEX Black White Stripes",
    "source_name_ru": "Asics Gel-Kahana 8 GORE-TEX Black White Stripes 41.5",
    "source_name_uk": null,
@@ -341912,8 +341912,8 @@
   },
   "807097115875": {
    "prom_id": 3217278156,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
    "model": "Nike Air Force 1 Low Skeleton Black",
    "source_name_ru": "Nike Air Force 1 Low Skeleton Black 43",
    "source_name_uk": null,
@@ -479896,7 +479896,7 @@
   },
   "1439710208588": {
    "prom_id": 3194922308,
-   "date": "2026-12-07",
+   "date": "2026-12-28",
    "rules_version": "names-v6",
    "model": "New Balance 530 Custom Beige Red",
    "source_name_ru": "New Balance 530 Custom Beige Red 41",
@@ -721116,13 +721116,13 @@
   },
   "914020130300": {
    "prom_id": 3148687569,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
    "model": "UGG Funkette Chestnut",
    "source_name_ru": "UGG Funkette Chestnut 36",
    "source_name_uk": null,
-   "name_ru": "Угги унисекс UGG Funkette Chestnut рыжие",
-   "name_uk": "Уггі унісекс UGG Funkette Chestnut руді",
+   "name_ru": "Угги женские UGG Funkette Chestnut рыжие",
+   "name_uk": "Уггі жіночі UGG Funkette Chestnut руді",
    "fields": [
     "name_ru",
     "name_uk"
@@ -897012,9 +897012,9 @@
   },
   "1363400198538": {
    "prom_id": 3278834551,
-   "date": "2026-12-18",
+   "date": "2026-12-28",
    "rules_version": "ai-manual-1",
-   "model": "Nike Air Force 1 High Mid Black 45",
+   "model": "Nike Air Force 1 High Mid Black",
    "source_name_ru": "Nike Air Force 1 High Mid Black 45",
    "source_name_uk": null,
    "name_ru": "Кроссовки унисекс Nike Air Force 1 High Mid Black черные",
@@ -950975,6 +950975,524 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские New Balance 9060",
    "name_uk": "Кросівки чоловічі New Balance 9060",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876773265586": {
+   "prom_id": 3336051307,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Nike M2K Tekno Grey v2",
+   "source_name_ru": "Nike M2K Tekno Grey v2",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike M2K Tekno Grey v2 серые",
+   "name_uk": "Кросівки унісекс Nike M2K Tekno Grey v2 сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876774265586": {
+   "prom_id": 3336051308,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Nike M2K Tekno Grey v2",
+   "source_name_ru": "Nike M2K Tekno Grey v2 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike M2K Tekno Grey v2 серые",
+   "name_uk": "Кросівки унісекс Nike M2K Tekno Grey v2 сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876775265586": {
+   "prom_id": 3336051309,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Nike M2K Tekno Grey v2",
+   "source_name_ru": "Nike M2K Tekno Grey v2 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike M2K Tekno Grey v2 серые",
+   "name_uk": "Кросівки унісекс Nike M2K Tekno Grey v2 сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876776265586": {
+   "prom_id": 3336051310,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Nike M2K Tekno Grey v2",
+   "source_name_ru": "Nike M2K Tekno Grey v2 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike M2K Tekno Grey v2 серые",
+   "name_uk": "Кросівки унісекс Nike M2K Tekno Grey v2 сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876777265586": {
+   "prom_id": 3336051311,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Nike M2K Tekno Grey v2",
+   "source_name_ru": "Nike M2K Tekno Grey v2 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike M2K Tekno Grey v2 серые",
+   "name_uk": "Кросівки унісекс Nike M2K Tekno Grey v2 сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876778265586": {
+   "prom_id": 3336051312,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Nike M2K Tekno Grey v2",
+   "source_name_ru": "Nike M2K Tekno Grey v2 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike M2K Tekno Grey v2 серые",
+   "name_uk": "Кросівки унісекс Nike M2K Tekno Grey v2 сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876779265586": {
+   "prom_id": 3336051313,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Nike M2K Tekno Grey v2",
+   "source_name_ru": "Nike M2K Tekno Grey v2 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike M2K Tekno Grey v2 серые",
+   "name_uk": "Кросівки унісекс Nike M2K Tekno Grey v2 сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876780265586": {
+   "prom_id": 3336051314,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Nike M2K Tekno Grey v2",
+   "source_name_ru": "Nike M2K Tekno Grey v2 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Nike M2K Tekno Grey v2 серые",
+   "name_uk": "Кросівки унісекс Nike M2K Tekno Grey v2 сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876578265568": {
+   "prom_id": 3336061523,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Beige",
+   "source_name_ru": "Off-White be right back Beige",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876579265568": {
+   "prom_id": 3336061524,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Beige",
+   "source_name_ru": "Off-White be right back Beige 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876580265568": {
+   "prom_id": 3336061525,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Beige",
+   "source_name_ru": "Off-White be right back Beige 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876581265568": {
+   "prom_id": 3336061526,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Beige",
+   "source_name_ru": "Off-White be right back Beige 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876582265568": {
+   "prom_id": 3336061527,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Beige",
+   "source_name_ru": "Off-White be right back Beige 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876583265568": {
+   "prom_id": 3336061528,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Beige",
+   "source_name_ru": "Off-White be right back Beige 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876584265568": {
+   "prom_id": 3336061529,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Beige",
+   "source_name_ru": "Off-White be right back Beige 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876585265568": {
+   "prom_id": 3336061530,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Beige",
+   "source_name_ru": "Off-White be right back Beige 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876586265568": {
+   "prom_id": 3336061531,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Beige",
+   "source_name_ru": "Off-White be right back Beige 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876587265568": {
+   "prom_id": 3336061532,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Beige",
+   "source_name_ru": "Off-White be right back Beige 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Beige бело-бежевые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Beige біло-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876589265569": {
+   "prom_id": 3336061553,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Pink White Black",
+   "source_name_ru": "Off-White be right back Pink White Black",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Pink White Black бело-розовые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Pink White Black біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876590265569": {
+   "prom_id": 3336061554,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Pink White Black",
+   "source_name_ru": "Off-White be right back Pink White Black 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Pink White Black бело-розовые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Pink White Black біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876591265569": {
+   "prom_id": 3336061555,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Pink White Black",
+   "source_name_ru": "Off-White be right back Pink White Black 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Pink White Black бело-розовые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Pink White Black біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876592265569": {
+   "prom_id": 3336061556,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Pink White Black",
+   "source_name_ru": "Off-White be right back Pink White Black 39",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Pink White Black бело-розовые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Pink White Black біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876593265569": {
+   "prom_id": 3336061557,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Pink White Black",
+   "source_name_ru": "Off-White be right back Pink White Black 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Pink White Black бело-розовые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Pink White Black біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876594265569": {
+   "prom_id": 3336061558,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back Pink White Black",
+   "source_name_ru": "Off-White be right back Pink White Black 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс Off-White Be Right Back Pink White Black бело-розовые",
+   "name_uk": "Кросівки унісекс Off-White Be Right Back Pink White Black біло-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876527265563": {
+   "prom_id": 3336061694,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "ASICS Gel Pickax Clay Grey Mink",
+   "source_name_ru": "ASICS Gel Pickax Clay Grey Mink",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel Pickax Clay Grey Mink серые",
+   "name_uk": "Кросівки чоловічі Asics Gel Pickax Clay Grey Mink сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876528265563": {
+   "prom_id": 3336061695,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "ASICS Gel Pickax Clay Grey Mink",
+   "source_name_ru": "ASICS Gel Pickax Clay Grey Mink 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel Pickax Clay Grey Mink серые",
+   "name_uk": "Кросівки чоловічі Asics Gel Pickax Clay Grey Mink сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876529265563": {
+   "prom_id": 3336061696,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "ASICS Gel Pickax Clay Grey Mink",
+   "source_name_ru": "ASICS Gel Pickax Clay Grey Mink 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel Pickax Clay Grey Mink серые",
+   "name_uk": "Кросівки чоловічі Asics Gel Pickax Clay Grey Mink сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876530265563": {
+   "prom_id": 3336061697,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "ASICS Gel Pickax Clay Grey Mink",
+   "source_name_ru": "ASICS Gel Pickax Clay Grey Mink 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel Pickax Clay Grey Mink серые",
+   "name_uk": "Кросівки чоловічі Asics Gel Pickax Clay Grey Mink сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876531265563": {
+   "prom_id": 3336061698,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "ASICS Gel Pickax Clay Grey Mink",
+   "source_name_ru": "ASICS Gel Pickax Clay Grey Mink 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel Pickax Clay Grey Mink серые",
+   "name_uk": "Кросівки чоловічі Asics Gel Pickax Clay Grey Mink сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876532265563": {
+   "prom_id": 3336061699,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "ASICS Gel Pickax Clay Grey Mink",
+   "source_name_ru": "ASICS Gel Pickax Clay Grey Mink 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Asics Gel Pickax Clay Grey Mink серые",
+   "name_uk": "Кросівки чоловічі Asics Gel Pickax Clay Grey Mink сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1596787228539": {
+   "prom_id": 3336060904,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 95 «Grey Gradient»",
+   "source_name_ru": "Nike Air Max 95 «Grey Gradient»",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max 95 Grey Gradient серые",
+   "name_uk": "Кросівки чоловічі Nike Air Max 95 Grey Gradient сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876571265567": {
+   "prom_id": 3336061547,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back White Silver",
+   "source_name_ru": "Off-White be right back White Silver",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Off-White Be Right Back White Silver бело-серебристые",
+   "name_uk": "Кросівки чоловічі Off-White Be Right Back White Silver біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876572265567": {
+   "prom_id": 3336061548,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back White Silver",
+   "source_name_ru": "Off-White be right back White Silver 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Off-White Be Right Back White Silver бело-серебристые",
+   "name_uk": "Кросівки чоловічі Off-White Be Right Back White Silver біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876573265567": {
+   "prom_id": 3336061549,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back White Silver",
+   "source_name_ru": "Off-White be right back White Silver 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Off-White Be Right Back White Silver бело-серебристые",
+   "name_uk": "Кросівки чоловічі Off-White Be Right Back White Silver біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876574265567": {
+   "prom_id": 3336061550,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back White Silver",
+   "source_name_ru": "Off-White be right back White Silver 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Off-White Be Right Back White Silver бело-серебристые",
+   "name_uk": "Кросівки чоловічі Off-White Be Right Back White Silver біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876575265567": {
+   "prom_id": 3336061551,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back White Silver",
+   "source_name_ru": "Off-White be right back White Silver 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Off-White Be Right Back White Silver бело-серебристые",
+   "name_uk": "Кросівки чоловічі Off-White Be Right Back White Silver біло-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1876576265567": {
+   "prom_id": 3336061552,
+   "date": "2026-12-28",
+   "rules_version": "names-v6",
+   "model": "Off-White be right back White Silver",
+   "source_name_ru": "Off-White be right back White Silver 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Off-White Be Right Back White Silver бело-серебристые",
+   "name_uk": "Кросівки чоловічі Off-White Be Right Back White Silver біло-сріблясті",
    "fields": [
     "name_ru",
     "name_uk"
