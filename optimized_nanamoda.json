@@ -893033,6 +893033,20 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "931654132696": {
+   "prom_id": 2744602528,
+   "date": "2026-12-29",
+   "rules_version": "names-v6",
+   "model": "Lowmel Chestnut (Хутро)",
+   "source_name_ru": "Lowmel Chestnut",
+   "source_name_uk": null,
+   "name_ru": "UGG Lowmel Chestnut — зимние женские угги с мехом рыжие",
+   "name_uk": "UGG Lowmel Chestnut — зимові жіночі уггі з хутром руді",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
