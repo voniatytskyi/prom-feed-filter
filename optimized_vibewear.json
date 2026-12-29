@@ -102624,8 +102624,8 @@
   },
   "1614790230889": {
    "prom_id": 3260443356,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-29",
+   "rules_version": "names-v6",
    "model": "Nike Air Max 90 Grey",
    "source_name_ru": "Nike Air Max 90 Grey 43",
    "source_name_uk": null,
@@ -953145,6 +953145,20 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки женские Adidas Campus 00S Black White серые с черным с мехом",
    "name_uk": "Кросівки жіночі Adidas Campus 00S Black White сірі з чорним з хутром",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1614792230889": {
+   "prom_id": 3187785187,
+   "date": "2026-12-29",
+   "rules_version": "names-v6",
+   "model": "Nike Air Max 90 Grey",
+   "source_name_ru": "Nike Air Max 90 Grey 45",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Nike Air Max 90 Grey серые",
+   "name_uk": "Кросівки чоловічі Nike Air Max 90 Grey сірі",
    "fields": [
     "name_ru",
     "name_uk"
