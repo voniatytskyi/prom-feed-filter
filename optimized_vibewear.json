@@ -92194,13 +92194,13 @@
   },
   "1150802168886": {
    "prom_id": 3295898306,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-29",
+   "rules_version": "names-v6",
    "model": "New Balance 327 Full Black",
    "source_name_ru": "New Balance 327 Full Black",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 327 Full Black черные",
-   "name_uk": "Кросівки чоловічі New Balance 327 Full Black чорні",
+   "name_ru": "Кроссовки унисекс New Balance 327 Full Black черные",
+   "name_uk": "Кросівки унісекс New Balance 327 Full Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -92208,13 +92208,13 @@
   },
   "1150804168886": {
    "prom_id": 3300048120,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-29",
+   "rules_version": "names-v6",
    "model": "New Balance 327 Full Black",
    "source_name_ru": "New Balance 327 Full Black",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские New Balance 327 Full Black черные",
-   "name_uk": "Кросівки чоловічі New Balance 327 Full Black чорні",
+   "name_ru": "Кроссовки унисекс New Balance 327 Full Black черные",
+   "name_uk": "Кросівки унісекс New Balance 327 Full Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -124982,8 +124982,8 @@
   },
   "963795139558": {
    "prom_id": 3232459874,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
+   "date": "2026-12-29",
+   "rules_version": "names-v6",
    "model": "Salomon XT-6 Expanse Grey Black Gore-Tex",
    "source_name_ru": "Salomon XT-6 Expanse Grey Black Gore-Tex 43",
    "source_name_uk": null,
@@ -953201,6 +953201,62 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские Jordan 5 Halloween Black черные",
    "name_uk": "Кросівки чоловічі Jordan 5 Halloween Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "963796139558": {
+   "prom_id": 3232459875,
+   "date": "2026-12-29",
+   "rules_version": "names-v6",
+   "model": "Salomon XT-6 Expanse Grey Black Gore-Tex",
+   "source_name_ru": "Кроссовки мужские Salomon XT-6 Expanse Grey Black Gore-Tex серо-черные водонепроницаемые 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Salomon XT-6 Expanse Grey Black Gore-Tex серо-черные водонепроницаемые",
+   "name_uk": "Кросівки чоловічі Salomon XT-6 Expanse Grey Black Gore-Tex сіро-чорні водонепроникні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "51574569341": {
+   "prom_id": 3148666669,
+   "date": "2026-12-29",
+   "rules_version": "ai-v1",
+   "model": "Nike Jordan 4 black cat + Зовнішня бірка та шнурки",
+   "source_name_ru": "Nike Jordan 4 black cat + Внешняя бирка и шнурки 38",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 4 Black Cat черные с дополнительными шнурками",
+   "name_uk": "Кросівки чоловічі Air Jordan 4 Black Cat чорні з додатковими шнурками",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "51574969341": {
+   "prom_id": 3148666671,
+   "date": "2026-12-29",
+   "rules_version": "ai-v1",
+   "model": "Nike Jordan 4 black cat + Зовнішня бірка та шнурки",
+   "source_name_ru": "Nike Jordan 4 black cat + Внешняя бирка и шнурки 38 42",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 4 Black Cat черные с дополнительными шнурками",
+   "name_uk": "Кросівки чоловічі Air Jordan 4 Black Cat чорні з додатковими шнурками",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "51575169341": {
+   "prom_id": 3224773594,
+   "date": "2026-12-29",
+   "rules_version": "ai-v1",
+   "model": "Nike Jordan 4 black cat + Зовнішня бірка та шнурки",
+   "source_name_ru": "Nike Jordan 4 black cat + Внешняя бирка и шнурки 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Air Jordan 4 Black Cat черные с дополнительными шнурками",
+   "name_uk": "Кросівки чоловічі Air Jordan 4 Black Cat чорні з додатковими шнурками",
    "fields": [
     "name_ru",
     "name_uk"
