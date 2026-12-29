@@ -45168,13 +45168,13 @@
   },
   "1807261256396": {
    "prom_id": 3246885241,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
-   "model": "Moon Boot Black High",
+   "date": "2026-12-29",
+   "rules_version": "names-v6",
+   "model": "Moon Boot Icon Black High 📦",
    "source_name_ru": "Moon Boot Black High",
    "source_name_uk": null,
-   "name_ru": "Moon Boot Black High — унисекс ботинки черные",
-   "name_uk": "Moon Boot Black High — унісекс черевики чорні",
+   "name_ru": "Moon Boot Icon Black High — унисекс ботинки черные",
+   "name_uk": "Moon Boot Icon Black High — унісекс черевики чорні",
    "fields": [
     "name_ru",
     "name_uk"
