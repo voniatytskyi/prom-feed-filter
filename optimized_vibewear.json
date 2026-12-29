@@ -136294,13 +136294,13 @@
   },
   "1807261256396": {
    "prom_id": 3246912274,
-   "date": "2026-12-03",
-   "rules_version": "names-v3",
-   "model": "Moon Boot Black High",
+   "date": "2026-12-29",
+   "rules_version": "names-v6",
+   "model": "Moon Boot Icon Black High 📦",
    "source_name_ru": "Moon Boot Black High 39-41",
    "source_name_uk": null,
-   "name_ru": "Ботинки унисекс Moon Boot Black High черные",
-   "name_uk": "Черевики унісекс Moon Boot Black High чорні",
+   "name_ru": "Ботинки унисекс Moon Boot Icon Black High черные",
+   "name_uk": "Черевики унісекс Moon Boot Icon Black High чорні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -599008,13 +599008,13 @@
   },
   "1623944232136": {
    "prom_id": 3148659476,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-29",
+   "rules_version": "names-v6",
    "model": "Кросівки Nike Dunk Low",
    "source_name_ru": "Кроссовки Nike Dunk Low 40",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские Nike Dunk Low",
-   "name_uk": "Кросівки жіночі Nike Dunk Low",
+   "name_ru": "Кроссовки мужские Nike Dunk Low",
+   "name_uk": "Кросівки чоловічі Nike Dunk Low",
    "fields": [
     "name_ru",
     "name_uk"
@@ -953159,6 +953159,48 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские Nike Air Max 90 Grey серые",
    "name_uk": "Кросівки чоловічі Nike Air Max 90 Grey сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832403259707": {
+   "prom_id": 3278719995,
+   "date": "2026-12-29",
+   "rules_version": "names-v6",
+   "model": "5 Halloween black",
+   "source_name_ru": "5 Halloween black 41",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Jordan 5 Halloween Black черные",
+   "name_uk": "Кросівки чоловічі Jordan 5 Halloween Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832405259707": {
+   "prom_id": 3278719997,
+   "date": "2026-12-29",
+   "rules_version": "names-v6",
+   "model": "5 Halloween black",
+   "source_name_ru": "5 Halloween black 43",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Jordan 5 Halloween Black черные",
+   "name_uk": "Кросівки чоловічі Jordan 5 Halloween Black чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1832406259707": {
+   "prom_id": 3278719998,
+   "date": "2026-12-29",
+   "rules_version": "names-v6",
+   "model": "5 Halloween black",
+   "source_name_ru": "5 Halloween black 44",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки мужские Jordan 5 Halloween Black черные",
+   "name_uk": "Кросівки чоловічі Jordan 5 Halloween Black чорні",
    "fields": [
     "name_ru",
     "name_uk"
