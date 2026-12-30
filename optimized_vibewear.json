@@ -11008,13 +11008,13 @@
   },
   "1777196252487": {
    "prom_id": 3279945271,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-30",
+   "rules_version": "names-v6",
    "model": "530 Pink Silver",
    "source_name_ru": "530 Pink Silver 39",
    "source_name_uk": null,
-   "name_ru": "Кроссовки женские New Balance 530 Pink Silver розово-серебристые",
-   "name_uk": "Кросівки жіночі New Balance 530 Pink Silver рожево-сріблясті",
+   "name_ru": "Кроссовки унисекс New Balance 530 Pink Silver розово-серебристые",
+   "name_uk": "Кросівки унісекс New Balance 530 Pink Silver рожево-сріблясті",
    "fields": [
     "name_ru",
     "name_uk"
@@ -200428,8 +200428,8 @@
   },
   "1513829217955": {
    "prom_id": 3148730864,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-30",
+   "rules_version": "names-v6",
    "model": "Nike Dunk Low “Triple Black Corduroy”",
    "source_name_ru": "Nike Dunk Low “Triple Black Corduroy” 45",
    "source_name_uk": null,
@@ -477250,8 +477250,8 @@
   },
   "1074924156855": {
    "prom_id": 3147931392,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2026-12-30",
+   "rules_version": "names-v6",
    "model": "New Balance 1906R White Beige",
    "source_name_ru": "New Balance 1906R White Beige 41",
    "source_name_uk": null,
@@ -898594,13 +898594,13 @@
   },
   "945537137317": {
    "prom_id": 3308383219,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
+   "date": "2026-12-30",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 GORE-TEX Beige",
    "source_name_ru": "Asics Gel-Kahana 8 GORE-TEX Beige",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Asics Gel-Kahana 8 Gore-Tex Beige бежевые водонепроницаемые",
-   "name_uk": "Кросівки чоловічі Asics Gel-Kahana 8 Gore-Tex Beige бежеві водонепроникні",
+   "name_ru": "Кроссовки унисекс Asics Gel-Kahana 8 Gore-Tex Beige бежевые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Asics Gel-Kahana 8 Gore-Tex Beige бежеві водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -898608,13 +898608,13 @@
   },
   "945536137317": {
    "prom_id": 3308383218,
-   "date": "2026-12-18",
-   "rules_version": "ai-manual-1",
+   "date": "2026-12-30",
+   "rules_version": "names-v6",
    "model": "Asics Gel-Kahana 8 GORE-TEX Beige",
    "source_name_ru": "Asics Gel-Kahana 8 GORE-TEX Beige",
    "source_name_uk": null,
-   "name_ru": "Кроссовки мужские Asics Gel-Kahana 8 Gore-Tex Beige бежевые водонепроницаемые",
-   "name_uk": "Кросівки чоловічі Asics Gel-Kahana 8 Gore-Tex Beige бежеві водонепроникні",
+   "name_ru": "Кроссовки унисекс Asics Gel-Kahana 8 Gore-Tex Beige бежевые водонепроницаемые",
+   "name_uk": "Кросівки унісекс Asics Gel-Kahana 8 Gore-Tex Beige бежеві водонепроникні",
    "fields": [
     "name_ru",
     "name_uk"
@@ -956057,6 +956057,76 @@
    "source_name_uk": null,
    "name_ru": "Кроссовки мужские Vans Crosspath Xs White On Black бело-черные водонепроницаемые термо зимние",
    "name_uk": "Кросівки чоловічі Vans Crosspath Xs White On Black біло-чорні водонепроникні термо зимові",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1777197252487": {
+   "prom_id": 3217029533,
+   "date": "2026-12-30",
+   "rules_version": "names-v6",
+   "model": "530 Pink Silver",
+   "source_name_ru": "530 Pink Silver 37 40",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 530 Pink Silver розово-серебристые",
+   "name_uk": "Кросівки унісекс New Balance 530 Pink Silver рожево-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1777193252487": {
+   "prom_id": 3293187010,
+   "date": "2026-12-30",
+   "rules_version": "names-v6",
+   "model": "530 Pink Silver",
+   "source_name_ru": "530 Pink Silver",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 530 Pink Silver розово-серебристые",
+   "name_uk": "Кросівки унісекс New Balance 530 Pink Silver рожево-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1777194252487": {
+   "prom_id": 3217029532,
+   "date": "2026-12-30",
+   "rules_version": "names-v6",
+   "model": "530 Pink Silver",
+   "source_name_ru": "530 Pink Silver 37",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 530 Pink Silver розово-серебристые",
+   "name_uk": "Кросівки унісекс New Balance 530 Pink Silver рожево-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1777195252487": {
+   "prom_id": 3293187011,
+   "date": "2026-12-30",
+   "rules_version": "names-v6",
+   "model": "530 Pink Silver",
+   "source_name_ru": "530 Pink Silver",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 530 Pink Silver розово-серебристые",
+   "name_uk": "Кросівки унісекс New Balance 530 Pink Silver рожево-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1777198252487": {
+   "prom_id": 3293187012,
+   "date": "2026-12-30",
+   "rules_version": "names-v6",
+   "model": "530 Pink Silver",
+   "source_name_ru": "530 Pink Silver",
+   "source_name_uk": null,
+   "name_ru": "Кроссовки унисекс New Balance 530 Pink Silver розово-серебристые",
+   "name_uk": "Кросівки унісекс New Balance 530 Pink Silver рожево-сріблясті",
    "fields": [
     "name_ru",
     "name_uk"
