@@ -849775,8 +849775,8 @@
    ]
   },
   "1839213260535": {
-   "prom_id": 3286100248,
-   "date": "2026-12-06",
+   "prom_id": 3339690802,
+   "date": "2026-12-31",
    "rules_version": "ai-v1",
    "model": "Зимові чорні лофери із натуральної замші",
    "source_name_ru": "Зимние черные лоферы из натуральной замши 41 42",
@@ -895129,6 +895129,1966 @@
    "source_name_uk": null,
    "name_ru": "UGG Lowmel Sneaker Brown — зимние женские угги с мехом коричневые",
    "name_uk": "UGG Lowmel Sneaker Brown — зимові жіночі уггі з хутром коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879116265879": {
+   "prom_id": 3339717171,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike Air Jordan 4 Retro Black",
+   "source_name_ru": "Кроссовки Nike Air Jordan 4 Retro Black",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 4 Retro Black — мужские кроссовки черные",
+   "name_uk": "Air Jordan 4 Retro Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879117265879": {
+   "prom_id": 3339717172,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike Air Jordan 4 Retro Black",
+   "source_name_ru": "Кроссовки Nike Air Jordan 4 Retro Black 42",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 4 Retro Black — мужские кроссовки черные",
+   "name_uk": "Air Jordan 4 Retro Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879118265879": {
+   "prom_id": 3339717173,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike Air Jordan 4 Retro Black",
+   "source_name_ru": "Кроссовки Nike Air Jordan 4 Retro Black 43",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 4 Retro Black — мужские кроссовки черные",
+   "name_uk": "Air Jordan 4 Retro Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879119265879": {
+   "prom_id": 3339717174,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike Air Jordan 4 Retro Black",
+   "source_name_ru": "Кроссовки Nike Air Jordan 4 Retro Black 44",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 4 Retro Black — мужские кроссовки черные",
+   "name_uk": "Air Jordan 4 Retro Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879120265879": {
+   "prom_id": 3339717175,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike Air Jordan 4 Retro Black",
+   "source_name_ru": "Кроссовки Nike Air Jordan 4 Retro Black 45",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 4 Retro Black — мужские кроссовки черные",
+   "name_uk": "Air Jordan 4 Retro Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879138265881": {
+   "prom_id": 3339680817,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 8 \"Playoffs\"",
+   "source_name_ru": "Nike Air Jordan 8 \"Playoffs\"",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 8 Playoffs — мужские кроссовки",
+   "name_uk": "Air Jordan 8 Playoffs — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879139265881": {
+   "prom_id": 3339680818,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 8 \"Playoffs\"",
+   "source_name_ru": "Nike Air Jordan 8 \"Playoffs\"",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 8 Playoffs — мужские кроссовки",
+   "name_uk": "Air Jordan 8 Playoffs — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879140265881": {
+   "prom_id": 3339680819,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 8 \"Playoffs\"",
+   "source_name_ru": "Nike Air Jordan 8 \"Playoffs\"",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 8 Playoffs — мужские кроссовки",
+   "name_uk": "Air Jordan 8 Playoffs — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879141265881": {
+   "prom_id": 3339680820,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 8 \"Playoffs\"",
+   "source_name_ru": "Nike Air Jordan 8 \"Playoffs\"",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 8 Playoffs — мужские кроссовки",
+   "name_uk": "Air Jordan 8 Playoffs — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879142265881": {
+   "prom_id": 3339680821,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Nike Air Jordan 8 \"Playoffs\"",
+   "source_name_ru": "Nike Air Jordan 8 \"Playoffs\" 45",
+   "source_name_uk": null,
+   "name_ru": "Air Jordan 8 Playoffs — мужские кроссовки",
+   "name_uk": "Air Jordan 8 Playoffs — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "829136118610": {
+   "prom_id": 3339722690,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Black Grey",
+   "source_name_ru": "Asics Gel-Kahana 8 Black Grey",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Black Grey — мужские кроссовки черно-серые",
+   "name_uk": "Asics Gel-Kahana 8 Black Grey — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "829137118610": {
+   "prom_id": 3339722691,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Black Grey",
+   "source_name_ru": "Asics Gel-Kahana 8 Black Grey 42",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Black Grey — мужские кроссовки черно-серые",
+   "name_uk": "Asics Gel-Kahana 8 Black Grey — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "829138118610": {
+   "prom_id": 3339722692,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Black Grey",
+   "source_name_ru": "Asics Gel-Kahana 8 Black Grey 43",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Black Grey — мужские кроссовки черно-серые",
+   "name_uk": "Asics Gel-Kahana 8 Black Grey — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "829139118610": {
+   "prom_id": 3339722693,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Black Grey",
+   "source_name_ru": "Asics Gel-Kahana 8 Black Grey 44",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Black Grey — мужские кроссовки черно-серые",
+   "name_uk": "Asics Gel-Kahana 8 Black Grey — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "829140118610": {
+   "prom_id": 3339722694,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Black Grey",
+   "source_name_ru": "Asics Gel-Kahana 8 Black Grey 45",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Black Grey — мужские кроссовки черно-серые",
+   "name_uk": "Asics Gel-Kahana 8 Black Grey — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "829141118610": {
+   "prom_id": 3339722695,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Asics Gel-Kahana 8 Black Grey",
+   "source_name_ru": "Asics Gel-Kahana 8 Black Grey 46",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-Kahana 8 Black Grey — мужские кроссовки черно-серые",
+   "name_uk": "Asics Gel-Kahana 8 Black Grey — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1242918181935": {
+   "prom_id": 3339736696,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Asics Gel-NYC Gore-Tex Black ТЕРМО",
+   "source_name_ru": "Кроссовки Asics Gel-NYC Gore-Tex Black ТЕРМО",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-NYC Gore-Tex Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Asics Gel-NYC Gore-Tex Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1242919181935": {
+   "prom_id": 3339736697,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Asics Gel-NYC Gore-Tex Black ТЕРМО",
+   "source_name_ru": "Кроссовки Asics Gel-NYC Gore-Tex Black ТЕРМО 42",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-NYC Gore-Tex Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Asics Gel-NYC Gore-Tex Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1242920181935": {
+   "prom_id": 3339736698,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Asics Gel-NYC Gore-Tex Black ТЕРМО",
+   "source_name_ru": "Кроссовки Asics Gel-NYC Gore-Tex Black ТЕРМО 43",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-NYC Gore-Tex Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Asics Gel-NYC Gore-Tex Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1242921181935": {
+   "prom_id": 3339736699,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Asics Gel-NYC Gore-Tex Black ТЕРМО",
+   "source_name_ru": "Кроссовки Asics Gel-NYC Gore-Tex Black ТЕРМО 44",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-NYC Gore-Tex Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Asics Gel-NYC Gore-Tex Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1242922181935": {
+   "prom_id": 3339736700,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Asics Gel-NYC Gore-Tex Black ТЕРМО",
+   "source_name_ru": "Кроссовки Asics Gel-NYC Gore-Tex Black ТЕРМО 45",
+   "source_name_uk": null,
+   "name_ru": "Asics Gel-NYC Gore-Tex Black — зимние мужские кроссовки водонепроницаемые термо черные",
+   "name_uk": "Asics Gel-NYC Gore-Tex Black — зимові чоловічі кросівки водонепроникні термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "907578129454": {
+   "prom_id": 3339690754,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "🦁 Burberry Black Quilted Canvas Paddy Crossbody Bag Beige",
+   "source_name_ru": "🦁 Burberry Black Quilted Canvas Paddy Crossbody Bag Beige",
+   "source_name_uk": null,
+   "name_ru": "Burberry Black Quilted Canvas Paddy Crossbody Bag Beige — сумка",
+   "name_uk": "Burberry Black Quilted Canvas Paddy Crossbody Bag Beige — сумка",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879558265936": {
+   "prom_id": 3339717176,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Jordan 4 Black Pink Rust Thunder V2",
+   "source_name_ru": "Jordan 4 Black Pink Rust Thunder V2",
+   "source_name_uk": null,
+   "name_ru": "Jordan 4 Black Pink Rust Thunder V2 — унисекс кроссовки черно-розовые",
+   "name_uk": "Jordan 4 Black Pink Rust Thunder V2 — унісекс кросівки чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879559265936": {
+   "prom_id": 3339717177,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Jordan 4 Black Pink Rust Thunder V2",
+   "source_name_ru": "Jordan 4 Black Pink Rust Thunder V2 37.5",
+   "source_name_uk": null,
+   "name_ru": "Jordan 4 Black Pink Rust Thunder V2 — унисекс кроссовки черно-розовые",
+   "name_uk": "Jordan 4 Black Pink Rust Thunder V2 — унісекс кросівки чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879560265936": {
+   "prom_id": 3339717178,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Jordan 4 Black Pink Rust Thunder V2",
+   "source_name_ru": "Jordan 4 Black Pink Rust Thunder V2 38",
+   "source_name_uk": null,
+   "name_ru": "Jordan 4 Black Pink Rust Thunder V2 — унисекс кроссовки черно-розовые",
+   "name_uk": "Jordan 4 Black Pink Rust Thunder V2 — унісекс кросівки чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879561265936": {
+   "prom_id": 3339718929,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Jordan 4 Black Pink Rust Thunder V2",
+   "source_name_ru": "Jordan 4 Black Pink Rust Thunder V2 39",
+   "source_name_uk": null,
+   "name_ru": "Jordan 4 Black Pink Rust Thunder V2 — унисекс кроссовки черно-розовые",
+   "name_uk": "Jordan 4 Black Pink Rust Thunder V2 — унісекс кросівки чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879562265936": {
+   "prom_id": 3339718930,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Jordan 4 Black Pink Rust Thunder V2",
+   "source_name_ru": "Jordan 4 Black Pink Rust Thunder V2 40",
+   "source_name_uk": null,
+   "name_ru": "Jordan 4 Black Pink Rust Thunder V2 — унисекс кроссовки черно-розовые",
+   "name_uk": "Jordan 4 Black Pink Rust Thunder V2 — унісекс кросівки чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879563265936": {
+   "prom_id": 3339718931,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Jordan 4 Black Pink Rust Thunder V2",
+   "source_name_ru": "Jordan 4 Black Pink Rust Thunder V2 41",
+   "source_name_uk": null,
+   "name_ru": "Jordan 4 Black Pink Rust Thunder V2 — унисекс кроссовки черно-розовые",
+   "name_uk": "Jordan 4 Black Pink Rust Thunder V2 — унісекс кросівки чорно-рожеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879038265871": {
+   "prom_id": 3339736681,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879039265871": {
+   "prom_id": 3339736682,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879040265871": {
+   "prom_id": 3339736683,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879041265871": {
+   "prom_id": 3339736684,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879042265871": {
+   "prom_id": 3339736685,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879049265872": {
+   "prom_id": 3339736686,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879050265872": {
+   "prom_id": 3339736687,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879051265872": {
+   "prom_id": 3339736688,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879052265872": {
+   "prom_id": 3339736689,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879053265872": {
+   "prom_id": 3339736690,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879061265874": {
+   "prom_id": 3339736691,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879062265874": {
+   "prom_id": 3339736692,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879063265874": {
+   "prom_id": 3339736693,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879064265874": {
+   "prom_id": 3339736694,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879065265874": {
+   "prom_id": 3339736695,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R TERMO Black",
+   "source_name_ru": "Кроссовки New Balance 1906R TERMO Black 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Black — зимние мужские кроссовки термо черные",
+   "name_uk": "New Balance 1906R Black — зимові чоловічі кросівки термо чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1050004153249": {
+   "prom_id": 3339736735,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R Cordura Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 1906R Cordura Black (черные)",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Black — мужские кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1050005153249": {
+   "prom_id": 3339736736,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R Cordura Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 1906R Cordura Black (черные) 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Black — мужские кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1050006153249": {
+   "prom_id": 3339736737,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R Cordura Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 1906R Cordura Black (черные) 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Black — мужские кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1050007153249": {
+   "prom_id": 3339736738,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R Cordura Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 1906R Cordura Black (черные) 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Black — мужские кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1050008153249": {
+   "prom_id": 3339736739,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 1906R Cordura Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 1906R Cordura Black (черные) 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Black — мужские кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879171265884": {
+   "prom_id": 3339725708,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Black Grey Beige",
+   "source_name_ru": "New Balance 2002R M Black Grey Beige",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Black Grey Beige — мужские кроссовки черно-серые",
+   "name_uk": "New Balance 2002R Black Grey Beige — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879172265884": {
+   "prom_id": 3339725709,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Black Grey Beige",
+   "source_name_ru": "New Balance 2002R M Black Grey Beige 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Black Grey Beige — мужские кроссовки черно-серые",
+   "name_uk": "New Balance 2002R Black Grey Beige — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879173265884": {
+   "prom_id": 3339725710,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Black Grey Beige",
+   "source_name_ru": "New Balance 2002R M Black Grey Beige 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Black Grey Beige — мужские кроссовки черно-серые",
+   "name_uk": "New Balance 2002R Black Grey Beige — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879174265884": {
+   "prom_id": 3339725711,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Black Grey Beige",
+   "source_name_ru": "New Balance 2002R M Black Grey Beige 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Black Grey Beige — мужские кроссовки черно-серые",
+   "name_uk": "New Balance 2002R Black Grey Beige — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879175265884": {
+   "prom_id": 3339725712,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Black Grey Beige",
+   "source_name_ru": "New Balance 2002R M Black Grey Beige 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Black Grey Beige — мужские кроссовки черно-серые",
+   "name_uk": "New Balance 2002R Black Grey Beige — чоловічі кросівки чорно-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879215265888": {
+   "prom_id": 3339725728,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Brown Grey",
+   "source_name_ru": "New Balance 2002R M Brown Grey",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Brown Grey — мужские кроссовки коричнево-серые",
+   "name_uk": "New Balance 2002R Brown Grey — чоловічі кросівки коричнево-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879216265888": {
+   "prom_id": 3339725729,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Brown Grey",
+   "source_name_ru": "New Balance 2002R M Brown Grey 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Brown Grey — мужские кроссовки коричнево-серые",
+   "name_uk": "New Balance 2002R Brown Grey — чоловічі кросівки коричнево-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879217265888": {
+   "prom_id": 3339725730,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Brown Grey",
+   "source_name_ru": "New Balance 2002R M Brown Grey 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Brown Grey — мужские кроссовки коричнево-серые",
+   "name_uk": "New Balance 2002R Brown Grey — чоловічі кросівки коричнево-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879218265888": {
+   "prom_id": 3339725731,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Brown Grey",
+   "source_name_ru": "New Balance 2002R M Brown Grey 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Brown Grey — мужские кроссовки коричнево-серые",
+   "name_uk": "New Balance 2002R Brown Grey — чоловічі кросівки коричнево-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879219265888": {
+   "prom_id": 3339725732,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Brown Grey",
+   "source_name_ru": "New Balance 2002R M Brown Grey 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Brown Grey — мужские кроссовки коричнево-серые",
+   "name_uk": "New Balance 2002R Brown Grey — чоловічі кросівки коричнево-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879226265889": {
+   "prom_id": 3339725733,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Brown",
+   "source_name_ru": "New Balance 2002R M Brown",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 2002R Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879227265889": {
+   "prom_id": 3339725734,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Brown",
+   "source_name_ru": "New Balance 2002R M Brown 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 2002R Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879228265889": {
+   "prom_id": 3339725735,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Brown",
+   "source_name_ru": "New Balance 2002R M Brown 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 2002R Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879229265889": {
+   "prom_id": 3339725736,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Brown",
+   "source_name_ru": "New Balance 2002R M Brown 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 2002R Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879230265889": {
+   "prom_id": 3339725737,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Brown",
+   "source_name_ru": "New Balance 2002R M Brown 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 2002R Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879248265891": {
+   "prom_id": 3339725743,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Grey Beige",
+   "source_name_ru": "New Balance 2002R M Grey Beige",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Grey Beige — мужские кроссовки серо-бежевые",
+   "name_uk": "New Balance 2002R Grey Beige — чоловічі кросівки сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879249265891": {
+   "prom_id": 3339725744,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Grey Beige",
+   "source_name_ru": "New Balance 2002R M Grey Beige 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Grey Beige — мужские кроссовки серо-бежевые",
+   "name_uk": "New Balance 2002R Grey Beige — чоловічі кросівки сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879250265891": {
+   "prom_id": 3339725745,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Grey Beige",
+   "source_name_ru": "New Balance 2002R M Grey Beige 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Grey Beige — мужские кроссовки серо-бежевые",
+   "name_uk": "New Balance 2002R Grey Beige — чоловічі кросівки сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879251265891": {
+   "prom_id": 3339725746,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Grey Beige",
+   "source_name_ru": "New Balance 2002R M Grey Beige 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Grey Beige — мужские кроссовки серо-бежевые",
+   "name_uk": "New Balance 2002R Grey Beige — чоловічі кросівки сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879252265891": {
+   "prom_id": 3339725747,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Grey Beige",
+   "source_name_ru": "New Balance 2002R M Grey Beige 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Grey Beige — мужские кроссовки серо-бежевые",
+   "name_uk": "New Balance 2002R Grey Beige — чоловічі кросівки сіро-бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879204265887": {
+   "prom_id": 3339725723,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Grey Navy Beige",
+   "source_name_ru": "New Balance 2002R M Grey Navy Beige",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Grey Navy Beige — мужские кроссовки серо-темно-синие",
+   "name_uk": "New Balance 2002R Grey Navy Beige — чоловічі кросівки сіро-темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879205265887": {
+   "prom_id": 3339725724,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Grey Navy Beige",
+   "source_name_ru": "New Balance 2002R M Grey Navy Beige 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Grey Navy Beige — мужские кроссовки серо-темно-синие",
+   "name_uk": "New Balance 2002R Grey Navy Beige — чоловічі кросівки сіро-темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879206265887": {
+   "prom_id": 3339725725,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Grey Navy Beige",
+   "source_name_ru": "New Balance 2002R M Grey Navy Beige 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Grey Navy Beige — мужские кроссовки серо-темно-синие",
+   "name_uk": "New Balance 2002R Grey Navy Beige — чоловічі кросівки сіро-темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879207265887": {
+   "prom_id": 3339725726,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Grey Navy Beige",
+   "source_name_ru": "New Balance 2002R M Grey Navy Beige 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Grey Navy Beige — мужские кроссовки серо-темно-синие",
+   "name_uk": "New Balance 2002R Grey Navy Beige — чоловічі кросівки сіро-темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879208265887": {
+   "prom_id": 3339725727,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Grey Navy Beige",
+   "source_name_ru": "New Balance 2002R M Grey Navy Beige 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Grey Navy Beige — мужские кроссовки серо-темно-синие",
+   "name_uk": "New Balance 2002R Grey Navy Beige — чоловічі кросівки сіро-темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879182265885": {
+   "prom_id": 3339725713,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Light Grey Beige",
+   "source_name_ru": "New Balance 2002R M Light Grey Beige",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Light Grey Beige — мужские кроссовки светло-серые",
+   "name_uk": "New Balance 2002R Light Grey Beige — чоловічі кросівки світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879183265885": {
+   "prom_id": 3339725714,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Light Grey Beige",
+   "source_name_ru": "New Balance 2002R M Light Grey Beige 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Light Grey Beige — мужские кроссовки светло-серые",
+   "name_uk": "New Balance 2002R Light Grey Beige — чоловічі кросівки світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879184265885": {
+   "prom_id": 3339725715,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Light Grey Beige",
+   "source_name_ru": "New Balance 2002R M Light Grey Beige 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Light Grey Beige — мужские кроссовки светло-серые",
+   "name_uk": "New Balance 2002R Light Grey Beige — чоловічі кросівки світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879185265885": {
+   "prom_id": 3339725716,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Light Grey Beige",
+   "source_name_ru": "New Balance 2002R M Light Grey Beige 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Light Grey Beige — мужские кроссовки светло-серые",
+   "name_uk": "New Balance 2002R Light Grey Beige — чоловічі кросівки світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879186265885": {
+   "prom_id": 3339725717,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Light Grey Beige",
+   "source_name_ru": "New Balance 2002R M Light Grey Beige 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Light Grey Beige — мужские кроссовки светло-серые",
+   "name_uk": "New Balance 2002R Light Grey Beige — чоловічі кросівки світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879237265890": {
+   "prom_id": 3339725738,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Light Grey",
+   "source_name_ru": "New Balance 2002R M Light Grey",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Light Grey — мужские кроссовки светло-серые",
+   "name_uk": "New Balance 2002R Light Grey — чоловічі кросівки світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879238265890": {
+   "prom_id": 3339725739,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Light Grey",
+   "source_name_ru": "New Balance 2002R M Light Grey 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Light Grey — мужские кроссовки светло-серые",
+   "name_uk": "New Balance 2002R Light Grey — чоловічі кросівки світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879239265890": {
+   "prom_id": 3339725740,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Light Grey",
+   "source_name_ru": "New Balance 2002R M Light Grey 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Light Grey — мужские кроссовки светло-серые",
+   "name_uk": "New Balance 2002R Light Grey — чоловічі кросівки світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879240265890": {
+   "prom_id": 3339725741,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Light Grey",
+   "source_name_ru": "New Balance 2002R M Light Grey 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Light Grey — мужские кроссовки светло-серые",
+   "name_uk": "New Balance 2002R Light Grey — чоловічі кросівки світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879241265890": {
+   "prom_id": 3339725742,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Light Grey",
+   "source_name_ru": "New Balance 2002R M Light Grey 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Light Grey — мужские кроссовки светло-серые",
+   "name_uk": "New Balance 2002R Light Grey — чоловічі кросівки світло-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879193265886": {
+   "prom_id": 3339725718,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Navy White",
+   "source_name_ru": "New Balance 2002R M Navy White",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Navy White — мужские кроссовки темно-синие",
+   "name_uk": "New Balance 2002R Navy White — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879194265886": {
+   "prom_id": 3339725719,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Navy White",
+   "source_name_ru": "New Balance 2002R M Navy White 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Navy White — мужские кроссовки темно-синие",
+   "name_uk": "New Balance 2002R Navy White — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879195265886": {
+   "prom_id": 3339725720,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Navy White",
+   "source_name_ru": "New Balance 2002R M Navy White 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Navy White — мужские кроссовки темно-синие",
+   "name_uk": "New Balance 2002R Navy White — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879196265886": {
+   "prom_id": 3339725721,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Navy White",
+   "source_name_ru": "New Balance 2002R M Navy White 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Navy White — мужские кроссовки темно-синие",
+   "name_uk": "New Balance 2002R Navy White — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879197265886": {
+   "prom_id": 3339725722,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 2002R M Navy White",
+   "source_name_ru": "New Balance 2002R M Navy White 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 2002R Navy White — мужские кроссовки темно-синие",
+   "name_uk": "New Balance 2002R Navy White — чоловічі кросівки темно-сині",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879361265909": {
+   "prom_id": 3339725563,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Black Cat",
+   "source_name_ru": "New Balance 9060 W Black Cat",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Cat — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Black Cat — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879362265909": {
+   "prom_id": 3339725564,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Black Cat",
+   "source_name_ru": "New Balance 9060 W Black Cat 37",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Cat — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Black Cat — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879363265909": {
+   "prom_id": 3339725565,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Black Cat",
+   "source_name_ru": "New Balance 9060 W Black Cat 38",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Cat — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Black Cat — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879364265909": {
+   "prom_id": 3339725566,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Black Cat",
+   "source_name_ru": "New Balance 9060 W Black Cat 39",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Cat — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Black Cat — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879365265909": {
+   "prom_id": 3339725567,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Black Cat",
+   "source_name_ru": "New Balance 9060 W Black Cat 40",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Cat — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Black Cat — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879366265909": {
+   "prom_id": 3339725568,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Black Cat",
+   "source_name_ru": "New Balance 9060 W Black Cat 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Cat — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Black Cat — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879333265906": {
+   "prom_id": 3339722740,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Black Cat",
+   "source_name_ru": "New Balance 9060 M Black Cat",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Cat — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879334265906": {
+   "prom_id": 3339722741,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Black Cat",
+   "source_name_ru": "New Balance 9060 M Black Cat 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Cat — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879335265906": {
+   "prom_id": 3339722742,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Black Cat",
+   "source_name_ru": "New Balance 9060 M Black Cat 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Cat — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879336265906": {
+   "prom_id": 3339722743,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Black Cat",
+   "source_name_ru": "New Balance 9060 M Black Cat 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Cat — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879337265906": {
+   "prom_id": 3339722744,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Black Cat",
+   "source_name_ru": "New Balance 9060 M Black Cat 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Cat — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879338265906": {
+   "prom_id": 3339722745,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Black Cat",
+   "source_name_ru": "New Balance 9060 M Black Cat 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Cat — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Black Cat — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879350265908": {
+   "prom_id": 3339725557,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Dark Graphite",
+   "source_name_ru": "New Balance 9060 W Dark Graphite",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Graphite — женские кроссовки",
+   "name_uk": "New Balance 9060 Dark Graphite — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879351265908": {
+   "prom_id": 3339725558,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Dark Graphite",
+   "source_name_ru": "New Balance 9060 W Dark Graphite 37",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Graphite — женские кроссовки",
+   "name_uk": "New Balance 9060 Dark Graphite — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879352265908": {
+   "prom_id": 3339725559,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Dark Graphite",
+   "source_name_ru": "New Balance 9060 W Dark Graphite 38",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Graphite — женские кроссовки",
+   "name_uk": "New Balance 9060 Dark Graphite — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879353265908": {
+   "prom_id": 3339725560,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Dark Graphite",
+   "source_name_ru": "New Balance 9060 W Dark Graphite 39",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Graphite — женские кроссовки",
+   "name_uk": "New Balance 9060 Dark Graphite — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879354265908": {
+   "prom_id": 3339725561,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Dark Graphite",
+   "source_name_ru": "New Balance 9060 W Dark Graphite 40",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Graphite — женские кроссовки",
+   "name_uk": "New Balance 9060 Dark Graphite — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879355265908": {
+   "prom_id": 3339725562,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Dark Graphite",
+   "source_name_ru": "New Balance 9060 W Dark Graphite 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Graphite — женские кроссовки",
+   "name_uk": "New Balance 9060 Dark Graphite — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879322265905": {
+   "prom_id": 3339722734,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Dark Graphite",
+   "source_name_ru": "New Balance 9060 M Dark Graphite",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Graphite — мужские кроссовки",
+   "name_uk": "New Balance 9060 Dark Graphite — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879323265905": {
+   "prom_id": 3339722735,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Dark Graphite",
+   "source_name_ru": "New Balance 9060 M Dark Graphite 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Graphite — мужские кроссовки",
+   "name_uk": "New Balance 9060 Dark Graphite — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879324265905": {
+   "prom_id": 3339722736,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Dark Graphite",
+   "source_name_ru": "New Balance 9060 M Dark Graphite 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Graphite — мужские кроссовки",
+   "name_uk": "New Balance 9060 Dark Graphite — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879325265905": {
+   "prom_id": 3339722737,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Dark Graphite",
+   "source_name_ru": "New Balance 9060 M Dark Graphite 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Graphite — мужские кроссовки",
+   "name_uk": "New Balance 9060 Dark Graphite — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879326265905": {
+   "prom_id": 3339722738,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Dark Graphite",
+   "source_name_ru": "New Balance 9060 M Dark Graphite 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Graphite — мужские кроссовки",
+   "name_uk": "New Balance 9060 Dark Graphite — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879327265905": {
+   "prom_id": 3339722739,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Dark Graphite",
+   "source_name_ru": "New Balance 9060 M Dark Graphite 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Dark Graphite — мужские кроссовки",
+   "name_uk": "New Balance 9060 Dark Graphite — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879372265910": {
+   "prom_id": 3339725569,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Matte Black",
+   "source_name_ru": "New Balance 9060 W Matte Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matte Black — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Matte Black — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879373265910": {
+   "prom_id": 3339725570,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Matte Black",
+   "source_name_ru": "New Balance 9060 W Matte Black 37",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matte Black — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Matte Black — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879374265910": {
+   "prom_id": 3339725571,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Matte Black",
+   "source_name_ru": "New Balance 9060 W Matte Black 38",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matte Black — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Matte Black — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879375265910": {
+   "prom_id": 3339725572,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Matte Black",
+   "source_name_ru": "New Balance 9060 W Matte Black 39",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matte Black — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Matte Black — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879376265910": {
+   "prom_id": 3339725573,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Matte Black",
+   "source_name_ru": "New Balance 9060 W Matte Black 40",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matte Black — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Matte Black — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879377265910": {
+   "prom_id": 3339725574,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Matte Black",
+   "source_name_ru": "New Balance 9060 W Matte Black 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matte Black — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Matte Black — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879344265907": {
+   "prom_id": 3339722746,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Matte Black",
+   "source_name_ru": "New Balance 9060 M Matte Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matte Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Matte Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879345265907": {
+   "prom_id": 3339722747,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Matte Black",
+   "source_name_ru": "New Balance 9060 M Matte Black 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matte Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Matte Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879346265907": {
+   "prom_id": 3339722748,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Matte Black",
+   "source_name_ru": "New Balance 9060 M Matte Black 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matte Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Matte Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879347265907": {
+   "prom_id": 3339725554,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Matte Black",
+   "source_name_ru": "New Balance 9060 M Matte Black 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matte Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Matte Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879348265907": {
+   "prom_id": 3339725555,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Matte Black",
+   "source_name_ru": "New Balance 9060 M Matte Black 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matte Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Matte Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879349265907": {
+   "prom_id": 3339725556,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Matte Black",
+   "source_name_ru": "New Balance 9060 M Matte Black 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matte Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Matte Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1308864191277": {
+   "prom_id": 3339717138,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 9060 Total Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 9060 Total Black (черные)",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1308865191277": {
+   "prom_id": 3339717139,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 9060 Total Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 9060 Total Black (черные) 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1308866191277": {
+   "prom_id": 3339717140,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 9060 Total Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 9060 Total Black (черные) 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1308867191277": {
+   "prom_id": 3339717141,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 9060 Total Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 9060 Total Black (черные) 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1308868191277": {
+   "prom_id": 3339717142,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 9060 Total Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 9060 Total Black (черные) 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1308869191277": {
+   "prom_id": 3339717143,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки New Balance 9060 Total Black (чорні)",
+   "source_name_ru": "Кроссовки New Balance 9060 Total Black (черные) 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879160265883": {
+   "prom_id": 3339717096,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike SB Dunk Low Pro M Black White Gum",
+   "source_name_ru": "Кроссовки Nike SB Dunk Low Pro M Black White Gum",
+   "source_name_uk": null,
+   "name_ru": "Nike SB Dunk Low Pro Black White Gum — мужские кроссовки черно-белые",
+   "name_uk": "Nike SB Dunk Low Pro Black White Gum — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879161265883": {
+   "prom_id": 3339717097,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike SB Dunk Low Pro M Black White Gum",
+   "source_name_ru": "Кроссовки Nike SB Dunk Low Pro M Black White Gum 42",
+   "source_name_uk": null,
+   "name_ru": "Nike SB Dunk Low Pro Black White Gum — мужские кроссовки черно-белые",
+   "name_uk": "Nike SB Dunk Low Pro Black White Gum — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879162265883": {
+   "prom_id": 3339717098,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike SB Dunk Low Pro M Black White Gum",
+   "source_name_ru": "Кроссовки Nike SB Dunk Low Pro M Black White Gum 43",
+   "source_name_uk": null,
+   "name_ru": "Nike SB Dunk Low Pro Black White Gum — мужские кроссовки черно-белые",
+   "name_uk": "Nike SB Dunk Low Pro Black White Gum — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879163265883": {
+   "prom_id": 3339717099,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike SB Dunk Low Pro M Black White Gum",
+   "source_name_ru": "Кроссовки Nike SB Dunk Low Pro M Black White Gum 44",
+   "source_name_uk": null,
+   "name_ru": "Nike SB Dunk Low Pro Black White Gum — мужские кроссовки черно-белые",
+   "name_uk": "Nike SB Dunk Low Pro Black White Gum — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879164265883": {
+   "prom_id": 3339717100,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike SB Dunk Low Pro M Black White Gum",
+   "source_name_ru": "Кроссовки Nike SB Dunk Low Pro M Black White Gum",
+   "source_name_uk": null,
+   "name_ru": "Nike SB Dunk Low Pro Black White Gum — мужские кроссовки черно-белые",
+   "name_uk": "Nike SB Dunk Low Pro Black White Gum — чоловічі кросівки чорно-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879149265882": {
+   "prom_id": 3339717091,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike SB Dunk Low Pro M Dark Grey Black",
+   "source_name_ru": "Кроссовки Nike SB Dunk Low Pro M Dark Grey Black",
+   "source_name_uk": null,
+   "name_ru": "Nike SB Dunk Low Pro Dark Grey Black — мужские кроссовки темно-серо-черные",
+   "name_uk": "Nike SB Dunk Low Pro Dark Grey Black — чоловічі кросівки темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879150265882": {
+   "prom_id": 3339717092,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike SB Dunk Low Pro M Dark Grey Black",
+   "source_name_ru": "Кроссовки Nike SB Dunk Low Pro M Dark Grey Black 42",
+   "source_name_uk": null,
+   "name_ru": "Nike SB Dunk Low Pro Dark Grey Black — мужские кроссовки темно-серо-черные",
+   "name_uk": "Nike SB Dunk Low Pro Dark Grey Black — чоловічі кросівки темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879151265882": {
+   "prom_id": 3339717093,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike SB Dunk Low Pro M Dark Grey Black",
+   "source_name_ru": "Кроссовки Nike SB Dunk Low Pro M Dark Grey Black 43",
+   "source_name_uk": null,
+   "name_ru": "Nike SB Dunk Low Pro Dark Grey Black — мужские кроссовки темно-серо-черные",
+   "name_uk": "Nike SB Dunk Low Pro Dark Grey Black — чоловічі кросівки темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879152265882": {
+   "prom_id": 3339717094,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike SB Dunk Low Pro M Dark Grey Black",
+   "source_name_ru": "Кроссовки Nike SB Dunk Low Pro M Dark Grey Black 44",
+   "source_name_uk": null,
+   "name_ru": "Nike SB Dunk Low Pro Dark Grey Black — мужские кроссовки темно-серо-черные",
+   "name_uk": "Nike SB Dunk Low Pro Dark Grey Black — чоловічі кросівки темно-сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879153265882": {
+   "prom_id": 3339717095,
+   "date": "2026-12-31",
+   "rules_version": "names-v6",
+   "model": "Кросівки Nike SB Dunk Low Pro M Dark Grey Black",
+   "source_name_ru": "Кроссовки Nike SB Dunk Low Pro M Dark Grey Black 45",
+   "source_name_uk": null,
+   "name_ru": "Nike SB Dunk Low Pro Dark Grey Black — мужские кроссовки темно-серо-черные",
+   "name_uk": "Nike SB Dunk Low Pro Dark Grey Black — чоловічі кросівки темно-сіро-чорні",
    "fields": [
     "name_ru",
     "name_uk"
