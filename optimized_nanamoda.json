@@ -897233,6 +897233,1602 @@
     "name_ru",
     "name_uk"
    ]
+  },
+  "1879763265967": {
+   "prom_id": 3340548838,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W All White",
+   "source_name_ru": "New Balance 9060 W All White",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 All White — женские кроссовки белые",
+   "name_uk": "New Balance 9060 All White — жіночі кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879764265967": {
+   "prom_id": 3340548839,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W All White",
+   "source_name_ru": "New Balance 9060 W All White 37",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 All White — женские кроссовки белые",
+   "name_uk": "New Balance 9060 All White — жіночі кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879765265967": {
+   "prom_id": 3340548840,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W All White",
+   "source_name_ru": "New Balance 9060 W All White 38",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 All White — женские кроссовки белые",
+   "name_uk": "New Balance 9060 All White — жіночі кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879766265967": {
+   "prom_id": 3340548841,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W All White",
+   "source_name_ru": "New Balance 9060 W All White 39",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 All White — женские кроссовки белые",
+   "name_uk": "New Balance 9060 All White — жіночі кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879767265967": {
+   "prom_id": 3340548842,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W All White",
+   "source_name_ru": "New Balance 9060 W All White 40",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 All White — женские кроссовки белые",
+   "name_uk": "New Balance 9060 All White — жіночі кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879768265967": {
+   "prom_id": 3340548843,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W All White",
+   "source_name_ru": "New Balance 9060 W All White 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 All White — женские кроссовки белые",
+   "name_uk": "New Balance 9060 All White — жіночі кросівки білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879752265966": {
+   "prom_id": 3340548832,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Ash Grey Black",
+   "source_name_ru": "New Balance 9060 W Ash Grey Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Ash Grey Black — женские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Ash Grey Black — жіночі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879753265966": {
+   "prom_id": 3340548833,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Ash Grey Black",
+   "source_name_ru": "New Balance 9060 W Ash Grey Black 37",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Ash Grey Black — женские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Ash Grey Black — жіночі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879754265966": {
+   "prom_id": 3340548834,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Ash Grey Black",
+   "source_name_ru": "New Balance 9060 W Ash Grey Black 38",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Ash Grey Black — женские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Ash Grey Black — жіночі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879755265966": {
+   "prom_id": 3340548835,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Ash Grey Black",
+   "source_name_ru": "New Balance 9060 W Ash Grey Black 39",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Ash Grey Black — женские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Ash Grey Black — жіночі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879756265966": {
+   "prom_id": 3340548836,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Ash Grey Black",
+   "source_name_ru": "New Balance 9060 W Ash Grey Black 40",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Ash Grey Black — женские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Ash Grey Black — жіночі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879757265966": {
+   "prom_id": 3340548837,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Ash Grey Black",
+   "source_name_ru": "New Balance 9060 W Ash Grey Black 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Ash Grey Black — женские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Ash Grey Black — жіночі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879838265976": {
+   "prom_id": 3340551032,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Ash Grey White",
+   "source_name_ru": "New Balance 9060 M Ash Grey White",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Ash Grey White — мужские кроссовки серо-белые",
+   "name_uk": "New Balance 9060 Ash Grey White — чоловічі кросівки сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879839265976": {
+   "prom_id": 3340551033,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Ash Grey White",
+   "source_name_ru": "New Balance 9060 M Ash Grey White 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Ash Grey White — мужские кроссовки серо-белые",
+   "name_uk": "New Balance 9060 Ash Grey White — чоловічі кросівки сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879840265976": {
+   "prom_id": 3340551034,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Ash Grey White",
+   "source_name_ru": "New Balance 9060 M Ash Grey White 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Ash Grey White — мужские кроссовки серо-белые",
+   "name_uk": "New Balance 9060 Ash Grey White — чоловічі кросівки сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879841265976": {
+   "prom_id": 3340551035,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Ash Grey White",
+   "source_name_ru": "New Balance 9060 M Ash Grey White 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Ash Grey White — мужские кроссовки серо-белые",
+   "name_uk": "New Balance 9060 Ash Grey White — чоловічі кросівки сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879842265976": {
+   "prom_id": 3340551036,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Ash Grey White",
+   "source_name_ru": "New Balance 9060 M Ash Grey White 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Ash Grey White — мужские кроссовки серо-белые",
+   "name_uk": "New Balance 9060 Ash Grey White — чоловічі кросівки сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879843265976": {
+   "prom_id": 3340551037,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Ash Grey White",
+   "source_name_ru": "New Balance 9060 M Ash Grey White 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Ash Grey White — мужские кроссовки серо-белые",
+   "name_uk": "New Balance 9060 Ash Grey White — чоловічі кросівки сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879937265985": {
+   "prom_id": 3340551086,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Black Silver",
+   "source_name_ru": "New Balance 9060 M Black Silver",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Silver — мужские кроссовки черно-серебристые",
+   "name_uk": "New Balance 9060 Black Silver — чоловічі кросівки чорно-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879938265985": {
+   "prom_id": 3340551087,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Black Silver",
+   "source_name_ru": "New Balance 9060 M Black Silver 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Silver — мужские кроссовки черно-серебристые",
+   "name_uk": "New Balance 9060 Black Silver — чоловічі кросівки чорно-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879939265985": {
+   "prom_id": 3340551088,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Black Silver",
+   "source_name_ru": "New Balance 9060 M Black Silver 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Silver — мужские кроссовки черно-серебристые",
+   "name_uk": "New Balance 9060 Black Silver — чоловічі кросівки чорно-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879940265985": {
+   "prom_id": 3340551089,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Black Silver",
+   "source_name_ru": "New Balance 9060 M Black Silver 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Silver — мужские кроссовки черно-серебристые",
+   "name_uk": "New Balance 9060 Black Silver — чоловічі кросівки чорно-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879941265985": {
+   "prom_id": 3340551090,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Black Silver",
+   "source_name_ru": "New Balance 9060 M Black Silver 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Silver — мужские кроссовки черно-серебристые",
+   "name_uk": "New Balance 9060 Black Silver — чоловічі кросівки чорно-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879942265985": {
+   "prom_id": 3340551091,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Black Silver",
+   "source_name_ru": "New Balance 9060 M Black Silver 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Black Silver — мужские кроссовки черно-серебристые",
+   "name_uk": "New Balance 9060 Black Silver — чоловічі кросівки чорно-сріблясті",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879893265981": {
+   "prom_id": 3340551062,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Blacktop Dark Moss",
+   "source_name_ru": "New Balance 9060 M Blacktop Dark Moss",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Blacktop Dark Moss — мужские кроссовки",
+   "name_uk": "New Balance 9060 Blacktop Dark Moss — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879894265981": {
+   "prom_id": 3340551063,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Blacktop Dark Moss",
+   "source_name_ru": "New Balance 9060 M Blacktop Dark Moss 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Blacktop Dark Moss — мужские кроссовки",
+   "name_uk": "New Balance 9060 Blacktop Dark Moss — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879895265981": {
+   "prom_id": 3340551064,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Blacktop Dark Moss",
+   "source_name_ru": "New Balance 9060 M Blacktop Dark Moss 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Blacktop Dark Moss — мужские кроссовки",
+   "name_uk": "New Balance 9060 Blacktop Dark Moss — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879896265981": {
+   "prom_id": 3340551065,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Blacktop Dark Moss",
+   "source_name_ru": "New Balance 9060 M Blacktop Dark Moss 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Blacktop Dark Moss — мужские кроссовки",
+   "name_uk": "New Balance 9060 Blacktop Dark Moss — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879897265981": {
+   "prom_id": 3340551066,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Blacktop Dark Moss",
+   "source_name_ru": "New Balance 9060 M Blacktop Dark Moss 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Blacktop Dark Moss — мужские кроссовки",
+   "name_uk": "New Balance 9060 Blacktop Dark Moss — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879898265981": {
+   "prom_id": 3340551067,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Blacktop Dark Moss",
+   "source_name_ru": "New Balance 9060 M Blacktop Dark Moss 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Blacktop Dark Moss — мужские кроссовки",
+   "name_uk": "New Balance 9060 Blacktop Dark Moss — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879882265980": {
+   "prom_id": 3340551056,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Green Grey Cream",
+   "source_name_ru": "New Balance 9060 M Green Grey Cream",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Green Grey Cream — мужские кроссовки зелено-серые",
+   "name_uk": "New Balance 9060 Green Grey Cream — чоловічі кросівки зелено-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879883265980": {
+   "prom_id": 3340551057,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Green Grey Cream",
+   "source_name_ru": "New Balance 9060 M Green Grey Cream 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Green Grey Cream — мужские кроссовки зелено-серые",
+   "name_uk": "New Balance 9060 Green Grey Cream — чоловічі кросівки зелено-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879884265980": {
+   "prom_id": 3340551058,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Green Grey Cream",
+   "source_name_ru": "New Balance 9060 M Green Grey Cream 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Green Grey Cream — мужские кроссовки зелено-серые",
+   "name_uk": "New Balance 9060 Green Grey Cream — чоловічі кросівки зелено-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879885265980": {
+   "prom_id": 3340551059,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Green Grey Cream",
+   "source_name_ru": "New Balance 9060 M Green Grey Cream 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Green Grey Cream — мужские кроссовки зелено-серые",
+   "name_uk": "New Balance 9060 Green Grey Cream — чоловічі кросівки зелено-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879886265980": {
+   "prom_id": 3340551060,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Green Grey Cream",
+   "source_name_ru": "New Balance 9060 M Green Grey Cream 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Green Grey Cream — мужские кроссовки зелено-серые",
+   "name_uk": "New Balance 9060 Green Grey Cream — чоловічі кросівки зелено-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879887265980": {
+   "prom_id": 3340551061,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Green Grey Cream",
+   "source_name_ru": "New Balance 9060 M Green Grey Cream 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Green Grey Cream — мужские кроссовки зелено-серые",
+   "name_uk": "New Balance 9060 Green Grey Cream — чоловічі кросівки зелено-сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879741265965": {
+   "prom_id": 3340548826,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Greige Buttercream",
+   "source_name_ru": "New Balance 9060 W Greige Buttercream",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Greige Buttercream — женские кроссовки",
+   "name_uk": "New Balance 9060 Greige Buttercream — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879742265965": {
+   "prom_id": 3340548827,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Greige Buttercream",
+   "source_name_ru": "New Balance 9060 W Greige Buttercream 37",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Greige Buttercream — женские кроссовки",
+   "name_uk": "New Balance 9060 Greige Buttercream — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879743265965": {
+   "prom_id": 3340548828,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Greige Buttercream",
+   "source_name_ru": "New Balance 9060 W Greige Buttercream 38",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Greige Buttercream — женские кроссовки",
+   "name_uk": "New Balance 9060 Greige Buttercream — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879744265965": {
+   "prom_id": 3340548829,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Greige Buttercream",
+   "source_name_ru": "New Balance 9060 W Greige Buttercream 39",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Greige Buttercream — женские кроссовки",
+   "name_uk": "New Balance 9060 Greige Buttercream — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879745265965": {
+   "prom_id": 3340548830,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Greige Buttercream",
+   "source_name_ru": "New Balance 9060 W Greige Buttercream 40",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Greige Buttercream — женские кроссовки",
+   "name_uk": "New Balance 9060 Greige Buttercream — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879746265965": {
+   "prom_id": 3340548831,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Greige Buttercream",
+   "source_name_ru": "New Balance 9060 W Greige Buttercream 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Greige Buttercream — женские кроссовки",
+   "name_uk": "New Balance 9060 Greige Buttercream — жіночі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879730265964": {
+   "prom_id": 3340548820,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Grey White Black",
+   "source_name_ru": "New Balance 9060 W Grey White Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey White Black — женские кроссовки серо-белые",
+   "name_uk": "New Balance 9060 Grey White Black — жіночі кросівки сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879731265964": {
+   "prom_id": 3340548821,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Grey White Black",
+   "source_name_ru": "New Balance 9060 W Grey White Black 37",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey White Black — женские кроссовки серо-белые",
+   "name_uk": "New Balance 9060 Grey White Black — жіночі кросівки сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879732265964": {
+   "prom_id": 3340548822,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Grey White Black",
+   "source_name_ru": "New Balance 9060 W Grey White Black 38",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey White Black — женские кроссовки серо-белые",
+   "name_uk": "New Balance 9060 Grey White Black — жіночі кросівки сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879733265964": {
+   "prom_id": 3340548823,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Grey White Black",
+   "source_name_ru": "New Balance 9060 W Grey White Black 39",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey White Black — женские кроссовки серо-белые",
+   "name_uk": "New Balance 9060 Grey White Black — жіночі кросівки сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879734265964": {
+   "prom_id": 3340548824,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Grey White Black",
+   "source_name_ru": "New Balance 9060 W Grey White Black 40",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey White Black — женские кроссовки серо-белые",
+   "name_uk": "New Balance 9060 Grey White Black — жіночі кросівки сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879735265964": {
+   "prom_id": 3340548825,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Grey White Black",
+   "source_name_ru": "New Balance 9060 W Grey White Black 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey White Black — женские кроссовки серо-белые",
+   "name_uk": "New Balance 9060 Grey White Black — жіночі кросівки сіро-білі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879904265982": {
+   "prom_id": 3340551068,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Matt Grey Black",
+   "source_name_ru": "New Balance 9060 M Matt Grey Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matt Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Matt Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879905265982": {
+   "prom_id": 3340551069,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Matt Grey Black",
+   "source_name_ru": "New Balance 9060 M Matt Grey Black 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matt Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Matt Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879906265982": {
+   "prom_id": 3340551070,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Matt Grey Black",
+   "source_name_ru": "New Balance 9060 M Matt Grey Black 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matt Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Matt Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879907265982": {
+   "prom_id": 3340551071,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Matt Grey Black",
+   "source_name_ru": "New Balance 9060 M Matt Grey Black 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matt Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Matt Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879908265982": {
+   "prom_id": 3340551072,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Matt Grey Black",
+   "source_name_ru": "New Balance 9060 M Matt Grey Black 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matt Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Matt Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879909265982": {
+   "prom_id": 3340551073,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Matt Grey Black",
+   "source_name_ru": "New Balance 9060 M Matt Grey Black 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Matt Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Matt Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879816265974": {
+   "prom_id": 3340551020,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Moss Beige",
+   "source_name_ru": "New Balance 9060 M Moss Beige",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Moss Beige — мужские кроссовки бежевые",
+   "name_uk": "New Balance 9060 Moss Beige — чоловічі кросівки бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879817265974": {
+   "prom_id": 3340551021,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Moss Beige",
+   "source_name_ru": "New Balance 9060 M Moss Beige 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Moss Beige — мужские кроссовки бежевые",
+   "name_uk": "New Balance 9060 Moss Beige — чоловічі кросівки бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879818265974": {
+   "prom_id": 3340551022,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Moss Beige",
+   "source_name_ru": "New Balance 9060 M Moss Beige 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Moss Beige — мужские кроссовки бежевые",
+   "name_uk": "New Balance 9060 Moss Beige — чоловічі кросівки бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879819265974": {
+   "prom_id": 3340551023,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Moss Beige",
+   "source_name_ru": "New Balance 9060 M Moss Beige 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Moss Beige — мужские кроссовки бежевые",
+   "name_uk": "New Balance 9060 Moss Beige — чоловічі кросівки бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879820265974": {
+   "prom_id": 3340551024,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Moss Beige",
+   "source_name_ru": "New Balance 9060 M Moss Beige 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Moss Beige — мужские кроссовки бежевые",
+   "name_uk": "New Balance 9060 Moss Beige — чоловічі кросівки бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879821265974": {
+   "prom_id": 3340551025,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Moss Beige",
+   "source_name_ru": "New Balance 9060 M Moss Beige 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Moss Beige — мужские кроссовки бежевые",
+   "name_uk": "New Balance 9060 Moss Beige — чоловічі кросівки бежеві",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879827265975": {
+   "prom_id": 3340551026,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Moss",
+   "source_name_ru": "New Balance 9060 M Moss",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Moss — мужские кроссовки",
+   "name_uk": "New Balance 9060 Moss — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879828265975": {
+   "prom_id": 3340551027,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Moss",
+   "source_name_ru": "New Balance 9060 M Moss 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Moss — мужские кроссовки",
+   "name_uk": "New Balance 9060 Moss — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879829265975": {
+   "prom_id": 3340551028,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Moss",
+   "source_name_ru": "New Balance 9060 M Moss 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Moss — мужские кроссовки",
+   "name_uk": "New Balance 9060 Moss — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879830265975": {
+   "prom_id": 3340551029,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Moss",
+   "source_name_ru": "New Balance 9060 M Moss 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Moss — мужские кроссовки",
+   "name_uk": "New Balance 9060 Moss — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879831265975": {
+   "prom_id": 3340551030,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Moss",
+   "source_name_ru": "New Balance 9060 M Moss 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Moss — мужские кроссовки",
+   "name_uk": "New Balance 9060 Moss — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879832265975": {
+   "prom_id": 3340551031,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Moss",
+   "source_name_ru": "New Balance 9060 M Moss 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Moss — мужские кроссовки",
+   "name_uk": "New Balance 9060 Moss — чоловічі кросівки",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879805265973": {
+   "prom_id": 3340551014,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Mushroom Brown",
+   "source_name_ru": "New Balance 9060 M Mushroom Brown",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Mushroom Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Mushroom Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879806265973": {
+   "prom_id": 3340551015,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Mushroom Brown",
+   "source_name_ru": "New Balance 9060 M Mushroom Brown 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Mushroom Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Mushroom Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879807265973": {
+   "prom_id": 3340551016,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Mushroom Brown",
+   "source_name_ru": "New Balance 9060 M Mushroom Brown 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Mushroom Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Mushroom Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879808265973": {
+   "prom_id": 3340551017,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Mushroom Brown",
+   "source_name_ru": "New Balance 9060 M Mushroom Brown 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Mushroom Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Mushroom Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879809265973": {
+   "prom_id": 3340551018,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Mushroom Brown",
+   "source_name_ru": "New Balance 9060 M Mushroom Brown 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Mushroom Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Mushroom Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879810265973": {
+   "prom_id": 3340551019,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Mushroom Brown",
+   "source_name_ru": "New Balance 9060 M Mushroom Brown 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Mushroom Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Mushroom Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879871265979": {
+   "prom_id": 3340551050,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Pale Grey",
+   "source_name_ru": "New Balance 9060 M Pale Grey",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pale Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Pale Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879872265979": {
+   "prom_id": 3340551051,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Pale Grey",
+   "source_name_ru": "New Balance 9060 M Pale Grey 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pale Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Pale Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879873265979": {
+   "prom_id": 3340551052,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Pale Grey",
+   "source_name_ru": "New Balance 9060 M Pale Grey 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pale Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Pale Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879874265979": {
+   "prom_id": 3340551053,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Pale Grey",
+   "source_name_ru": "New Balance 9060 M Pale Grey 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pale Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Pale Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879875265979": {
+   "prom_id": 3340551054,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Pale Grey",
+   "source_name_ru": "New Balance 9060 M Pale Grey 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pale Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Pale Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879876265979": {
+   "prom_id": 3340551055,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Pale Grey",
+   "source_name_ru": "New Balance 9060 M Pale Grey 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pale Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Pale Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879774265968": {
+   "prom_id": 3340548844,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Pure Black",
+   "source_name_ru": "New Balance 9060 W Pure Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pure Black — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Pure Black — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879775265968": {
+   "prom_id": 3340548845,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Pure Black",
+   "source_name_ru": "New Balance 9060 W Pure Black 37",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pure Black — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Pure Black — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879776265968": {
+   "prom_id": 3340548846,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Pure Black",
+   "source_name_ru": "New Balance 9060 W Pure Black 38",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pure Black — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Pure Black — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879777265968": {
+   "prom_id": 3340548847,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Pure Black",
+   "source_name_ru": "New Balance 9060 W Pure Black 39",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pure Black — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Pure Black — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879778265968": {
+   "prom_id": 3340548848,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Pure Black",
+   "source_name_ru": "New Balance 9060 W Pure Black 40",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pure Black — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Pure Black — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879779265968": {
+   "prom_id": 3340548849,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 W Pure Black",
+   "source_name_ru": "New Balance 9060 W Pure Black 41",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Pure Black — женские кроссовки черные",
+   "name_uk": "New Balance 9060 Pure Black — жіночі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879860265978": {
+   "prom_id": 3340551044,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Shadow Grey Black",
+   "source_name_ru": "New Balance 9060 M Shadow Grey Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Shadow Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Shadow Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879861265978": {
+   "prom_id": 3340551045,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Shadow Grey Black",
+   "source_name_ru": "New Balance 9060 M Shadow Grey Black 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Shadow Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Shadow Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879862265978": {
+   "prom_id": 3340551046,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Shadow Grey Black",
+   "source_name_ru": "New Balance 9060 M Shadow Grey Black 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Shadow Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Shadow Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879863265978": {
+   "prom_id": 3340551047,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Shadow Grey Black",
+   "source_name_ru": "New Balance 9060 M Shadow Grey Black 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Shadow Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Shadow Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879864265978": {
+   "prom_id": 3340551048,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Shadow Grey Black",
+   "source_name_ru": "New Balance 9060 M Shadow Grey Black 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Shadow Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Shadow Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879865265978": {
+   "prom_id": 3340551049,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Shadow Grey Black",
+   "source_name_ru": "New Balance 9060 M Shadow Grey Black 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Shadow Grey Black — мужские кроссовки серо-черные",
+   "name_uk": "New Balance 9060 Shadow Grey Black — чоловічі кросівки сіро-чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879794265972": {
+   "prom_id": 3340548850,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Tan Brown",
+   "source_name_ru": "New Balance 9060 M Tan Brown",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Tan Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Tan Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879795265972": {
+   "prom_id": 3340548851,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Tan Brown",
+   "source_name_ru": "New Balance 9060 M Tan Brown 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Tan Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Tan Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879796265972": {
+   "prom_id": 3340548852,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Tan Brown",
+   "source_name_ru": "New Balance 9060 M Tan Brown 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Tan Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Tan Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879797265972": {
+   "prom_id": 3340548853,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Tan Brown",
+   "source_name_ru": "New Balance 9060 M Tan Brown 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Tan Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Tan Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879798265972": {
+   "prom_id": 3340551012,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Tan Brown",
+   "source_name_ru": "New Balance 9060 M Tan Brown 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Tan Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Tan Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879799265972": {
+   "prom_id": 3340551013,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Tan Brown",
+   "source_name_ru": "New Balance 9060 M Tan Brown 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Tan Brown — мужские кроссовки коричневые",
+   "name_uk": "New Balance 9060 Tan Brown — чоловічі кросівки коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879849265977": {
+   "prom_id": 3340551038,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Taupe Buttercream",
+   "source_name_ru": "New Balance 9060 M Taupe Buttercream",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Taupe Buttercream — мужские кроссовки серо-коричневые",
+   "name_uk": "New Balance 9060 Taupe Buttercream — чоловічі кросівки сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879850265977": {
+   "prom_id": 3340551039,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Taupe Buttercream",
+   "source_name_ru": "New Balance 9060 M Taupe Buttercream 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Taupe Buttercream — мужские кроссовки серо-коричневые",
+   "name_uk": "New Balance 9060 Taupe Buttercream — чоловічі кросівки сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879851265977": {
+   "prom_id": 3340551040,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Taupe Buttercream",
+   "source_name_ru": "New Balance 9060 M Taupe Buttercream 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Taupe Buttercream — мужские кроссовки серо-коричневые",
+   "name_uk": "New Balance 9060 Taupe Buttercream — чоловічі кросівки сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879852265977": {
+   "prom_id": 3340551041,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Taupe Buttercream",
+   "source_name_ru": "New Balance 9060 M Taupe Buttercream 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Taupe Buttercream — мужские кроссовки серо-коричневые",
+   "name_uk": "New Balance 9060 Taupe Buttercream — чоловічі кросівки сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879853265977": {
+   "prom_id": 3340551042,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Taupe Buttercream",
+   "source_name_ru": "New Balance 9060 M Taupe Buttercream 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Taupe Buttercream — мужские кроссовки серо-коричневые",
+   "name_uk": "New Balance 9060 Taupe Buttercream — чоловічі кросівки сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879854265977": {
+   "prom_id": 3340551043,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Taupe Buttercream",
+   "source_name_ru": "New Balance 9060 M Taupe Buttercream 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Taupe Buttercream — мужские кроссовки серо-коричневые",
+   "name_uk": "New Balance 9060 Taupe Buttercream — чоловічі кросівки сіро-коричневі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879926265984": {
+   "prom_id": 3340551080,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Total Black",
+   "source_name_ru": "New Balance 9060 M Total Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879927265984": {
+   "prom_id": 3340551081,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Total Black",
+   "source_name_ru": "New Balance 9060 M Total Black 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879928265984": {
+   "prom_id": 3340551082,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Total Black",
+   "source_name_ru": "New Balance 9060 M Total Black 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879929265984": {
+   "prom_id": 3340551083,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Total Black",
+   "source_name_ru": "New Balance 9060 M Total Black 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879930265984": {
+   "prom_id": 3340551084,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Total Black",
+   "source_name_ru": "New Balance 9060 M Total Black 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879931265984": {
+   "prom_id": 3340551085,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Total Black",
+   "source_name_ru": "New Balance 9060 M Total Black 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Black — мужские кроссовки черные",
+   "name_uk": "New Balance 9060 Total Black — чоловічі кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879915265983": {
+   "prom_id": 3340551074,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Total Grey",
+   "source_name_ru": "New Balance 9060 M Total Grey",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Total Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879916265983": {
+   "prom_id": 3340551075,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Total Grey",
+   "source_name_ru": "New Balance 9060 M Total Grey 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Total Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879917265983": {
+   "prom_id": 3340551076,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Total Grey",
+   "source_name_ru": "New Balance 9060 M Total Grey 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Total Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879918265983": {
+   "prom_id": 3340551077,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Total Grey",
+   "source_name_ru": "New Balance 9060 M Total Grey 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Total Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879919265983": {
+   "prom_id": 3340551078,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Total Grey",
+   "source_name_ru": "New Balance 9060 M Total Grey 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Total Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1879920265983": {
+   "prom_id": 3340551079,
+   "date": "2027-01-01",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 M Total Grey",
+   "source_name_ru": "New Balance 9060 M Total Grey 46",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Total Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Total Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
   }
  }
 }
