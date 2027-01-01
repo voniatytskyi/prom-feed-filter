@@ -47,6 +47,7 @@ jobs:
         env:
           FEEDS: ${{ secrets.FEEDS }}
           FEEDS_OVERRIDE: ${{ secrets.FEEDS_OVERRIDE }}
+          PROM_TOKEN_VINTEX: ${{ secrets.PROM_TOKEN_VINTEX }}   # ціна й наявність власних товарів (own_items/)
         run: |
           python filter_feeds.py || echo "::warning::Деякі фіди не оновлено — опубліковано попередню версію"
           touch output/.nojekyll
