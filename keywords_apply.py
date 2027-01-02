@@ -59,7 +59,10 @@ def plan():
         ua, ru = kg.phrases(d["p"], st, "ua"), kg.phrases(d["p"], st, "ru")
         if not ua or not ru:
             continue
-        items = [(e, pid) for e, pid in d["items"] if (kj.get(e) or {}).get("kw_uk") != ua or (kj.get(e) or {}).get("kw_ru") != ru]
+        # інший prom_id — товар видалявся і створений імпортом заново, тож запитів у нього немає
+        items = [(e, pid) for e, pid in d["items"]
+                 if (kj.get(e) or {}).get("kw_uk") != ua or (kj.get(e) or {}).get("kw_ru") != ru
+                 or kj[e].get("prom_id") != pid]
         if items:
             todo.append((m, ua, ru, items))
     return todo, kj

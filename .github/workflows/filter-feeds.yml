@@ -30,7 +30,8 @@ jobs:
       - name: Restore previous output
         env:
           FEEDS: ${{ secrets.FEEDS }}
-          FEEDS_OVERRIDE: ${{ secrets.FEEDS_OVERRIDE }}
+          # FEEDS_OVERRIDE вимкнено: Nana-moda має тих самих постачальників, що й VibeWear (README)
+          FEEDS_OVERRIDE: ""
         run: |
           mkdir -p output
           BASE="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}"
@@ -46,7 +47,8 @@ jobs:
       - name: Filter feeds
         env:
           FEEDS: ${{ secrets.FEEDS }}
-          FEEDS_OVERRIDE: ${{ secrets.FEEDS_OVERRIDE }}
+          # FEEDS_OVERRIDE вимкнено: Nana-moda має тих самих постачальників, що й VibeWear (README)
+          FEEDS_OVERRIDE: ""
           PROM_TOKEN_VINTEX: ${{ secrets.PROM_TOKEN_VINTEX }}   # ціна й наявність власних товарів (own_items/)
         run: |
           python filter_feeds.py || echo "::warning::Деякі фіди не оновлено — опубліковано попередню версію"
