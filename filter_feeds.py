@@ -305,17 +305,21 @@ def tombstones(new_out: str, prev_xml: str, state: dict):
         return [], {}
     today = datetime.date.today()
     new_ids = set(ATTR_ID_ALL.findall(new_out))
+    cats = {cid: html.unescape(n).strip() for cid, n in CAT_RE.findall(prev_xml)}
     tomb, new_state = [], {}
     for m in ITEM_RE.finditer(prev_xml):
         block = m.group(0)
         idm = ATTR_ID.search(block)
         if not idm or idm.group(1) in new_ids:
             continue
-        iid = idm.group(1)
-        first = state.get(iid, today.isoformat())
-        if (today - datetime.date.fromisoformat(first)).days >= KEEP_DAYS:
+        # товар, який щойно додали в exclude_rules.txt, не тримаємо: він має зникнути з фіду одразу
+        if extra_reason(first("name", block), first("vendorCode", block), "", cats.get(first("categoryId", block), "")):
             continue
-        new_state[iid] = first
+        iid = idm.group(1)
+        gone_since = state.get(iid, today.isoformat())
+        if (today - datetime.date.fromisoformat(gone_since)).days >= KEEP_DAYS:
+            continue
+        new_state[iid] = gone_since
         tomb.append(mark_unavailable(block))
     return tomb, new_state
 
