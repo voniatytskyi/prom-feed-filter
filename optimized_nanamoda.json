@@ -61212,8 +61212,8 @@
   },
   "1579386226224": {
    "prom_id": 3288780807,
-   "date": "2026-12-03",
-   "rules_version": "names-v5",
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
    "model": "New Balance 9060 Grey",
    "source_name_ru": "New Balance 9060 Grey",
    "source_name_uk": null,
@@ -899217,6 +899217,188 @@
    "source_name_uk": null,
    "name_ru": "Air Jordan 4 Black Cat — мужские кроссовки с дополнительными шнурками черные",
    "name_uk": "Air Jordan 4 Black Cat — чоловічі кросівки з додатковими шнурками чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1579387226224": {
+   "prom_id": 3229045536,
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey",
+   "source_name_ru": "New Balance 9060 Grey 42",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1579388226224": {
+   "prom_id": 3229045537,
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey",
+   "source_name_ru": "New Balance 9060 Grey 42 43",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1579389226224": {
+   "prom_id": 3016191818,
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey",
+   "source_name_ru": "New Balance 9060 Grey 42 44",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1579390226224": {
+   "prom_id": 3229045538,
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
+   "model": "New Balance 9060 Grey",
+   "source_name_ru": "New Balance 9060 Grey 42 45",
+   "source_name_uk": null,
+   "name_ru": "New Balance 9060 Grey — мужские кроссовки серые",
+   "name_uk": "New Balance 9060 Grey — чоловічі кросівки сірі",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1684738240841": {
+   "prom_id": 3136972145,
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
+   "model": "1906R Cordura Pocket Black",
+   "source_name_ru": "1906R Cordura Pocket Black 36",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Pocket Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Pocket Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1684739240841": {
+   "prom_id": 3136972146,
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
+   "model": "1906R Cordura Pocket Black",
+   "source_name_ru": "1906R Cordura Pocket Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Pocket Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Pocket Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1684740240841": {
+   "prom_id": 3136972147,
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
+   "model": "1906R Cordura Pocket Black",
+   "source_name_ru": "1906R Cordura Pocket Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Pocket Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Pocket Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1684741240841": {
+   "prom_id": 3136972148,
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
+   "model": "1906R Cordura Pocket Black",
+   "source_name_ru": "1906R Cordura Pocket Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Pocket Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Pocket Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1684742240841": {
+   "prom_id": 3136972149,
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
+   "model": "1906R Cordura Pocket Black",
+   "source_name_ru": "1906R Cordura Pocket Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Pocket Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Pocket Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1684743240841": {
+   "prom_id": 3136972150,
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
+   "model": "1906R Cordura Pocket Black",
+   "source_name_ru": "1906R Cordura Pocket Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Pocket Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Pocket Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1684744240841": {
+   "prom_id": 3136972151,
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
+   "model": "1906R Cordura Pocket Black",
+   "source_name_ru": "1906R Cordura Pocket Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Pocket Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Pocket Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1684746240841": {
+   "prom_id": 3136972153,
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
+   "model": "1906R Cordura Pocket Black",
+   "source_name_ru": "1906R Cordura Pocket Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Pocket Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Pocket Black — унісекс кросівки чорні",
+   "fields": [
+    "name_ru",
+    "name_uk"
+   ]
+  },
+  "1684747240841": {
+   "prom_id": 3136972154,
+   "date": "2027-01-02",
+   "rules_version": "names-v6",
+   "model": "1906R Cordura Pocket Black",
+   "source_name_ru": "1906R Cordura Pocket Black",
+   "source_name_uk": null,
+   "name_ru": "New Balance 1906R Cordura Pocket Black — унисекс кроссовки черные",
+   "name_uk": "New Balance 1906R Cordura Pocket Black — унісекс кросівки чорні",
    "fields": [
     "name_ru",
     "name_uk"
