@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Власні товари Vintex, яких немає у постачальника. Додаються до очищеного фіду vintex/vinil,
+     щоб імпорт Prom не видаляв їх. id = «Зовнішній ID» (external_id) товару на Prom.
+     Ціна, наявність і кількість щоразу беруться з Prom; значення тут лише запасні. -->
+<own_items>
+  <categories>
+      <category id="160000747">Трансмісія та зчеплення</category>
+  </categories>
+  <offers>
+<offer id="VTX-41050-2B003" available="true">
+    <price>45000</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>160000747</categoryId>
+    <picture>https://images.prom.ua/8028396179_aktuator-stsepleniya-dvigatelya.jpg</picture>
+    <picture>https://images.prom.ua/8028397382_aktuator-stsepleniya-dvigatelya.jpg</picture>
+    <picture>https://images.prom.ua/8028397399_aktuator-stsepleniya-dvigatelya.jpg</picture>
+    <picture>https://images.prom.ua/8028397415_aktuator-stsepleniya-dvigatelya.jpg</picture>
+    <picture>https://images.prom.ua/8028397414_aktuator-stsepleniya-dvigatelya.jpg</picture>
+    <picture>https://images.prom.ua/8028397424_aktuator-stsepleniya-dvigatelya.jpg</picture>
+    <picture>https://images.prom.ua/8028397440_aktuator-stsepleniya-dvigatelya.jpg</picture>
+    <picture>https://images.prom.ua/8028397447_aktuator-stsepleniya-dvigatelya.jpg</picture>
+    <picture>https://images.prom.ua/8028397455_aktuator-stsepleniya-dvigatelya.jpg</picture>
+    <picture>https://images.prom.ua/8028397502_aktuator-stsepleniya-dvigatelya.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Актуатор сцепления двигателя 41050-2B003 Hyundai Ioniq, Kia Niro Hybrid</name>
+    <name_ua>Актуатор зчеплення двигуна 41050-2B003 Hyundai Ioniq, Kia Niro Hybrid</name_ua>
+    <vendorCode>41050-2B003</vendorCode>
+    <description>&lt;p&gt;Новый актуатор (привод) сцепления двигателя для гибридных Hyundai и Kia, оригинальный номер 41050-2B003.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Подходит:&lt;/strong&gt; Hyundai Ioniq Hybrid / Plug-in (2017–2022), Kia Niro Hybrid / Plug-in (2017–2022), Hyundai Kona Hybrid (2019–2020).&lt;br/&gt;&lt;strong&gt;Заменяет номера:&lt;/strong&gt; 41050-2B001, 41050-2B002.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Маркировка:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;производитель: LuK / Delphi, Made in Hungary&lt;/li&gt;&lt;li&gt;L-0G4D3-0G13-09&lt;/li&gt;&lt;li&gt;28617770&lt;/li&gt;&lt;li&gt;LCU M4AA, SW 060.00&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Перед заказом пришлите VIN-код, чтобы проверить совместимость.&lt;/p&gt;</description>
+    <description_ua>&lt;p&gt;Новий актуатор (привід) зчеплення двигуна для гібридних Hyundai та Kia, оригінальний номер 41050-2B003.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Підходить:&lt;/strong&gt; Hyundai Ioniq Hybrid / Plug-in (2017–2022), Kia Niro Hybrid / Plug-in (2017–2022), Hyundai Kona Hybrid (2019–2020).&lt;br/&gt;&lt;strong&gt;Замінює номери:&lt;/strong&gt; 41050-2B001, 41050-2B002.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Маркування:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;виробник: LuK / Delphi, Made in Hungary&lt;/li&gt;&lt;li&gt;L-0G4D3-0G13-09&lt;/li&gt;&lt;li&gt;28617770&lt;/li&gt;&lt;li&gt;LCU M4AA, SW 060.00&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Перед замовленням надішліть VIN-код, щоб перевірити сумісність.&lt;/p&gt;</description_ua>
+    <quantity_in_stock>1</quantity_in_stock>
+  </offer>
+  </offers>
+</own_items>

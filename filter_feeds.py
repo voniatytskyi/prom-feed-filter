@@ -36,6 +36,7 @@ import os
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -175,7 +176,73 @@ def reason(block: str, bad_cats: dict, cats: dict = None) -> str:
     return extra_reason(name, code, html.unescape(desc), (cats or {}).get(cat_id, ""))
 
 
-def filter_feed(xml: str, prev_xml: str = "", state: dict = None):
+# --- Власні товари магазину -----------------------------------------------------
+# Prom видаляє товари, яких немає у файлі імпорту. Товарів, доданих вручну, у постачальника
+# немає, тому вони описані в own_items/<магазин>/<фід>.xml і додаються до очищеного фіду.
+# Ціну, наявність і кількість беремо з Prom, щоб імпорт не скасовував зміни з кабінету
+# і не повертав у продаж уже проданий товар.
+OWN_DIR = BASE / "own_items"
+OWN_API = "https://my.prom.ua/api/v1/products/by_external_id/"
+PRICE_TAG = re.compile(r"<price>[^<]*</price>")
+
+
+def fetch_own(ext_id: str, store: str):
+    """Поточний товар із Prom або None (немає ключа, товару чи зв'язку)."""
+    token = os.environ.get(f"PROM_TOKEN_{store.upper()}", "").strip()
+    if not token:
+        return None
+    try:
+        req = urllib.request.Request(OWN_API + urllib.parse.quote(ext_id, safe=""),
+                                     headers={"Authorization": f"Bearer {token}"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            p = json.load(r).get("product")
+        # видалений імпортом товар має повернутися, тому його стан не переносимо у фід
+        return None if not p or p.get("status") == "deleted" else p
+    except Exception as e:  # noqa: BLE001 — фід публікується й без свіжих даних
+        print(f"::warning::[{store}] власний товар {ext_id}: не прочитано з Prom: {e}")
+        return None
+
+
+def own_items(name: str, prev_xml: str = ""):
+    """Повертає (категорії, товари) власного файлу для фіду «магазин/фід»."""
+    path = OWN_DIR / f"{name}.xml"
+    if not path.exists():
+        return "", []
+    text = path.read_text(encoding="utf-8")
+    prev = {ATTR_ID.search(m.group(0)).group(1): m.group(0)
+            for m in ITEM_RE.finditer(prev_xml) if ATTR_ID.search(m.group(0))}
+    blocks = []
+    for m in ITEM_RE.finditer(text):
+        block = m.group(0)
+        ext_id = ATTR_ID.search(block).group(1)
+        p = fetch_own(ext_id, Path(name).parent.name)
+        if p:
+            if p.get("price"):
+                block = PRICE_TAG.sub(f"<price>{round(float(p['price']), 2):.12g}</price>", block, count=1)
+            qty = p.get("quantity_in_stock")
+            if p.get("presence") != "available" or qty == 0:
+                block = mark_unavailable(block)
+            elif qty is None:
+                block = QTY_TAG.sub("", block)
+            else:
+                block = QTY_TAG.sub(f"<quantity_in_stock>{qty}</quantity_in_stock>", block)
+        elif ext_id in prev:  # Prom не відповів — лишаємо останні відомі ціну й наявність
+            block = prev[ext_id]
+        blocks.append(block)
+    return "".join(m.group(0) for m in CAT_LINE_RE.finditer(text)), blocks
+
+
+def add_own(xml: str, cats: str, blocks: list) -> str:
+    if not blocks:
+        return xml
+    i = max(xml.rfind("</items>"), xml.rfind("</offers>"))
+    if i < 0:
+        return xml
+    xml = xml[:i] + "".join(blocks) + xml[i:]
+    return xml.replace("</categories>", cats + "</categories>", 1)
+
+
+def filter_feed(xml: str, prev_xml: str = "", state: dict = None, own: tuple = ("", [])):
     cats = {cid: html.unescape(n).strip() for cid, n in CAT_RE.findall(xml)}
     bad_cats = {cid: n for cid, n in cats.items() if BAD_CATEGORY.search(n)}
     removed, total = [], 0
@@ -196,7 +263,7 @@ def filter_feed(xml: str, prev_xml: str = "", state: dict = None):
             return ""
         return block
 
-    out = ITEM_RE.sub(repl, xml)
+    out = add_own(ITEM_RE.sub(repl, xml), *own)
     tomb, new_state = tombstones(out, prev_xml, state or {})
     if tomb:
         i = max(out.rfind("</items>"), out.rfind("</offers>"))
@@ -312,7 +379,7 @@ def process(name: str, xml: str) -> bool:
         state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
     except ValueError:
         state = {}
-    out, total, removed = filter_feed(xml, prev_xml, state)
+    out, total, removed = filter_feed(xml, prev_xml, state, own_items(name, prev_xml))
     share = len(removed) / total if total else 1
     print(f"[{name}] товарів: {total}, вирізано: {len(removed)} ({share:.1%}), "
           f"зниклих з наявністю «ні»: {filter_feed.last_tombs}")
